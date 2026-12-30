@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Portáldíj az állatokért",
-    "short": "A pórázon lévő állatok átvitele a biómjuk szerint nyersanyagba kerül; jelenleg {gc_tiere_leash_portal_cost}.",
-    "body": "A portálnál egy ablak mutatja a [[gc.tiere.leash|pórázaidon]] lévő összes állat teljes díját; csak akkor fizetsz és lépsz át, ha az Igen lehetőséget választod. Ha valami hiányzik, a portál megnevezi, és ott maradsz, ahol vagy. A piros lakattal zárt tárgyakból sosem fizet.\n\nÁllatonként, hacsak a szerver mást nem állít be:\n\n- Mező (vaddisznó, tyúk, szarvas, nekk): 1 Kemény szarv\n- Fekete erdő (medve): 1 Surtfatty mag\n- Hegyvidék (farkas): 1 Fagymirigy\n- Síkság (lox, Vadóc): 1 Feketefém\n- Ködvidék (nyúl): 1 Fekete mag\n- Hamuvidék (Asksvin): 1 Olvadt mag\n- Mély észak (jávorszarvas, fóka): 1 Bloodgold\n\nA kölyök állatok, a kazamaták bejáratai és a lélekkőben lévő állatok ingyenesek.",
+    "short": "A pórázon lévő állatok átvitele érmékbe kerül: minél ritkább az állat és minél több csillaga van, annál többe; jelenleg {gc_tiere_leash_portal_cost}.",
+    "body": "A portálnál egy ablak mutatja a [[gc.tiere.leash|pórázaidon]] lévő összes állat teljes díját; csak akkor fizetsz és lépsz át, ha az Igen lehetőséget választod. Ha valami hiányzik, a portál megnevezi, és ott maradsz, ahol vagy. A piros lakattal zárt tárgyakból sosem fizet.\n\nÁllatonként, hacsak a szerver mást nem állít be (Érmék):\n\n- Mező: vaddisznó 10, tyúk 10, szarvas 20, nekk 10\n- Fekete erdő: medve 40\n- Hegyvidék: farkas 50\n- Síkság: lox 100, Vadóc 150\n- Ködvidék: nyúl 150\n- Hamuvidék: Asksvin 200\n- Mély észak: jávorszarvas 300, fóka 300\n\nMinden csillag még egyszer az alapárba kerül: 2 csillaggal az ár háromszoros.\n\nA kölyök állatok, a kazamaták bejáratai és a lélekkőben lévő állatok ingyenesek.",
     "aliases": [
       "portáldíj"
     ]
@@ -174,6 +174,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Állatszettek",
+    "short": "Hat EpicLoot-szett pórázból, sípból, nyeregből, páncélból és fegyverből, amelyek együtt erősítenek téged és állataidat.",
+    "body": "Minden szett öt darabból áll, a fő hatáshoz négy elég: két darab kis bónuszt ad, három harci stílust, négy a fő hatást. A póráz akkor számít, amíg állat van rajta, a síp, amint a leltárban vagy a pórázsávon van, a nyereg pedig lovaglás közben.\n\n- **Fenrir falkája** (Moder után): több sebzés minden közeli szelídített farkas után\n- **Bjarki berserkerei** (Moder után): 30% életerő alatt te és a medvéd őrjöngtök\n- **Audhumla nyája** (Yagluth után): te és az állataid minden találaton osztoztok\n- **Hel holtak lovaglása** (Yagluth után): a megölt ellenségek gyógyítanak téged és állataidat\n- **Surt lovaglása** (Fader után): ég a föld a hátasod mögött\n- **Odin vad hajszája** (mítikus, a Mély észak királya után): minden sípszónál lecsap a villám\n\nA darabok zsákmányként hullanak vagy varázslással készülnek, a két medvés szett csak addig, amíg [[gc.tierarten.species_tame_bjorn|szelídíthetők a medvék]]. Bossok ellen az állatok sebzés- és életerőbónuszai csak félig számítanak.",
+    "aliases": [
+      "állatszett",
+      "állatszettek"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

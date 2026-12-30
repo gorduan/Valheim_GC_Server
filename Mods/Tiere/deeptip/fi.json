@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Portaalimaksu eläimistä",
-    "short": "Hihnassa olevien eläinten vienti portaalista maksaa resursseja kotibiomin mukaan; nyt {gc_tiere_leash_portal_cost}.",
-    "body": "Portaalilla ikkuna näyttää kaikkien [[gc.tiere.leash|hihnoissasi]] olevien eläinten yhteishinnan; maksat ja astut läpi vain valitsemalla Kyllä. Jos jotain puuttuu, portaali kertoo mitä, ja jäät paikallesi. Punaisella lukittuja esineitä ei koskaan käytetä maksuun.\n\nEläintä kohti, ellei palvelin määrää muuta:\n\n- Niitty (villisika, kana, peura, näkki): 1 Kovaa sarvea\n- Mustametsä (karhu): 1 Surtuisen ydin\n- Vuori (susi): 1 Jäärauhanen\n- Tasanko (myskilisko, Kataluus): 1 Mustaametallia\n- Usvamaat (rusakko): 1 Mustaydin\n- Tuhkamaat (Asksviini): 1 Sula ydin\n- Pohjola (hirvi, hylje): 1 Bloodgold\n\nPoikaset, luolastojen sisäänkäynnit ja Sielukiven sisällä olevat eläimet ovat ilmaisia.",
+    "short": "Hihnassa olevien eläinten vienti portaalista maksaa kolikoita: mitä harvinaisempi eläin ja mitä enemmän tähtiä, sitä enemmän; nyt {gc_tiere_leash_portal_cost}.",
+    "body": "Portaalilla ikkuna näyttää kaikkien [[gc.tiere.leash|hihnoissasi]] olevien eläinten yhteishinnan; maksat ja astut läpi vain valitsemalla Kyllä. Jos jotain puuttuu, portaali kertoo mitä, ja jäät paikallesi. Punaisella lukittuja esineitä ei koskaan käytetä maksuun.\n\nEläintä kohti, ellei palvelin määrää muuta (Kolikoita):\n\n- Niitty: villisika 10, kana 10, peura 20, näkki 10\n- Mustametsä: karhu 40\n- Vuori: susi 50\n- Tasanko: myskilisko 100, Kataluus 150\n- Usvamaat: rusakko 150\n- Tuhkamaat: Asksviini 200\n- Pohjola: hirvi 300, hylje 300\n\nJokainen tähti maksaa perushinnan vielä kerran: 2 tähdellä hinta on kolminkertainen.\n\nPoikaset, luolastojen sisäänkäynnit ja Sielukiven sisällä olevat eläimet ovat ilmaisia.",
     "aliases": [
       "portaalimaksu",
       "portaalin hinta"
@@ -175,6 +175,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Eläinsetit",
+    "short": "Kuusi EpicLoot-settiä: hihna, pilli, satula, panssari ja ase tekevät sinusta ja eläimistäsi yhdessä vahvempia.",
+    "body": "Jokaisessa setissä on viisi osaa, neljä riittää päävaikutukseen: kaksi osaa antaa pienen bonuksen, kolme taistelutyylin, neljä päävaikutuksen. Hihna lasketaan, kun siinä on eläin, pilli heti kun se on repussa tai hihnapalkissa, satula ratsastaessasi.\n\n- **Fenririn lauma** (Moderin jälkeen): enemmän vahinkoa jokaisesta lähellä olevasta kesystä sudesta\n- **Bjarkin berserkit** (Moderin jälkeen): kun elämää on alle 30 %, sinä ja karhusi raivostutte\n- **Audhumlan karja** (Yagluthin jälkeen): sinä ja eläimesi jaatte jokaisen osuman\n- **Helin kuolleiden ratsastus** (Yagluthin jälkeen): kaatuneet viholliset parantavat sinua ja eläimiäsi\n- **Surtin ratsastus** (Faderin jälkeen): maa palaa ratsusi takana\n- **Odinin villi ajojahti** (myyttinen, Pohjolan kuninkaan jälkeen): salama iskee jokaisella vihellyksellä\n\nOsat putoavat saaliina tai syntyvät lumoamisesta, kaksi karhusettiä vain, kun [[gc.tierarten.species_tame_bjorn|karhuja voi kesyttää]]. Pomoja vastaan eläinten vahinko- ja elämäbonukset lasketaan vain puoliksi.",
+    "aliases": [
+      "eläinsetti",
+      "eläinsetit"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

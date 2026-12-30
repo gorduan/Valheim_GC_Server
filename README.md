@@ -2,7 +2,7 @@
 
 Leashes, whistles, saddles and feeding troughs for tamed animals. More tameable species, soul stones, wardrobe, supply slots, fields, ladders, large palisades, Valkyrie cart transport. Works with EpicLoot. All game languages. MIT license.
 
-Version 1.12.0 · Author: Gorduan · License: MIT
+Version 1.13.0 · Author: Gorduan · License: MIT
 
 ## Features
 
@@ -22,7 +22,7 @@ Version 1.12.0 · Author: Gorduan · License: MIT
 | **Breeding limit** (GC_Zuchtgrenze) | More animals per area before breeding stops. Leashed animals count half. | server and all clients |
 | **Soul stone** (GC_Seelenstein) | Stores one tamed animal and summons it where you look. Works through portals. If the animal dies, it returns to the stone and has to rest. If the stone is destroyed, the animal dies. | server and all clients |
 | **Animal species and saddles** (GC_Tierarten) | Tame bears, deer, hares, seals and Necks. Animals reach higher levels, can be born with stars and drop more. Adds bear cubs, saddles for bears and Viles, and young animals that fight. Summoned skeletons train on training dummies. Needs GC_Tiere. | server and all clients |
-| **Animals: leashes, whistles, animal care, feeding troughs** (GC_Tiere) | Seven leashes, from deer hide to moose hide: animals follow you, get stronger, attack on command and can be tied to posts. Through a portal each animal costs one item from its home biome. Every tamed animal has an owner and can be won over by feeding and petting. Four whistles command all your animals nearby. Also the Animal Care skill, animal levels, and feeding troughs that refill from chests nearby. | server and all clients |
+| **Animals: leashes, whistles, animal care, feeding troughs** (GC_Tiere) | Seven leashes, from deer hide to moose hide: animals follow you, get stronger, attack on command and can be tied to posts. Taking animals through a portal costs coins, more for rarer animals and for stars. Every tamed animal has an owner and can be won over by feeding and petting. Four whistles command all your animals nearby. Also the Animal Care skill, animal levels, and feeding troughs that refill from chests nearby. | server and all clients |
 | **Valkyrie transport** (GC_WalkuerenTransport) | Blow the whistle and a valkyrie carries your cart for 20 lox meat. Expect a raid when it lands. Needs GC_Tiere. | server and all clients |
 
 ## Compatibility
@@ -33,7 +33,7 @@ All optional unless the table says otherwise.
   - GC_Kern: Optional boss progression counts EpicLoot as at least +10 %.
   - GC_Blitzspule: Enchanted items also return 50-80 % of their sacrifice products.
   - GC_Parade: Deflecting also works with EpicLoot's parry window effect.
-  - GC_Tiere: Leashes, whistles and all saddles (also those of GC_Tierarten) can be enchanted with their own effects, including unique legendary and mythic items.
+  - GC_Tiere: Leashes, whistles and all saddles (also those of GC_Tierarten) can be enchanted with their own effects, including unique legendary and mythic items. Six animal sets join them with armor and weapons.
   - GC_WalkuerenTransport: Carried items keep their enchantments.
 - **[ValheimPlus](https://thunderstore.io/c/valheim/p/Grantapher/ValheimPlus_Grantapher_Temporary/)**
   - GC_Kern: Shows the ValheimPlus settings in the GC Option menu; change them in the main menu.

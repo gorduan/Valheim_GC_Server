@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Portalpris for dyr",
-    "short": "Dyr i bånd gjennom en portal koster ressurser etter hjembiomet deres; for øyeblikket {gc_tiere_leash_portal_cost}.",
-    "body": "Ved portalen viser et vindu den samlede prisen for alle dyrene i [[gc.tiere.leash|båndene]] dine; bare med Ja betaler du og går gjennom. Mangler det noe, sier portalen hva, og du blir stående. Rødlåste gjenstander brukes aldri som betaling.\n\nPer dyr, med mindre serveren har satt noe annet:\n\n- Eng (villsvin, høne, hjort, nøkk): 1 Hardt gevir\n- Svartskog (bjørn): 1 Surtlingkjerne\n- Fjell (ulv): 1 Iskjertel\n- Slette (lox, Vemmel): 1 Svartmetall\n- Tåkeheim (hare): 1 Svartkjerne\n- Askelandet (Asksvin): 1 Flytende kjerne\n- Norddjupet (elg, sel): 1 Bloodgold\n\nUnge dyr, innganger til fangehull og dyr i en Sjelestein er gratis.",
+    "short": "Dyr i bånd gjennom en portal koster mynter: jo sjeldnere dyret er og jo flere stjerner det har, desto mer; for øyeblikket {gc_tiere_leash_portal_cost}.",
+    "body": "Ved portalen viser et vindu den samlede prisen for alle dyrene i [[gc.tiere.leash|båndene]] dine; bare med Ja betaler du og går gjennom. Mangler det noe, sier portalen hva, og du blir stående. Rødlåste gjenstander brukes aldri som betaling.\n\nPer dyr, med mindre serveren har satt noe annet (Mynter):\n\n- Eng: villsvin 10, høne 10, hjort 20, nøkk 10\n- Svartskog: bjørn 40\n- Fjell: ulv 50\n- Slette: lox 100, Vemmel 150\n- Tåkeheim: hare 150\n- Askelandet: Asksvin 200\n- Norddjupet: elg 300, sel 300\n\nHver stjerne koster grunnprisen én gang til: med 2 stjerner er prisen tredobbel.\n\nUnge dyr, innganger til fangehull og dyr i en Sjelestein er gratis.",
     "aliases": [
       "portalpris"
     ]
@@ -174,6 +174,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Dyresett",
+    "short": "Seks EpicLoot-sett med bånd, fløyte, sal, rustning og våpen som gjør deg og dyrene dine sterkere sammen.",
+    "body": "Hvert sett har fem deler, fire er nok til hovedeffekten: to deler gir en liten bonus, tre en kampstil, fire hovedeffekten. Båndet teller så lenge et dyr henger i det, fløyta så snart den ligger i inventaret eller på båndlinjen, salen mens du rir.\n\n- **Fenrirs flokk** (etter Moder): mer skade for hver tam ulv i nærheten\n- **Bjarkes berserker** (etter Moder): under 30 % helse går du og bjørnen din berserk\n- **Audhumlas buskap** (etter Yagluth): du og dyrene dine deler hvert treff\n- **Hels dødsritt** (etter Yagluth): drepte fiender leger deg og dyrene dine\n- **Surts ritt** (etter Fader): bakken brenner bak ridedyret ditt\n- **Odins ville jakt** (mytisk, etter kongen av Norddjupet): lynet slår ned ved hvert fløyt\n\nDelene faller som bytte eller oppstår ved fortrylling, de to bjørnesettene bare når [[gc.tierarten.species_tame_bjorn|bjørner kan temmes]]. Mot bosser teller dyrenes bonuser på skade og helse bare halvt.",
+    "aliases": [
+      "dyresett",
+      "dyresettene"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

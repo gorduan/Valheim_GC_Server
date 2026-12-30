@@ -282,6 +282,7 @@ internal static class Bonds
 				Animals[mount] = Animals.TryGetValue(mount, out BondStats leash) ? leash.With(saddle) : saddle;
 			}
 		}
+		AnimalSets.Tick(local, Animals, Holder); // set bonuses for own animals and holder (Gorduan, 30.12.2026)
 		FreeOrders.Tick(Animals); // Pfiff für Tiere ohne Leine: nur Tempo (Gorduan, 30.12.2026)
 		Illusions.AddBonds(Animals); // Lokis Trugbilder kämpfen mit den Tier-Werten ihrer Leine
 		foreach (KeyValuePair<Character, BondStats> entry in Animals)

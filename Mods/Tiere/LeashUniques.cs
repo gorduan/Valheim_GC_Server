@@ -185,6 +185,7 @@ internal static partial class LeashMagic
 	{
 		("SaddleLox", new[] { "Tier5Mob", "Tier6EliteMob" }),
 		("SaddleAsksvin", new[] { "Tier7Mob", "Tier8EliteMob" }),
+		(Saddles.MooseSaddle, new[] { "Tier9Mob", "Tier9EliteMob" }),
 		(Saddles.BearSaddle, new[] { "Tier3Mob", "Tier3EliteMob" }),
 		(Saddles.UnbjornSaddle, new[] { "Tier5Mob", "Tier6EliteMob" }),
 	};
@@ -282,7 +283,7 @@ internal static partial class LeashMagic
 			case "GC_SaddleSprint": s.MountSprint = Math.Max(s.MountSprint, v); return true;
 			case "GC_SaddleBerserk": s.MountBerserk += v; return true;
 			case "GC_SaddleDeathRide": s.MountDeathRide = Math.Min(90f, s.MountDeathRide + v); return true;
-			default: return false;
+			default: return ApplySet(s, type, v); // animal sets (AnimalSets.cs)
 		}
 	}
 
@@ -324,7 +325,8 @@ internal static partial class LeashMagic
 			}
 			foreach (string table in creatureTables)
 			{
-				string rarity = NoLegendaryLoot.Contains(table) ? "[70,22,8,0,0,0]" : "[70,22,7,1,0,0]";
+				string rarity = saddle == Saddles.MooseSaddle ? LootRarity(table) // also mythic: Odin's Wild Hunt
+					: NoLegendaryLoot.Contains(table) ? "[70,22,8,0,0,0]" : "[70,22,7,1,0,0]";
 				sb.Append(tables++ > 0 ? "," : "").Append("{\"Object\":\"").Append(table)
 					.Append("\",\"LeveledLoot\":[{\"Level\":1,\"Drops\":[[0,199],[1,1]],\"Loot\":[{\"Item\":\"").Append(saddle)
 					.Append("\",\"Weight\":1,\"Rarity\":").Append(rarity).Append("}]}],\"StarScaling\":{\"DropChance\":0,\"BonusDrops\":0,\"RarityShift\":0}}");

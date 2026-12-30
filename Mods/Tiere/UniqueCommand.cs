@@ -40,6 +40,10 @@ internal static partial class LeashMagic
 		{
 			yield return new UniqueInfo { Id = id, Kind = kind, Key = key, Prefab = saddle.Length > 0 ? saddle : "SaddleLox", Effects = list };
 		}
+		foreach (UniqueInfo piece in SetUniques())
+		{
+			yield return piece;
+		}
 	}
 
 	private static string LeashPrefab(int rank) => (Plugin.Tiers.FirstOrDefault(t => t.Rank == rank) ?? Plugin.Tiers[Plugin.Tiers.Length - 1]).PrefabName;
@@ -105,7 +109,21 @@ internal sealed class UniqueCommand : Jotunn.Entities.ConsoleCommand
 			{
 				console.Print($"{info.Id} ({info.Kind}, {Localize("$gc_leg_" + info.Key)}) auf {info.Prefab}");
 			}
-			console.Print("Aufruf: gc_einzigartig <ID oder Name> [Qualität 1–4]");
+			console.Print("Aufruf: gc_einzigartig <ID oder Name> [Qualität 1–4], ganzes Tier-Set: gc_einzigartig set <fenrir|bjarki|audhumla|hel|surt|odin>");
+			return;
+		}
+		if (args.Length > 1 && args[0].Trim().ToLowerInvariant() == "set")
+		{
+			string prefix = LeashMagic.SetPrefix + args[1].Trim() + "_";
+			List<string> pieces = LeashMagic.AllUniques().Select(u => u.Id).Where(id => id.StartsWith(prefix, StringComparison.OrdinalIgnoreCase)).ToList();
+			foreach (string id in pieces)
+			{
+				Run(new[] { id });
+			}
+			if (pieces.Count == 0)
+			{
+				console.Print($"gc_einzigartig: Das Set „{args[1]}“ gibt es nicht.");
+			}
 			return;
 		}
 		string wanted = args[0].Trim().ToLowerInvariant();

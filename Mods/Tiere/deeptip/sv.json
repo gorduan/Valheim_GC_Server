@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Portalkostnad för djur",
-    "short": "Att ta kopplade djur genom en portal kostar resurser efter deras hembiom; just nu {gc_tiere_leash_portal_cost}.",
-    "body": "Vid portalen visar ett fönster den totala kostnaden för alla djur i dina [[gc.tiere.leash|koppel]]; först med Ja betalar du och kliver igenom. Saknas något säger portalen vad, och du blir kvar. Rödlåsta föremål används aldrig som betalning.\n\nPer djur, om servern inte har ställt in något annat:\n\n- Äng (vildsvin, höna, rådjur, näck): 1 Hårt hjorthorn\n- Svarta Skogen (björn): 1 Surtshjärta\n- Berg (varg): 1 Köldkörtel\n- Slätt (oxödla, Kadaver): 1 Svartmetall\n- Dimmornas Dal (hare): 1 Svarthjärta\n- Askland (Asksvin): 1 Smält härd\n- Djupaste Norden (älg, säl): 1 Bloodgold\n\nUngdjur, dungeoningångar och djur i en själssten är gratis.",
+    "short": "Att ta kopplade djur genom en portal kostar mynt: ju ovanligare djur och ju fler stjärnor, desto mer; just nu {gc_tiere_leash_portal_cost}.",
+    "body": "Vid portalen visar ett fönster den totala kostnaden för alla djur i dina [[gc.tiere.leash|koppel]]; först med Ja betalar du och kliver igenom. Saknas något säger portalen vad, och du blir kvar. Rödlåsta föremål används aldrig som betalning.\n\nPer djur, om servern inte har ställt in något annat (Mynt):\n\n- Äng: vildsvin 10, höna 10, rådjur 20, näck 10\n- Svarta Skogen: björn 40\n- Berg: varg 50\n- Slätt: oxödla 100, Kadaver 150\n- Dimmornas Dal: hare 150\n- Askland: Asksvin 200\n- Djupaste Norden: älg 300, säl 300\n\nVarje stjärna kostar grundpriset en gång till: med 2 stjärnor är priset tredubbelt.\n\nUngdjur, dungeoningångar och djur i en själssten är gratis.",
     "aliases": [
       "portalkostnad"
     ]
@@ -173,6 +173,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Djurset",
+    "short": "Sex EpicLoot-set med koppel, visselpipa, sadel, rustning och vapen som gör dig och dina djur starkare tillsammans.",
+    "body": "Varje set har fem delar, fyra räcker för huvudeffekten: två delar ger en liten bonus, tre en stridsstil, fyra huvudeffekten. Kopplet räknas så länge ett djur hänger i det, visselpipan så fort den ligger i ditt inventarium eller i koppelraden, sadeln medan du rider.\n\n- **Fenrirs flock** (efter Moder): mer skada per tämjd varg i närheten\n- **Bjarkes bärsärkar** (efter Moder): under 30 % hälsa rasar du och din björn\n- **Audhumblas hjord** (efter Yagluth): du och dina djur delar på varje träff\n- **Hels dödsritt** (efter Yagluth): dödade fiender läker dig och dina djur\n- **Surts ritt** (efter Fader): marken brinner bakom ditt riddjur\n- **Odens vilda jakt** (mytisk, efter Djupaste Nordens kung): blixten slår ner vid varje visselsignal\n\nDelarna faller som byte eller uppstår vid förtrollning, de två björnseten bara när [[gc.tierarten.species_tame_bjorn|björnar kan tämjas]]. Mot bossar räknas djurens bonusar på skada och hälsa bara till hälften.",
+    "aliases": [
+      "djurset",
+      "djurseten"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

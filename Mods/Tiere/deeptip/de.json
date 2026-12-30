@@ -9,8 +9,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Portalkosten für Tiere",
-    "short": "Angeleinte Tiere durch ein Portal mitzunehmen kostet Ressourcen nach ihrer Heimat; jetzt {gc_tiere_leash_portal_cost}.",
-    "body": "Vor dem Portal erscheint ein Fenster mit den Gesamtkosten für alle Tiere an deinen [[gc.tiere.leash|Leinen]]; erst mit Ja zahlst du und gehst hindurch. Fehlt etwas, nennt das Portal es, und du bleibst stehen. Rot fixierte Items zahlen nie.\n\nJe Tier, wenn der Server nichts anderes festlegt:\n\n- Wiesen (Wildschwein, Huhn, Hirsch, Nixe): 1 Hartes Geweih\n- Schwarzwald (Bär): 1 Surtling-Kern\n- Berge (Wolf): 1 Gefrorene Drüse\n- Ebenen (Lox, Aasbär): 1 Schwarzmetall\n- Nebellande (Hase): 1 Schwarzer Kern\n- Aschlande (Asksvin): 1 Geschmolzener Kern\n- Tiefer Norden (Elch, Robbe): 1 Blutgold\n\nFrei sind Jungtiere, Dungeon-Eingänge und Tiere in einem Seelenstein.",
+    "short": "Angeleinte Tiere durch ein Portal mitzunehmen kostet Münzen: je seltener das Tier und je mehr Sterne, desto mehr; jetzt {gc_tiere_leash_portal_cost}.",
+    "body": "Vor dem Portal erscheint ein Fenster mit den Gesamtkosten für alle Tiere an deinen [[gc.tiere.leash|Leinen]]; erst mit Ja zahlst du und gehst hindurch. Fehlt etwas, nennt das Portal es, und du bleibst stehen. Rot fixierte Items zahlen nie.\n\nJe Tier, wenn der Server nichts anderes festlegt (Münzen):\n\n- Wiesen: Wildschwein 10, Huhn 10, Hirsch 20, Nixe 10\n- Schwarzwald: Bär 40\n- Berge: Wolf 50\n- Ebenen: Lox 100, Aasbär 150\n- Nebellande: Hase 150\n- Aschlande: Asksvin 200\n- Tiefer Norden: Elch 300, Robbe 300\n\nJeder Stern kostet den Grundpreis noch einmal: Mit 2 Sternen ist es der dreifache Preis.\n\nFrei sind Jungtiere, Dungeon-Eingänge und Tiere in einem Seelenstein.",
     "aliases": ["Portalkosten"]
   },
   "gc.tiere.leash": {
@@ -108,6 +108,13 @@
     "body": "Jedes Stück trägt einen Namen aus der nordischen Sage, etwa Gleipnir, Lokis Blendwerk oder Gjallarhorn, und feste Effekte, viele davon nur hier. EpicLoot wählt es als Beute oder beim Verzaubern erst, wenn du seinen Boss besiegt hast, und nur auf einer Leine oder Pfeife, die mindestens zu diesem Boss passt, oder auf dem passenden Sattel. Arten-Leinen wirken nur an ihrer Tierart, die Bären-Leine nur, wenn [[gc.tierarten.species_tame_bjorn|Bären zähmbar]] sind.\n\nZum Testen legt der Konsolenbefehl `gc_einzigartig` (mit devcommands) ein Stück ins Inventar, etwa `gc_einzigartig gleipnir 4` für Qualität 4; ohne Angabe listet er alle Stücke.",
     "aliases": ["Arten-Leine"],
     "see": ["gc.tiere.magic", "gc.tiere.leash_loki"]
+  },
+  "gc.tiere.sets": {
+    "title": "Tier-Sets",
+    "short": "Sechs EpicLoot-Sets aus Leine, Pfeife, Sattel, Rüstung und Waffe, die dich und deine Tiere gemeinsam stärken.",
+    "body": "Jedes Set hat fünf Teile, vier reichen für den Haupteffekt: Zwei Teile geben einen kleinen Bonus, drei einen Kampfstil, vier den Haupteffekt. Die Leine zählt, solange ein Tier daran hängt, die Pfeife, sobald sie im Inventar oder in der Leinenleiste liegt, der Sattel beim Reiten.\n\n- **Fenrirs Rudel** (nach Moder): mehr Schaden je zahmem Wolf in der Nähe\n- **Bjarkis Berserker** (nach Moder): unter 30 % Leben rasen du und dein Bär\n- **Auðhumlas Herde** (nach Yagluth): Du und deine Tiere teilt euch jeden Treffer\n- **Hels Totenritt** (nach Yagluth): getötete Gegner heilen dich und deine Tiere\n- **Surts Ritt** (nach Fader): Hinter deinem Reittier brennt der Boden\n- **Odins Wilde Jagd** (mythisch, nach dem König des Tiefen Nordens): Bei jedem Pfiff schlägt der Blitz ein\n\nDie Teile fallen als Beute oder entstehen beim Verzaubern, die beiden Bären-Sets nur, wenn [[gc.tierarten.species_tame_bjorn|Bären zähmbar]] sind. Gegen Bosse zählen die Boni auf Schaden und Leben der Tiere nur halb.",
+    "aliases": ["Tier-Set"],
+    "see": ["gc.tiere.unique", "gc.tiere.magic"]
   },
   "gc.tiere.obedience": {
     "title": "Gehorsam",

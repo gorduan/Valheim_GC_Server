@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Vārtejas maksa dzīvniekiem",
-    "short": "Vest pavadā esošus dzīvniekus caur vārteju maksā resursus atbilstoši to dzimtajam biomam; pašlaik {gc_tiere_leash_portal_cost}.",
-    "body": "Pie vārtejas logs parāda kopējo maksu par visiem dzīvniekiem tavās [[gc.tiere.leash|pavadās]]; tikai izvēloties Jā, tu samaksā un ej cauri. Ja kaut kā trūkst, vārteja to nosauc un tu paliec, kur esi. Ar sarkanu slēdzeni aizslēgtas lietas maksāšanai netiek izmantotas.\n\nPar katru dzīvnieku, ja serveris nenosaka citādi:\n\n- Pļava (mežacūka, vista, stirna, neks): 1 Ciets brieža rags\n- Melnais mežs (lācis): 1 Sūrtlinga serde\n- Kalni (vilks): 1 Ledus dziedzeris\n- Līdzenums (loks, Vile): 1 Melnmetāls\n- Miglainās zemes (zaķis): 1 Black Core\n- Pīšļulauki (Asksvin): 1 Molten Core\n- Dziļie Ziemeļi (alnis, ronis): 1 Bloodgold\n\nMazuļi, ieejas pazemēs un dzīvnieki dvēseles akmenī ir bez maksas.",
+    "short": "Vest pavadā esošus dzīvniekus caur vārteju maksā monētas: jo retāks dzīvnieks un jo vairāk tam zvaigžņu, jo vairāk; pašlaik {gc_tiere_leash_portal_cost}.",
+    "body": "Pie vārtejas logs parāda kopējo maksu par visiem dzīvniekiem tavās [[gc.tiere.leash|pavadās]]; tikai izvēloties Jā, tu samaksā un ej cauri. Ja kaut kā trūkst, vārteja to nosauc un tu paliec, kur esi. Ar sarkanu slēdzeni aizslēgtas lietas maksāšanai netiek izmantotas.\n\nPar katru dzīvnieku, ja serveris nenosaka citādi (Monētas):\n\n- Pļava: mežacūka 10, vista 10, stirna 20, neks 10\n- Melnais mežs: lācis 40\n- Kalni: vilks 50\n- Līdzenums: loks 100, Vile 150\n- Miglainās zemes: zaķis 150\n- Pīšļulauki: Asksvin 200\n- Dziļie Ziemeļi: alnis 300, ronis 300\n\nKatra zvaigzne maksā pamatcenu vēlreiz: ar 2 zvaigznēm cena ir trīskārša.\n\nMazuļi, ieejas pazemēs un dzīvnieki dvēseles akmenī ir bez maksas.",
     "aliases": [
       "vārtejas maksa",
       "vārtejas cena"
@@ -176,6 +176,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Dzīvnieku komplekti",
+    "short": "Seši EpicLoot komplekti no pavadas, svilpes, segliem, bruņām un ieroča, kas kopā stiprina tevi un tavus dzīvniekus.",
+    "body": "Katrā komplektā ir piecas daļas, galvenajam efektam pietiek ar četrām: divas daļas dod nelielu bonusu, trīs – cīņas stilu, četras – galveno efektu. Pavada skaitās, kamēr tajā ir dzīvnieks, svilpe – tiklīdz tā ir inventārā vai pavadu joslā, segli – kamēr tu jāj.\n\n- **Fenrira bars** (pēc Modera): vairāk bojājumu par katru tuvumā esošu pieradinātu vilku\n- **Bjarki berserki** (pēc Modera): kad dzīvības zem 30 %, tu un tavs lācis trakojat\n- **Audhumlas ganāmpulks** (pēc Jagluta): tu un tavi dzīvnieki dalāt katru trāpījumu\n- **Hēlas mirušo jājiens** (pēc Jagluta): nogalināti ienaidnieki dziedē tevi un tavus dzīvniekus\n- **Surta jājiens** (pēc Fader): aiz tava jājamdzīvnieka deg zeme\n- **Odina mežonīgās medības** (mītiķis, pēc Dziļo Ziemeļu karaļa): ar katru svilpienu iesper zibens\n\nDaļas izkrīt kā laupījums vai rodas apburot, abi lāču komplekti – tikai tad, ja [[gc.tierarten.species_tame_bjorn|lāčus var pieradināt]]. Pret bosiem dzīvnieku bojājumu un dzīvību bonusi skaitās tikai uz pusi.",
+    "aliases": [
+      "dzīvnieku komplekts",
+      "dzīvnieku komplekti"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

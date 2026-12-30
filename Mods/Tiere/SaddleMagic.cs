@@ -24,7 +24,9 @@ internal static class Saddles
 {
 	internal const string BearSaddle = "GC_SaddleBjorn";
 	internal const string UnbjornSaddle = "GC_SaddleUnbjorn";
-	internal static readonly string[] VanillaSaddles = { "SaddleLox", "SaddleAsksvin" };
+	/// <summary>Moose saddle of the Deep North: enchantable since the animal sets (Odin's Wild Hunt).</summary>
+	internal const string MooseSaddle = "SaddleMoose";
+	internal static readonly string[] VanillaSaddles = { "SaddleLox", "SaddleAsksvin", MooseSaddle };
 
 	/// <summary>Im Tier: das Sattel-Item (ZPackage, Base64) und nur seine EpicLoot-Verzauberung (schnell lesbar).</summary>
 	internal static readonly int DataHash = "gc_saddle_data".GetStableHashCode();

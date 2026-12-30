@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Custo de portal para animais",
-    "short": "Levar animais na guia por um portal custa recursos conforme o bioma; atualmente {gc_tiere_leash_portal_cost}.",
-    "body": "No portal, uma janela mostra o custo total de todos os animais nas suas [[gc.tiere.leash|guias]]; só com Sim você paga e atravessa. Se faltar algo, o portal diz o que é e você fica onde está. Itens com cadeado vermelho nunca são usados no pagamento.\n\nPor animal, a menos que o servidor defina outra coisa:\n\n- Prado (javali, galinha, cervo, lagarto): 1 Galhada dura\n- Floresta negra (urso): 1 Minério de Surtling\n- Montanha (lobo): 1 Glândula de gelo\n- Planície (lox, Zomburso): 1 Metal negro\n- Terras nevoadas (lebre): 1 Núcleo sombrio\n- Terras Cinzentas (Asksvin): 1 Núcleo derretido\n- Norte profundo (alce, foca): 1 Ourossangue\n\nFilhotes, entradas de masmorras e animais dentro de uma pedra da alma são de graça.",
+    "short": "Levar animais na guia por um portal custa moedas: quanto mais raro o animal e quanto mais estrelas, mais caro; atualmente {gc_tiere_leash_portal_cost}.",
+    "body": "No portal, uma janela mostra o custo total de todos os animais nas suas [[gc.tiere.leash|guias]]; só com Sim você paga e atravessa. Se faltar algo, o portal diz o que é e você fica onde está. Itens com cadeado vermelho nunca são usados no pagamento.\n\nPor animal, a menos que o servidor defina outra coisa (Moedas):\n\n- Prado: javali 10, galinha 10, cervo 20, lagarto 10\n- Floresta negra: urso 40\n- Montanha: lobo 50\n- Planície: lox 100, Zomburso 150\n- Terras nevoadas: lebre 150\n- Terras Cinzentas: Asksvin 200\n- Norte profundo: alce 300, foca 300\n\nCada estrela custa o preço base mais uma vez: com 2 estrelas, o preço é o triplo.\n\nFilhotes, entradas de masmorras e animais dentro de uma pedra da alma são de graça.",
     "aliases": [
       "custo do portal"
     ]
@@ -173,6 +173,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Conjuntos de animais",
+    "short": "Seis conjuntos EpicLoot de guia, apito, sela, armadura e arma que deixam você e seus animais mais fortes juntos.",
+    "body": "Cada conjunto tem cinco peças, quatro bastam para o efeito principal: duas peças dão um pequeno bônus, três um estilo de combate, quatro o efeito principal. A guia conta enquanto houver um animal preso a ela, o apito assim que estiver no seu inventário ou na barra de guias, a sela enquanto você cavalga.\n\n- **A matilha de Fenrir** (depois de Moder): mais dano por cada lobo domado por perto\n- **Os berserkers de Bjarki** (depois de Moder): abaixo de 30 % de vida, você e seu urso entram em fúria\n- **O rebanho de Audhumla** (depois de Yagluth): você e seus animais dividem cada golpe\n- **A cavalgada dos mortos de Hel** (depois de Yagluth): abates curam você e seus animais\n- **A cavalgada de Surt** (depois de Fader): o chão queima atrás da sua montaria\n- **A caçada selvagem de Odin** (mítico, depois do rei do Norte profundo): um relâmpago cai a cada apito\n\nAs peças caem como saque ou surgem ao encantar, os dois conjuntos do urso apenas enquanto [[gc.tierarten.species_tame_bjorn|os ursos puderem ser domados]]. Contra chefes, os bônus de dano e vida dos animais contam pela metade.",
+    "aliases": [
+      "conjunto de animais",
+      "conjuntos de animais"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

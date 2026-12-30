@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Coût du portail pour les animaux",
-    "short": "Passer un portail avec des animaux en laisse coûte des ressources selon leur biome ; actuellement {gc_tiere_leash_portal_cost}.",
-    "body": "Au portail, une fenêtre affiche le coût total pour tous les animaux au bout de vos [[gc.tiere.leash|laisses]] ; vous ne payez et ne passez qu'en choisissant Oui. S'il manque quelque chose, le portail le précise et vous restez sur place. Les objets verrouillés en rouge ne servent jamais à payer.\n\nPar animal, sauf si le serveur a défini autre chose :\n\n- Prairies (sanglier, cocotte, cerf, nixe) : 1 Bois dur\n- Forêt noire (ours) : 1 Cœur de surtling\n- Montagne (loup) : 1 Glande gelée\n- Plaines (lox, Ours maudit) : 1 Sombracier\n- Terres brumeuses (lièvre) : 1 Noyau noir\n- Terres de cendres (Asksvin) : 1 Noyau en fusion\n- Grand nord (élan, phoque) : 1 Or-sang\n\nLes jeunes animaux, les entrées de donjon et les animaux dans une Pierre d'âme sont gratuits.",
+    "short": "Passer un portail avec des animaux en laisse coûte des piastres : plus l'animal est rare et plus il a d'étoiles, plus c'est cher ; actuellement {gc_tiere_leash_portal_cost}.",
+    "body": "Au portail, une fenêtre affiche le coût total pour tous les animaux au bout de vos [[gc.tiere.leash|laisses]] ; vous ne payez et ne passez qu'en choisissant Oui. S'il manque quelque chose, le portail le précise et vous restez sur place. Les objets verrouillés en rouge ne servent jamais à payer.\n\nPar animal, sauf si le serveur a défini autre chose (Piastres) :\n\n- Prairies : sanglier 10, cocotte 10, cerf 20, nixe 10\n- Forêt noire : ours 40\n- Montagne : loup 50\n- Plaines : lox 100, Ours maudit 150\n- Terres brumeuses : lièvre 150\n- Terres de cendres : Asksvin 200\n- Grand nord : élan 300, phoque 300\n\nChaque étoile coûte une fois de plus le prix de base : avec 2 étoiles, le prix est triplé.\n\nLes jeunes animaux, les entrées de donjon et les animaux dans une Pierre d'âme sont gratuits.",
     "aliases": [
       "coût du portail",
       "prix du portail"
@@ -174,6 +174,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Sets d'animaux",
+    "short": "Six sets EpicLoot (laisse, sifflet, selle, armure, arme) qui vous rendent plus forts, vous et vos animaux.",
+    "body": "Chaque set compte cinq pièces, quatre suffisent pour l'effet principal : deux pièces donnent un petit bonus, trois un style de combat, quatre l'effet principal. La laisse compte tant qu'un animal y est attaché, le sifflet dès qu'il est dans votre inventaire ou dans la barre de laisses, la selle pendant que vous chevauchez.\n\n- **La meute de Fenrir** (après Moder) : plus de dégâts pour chaque loup apprivoisé à proximité\n- **Les berserkers de Bjarki** (après Moder) : sous 30 % de vie, vous et votre ours entrez en rage\n- **Le troupeau d'Audhumla** (après Yagluth) : vous et vos animaux partagez chaque coup reçu\n- **La chevauchée des morts de Hel** (après Yagluth) : les ennemis tués vous soignent, vous et vos animaux\n- **La chevauchée de Surt** (après Fader) : le sol brûle derrière votre monture\n- **La chasse sauvage d'Odin** (mythique, après le roi du Grand nord) : la foudre frappe à chaque coup de sifflet\n\nLes pièces tombent en butin ou proviennent de l'enchantement, les deux sets d'ours seulement tant que [[gc.tierarten.species_tame_bjorn|les ours peuvent être apprivoisés]]. Contre les boss, les bonus de dégâts et de vie des animaux ne comptent qu'à moitié.",
+    "aliases": [
+      "set d'animaux",
+      "sets d'animaux"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

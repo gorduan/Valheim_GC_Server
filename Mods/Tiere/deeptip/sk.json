@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Cena portálu za zvieratá",
-    "short": "Zvieratá na vôdzke stoja v portáli suroviny podľa svojho biómu; momentálne {gc_tiere_leash_portal_cost}.",
-    "body": "Pri portáli okno ukáže celkovú cenu za všetky zvieratá na tvojich [[gc.tiere.leash|vôdzkach]]; zaplatíš a prejdeš, len ak zvolíš Áno. Ak niečo chýba, portál to vymenuje a zostaneš na mieste. Červeno zamknutými predmetmi sa nikdy neplatí.\n\nZa každé zviera, ak server nenastaví inak:\n\n- Lúky (diviak, sliepka, jeleň, vodník): 1 Tvrdý paroh\n- Čierny les (medveď): 1 Jadro Surtlinga\n- Hory (vlk): 1 Mrazivá žľaza\n- Planiny (lox, Unbjørn): 1 Černokov\n- Hmlisté Kraje (zajac): 1 Čierne jadro\n- Popolavé kraje (Asksvin): 1 Roztavené jadro\n- Ďaleký Sever (los, tuleň): 1 Bloodgold\n\nMláďatá, vchody do dungeonov a zvieratá v kameni duše sú zadarmo.",
+    "short": "Zvieratá na vôdzke stoja v portáli mince: čím vzácnejšie zviera a čím viac hviezd, tým viac; momentálne {gc_tiere_leash_portal_cost}.",
+    "body": "Pri portáli okno ukáže celkovú cenu za všetky zvieratá na tvojich [[gc.tiere.leash|vôdzkach]]; zaplatíš a prejdeš, len ak zvolíš Áno. Ak niečo chýba, portál to vymenuje a zostaneš na mieste. Červeno zamknutými predmetmi sa nikdy neplatí.\n\nZa každé zviera, ak server nenastaví inak (Mince):\n\n- Lúky: diviak 10, sliepka 10, jeleň 20, vodník 10\n- Čierny les: medveď 40\n- Hory: vlk 50\n- Planiny: lox 100, Unbjørn 150\n- Hmlisté Kraje: zajac 150\n- Popolavé kraje: Asksvin 200\n- Ďaleký Sever: los 300, tuleň 300\n\nKaždá hviezda stojí základnú cenu ešte raz: s 2 hviezdami je cena trojnásobná.\n\nMláďatá, vchody do dungeonov a zvieratá v kameni duše sú zadarmo.",
     "aliases": [
       "cena portálu"
     ]
@@ -174,6 +174,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Zvieracie sady",
+    "short": "Šesť sád EpicLoot z vôdzky, píšťalky, sedla, zbroje a zbrane, ktoré spoločne posilňujú teba aj tvoje zvieratá.",
+    "body": "Každá sada má päť častí, na hlavný efekt stačia štyri: dve časti dávajú malý bonus, tri bojový štýl, štyri hlavný efekt. Vôdzka sa počíta, kým na nej visí zviera, píšťalka, len čo je v inventári alebo na lište vôdzok, a sedlo počas jazdy.\n\n- **Fenrirova svorka** (po Moder): viac poškodenia za každého ochočeného vlka nablízku\n- **Bjarkiho berserkovia** (po Moder): pod 30% života ty aj tvoj medveď zúrite\n- **Audhumlino stádo** (po Yagluthovi): ty a tvoje zvieratá sa delíte o každý zásah\n- **Helina jazda mŕtvych** (po Yagluthovi): zabití nepriatelia liečia teba aj tvoje zvieratá\n- **Surtova jazda** (po Faderovi): za tvojím jazdeckým zvieraťom horí zem\n- **Odinova Divoká honba** (mytická, po kráľovi Ďalekého Severu): pri každom hvizdnutí udrie blesk\n\nČasti padajú ako korisť alebo vznikajú očarovaním, obe medvedie sady len vtedy, keď [[gc.tierarten.species_tame_bjorn|sa dajú ochočiť medvede]]. Proti bossom sa bonusy k poškodeniu a životu zvierat počítajú iba z polovice.",
+    "aliases": [
+      "zvieracia sada",
+      "zvieracie sady"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

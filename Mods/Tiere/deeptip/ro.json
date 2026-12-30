@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Costul portalului pentru animale",
-    "short": "Trecerea animalelor de pe lesă prin portal costă resurse după biomul lor de origine; acum {gc_tiere_leash_portal_cost}.",
-    "body": "La portal, o fereastră arată costul total pentru toate animalele din [[gc.tiere.leash|lesele]] tale; doar cu Da plătești și treci. Dacă lipsește ceva, portalul îți spune ce, iar tu rămâi pe loc. Obiectele blocate cu roșu nu sunt folosite niciodată la plată.\n\nPentru fiecare animal, dacă serverul nu stabilește altceva:\n\n- Pajiște (mistreț, găină, cerb, Nek): 1 Corn tare\n- Pădurea Neagră (urs): 1 Miez de Surtling\n- Munte (lup): 1 Glandă de îngheț\n- Câmpii (lox, Bâhlit): 1 Metal negru\n- Tărâmurile Ceții (iepure): 1 Miez negru\n- Tărâmurile de cenușă (Asksvin): 1 Miez topit\n- Nordul Îndepărtat (elan, focă): 1 Bloodgold\n\nPuii, intrările în temnițe și animalele dintr-o Piatra sufletului trec gratuit.",
+    "short": "Trecerea animalelor de pe lesă prin portal costă lei: cu cât animalul e mai rar și are mai multe stele, cu atât mai mult; acum {gc_tiere_leash_portal_cost}.",
+    "body": "La portal, o fereastră arată costul total pentru toate animalele din [[gc.tiere.leash|lesele]] tale; doar cu Da plătești și treci. Dacă lipsește ceva, portalul îți spune ce, iar tu rămâi pe loc. Obiectele blocate cu roșu nu sunt folosite niciodată la plată.\n\nPentru fiecare animal, dacă serverul nu stabilește altceva (Lei):\n\n- Pajiște: mistreț 10, găină 10, cerb 20, Nek 10\n- Pădurea Neagră: urs 40\n- Munte: lup 50\n- Câmpii: lox 100, Bâhlit 150\n- Tărâmurile Ceții: iepure 150\n- Tărâmurile de cenușă: Asksvin 200\n- Nordul Îndepărtat: elan 300, focă 300\n\nFiecare stea costă încă o dată prețul de bază: cu 2 stele prețul este triplu.\n\nPuii, intrările în temnițe și animalele dintr-o Piatra sufletului trec gratuit.",
     "aliases": [
       "costul portalului",
       "taxă de portal"
@@ -175,6 +175,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Seturi pentru animale",
+    "short": "Șase seturi EpicLoot din lesă, fluier, șa, armură și armă care te întăresc pe tine și animalele tale împreună.",
+    "body": "Fiecare set are cinci piese, patru ajung pentru efectul principal: două piese dau un mic bonus, trei un stil de luptă, patru efectul principal. Lesa contează cât timp un animal e legat de ea, fluierul de îndată ce e în inventarul tău sau în bara de lese, șaua cât timp călărești.\n\n- **Haita lui Fenrir** (după Moder): mai multe daune pentru fiecare lup îmblânzit din apropiere\n- **Berserkerii lui Bjarki** (după Moder): sub 30 % viață, tu și ursul tău intrați în furie\n- **Cireada lui Audhumla** (după Yagluth): tu și animalele tale împărțiți fiecare lovitură\n- **Cavalcada morților a lui Hel** (după Yagluth): uciderile te vindecă pe tine și pe animalele tale\n- **Cavalcada lui Surt** (după Fader): pământul arde în urma monturii tale\n- **Vânătoarea sălbatică a lui Odin** (mitic, după regele Nordului Îndepărtat): la fiecare fluierat lovește fulgerul\n\nPiesele cad ca pradă sau apar la vrăjire, cele două seturi cu urs doar cât timp [[gc.tierarten.species_tame_bjorn|urșii pot fi îmblânziți]]. Împotriva șefilor, bonusurile de daune și viață ale animalelor contează pe jumătate.",
+    "aliases": [
+      "set pentru animale",
+      "seturi pentru animale"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

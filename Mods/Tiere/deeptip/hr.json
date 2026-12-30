@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Cijena portala za životinje",
-    "short": "Vođenje životinja na uzici kroz portal košta resurse prema njihovu matičnom biomu; trenutno {gc_tiere_leash_portal_cost}.",
-    "body": "Kod portala prozor prikazuje ukupnu cijenu za sve životinje na tvojim [[gc.tiere.leash|uzicama]]; samo s Da plaćaš i prolaziš. Ako nešto nedostaje, portal to navede i ostaješ gdje jesi. Predmetima s crvenim lokotom nikad se ne plaća.\n\nPo životinji, ako server ne odredi drukčije:\n\n- Livade (divlja svinja, kokoš, jelen, Neck): 1 Tvrdi rog\n- Crna šuma (medvjed): 1 Surtling Core\n- Planine (vuk): 1 Freeze Gland\n- Ravnice (lox, Vile): 1 Crni metal\n- Mistlands (zec): 1 Black Core\n- Ashlands (Asksvin): 1 Molten Core\n- Daleki Sjever (los, tuljan): 1 Bloodgold\n\nMladunci, ulazi u tamnice i životinje u kamenu duše su besplatni.",
+    "short": "Vođenje životinja na uzici kroz portal košta novac: što je životinja rjeđa i što ima više zvjezdica, to više; trenutno {gc_tiere_leash_portal_cost}.",
+    "body": "Kod portala prozor prikazuje ukupnu cijenu za sve životinje na tvojim [[gc.tiere.leash|uzicama]]; samo s Da plaćaš i prolaziš. Ako nešto nedostaje, portal to navede i ostaješ gdje jesi. Predmetima s crvenim lokotom nikad se ne plaća.\n\nPo životinji, ako server ne odredi drukčije (Novac):\n\n- Livade: divlja svinja 10, kokoš 10, jelen 20, Neck 10\n- Crna šuma: medvjed 40\n- Planine: vuk 50\n- Ravnice: lox 100, Vile 150\n- Mistlands: zec 150\n- Ashlands: Asksvin 200\n- Daleki Sjever: los 300, tuljan 300\n\nSvaka zvjezdica košta osnovnu cijenu još jednom: s 2 zvjezdice cijena je trostruka.\n\nMladunci, ulazi u tamnice i životinje u kamenu duše su besplatni.",
     "aliases": [
       "cijena portala",
       "naknada za portal"
@@ -176,6 +176,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Setovi za životinje",
+    "short": "Šest EpicLoot setova od uzice, zviždaljke, sedla, oklopa i oružja koji zajedno jačaju tebe i tvoje životinje.",
+    "body": "Svaki set ima pet dijelova, za glavni učinak dovoljna su četiri: dva dijela daju mali bonus, tri borbeni stil, četiri glavni učinak. Uzica se broji dok na njoj visi životinja, zviždaljka čim je u ruksaku ili na traci uzica, a sedlo dok jašeš.\n\n- **Fenrirov čopor** (nakon Moder): više štete po pripitomljenom vuku u blizini\n- **Bjarkijevi berserkeri** (nakon Moder): ispod 30% zdravlja ti i tvoj medvjed bjesnite\n- **Audhumlino stado** (nakon Yaglutha): ti i tvoje životinje dijelite svaki udarac\n- **Helino jahanje mrtvih** (nakon Yaglutha): ubijeni neprijatelji liječe tebe i tvoje životinje\n- **Surtovo jahanje** (nakon Fadera): tlo gori iza tvoje jahaće životinje\n- **Odinov Divlji lov** (mitološki, nakon kralja Dalekog Sjevera): sa svakim zviždukom udara munja\n\nDijelovi ispadaju kao plijen ili nastaju začaravanjem, a oba medvjeđa seta samo dok se [[gc.tierarten.species_tame_bjorn|medvjedi mogu pripitomiti]]. Protiv bossova bonusi na štetu i zdravlje životinja broje se samo napola.",
+    "aliases": [
+      "set za životinje",
+      "setovi za životinje"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Portalo kaina už gyvūnus",
-    "short": "Gyvūnų vedimas per portalą kainuoja išteklių pagal jų biomą; dabar {gc_tiere_leash_portal_cost}.",
-    "body": "Prie portalo langas parodo bendrą kainą už visus gyvūnus ant tavo [[gc.tiere.leash|pavadėlių]]; tik pasirinkęs Taip sumoki ir žengi per jį. Jei ko nors trūksta, portalas tai nurodo ir tu lieki vietoje. Raudonai užrakintais daiktais niekada nemokama.\n\nUž kiekvieną gyvūną, jei serveris nenustato kitaip:\n\n- Pievos (šernas, višta, elnias, neckas): 1 Kietas ragas\n- Tamsusis miškas (lokys): 1 Drebantis branduolys\n- Kalnai (vilkas): 1 Užšalimo liauka\n- Lygumos (loksas, Šlykštus): 1 Juodasis metalas\n- Miglos žemė (kiškis): 1 Juodoji šerdis\n- Pelenžemės (Pelenkiaulė): 1 Išlydytas branduolys\n- Tolimoji šiaurė (briedis, ruonis): 1 Bloodgold\n\nJaunikliai, įėjimai į požemius ir gyvūnai sielos akmenyje nemokami.",
+    "short": "Gyvūnų vedimas per portalą kainuoja monetų: kuo retesnis gyvūnas ir kuo daugiau jis turi žvaigždžių, tuo daugiau; dabar {gc_tiere_leash_portal_cost}.",
+    "body": "Prie portalo langas parodo bendrą kainą už visus gyvūnus ant tavo [[gc.tiere.leash|pavadėlių]]; tik pasirinkęs Taip sumoki ir žengi per jį. Jei ko nors trūksta, portalas tai nurodo ir tu lieki vietoje. Raudonai užrakintais daiktais niekada nemokama.\n\nUž kiekvieną gyvūną, jei serveris nenustato kitaip (Monetos):\n\n- Pievos: šernas 10, višta 10, elnias 20, neckas 10\n- Tamsusis miškas: lokys 40\n- Kalnai: vilkas 50\n- Lygumos: loksas 100, Šlykštus 150\n- Miglos žemė: kiškis 150\n- Pelenžemės: Pelenkiaulė 200\n- Tolimoji šiaurė: briedis 300, ruonis 300\n\nKiekviena žvaigždė dar kartą kainuoja pagrindinę kainą: su 2 žvaigždėmis kaina triguba.\n\nJaunikliai, įėjimai į požemius ir gyvūnai sielos akmenyje nemokami.",
     "aliases": [
       "portalo kaina"
     ]
@@ -176,6 +176,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Gyvūnų rinkiniai",
+    "short": "Šeši EpicLoot rinkiniai iš pavadėlio, švilpuko, balno, šarvų ir ginklo, kurie kartu stiprina jus ir jūsų gyvūnus.",
+    "body": "Kiekviename rinkinyje yra penkios dalys, pagrindiniam efektui pakanka keturių: dvi dalys duoda nedidelę premiją, trys – kovos stilių, keturios – pagrindinį efektą. Pavadėlis skaičiuojamas, kol ant jo yra gyvūnas, švilpukas – vos tik jis yra inventoriuje arba pavadėlių juostoje, balnas – kol jojate.\n\n- **Fenrio gauja** (po Motinos): daugiau žalos už kiekvieną šalia esantį prijaukintą vilką\n- **Bjarkio berserkai** (po Motinos): turėdami mažiau nei 30 % gyvybių, jūs ir jūsų lokys įsiuntate\n- **Audhumlos banda** (po Jagluto): jūs ir jūsų gyvūnai dalijatės kiekvieną smūgį\n- **Helės mirusiųjų žygis** (po Jagluto): nukauti priešai gydo jus ir jūsų gyvūnus\n- **Surto žygis** (po Tėvo): už jūsų jojamojo gyvūno dega žemė\n- **Odino laukinė medžioklė** (mitinis, po Tolimosios šiaurės karaliaus): su kiekvienu švilptelėjimu trenkia žaibas\n\nDalys iškrenta kaip grobis arba atsiranda užkeriant, abu lokių rinkiniai – tik tada, kai [[gc.tierarten.species_tame_bjorn|lokius galima prisijaukinti]]. Prieš bosus gyvūnų žalos ir gyvybių premijos skaičiuojamos tik per pusę.",
+    "aliases": [
+      "gyvūnų rinkinys",
+      "gyvūnų rinkiniai"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

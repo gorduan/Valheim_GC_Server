@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Hayvanlar için geçit bedeli",
-    "short": "Tasmalı hayvanları geçitten geçirmek biyomlarına göre kaynak ister; şu an {gc_tiere_leash_portal_cost}.",
-    "body": "Geçitte bir pencere, [[gc.tiere.leash|tasmalarındaki]] tüm hayvanların toplam bedelini gösterir; yalnızca Evet dersen öder ve geçersin. Bir şey eksikse geçit ne olduğunu söyler ve olduğun yerde kalırsın. Kırmızı kilitli eşyalar asla ödemede kullanılmaz.\n\nSunucu farklı bir şey belirlemediyse hayvan başına:\n\n- Çayır (yaban domuzu, tavuk, geyik (Deer), Neck): 1 Sert çatal boynuz\n- Kara Orman (ayı): 1 Alaz çekirdeği\n- Dağ (kurt): 1 Donmuş beze\n- Ova (lox, Menfur): 1 Karademir\n- Sisli Topraklar (yabantavşanı): 1 Kara çekirdek\n- Kül Diyarı (Kül Domuzu): 1 Eriyik Çekirdek\n- Kara Kuzey (geyik (Moose), fok): 1 Kan Altını\n\nYavrular, zindan girişleri ve ruh taşının içindeki hayvanlar ücretsizdir.",
+    "short": "Tasmalı hayvanları geçitten geçirmek sikke ister: hayvan ne kadar nadirse ve ne kadar çok yıldızı varsa o kadar pahalıdır; şu an {gc_tiere_leash_portal_cost}.",
+    "body": "Geçitte bir pencere, [[gc.tiere.leash|tasmalarındaki]] tüm hayvanların toplam bedelini gösterir; yalnızca Evet dersen öder ve geçersin. Bir şey eksikse geçit ne olduğunu söyler ve olduğun yerde kalırsın. Kırmızı kilitli eşyalar asla ödemede kullanılmaz.\n\nSunucu farklı bir şey belirlemediyse hayvan başına (Sikkeler):\n\n- Çayır: yaban domuzu 10, tavuk 10, geyik (Deer) 20, Neck 10\n- Kara Orman: ayı 40\n- Dağ: kurt 50\n- Ova: lox 100, Menfur 150\n- Sisli Topraklar: yabantavşanı 150\n- Kül Diyarı: Kül Domuzu 200\n- Kara Kuzey: geyik (Moose) 300, fok 300\n\nHer yıldız temel fiyatı bir kez daha ekler: 2 yıldızla fiyat üç katıdır.\n\nYavrular, zindan girişleri ve ruh taşının içindeki hayvanlar ücretsizdir.",
     "aliases": [
       "geçit bedeli"
     ]
@@ -173,6 +173,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Hayvan setleri",
+    "short": "Tasma, düdük, eyer, zırh ve silahtan oluşan, seni ve hayvanlarını birlikte güçlendiren altı EpicLoot seti.",
+    "body": "Her sette beş parça vardır, ana etki için dördü yeter: iki parça küçük bir bonus, üç parça bir dövüş tarzı, dört parça ana etkiyi verir. Tasma, üzerinde bir hayvan bağlı olduğu sürece; düdük, envanterinde veya tasma çubuğunda olduğu anda; eyer ise bineğini sürerken sayılır.\n\n- **Fenrir'in Sürüsü** (Moder'den sonra): yakındaki her evcil kurt için daha fazla hasar\n- **Bjarki'nin Berserkerleri** (Moder'den sonra): sağlık %30'un altındayken sen ve ayın öfkeden deliye dönersiniz\n- **Auðhumla'nın Sürüsü** (Yagluth'tan sonra): sen ve hayvanların her darbeyi paylaşırsınız\n- **Hel'in Ölüler Alayı** (Yagluth'tan sonra): öldürülen düşmanlar seni ve hayvanlarını iyileştirir\n- **Surt'un Sürüşü** (Sönümleyici'den sonra): bineğinin ardında yer yanar\n- **Odin'in Vahşi Avı** (mitik, Kara Kuzey'in Kralı'ndan sonra): her ıslıkta yıldırım düşer\n\nParçalar ganimet olarak düşer ya da efsunlama ile elde edilir; iki ayı seti yalnızca [[gc.tierarten.species_tame_bjorn|ayılar evcilleştirilebiliyorsa]] çıkar. Boss'lara karşı hayvanların hasar ve sağlık bonusları yarı yarıya sayılır.",
+    "aliases": [
+      "hayvan seti",
+      "hayvan setleri"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

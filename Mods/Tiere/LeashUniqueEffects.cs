@@ -633,7 +633,7 @@ internal static class LeashUniqueEffects
 		Scale(hit, 1f - total / 100f);
 	}
 
-	private static void Scale(HitData hit, float factor)
+	internal static void Scale(HitData hit, float factor)
 	{
 		hit.ApplyModifier(factor);
 		hit.m_damage.m_damage *= factor; // ApplyModifier lässt den allgemeinen Schaden aus (wie in BondDamagedPatch)

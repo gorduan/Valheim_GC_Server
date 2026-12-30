@@ -1,6 +1,7 @@
 using System;
 using System.Collections.Generic;
 using System.Globalization;
+using System.Linq;
 using System.Reflection;
 using System.Text;
 using System.Text.RegularExpressions;
@@ -448,7 +449,7 @@ internal static partial class LeashMagic
 			yield return "gc_leg_" + key;
 			yield return "gc_leg_" + key + "_desc";
 		}
-		foreach (string key in UniqueLocalizationKeys())
+		foreach (string key in UniqueLocalizationKeys().Concat(SetLocalizationKeys()))
 		{
 			yield return key;
 		}
@@ -627,7 +628,7 @@ internal static partial class LeashMagic
 					continue;
 				}
 				bool fits = whistle ? requirement == WhistleRequirement || requirement == ValkyrieRequirement || requirement.StartsWith(WhistleUniqueRequirement + "_", StringComparison.Ordinal)
-					: saddle ? requirement == WhistleRequirement || requirement == SaddleRequirement
+					: saddle ? requirement == WhistleRequirement || requirement.StartsWith(SaddleRequirement, StringComparison.Ordinal) // unique saddles: GC_IsSaddle_<boss>
 					: requirement.StartsWith(Requirement, StringComparison.Ordinal);
 				if (fits)
 				{
@@ -713,7 +714,8 @@ internal static partial class LeashMagic
 			whistles += Call("AddLegendaryItem", kind, UniqueJson(id, key, WhistleBossRequirement(boss), list, list.Length)) != null ? 1 : 0;
 		}
 		RegisterUniques(ref effects, ref uniques, ref whistles, out int saddles);
-		Plugin.Log.LogInfo($"Tierleinen: EpicLoot erkannt, {effects} Leinen-Effekte, {uniques} einzigartige Leinen, {whistles} Pfeifen und {saddles} Sättel angelegt.");
+		int sets = RegisterSets(ref effects);
+		Plugin.Log.LogInfo($"Tierleinen: EpicLoot erkannt, {effects} Leinen-Effekte, {uniques} einzigartige Leinen, {whistles} Pfeifen, {saddles} Sättel und {sets} Tier-Sets angelegt.");
 	}
 
 	/// <summary>Beute anmelden, sobald die Leinen-Items existieren (nur Stufen, deren Leine angelegt wurde).</summary>

@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Cena portálu za zvířata",
-    "short": "Zvířata na vodítku stojí v portálu suroviny podle svého biomu; nyní {gc_tiere_leash_portal_cost}.",
-    "body": "U portálu okno ukáže celkovou cenu za všechna zvířata na tvých [[gc.tiere.leash|vodítkách]]; zaplatíš a projdeš, jen když zvolíš Ano. Pokud něco chybí, portál to vyjmenuje a zůstaneš na místě. Červeně zamčenými předměty se nikdy neplatí.\n\nZa každé zvíře, pokud server nenastaví jinak:\n\n- Louky (kanec, slepice, jelen, hastrman): 1 Tvrdý paroh\n- Černý les (medvěd): 1 Jádro Surtlinga\n- Hory (vlk): 1 Mrazivá žláza\n- Planiny (lox, Děs): 1 Černokov\n- Mlžné krajiny (zajíc): 1 Černé Jádro\n- Země Popelu (Asksvin): 1 Žhavé Jádro\n- Daleký sever (los, tuleň): 1 Zlatá\n\nMláďata, vchody do kobek a zvířata v kameni duše jsou zdarma.",
+    "short": "Zvířata na vodítku stojí v portálu mince: čím vzácnější zvíře a čím víc hvězd, tím víc; nyní {gc_tiere_leash_portal_cost}.",
+    "body": "U portálu okno ukáže celkovou cenu za všechna zvířata na tvých [[gc.tiere.leash|vodítkách]]; zaplatíš a projdeš, jen když zvolíš Ano. Pokud něco chybí, portál to vyjmenuje a zůstaneš na místě. Červeně zamčenými předměty se nikdy neplatí.\n\nZa každé zvíře, pokud server nenastaví jinak (Mince):\n\n- Louky: kanec 10, slepice 10, jelen 20, hastrman 10\n- Černý les: medvěd 40\n- Hory: vlk 50\n- Planiny: lox 100, Děs 150\n- Mlžné krajiny: zajíc 150\n- Země Popelu: Asksvin 200\n- Daleký sever: los 300, tuleň 300\n\nKaždá hvězda stojí základní cenu ještě jednou: se 2 hvězdami je cena trojnásobná.\n\nMláďata, vchody do kobek a zvířata v kameni duše jsou zdarma.",
     "aliases": [
       "cena portálu"
     ]
@@ -174,6 +174,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Zvířecí sady",
+    "short": "Šest sad EpicLoot z vodítka, píšťalky, sedla, zbroje a zbraně, které společně posilují tebe i tvá zvířata.",
+    "body": "Každá sada má pět částí, na hlavní efekt stačí čtyři: dvě části dávají malý bonus, tři bojový styl, čtyři hlavní efekt. Vodítko se počítá, dokud na něm visí zvíře, píšťalka, jakmile je v inventáři nebo na liště vodítek, a sedlo během jízdy.\n\n- **Fenrirova smečka** (po Moder): více poškození za každého ochočeného vlka poblíž\n- **Bjarkiho berserkři** (po Moder): pod 30% života ty i tvůj medvěd zuříte\n- **Audhumlino stádo** (po Yagluthovi): ty a tvá zvířata se dělíte o každý zásah\n- **Helina jízda mrtvých** (po Yagluthovi): zabití nepřátelé léčí tebe i tvá zvířata\n- **Surtova jízda** (po Faderovi): za tvým jízdním zvířetem hoří zem\n- **Ódinův Divoký hon** (mýtický, po králi Dalekého severu): s každým hvízdnutím udeří blesk\n\nČásti padají jako kořist nebo vznikají očarováním, obě medvědí sady jen tehdy, když [[gc.tierarten.species_tame_bjorn|lze ochočit medvědy]]. Proti bossům se bonusy k poškození a životu zvířat počítají jen z poloviny.",
+    "aliases": [
+      "zvířecí sada",
+      "zvířecí sady"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

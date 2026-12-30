@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Opłata portalowa za zwierzęta",
-    "short": "Zwierzęta na smyczy kosztują w portalu surowce zależnie od biomu; obecnie {gc_tiere_leash_portal_cost}.",
-    "body": "Przy portalu okno pokazuje łączny koszt za wszystkie zwierzęta na twoich [[gc.tiere.leash|smyczach]]; płacisz i przechodzisz dopiero po wybraniu Tak. Jeśli czegoś brakuje, portal to wymienia, a ty zostajesz na miejscu. Przedmioty z czerwoną kłódką nigdy nie służą do zapłaty.\n\nZa każde zwierzę, o ile serwer nie ustawi inaczej:\n\n- Łąki (dzik, kura, jeleń, niks): 1 Twarde poroże\n- Czarny las (niedźwiedź): 1 Rdzeń pomiotu Surtra\n- Góry (wilk): 1 Gruczoł zamrażania\n- Równiny (lox, Podlec): 1 Czarny metal\n- Kraina Mgieł (zając): 1 Czarny rdzeń\n- Ziemie Popiołów (Szarowieprz): 1 Stopiony rdzeń\n- Daleka Północ (łoś, foka): 1 Krwawe złoto\n\nMłode zwierzęta, wejścia do lochów i zwierzęta w kamieniu duszy są darmowe.",
+    "short": "Zwierzęta na smyczy kosztują w portalu monety: im rzadsze zwierzę i im więcej ma gwiazdek, tym więcej; obecnie {gc_tiere_leash_portal_cost}.",
+    "body": "Przy portalu okno pokazuje łączny koszt za wszystkie zwierzęta na twoich [[gc.tiere.leash|smyczach]]; płacisz i przechodzisz dopiero po wybraniu Tak. Jeśli czegoś brakuje, portal to wymienia, a ty zostajesz na miejscu. Przedmioty z czerwoną kłódką nigdy nie służą do zapłaty.\n\nZa każde zwierzę, o ile serwer nie ustawi inaczej (Monety):\n\n- Łąki: dzik 10, kura 10, jeleń 20, niks 10\n- Czarny las: niedźwiedź 40\n- Góry: wilk 50\n- Równiny: lox 100, Podlec 150\n- Kraina Mgieł: zając 150\n- Ziemie Popiołów: Szarowieprz 200\n- Daleka Północ: łoś 300, foka 300\n\nKażda gwiazdka kosztuje jeszcze raz cenę podstawową: przy 2 gwiazdkach cena jest potrójna.\n\nMłode zwierzęta, wejścia do lochów i zwierzęta w kamieniu duszy są darmowe.",
     "aliases": [
       "opłata portalowa",
       "koszt portalu"
@@ -175,6 +175,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Zestawy dla zwierząt",
+    "short": "Sześć zestawów EpicLoot: smycz, gwizdek, siodło, pancerz i broń, które razem wzmacniają ciebie i twoje zwierzęta.",
+    "body": "Każdy zestaw ma pięć części, do głównego efektu wystarczą cztery: dwie części dają małą premię, trzy styl walki, cztery główny efekt. Smycz liczy się, gdy wisi na niej zwierzę, gwizdek, gdy tylko masz go w ekwipunku lub na pasku smyczy, a siodło podczas jazdy.\n\n- **Stado Fenrira** (po Moderze): więcej obrażeń za każdego oswojonego wilka w pobliżu\n- **Berserkerzy Bjarkiego** (po Moderze): poniżej 30% życia ty i twój niedźwiedź wpadacie w szał\n- **Stado Audhumli** (po Yagluthcie): ty i twoje zwierzęta dzielicie się każdym ciosem\n- **Jazda umarłych Hel** (po Yagluthcie): zabici wrogowie leczą ciebie i twoje zwierzęta\n- **Przejażdżka Surta** (po Faderze): ziemia płonie za twoim wierzchowcem\n- **Dziki Gon Odyna** (mityczny, po Królu Dalekiej Północy): przy każdym gwizdnięciu uderza piorun\n\nCzęści wypadają jako łup lub powstają przy zaklinaniu, a oba niedźwiedzie zestawy tylko wtedy, gdy [[gc.tierarten.species_tame_bjorn|można oswoić niedźwiedzie]]. W walce z bossami premie do obrażeń i życia zwierząt liczą się tylko w połowie.",
+    "aliases": [
+      "zestaw dla zwierząt",
+      "zestawy dla zwierząt"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

@@ -116,7 +116,7 @@ internal static class Plugin
 	internal static ConfigEntry<int> DurabilityStep = null!;
 	internal static ConfigEntry<bool> PortalTravel = null!;
 	internal static ConfigEntry<bool> PortalCost = null!;
-	internal static ConfigEntry<string> PortalCosts = null!;
+	internal static ConfigEntry<string> PortalPrices = null!;
 	internal static ConfigEntry<float> ChaseDistance = null!;
 	internal static ConfigEntry<int> CommandMinLevel = null!;
 	internal static ConfigEntry<float> CommandCooldown = null!;
@@ -306,8 +306,8 @@ internal static class Plugin
 		// gilt, wo „DurabilityPerTier = 10“ schon in der Config steht
 		DurabilityStep = Gc.BindSynced(Config, section, "DurabilityPerLeashTier", 30, "Haltbarkeit pro Leinenstufe: Hirschleder 30, Trollleder 60, Wolfspelz 90 … Asksvin-Haut 190, Elchhaut 240 (Gorduan, 19.10.2026: eine Leine je Biom; 27.10.2026: je Leine mindestens ×1,25). Löst DurabilityPerTier ab.", new AcceptableValueRange<int>(1, 100));
 		PortalTravel = Gc.BindSynced(Config, section, "PortalTravel", true, "Angeleinte Tiere kommen bei Teleports mit: durch Portale und in Dungeons (hinein und hinaus).");
-		PortalCost = Gc.BindSynced(Config, section, "PortalCost", true, "Angeleinte Tiere durch ein Portal mitzunehmen kostet Ressourcen nach ihrer Heimat; das Portal fragt vorher. Dungeon-Eingänge, Jungtiere und Tiere im Seelenstein sind frei.");
-		PortalCosts = Gc.BindSynced(Config, section, "PortalCosts", PortalToll.DefaultCosts, "Portalkosten je Tier: Prefab=Item:Menge, durch Komma getrennt. Tiere, die hier nicht stehen, sind frei.");
+		PortalCost = Gc.BindSynced(Config, section, "PortalCost", true, "Angeleinte Tiere durch ein Portal mitzunehmen kostet Münzen: je seltener das Tier und je mehr Sterne, desto mehr. Das Portal fragt vorher. Dungeon-Eingänge, Jungtiere und Tiere im Seelenstein sind frei.");
+		PortalPrices = Gc.BindSynced(Config, section, "PortalPrices", PortalToll.DefaultPrices, "Portalpreis je Tier ohne Sterne: Prefab=Münzen, durch Komma getrennt. Jeder Stern kostet den Preis noch einmal. Tiere, die hier nicht stehen, sind frei.");
 		ChaseDistance = Gc.BindSynced(Config, section, "ChaseDistance", 20f, "Angeleinte Tiere kämpfen, bis der Gegner tot oder weiter als so viele Meter von ihnen weg ist; dann folgen sie wieder dem Spieler.", new AcceptableValueRange<float>(5f, 60f));
 		CommandMinLevel = Gc.BindSynced(Config, section, "CommandMinLevel", 10, "Befehle mit der Leine in der Hand (Linksklick hinschicken, Rechtsklick angreifen) nimmt ein Tier erst ab dieser Stufe an (Stufe gezüchteter Tiere, Tierpflege; gezähmte Tiere haben Stufe 0). Gilt nur, wenn die Tierpflege an ist.", new AcceptableValueRange<int>(0, 150));
 		CommandCooldown = Gc.BindSynced(Config, section, "CommandCooldown", 60f, "Pause in Sekunden nach einem Befehl, je Tier. Sie wird um den Durchschnitt aus Tier-Stufe und halber Tierpflege-Stufe des Spielers in Prozent kürzer (Gorduan, 19.10.2026: Tierpflege zählt halb; 20 und 20: 15 % kürzer; ab 100 %: keine Pause).", new AcceptableValueRange<float>(0f, 600f));

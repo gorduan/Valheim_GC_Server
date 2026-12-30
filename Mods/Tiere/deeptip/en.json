@@ -9,8 +9,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Portal cost for animals",
-    "short": "Taking leashed animals through a portal costs resources by their home biome; currently {gc_tiere_leash_portal_cost}.",
-    "body": "At the portal a window shows the total cost for all animals on your [[gc.tiere.leash|leashes]]; only with Yes do you pay and step through. If something is missing, the portal names it and you stay where you are. Red-locked items never pay.\n\nPer animal, unless the server sets something else:\n\n- Meadows (boar, hen, deer, neck): 1 Hard Antler\n- Black Forest (bear): 1 Surtling Core\n- Mountain (wolf): 1 Freeze Gland\n- Plains (lox, Vile): 1 Black Metal\n- Mistlands (hare): 1 Black Core\n- Ashlands (Asksvin): 1 Molten Core\n- Deep North (moose, seal): 1 Bloodgold\n\nYoung animals, dungeon entrances and animals inside a soulstone are free.",
+    "short": "Taking leashed animals through a portal costs coins: the rarer the animal and the more stars it has, the more; currently {gc_tiere_leash_portal_cost}.",
+    "body": "At the portal a window shows the total cost for all animals on your [[gc.tiere.leash|leashes]]; only with Yes do you pay and step through. If something is missing, the portal names it and you stay where you are. Red-locked items never pay.\n\nPer animal, unless the server sets something else (Coins):\n\n- Meadows: boar 10, hen 10, deer 20, neck 10\n- Black Forest: bear 40\n- Mountain: wolf 50\n- Plains: lox 100, Vile 150\n- Mistlands: hare 150\n- Ashlands: Asksvin 200\n- Deep North: moose 300, seal 300\n\nEvery star costs the base price once more: with 2 stars the price is three times as high.\n\nYoung animals, dungeon entrances and animals inside a soulstone are free.",
     "aliases": ["portal cost"]
   },
   "gc.tiere.leash": {
@@ -108,6 +108,13 @@
     "body": "Each piece bears a name from Norse myth, such as Gleipnir, Loki's Mirage or Gjallarhorn, and fixed effects, many of them found nowhere else. EpicLoot only picks it as loot or when enchanting once you have defeated its boss, and only on a leash or whistle at least as good as that boss requires, or on the matching saddle. Species leashes only work on their species, the bear one only while [[gc.tierarten.species_tame_bjorn|bears are tameable]].\n\nFor testing, the console command `gc_einzigartig` (with devcommands) puts a piece into your inventory, for example `gc_einzigartig gleipnir 4` for quality 4; without arguments it lists all pieces.",
     "aliases": ["species leash"],
     "see": ["gc.tiere.magic", "gc.tiere.leash_loki"]
+  },
+  "gc.tiere.sets": {
+    "title": "Animal sets",
+    "short": "Six EpicLoot sets of a leash, whistle, saddle, armour and weapon that make you and your animals stronger together.",
+    "body": "Each set has five pieces, four are enough for the main effect: two pieces give a small bonus, three a fighting style, four the main effect. The leash counts while an animal hangs on it, the whistle as soon as it is in your inventory or the leash bar, the saddle while you ride.\n\n- **Fenrir's Pack** (after Moder): more damage per tamed wolf nearby\n- **Bjarki's Berserkers** (after Moder): below 30 % health you and your bear rage\n- **Auðhumla's Herd** (after Yagluth): you and your animals share every hit\n- **Hel's Ride of the Dead** (after Yagluth): kills heal you and your animals\n- **Surt's Ride** (after Fader): the ground burns behind your mount\n- **Odin's Wild Hunt** (mythic, after the King of the Deep North): lightning strikes with every whistle\n\nThe pieces drop as loot or come from enchanting, the two bear sets only while [[gc.tierarten.species_tame_bjorn|bears can be tamed]]. Against bosses the animals' damage and health bonuses count half.",
+    "aliases": ["animal set", "animal sets"],
+    "see": ["gc.tiere.unique", "gc.tiere.magic"]
   },
   "gc.tiere.obedience": {
     "title": "Obedience",

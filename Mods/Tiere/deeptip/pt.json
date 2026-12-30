@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Custo de portal para animais",
-    "short": "Levar animais presos por um portal custa recursos conforme o bioma; atualmente {gc_tiere_leash_portal_cost}.",
-    "body": "No portal, uma janela mostra o custo total de todos os animais nas tuas [[gc.tiere.leash|trelas]]; só com Sim é que pagas e atravessas. Se faltar alguma coisa, o portal indica o quê e ficas onde estás. Os itens com cadeado vermelho nunca são usados para pagar.\n\nPor animal, salvo se o servidor definir outra coisa:\n\n- Prado (javali, galinha, veado, lagarto): 1 Chifres duros\n- Floresta negra (urso): 1 Núcleo de Surtling\n- Montanha (lobo): 1 Glândula de gelo\n- Planície (lox, Vile): 1 Metal preto\n- Terras nubladas (lebre): 1 Núcleo negro\n- Terras cinzentas (Asksvin): 1 Núcleo derretido\n- Norte profundo (alce, foca): 1 Bloodgold\n\nAs crias, as entradas de masmorras e os animais dentro de uma pedra da alma são gratuitos.",
+    "short": "Levar animais presos por um portal custa moedas: quanto mais raro o animal e quantas mais estrelas tiver, mais caro; atualmente {gc_tiere_leash_portal_cost}.",
+    "body": "No portal, uma janela mostra o custo total de todos os animais nas tuas [[gc.tiere.leash|trelas]]; só com Sim é que pagas e atravessas. Se faltar alguma coisa, o portal indica o quê e ficas onde estás. Os itens com cadeado vermelho nunca são usados para pagar.\n\nPor animal, salvo se o servidor definir outra coisa (Moedas):\n\n- Prado: javali 10, galinha 10, veado 20, lagarto 10\n- Floresta negra: urso 40\n- Montanha: lobo 50\n- Planície: lox 100, Vile 150\n- Terras nubladas: lebre 150\n- Terras cinzentas: Asksvin 200\n- Norte profundo: alce 300, foca 300\n\nCada estrela custa o preço base mais uma vez: com 2 estrelas, o preço é o triplo.\n\nAs crias, as entradas de masmorras e os animais dentro de uma pedra da alma são gratuitos.",
     "aliases": [
       "custo do portal"
     ]
@@ -175,6 +175,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Conjuntos de animais",
+    "short": "Seis conjuntos EpicLoot de trela, apito, sela, armadura e arma que te tornam, a ti e aos teus animais, mais fortes juntos.",
+    "body": "Cada conjunto tem cinco peças, quatro chegam para o efeito principal: duas peças dão um pequeno bónus, três um estilo de combate, quatro o efeito principal. A trela conta enquanto houver um animal preso a ela, o apito assim que estiver no teu inventário ou na barra de trelas, a sela enquanto cavalgas.\n\n- **A alcateia de Fenrir** (depois de Moder): mais danos por cada lobo domesticado por perto\n- **Os berserkers de Bjarki** (depois de Moder): abaixo de 30 % de saúde, tu e o teu urso entram em fúria\n- **A manada de Audhumla** (depois de Yagluth): tu e os teus animais partilham cada golpe\n- **A cavalgada dos mortos de Hel** (depois de Yagluth): as mortes curam-te a ti e aos teus animais\n- **A cavalgada de Surt** (depois de Fader): o chão arde atrás da tua montada\n- **A caçada selvagem de Odin** (mítico, depois do rei do Norte profundo): a cada assobio cai um relâmpago\n\nAs peças caem como saque ou surgem ao encantar, os dois conjuntos do urso só enquanto [[gc.tierarten.species_tame_bjorn|os ursos puderem ser domesticados]]. Contra os chefes, os bónus de danos e de saúde dos animais contam metade.",
+    "aliases": [
+      "conjunto de animais",
+      "conjuntos de animais"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

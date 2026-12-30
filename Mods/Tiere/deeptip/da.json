@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Portalpris for dyr",
-    "short": "Dyr i snor gennem en portal koster ressourcer efter deres hjembiom; lige nu {gc_tiere_leash_portal_cost}.",
-    "body": "Ved portalen viser et vindue den samlede pris for alle dyr i dine [[gc.tiere.leash|snore]]; kun med Ja betaler du og går igennem. Mangler der noget, siger portalen hvad, og du bliver, hvor du er. Rødlåste genstande bruges aldrig til betaling.\n\nPr. dyr, medmindre serveren har sat noget andet:\n\n- Eng (vildsvin, høne, hjort, nøkke): 1 Hårdt gevir\n- Sort skov (bjørn): 1 Surtling kerne\n- Bjerg (ulv): 1 Frostkirtel\n- Sletteland (lox, Fæl): 1 Sortmetal\n- Tågelandene (hare): 1 Sort kerne\n- Askeland (Askesvin): 1 Smeltet kerne\n- Dybe Nord (elg, sæl): 1 Blodguld\n\nUnge dyr, indgange til dungeons og dyr i en Sjælesten er gratis.",
+    "short": "Dyr i snor gennem en portal koster mønter: jo sjældnere dyret er, og jo flere stjerner det har, desto mere; lige nu {gc_tiere_leash_portal_cost}.",
+    "body": "Ved portalen viser et vindue den samlede pris for alle dyr i dine [[gc.tiere.leash|snore]]; kun med Ja betaler du og går igennem. Mangler der noget, siger portalen hvad, og du bliver, hvor du er. Rødlåste genstande bruges aldrig til betaling.\n\nPr. dyr, medmindre serveren har sat noget andet (Mønter):\n\n- Eng: vildsvin 10, høne 10, hjort 20, nøkke 10\n- Sort skov: bjørn 40\n- Bjerg: ulv 50\n- Sletteland: lox 100, Fæl 150\n- Tågelandene: hare 150\n- Askeland: Askesvin 200\n- Dybe Nord: elg 300, sæl 300\n\nHver stjerne koster grundprisen én gang til: med 2 stjerner er prisen tredobbelt.\n\nUnge dyr, indgange til dungeons og dyr i en Sjælesten er gratis.",
     "aliases": [
       "portalpris"
     ]
@@ -174,6 +174,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Dyresæt",
+    "short": "Seks EpicLoot-sæt med snor, fløjte, sadel, rustning og våben, der gør dig og dine dyr stærkere sammen.",
+    "body": "Hvert sæt har fem dele, fire er nok til hovedeffekten: to dele giver en lille bonus, tre en kampstil, fire hovedeffekten. Snoren tæller, så længe et dyr hænger i den, fløjten, så snart den er i din oppakning eller i snorelinjen, sadlen mens du rider.\n\n- **Fenrirs flok** (efter Moder): mere skade for hver tam ulv i nærheden\n- **Bjarkes bersærkere** (efter Moder): under 30 % helbred går du og din bjørn amok\n- **Audhumblas hjord** (efter Yagluth): du og dine dyr deler hvert træf\n- **Hels dødsridt** (efter Yagluth): dræbte fjender heler dig og dine dyr\n- **Surts ridt** (efter Fader): jorden brænder bag dit ridedyr\n- **Odins vilde jagt** (mytisk, efter Kongen af Det Dybe Nord): lynet slår ned ved hvert fløjt\n\nDelene falder som bytte eller opstår ved fortryllelse, de to bjørnesæt kun, når [[gc.tierarten.species_tame_bjorn|bjørne kan tæmmes]]. Mod bosser tæller dyrenes bonusser til skade og helbred kun halvt.",
+    "aliases": [
+      "dyresæt",
+      "dyresættene"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

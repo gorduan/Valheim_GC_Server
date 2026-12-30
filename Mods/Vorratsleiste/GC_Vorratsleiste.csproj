@@ -4,7 +4,7 @@
     <AssemblyName>GC_Vorratsleiste</AssemblyName>
     <RootNamespace>GC.Server.ModVorratsleiste</RootNamespace>
     <Product>GC_Vorratsleiste</Product>
-    <Version>1.12.0</Version>
+    <Version>1.13.0</Version>
     <GcPaket>GC_Server</GcPaket>
     <GcId>vorratsleiste</GcId>
     <GcStufe>1</GcStufe>

@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Costo del portale per gli animali",
-    "short": "Portare animali al guinzaglio nei portali costa risorse in base al loro bioma; attualmente {gc_tiere_leash_portal_cost}.",
-    "body": "Al portale una finestra mostra il costo totale per tutti gli animali ai tuoi [[gc.tiere.leash|guinzagli]]; solo scegliendo Si paghi e attraversi. Se manca qualcosa, il portale te lo dice e rimani dove sei. Gli oggetti bloccati in rosso non vengono mai usati per pagare.\n\nPer ogni animale, se il server non ha impostato altro:\n\n- Praterie (cinghiale, gallina, cervo, Nix): 1 Corna dure\n- Foresta Nera (orso): 1 Cuore di surtling\n- Montagna (lupo): 1 Ghiandola congelada\n- Pianure (lox, Orso nefasto): 1 Metallo nero\n- Lande Nebbiose (lepre): 1 Nucleo nero\n- Lande desolate (Cenerale): 1 Nucleo fuso\n- Alto nord (alce, foca): 1 Orosangue\n\nI piccoli, gli ingressi dei dungeon e gli animali dentro una Pietra dell'anima sono gratis.",
+    "short": "Portare animali al guinzaglio nei portali costa monete: più l'animale è raro e più stelle ha, più costa; attualmente {gc_tiere_leash_portal_cost}.",
+    "body": "Al portale una finestra mostra il costo totale per tutti gli animali ai tuoi [[gc.tiere.leash|guinzagli]]; solo scegliendo Si paghi e attraversi. Se manca qualcosa, il portale te lo dice e rimani dove sei. Gli oggetti bloccati in rosso non vengono mai usati per pagare.\n\nPer ogni animale, se il server non ha impostato altro (Monete):\n\n- Praterie: cinghiale 10, gallina 10, cervo 20, Nix 10\n- Foresta Nera: orso 40\n- Montagna: lupo 50\n- Pianure: lox 100, Orso nefasto 150\n- Lande Nebbiose: lepre 150\n- Lande desolate: Cenerale 200\n- Alto nord: alce 300, foca 300\n\nOgni stella costa ancora una volta il prezzo base: con 2 stelle il prezzo è triplo.\n\nI piccoli, gli ingressi dei dungeon e gli animali dentro una Pietra dell'anima sono gratis.",
     "aliases": [
       "costo del portale"
     ]
@@ -174,6 +174,18 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Set per animali",
+    "short": "Sei set EpicLoot di guinzaglio, fischietto, sella, armatura e arma che rafforzano insieme te e i tuoi animali.",
+    "body": "Ogni set ha cinque pezzi, quattro bastano per l'effetto principale: due pezzi danno un piccolo bonus, tre uno stile di combattimento, quattro l'effetto principale. Il guinzaglio conta finché vi è legato un animale, il fischietto appena è nel tuo inventario o nella barra dei guinzagli, la sella mentre cavalchi.\n\n- **Il branco di Fenrir** (dopo Moder): più danni per ogni lupo addomesticato nelle vicinanze\n- **I berserker di Bjarki** (dopo Moder): sotto il 30 % di salute tu e il tuo orso andate in furia\n- **La mandria di Audhumla** (dopo Yagluth): tu e i tuoi animali vi dividete ogni colpo\n- **La cavalcata dei morti di Hel** (dopo Yagluth): le uccisioni curano te e i tuoi animali\n- **La cavalcata di Surt** (dopo Fader): il terreno brucia dietro la tua cavalcatura\n- **La caccia selvaggia di Odino** (mitico, dopo il re dell'Alto nord): a ogni fischio si abbatte un fulmine\n\nI pezzi cadono come bottino o si ottengono con l'incantamento, i due set dell'orso solo finché [[gc.tierarten.species_tame_bjorn|gli orsi si possono addomesticare]]. Contro i boss i bonus ai danni e alla salute degli animali contano la metà.",
+    "aliases": [
+      "set per animali"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

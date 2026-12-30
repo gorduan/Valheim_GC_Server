@@ -8,17 +8,16 @@ using UnityEngine;
 namespace GC.Server.Leash;
 
 /// <summary>
-/// Gorduan, 30.12.2026: Taking animals through a portal costs resources, by the biome the animal comes from. The portal asks first,
-/// or names what is missing. Young animals are free, dungeon entrances too, and an animal inside a soulstone travels free on
-/// purpose (that is what the stone is for).
+/// Gorduan, 30.12.2026: Taking animals through a portal costs coins: the rarer the animal and the more stars it has, the more. The
+/// portal asks first, or names what is missing. Young animals are free, dungeon entrances too, and an animal inside a soulstone
+/// travels free on purpose (that is what the stone is for).
 /// </summary>
 internal static class PortalToll
 {
-	/// <summary>Adult prefab → item and amount. Prefabs not listed here (young, animals of other mods) are free.</summary>
-	internal const string DefaultCosts = "Boar=HardAntler:1, Hen=HardAntler:1, Deer=HardAntler:1, Neck=HardAntler:1, Bjorn=SurtlingCore:1, "
-		+ "Wolf=FreezeGland:1, Lox=BlackMetal:1, Unbjorn=BlackMetal:1, Hare=BlackCore:1, Asksvin=MoltenCore:1, Moose=Gold:1, Seal=Gold:1";
+	/// <summary>Adult prefab → coins without stars; every star costs the same again. Prefabs not listed here (young, animals of other mods) are free.</summary>
+	internal const string DefaultPrices = "Boar=10, Hen=10, Neck=10, Deer=20, Bjorn=40, Wolf=50, Lox=100, Unbjorn=150, Hare=150, Asksvin=200, Moose=300, Seal=300";
 
-	private static readonly Dictionary<string, (string Item, int Amount)> Costs = new();
+	private static readonly Dictionary<string, int> Prices = new();
 	private static string? parsed;
 
 	/// <summary>The player has agreed: the next Teleport goes through.</summary>
@@ -26,25 +25,23 @@ internal static class PortalToll
 
 	private static void Parse()
 	{
-		string text = Plugin.PortalCosts.Value;
+		string text = Plugin.PortalPrices.Value;
 		if (text == parsed)
 		{
 			return;
 		}
 		parsed = text;
-		Costs.Clear();
+		Prices.Clear();
 		foreach (string entry in text.Split(','))
 		{
 			string[] pair = entry.Split('=');
-			string[] cost = pair.Length == 2 ? pair[1].Split(':') : Array.Empty<string>();
-			int amount = 1;
-			if (cost.Length is 1 or 2 && (cost.Length == 1 || int.TryParse(cost[1].Trim(), out amount)) && amount > 0)
+			if (pair.Length == 2 && int.TryParse(pair[1].Trim(), out int coins) && coins is >= 0 and <= 100000)
 			{
-				Costs[pair[0].Trim()] = (cost[0].Trim(), amount);
+				Prices[pair[0].Trim()] = coins;
 			}
 			else if (entry.Trim().Length > 0)
 			{
-				Plugin.Log.LogWarning($"PortalCosts: „{entry.Trim()}“ ist nicht lesbar (Prefab=Item:Menge).");
+				Plugin.Log.LogWarning($"PortalPrices: „{entry.Trim()}“ ist nicht lesbar (Prefab=Münzen).");
 			}
 		}
 	}
@@ -58,21 +55,19 @@ internal static class PortalToll
 			return price;
 		}
 		Parse();
+		int sum = 0;
 		foreach (Link link in Links.Active)
 		{
-			if (link.Holder != player || link.Animal == null || link.Animal.IsDead()
-				|| !Costs.TryGetValue(Utils.GetPrefabName(link.Animal.gameObject), out (string Item, int Amount) cost))
+			if (link.Holder == player && link.Animal != null && !link.Animal.IsDead()
+				&& Prices.TryGetValue(Utils.GetPrefabName(link.Animal.gameObject), out int coins))
 			{
-				continue;
+				sum += coins * Mathf.Max(1, link.Animal.GetLevel()); // level 1 = no star
 			}
-			ItemDrop? item = ObjectDB.instance.GetItemPrefab(cost.Item)?.GetComponent<ItemDrop>();
-			if (item == null)
-			{
-				continue; // unknown item in the config: free rather than a locked portal
-			}
-			string name = item.m_itemData.m_shared.m_name;
-			price.TryGetValue(name, out int sum);
-			price[name] = sum + cost.Amount;
+		}
+		ItemDrop? item = ObjectDB.instance.GetItemPrefab("Coins")?.GetComponent<ItemDrop>();
+		if (sum > 0 && item != null)
+		{
+			price[item.m_itemData.m_shared.m_name] = sum;
 		}
 		return price;
 	}
@@ -125,7 +120,7 @@ internal static class PortalToll
 		{
 			return;
 		}
-		// Another animal, or items gone since the question: ask again
+		// Another animal, or coins gone since the question: ask again
 		if (!Same(agreed, Price(player)) || agreed.Any(e => Payable(player, e.Key).Sum(i => i.m_stack) < e.Value))
 		{
 			portal.Teleport(player);

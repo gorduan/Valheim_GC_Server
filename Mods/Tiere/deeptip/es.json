@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Coste del portal para animales",
-    "short": "Llevar animales con correa por un portal cuesta recursos según su bioma de origen; ahora {gc_tiere_leash_portal_cost}.",
-    "body": "En el portal, una ventana muestra el coste total de todos los animales en tus [[gc.tiere.leash|correas]]; solo si eliges Sí pagas y cruzas. Si falta algo, el portal te dice qué es y te quedas donde estás. Los objetos bloqueados en rojo nunca se usan para pagar.\n\nPor animal, salvo que el servidor fije otra cosa:\n\n- Praderas (jabalí, gallina, ciervo, Nixe): 1 Cornamenta dura\n- Bosque negro (bjorn): 1 Corazón de surtling\n- Montaña (lobo): 1 Glándula congelada\n- Llanuras (luey, Vil): 1 Metal negro\n- Tierras Nubladas (liebre): 1 Núcleo negro\n- Tierra de Ceniza (Cenicerdo): 1 Núcleo fundido\n- Norte profundo (alce, foca): 1 Oro sanguino\n\nLas crías, las entradas de mazmorras y los animales dentro de una Piedra del alma son gratis.",
+    "short": "Llevar animales con correa por un portal cuesta monedas: cuanto más raro es el animal y más estrellas tiene, más cuesta; ahora {gc_tiere_leash_portal_cost}.",
+    "body": "En el portal, una ventana muestra el coste total de todos los animales en tus [[gc.tiere.leash|correas]]; solo si eliges Sí pagas y cruzas. Si falta algo, el portal te dice qué es y te quedas donde estás. Los objetos bloqueados en rojo nunca se usan para pagar.\n\nPor animal, salvo que el servidor fije otra cosa (Monedas):\n\n- Praderas: jabalí 10, gallina 10, ciervo 20, Nixe 10\n- Bosque negro: bjorn 40\n- Montaña: lobo 50\n- Llanuras: luey 100, Vil 150\n- Tierras Nubladas: liebre 150\n- Tierra de Ceniza: Cenicerdo 200\n- Norte profundo: alce 300, foca 300\n\nCada estrella cuesta el precio base una vez más: con 2 estrellas, el precio es el triple.\n\nLas crías, las entradas de mazmorras y los animales dentro de una Piedra del alma son gratis.",
     "aliases": [
       "coste del portal",
       "precio del portal"
@@ -175,6 +175,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Conjuntos de animales",
+    "short": "Seis conjuntos de EpicLoot (correa, silbato, silla, armadura y arma) que os hacen más fuertes juntos a ti y a tus animales.",
+    "body": "Cada conjunto tiene cinco piezas, cuatro bastan para el efecto principal: dos piezas dan una pequeña bonificación, tres un estilo de combate, cuatro el efecto principal. La correa cuenta mientras haya un animal atado a ella, el silbato en cuanto esté en tu inventario o en la barra de correas, la silla mientras cabalgas.\n\n- **La manada de Fenrir** (tras Moder): más daño por cada lobo domado cercano\n- **Los berserkers de Bjarki** (tras Moder): por debajo del 30 % de salud, tú y tu bjorn entráis en furia\n- **El rebaño de Audhumla** (tras Yagluth): tú y tus animales compartís cada golpe\n- **La cabalgata de los muertos de Hel** (tras Yagluth): las muertes os curan a ti y a tus animales\n- **La cabalgata de Surt** (tras Fader): el suelo arde detrás de tu montura\n- **La cacería salvaje de Odín** (mítico, tras el rey del Norte profundo): cae un rayo con cada silbido\n\nLas piezas caen como botín o salen al encantar, los dos conjuntos de bjorn solo mientras [[gc.tierarten.species_tame_bjorn|se puedan domar los bjorn]]. Contra los jefes, las bonificaciones de daño y salud de los animales cuentan la mitad.",
+    "aliases": [
+      "conjunto de animales",
+      "conjuntos de animales"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

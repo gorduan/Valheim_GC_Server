@@ -583,6 +583,7 @@ internal static class Whistles
 		{
 			return;
 		}
+		AnimalSets.Thunder(obeyed); // Odin's Wild Hunt (Gorduan, 30.12.2026)
 		BondStats bond = Bonds.Of(item);
 		float stagger = Mathf.Max(bond.Hall, WhistleUniqueEffects.Trigger(player, bond, obeyed)); // Urleere: Gegner bis 15 m
 		if (stagger <= 0f && bond.Rally <= 0f && bond.Blaze <= 0f)

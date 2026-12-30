@@ -62,7 +62,7 @@ function ThanksLink($entry) {
 # Gorduan, 29.10.2026: Den freien Platz für weitere Funktionen nutzen und die Mods nennen, mit denen wir zusammenarbeiten.
 $pakete = [ordered]@{
     'GC_Server' = @{
-        version = '1.12.0'
+        version = '1.13.0'
         dll = 'GC_Server'
         titel = 'GC Server'
         website = 'https://github.com/gorduan/Valheim_GC_Server'
@@ -103,7 +103,7 @@ $featuresEn = @{
     'spitzhacke' = 'Pickaxes get a mace strike on the middle mouse button.'
     'zuchtgrenze' = 'More animals per area before breeding stops. Leashed animals count half.'
     'tierarten' = 'Tame bears, deer, hares, seals and Necks. Animals reach higher levels, can be born with stars and drop more. Adds bear cubs, saddles for bears and Viles, and young animals that fight. Summoned skeletons train on training dummies.'
-    'tiere' = 'Seven leashes, from deer hide to moose hide: animals follow you, get stronger, attack on command and can be tied to posts. Through a portal each animal costs one item from its home biome. Every tamed animal has an owner and can be won over by feeding and petting. Four whistles command all your animals nearby. Also the Animal Care skill, animal levels, and feeding troughs that refill from chests nearby.'
+    'tiere' = 'Seven leashes, from deer hide to moose hide: animals follow you, get stronger, attack on command and can be tied to posts. Taking animals through a portal costs coins, more for rarer animals and for stars. Every tamed animal has an owner and can be won over by feeding and petting. Four whistles command all your animals nearby. Also the Animal Care skill, animal levels, and feeding troughs that refill from chests nearby.'
     'seelenstein' = 'Stores one tamed animal and summons it where you look. Works through portals. If the animal dies, it returns to the stone and has to rest. If the stone is destroyed, the animal dies.'
     'walkuerentransport' = 'Blow the whistle and a valkyrie carries your cart for 20 lox meat. Expect a raid when it lands.'
     'vergleich' = 'Shows your equipped item next to the tooltip, gains in green, losses in red.'
@@ -138,7 +138,7 @@ $compatEn = [ordered]@{
             'stackfix' = 'Auto-stack also stores enchanted gear and EpicLoot materials.'
             'blitzspule' = 'Enchanted items also return 50-80 % of their sacrifice products.'
             'parade' = 'Deflecting also works with EpicLoot''s parry window effect.'
-            'tiere' = 'Leashes, whistles and all saddles (also those of GC_Tierarten) can be enchanted with their own effects, including unique legendary and mythic items.'
+            'tiere' = 'Leashes, whistles and all saddles (also those of GC_Tierarten) can be enchanted with their own effects, including unique legendary and mythic items. Six animal sets join them with armor and weapons.'
             'walkuerentransport' = 'Carried items keep their enchantments.'
         }
     }

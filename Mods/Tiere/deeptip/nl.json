@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Portaalkosten voor dieren",
-    "short": "Aangelijnde dieren door een portaal kosten grondstoffen per thuisbioom; nu {gc_tiere_leash_portal_cost}.",
-    "body": "Bij het portaal toont een venster de totale kosten voor alle dieren aan je [[gc.tiere.leash|lijnen]]; alleen met Ja betaal je en stap je erdoorheen. Ontbreekt er iets, dan noemt het portaal het en blijf je waar je bent. Met voorwerpen met een rood slot wordt nooit betaald.\n\nPer dier, tenzij de server iets anders instelt:\n\n- Weiden (everzwijn, hen, hert, Neck): 1 Hard gewei\n- Zwarte bos (beer): 1 Surtlingkern\n- Berg (wolf): 1 Bevriezingsklier\n- Vlakten (lox, Vile): 1 Zwart metaal\n- Mistlanden (haas): 1 Zwarte kern\n- Aslanden (Asksvin): 1 Gesmolten kern\n- Diepe noorden (eland, zeehond): 1 Bloodgold\n\nJonge dieren, ingangen van dungeons en dieren in een zielensteen zijn gratis.",
+    "short": "Aangelijnde dieren door een portaal kosten munten: hoe zeldzamer het dier en hoe meer sterren, hoe meer; nu {gc_tiere_leash_portal_cost}.",
+    "body": "Bij het portaal toont een venster de totale kosten voor alle dieren aan je [[gc.tiere.leash|lijnen]]; alleen met Ja betaal je en stap je erdoorheen. Ontbreekt er iets, dan noemt het portaal het en blijf je waar je bent. Met voorwerpen met een rood slot wordt nooit betaald.\n\nPer dier, tenzij de server iets anders instelt (Munten):\n\n- Weiden: everzwijn 10, hen 10, hert 20, Neck 10\n- Zwarte bos: beer 40\n- Berg: wolf 50\n- Vlakten: lox 100, Vile 150\n- Mistlanden: haas 150\n- Aslanden: Asksvin 200\n- Diepe noorden: eland 300, zeehond 300\n\nElke ster kost nog een keer de basisprijs: met 2 sterren is de prijs driemaal zo hoog.\n\nJonge dieren, ingangen van dungeons en dieren in een zielensteen zijn gratis.",
     "aliases": [
       "portaalkosten"
     ]
@@ -176,6 +176,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Dierensets",
+    "short": "Zes EpicLoot-sets met lijn, fluit, zadel, harnas en wapen die jou en je dieren samen sterker maken.",
+    "body": "Elke set heeft vijf delen, vier zijn genoeg voor het hoofdeffect: twee delen geven een kleine bonus, drie een vechtstijl, vier het hoofdeffect. De lijn telt zolang er een dier aan vastzit, de fluit zodra ze in je inventaris of in de lijnbalk zit, het zadel terwijl je rijdt.\n\n- **Fenrirs roedel** (na Moder): meer schade per tamme wolf in de buurt\n- **Bjarki's berserkers** (na Moder): onder 30 % gezondheid razen jij en je beer\n- **Audhumla's kudde** (na Yagluth): jij en je dieren delen elke treffer\n- **Hels dodenrit** (na Yagluth): gedode vijanden genezen jou en je dieren\n- **Surts rit** (na Fader): achter je rijdier brandt de grond\n- **Odins Wilde Jacht** (mythisch, na de koning van het Diepe noorden): bij elk fluitsignaal slaat de bliksem in\n\nDe delen vallen als buit of ontstaan bij het betoveren, de twee berensets alleen wanneer [[gc.tierarten.species_tame_bjorn|beren getemd kunnen worden]]. Tegen bazen tellen de bonussen op schade en gezondheid van de dieren maar half.",
+    "aliases": [
+      "dierenset",
+      "dierensets"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {

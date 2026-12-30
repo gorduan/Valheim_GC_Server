@@ -14,8 +14,8 @@
   },
   "gc.tiere.leash_portal_cost": {
     "title": "Gáttargjald fyrir dýr",
-    "short": "Dýr í taumi um gátt kosta hráefni eftir heimalífbelti; núna {gc_tiere_leash_portal_cost}.",
-    "body": "Við gáttina sýnir gluggi heildarkostnaðinn fyrir öll dýr í [[gc.tiere.leash|taumunum]] þínum; þú borgar og stígur aðeins í gegn ef þú velur Já. Vanti eitthvað nefnir gáttin það og þú stendur kyrr. Hlutir með rauðum lás eru aldrei notaðir til að borga.\n\nFyrir hvert dýr, nema þjónninn ákveði annað:\n\n- Engi (villisvín, hæna, dádýr, nykur): 1 Hart horn\n- Svartiskógur (björn): 1 Múspellskjarni\n- Fjall (úlfur): 1 Frystikyrtill\n- Sléttur (luxi, Argnár): 1 Svartmálmur\n- Dimmuborgir (héri): 1 Svartikjarni\n- Gjóskulönd (Asksvín): 1 Bráðinn kjarni\n- Norðurskaut (elgur, selur): 1 Bloodgold\n\nUng dýr, inngangar að dýflissum og dýr inni í sálarsteini eru ókeypis.",
+    "short": "Dýr í taumi um gátt kosta peninga: því sjaldgæfara sem dýrið er og því fleiri stjörnur, þeim mun meira; núna {gc_tiere_leash_portal_cost}.",
+    "body": "Við gáttina sýnir gluggi heildarkostnaðinn fyrir öll dýr í [[gc.tiere.leash|taumunum]] þínum; þú borgar og stígur aðeins í gegn ef þú velur Já. Vanti eitthvað nefnir gáttin það og þú stendur kyrr. Hlutir með rauðum lás eru aldrei notaðir til að borga.\n\nFyrir hvert dýr, nema þjónninn ákveði annað (Peningur):\n\n- Engi: villisvín 10, hæna 10, dádýr 20, nykur 10\n- Svartiskógur: björn 40\n- Fjall: úlfur 50\n- Sléttur: luxi 100, Argnár 150\n- Dimmuborgir: héri 150\n- Gjóskulönd: Asksvín 200\n- Norðurskaut: elgur 300, selur 300\n\nHver stjarna kostar grunnverðið einu sinni enn: með 2 stjörnum er verðið þrefalt.\n\nUng dýr, inngangar að dýflissum og dýr inni í sálarsteini eru ókeypis.",
     "aliases": [
       "gáttargjald"
     ]
@@ -174,6 +174,19 @@
     "see": [
       "gc.tiere.magic",
       "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.sets": {
+    "title": "Dýrasett",
+    "short": "Sex EpicLoot-sett með taumi, flautu, hnakki, brynju og vopni sem gera þig og dýrin þín sterkari saman.",
+    "body": "Hvert sett er í fimm hlutum og fjórir duga fyrir aðaláhrifin: tveir hlutir gefa smá bónus, þrír bardagastíl, fjórir aðaláhrifin. Taumurinn telur á meðan dýr hangir í honum, flautan um leið og hún er í eignaskránni eða á taumastikunni, hnakkurinn á meðan þú ríður.\n\n- **Úlfahjörð Fenris** (eftir Móður): meiri skaði fyrir hvern tamdan úlf nálægt\n- **Berserkir Bjarka** (eftir Móður): undir 30 % lífskrafti gangið þið björninn þinn berserksgang\n- **Hjörð Auðhumlu** (eftir Jagluða): þú og dýrin þín deilið hverju höggi\n- **Dauðareið Heljar** (eftir Jagluða): fallnir óvinir lækna þig og dýrin þín\n- **Reið Surts** (eftir Föður): jörðin brennur fyrir aftan reiðskjótann þinn\n- **Villta veiði Óðins** (mýtískt, eftir konung Norðurskauts): elding slær niður við hvert flaut\n\nHlutirnir falla sem herfang eða verða til við töfrun, bjarnasettin tvö aðeins þegar [[gc.tierarten.species_tame_bjorn|hægt er að temja birni]]. Gegn endaköllum telja bónusar dýranna á skaða og lífskraft aðeins til hálfs.",
+    "aliases": [
+      "dýrasett",
+      "dýrasettin"
+    ],
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.magic"
     ]
   },
   "gc.tiere.obedience": {
