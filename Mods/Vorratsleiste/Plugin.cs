@@ -25,6 +25,7 @@ public partial class Plugin : BaseUnityPlugin
 		Module.MenuGroup(key => GcLoc.Get("gcvl_" + key))
 			.Main("enabled", Supplies.SupplyBar.Enabled)
 			.Sub("slots", Supplies.SupplyBar.SlotCount, 1) // Gorduan, 03.11.2026: Anzahl für Rucksack und Schrank gleichermaßen
-			.Sub("keepone", Supplies.SupplyBar.KeepOne); // Gorduan, 05.11.2026: ein Stück bleibt in der Kiste
+			.Sub("keepone", Supplies.SupplyBar.KeepOne) // Gorduan, 05.11.2026: ein Stück bleibt in der Kiste
+			.Sub("visiblerows", Supplies.SupplyBar.VisibleRows, 1); // Gorduan, 07.11.2026: Scrollbalken statt wachsendem Inventar
 	}
 }

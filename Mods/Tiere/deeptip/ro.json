@@ -1,0 +1,328 @@
+{
+  "$locale": "ro",
+  "gc.tiere": {
+    "title": "Animale: lese, fluiere, îngrijirea animalelor, hrănitoare",
+    "short": "Mod GC pentru animale îmblânzite: condu-le în lesă, comandă-le prin clic sau fluier și întărește-le prin Îngrijirea animalelor.",
+    "body": "Conduci animalele îmblânzite în [[gc.tiere.leash|lesă]], le dai [[gc.tiere.commands|comenzi]] printr-un clic sau cu un [[gc.tiere.whistle|fluier pentru animale]] și le întărești cu abilitatea [[gc.tiere.care|Îngrijirea animalelor]]. Animalele crescute primesc un [[gc.tiere.breedlevel|nivel de reproducere]] care continuă să crească prin [[gc.tiere.animalxp|experiența animalului]]. Numărătorile inverse de deasupra animalelor și ouălor (până la 20 m) arată când un animal va fi îmblânzit, se va naște, va crește sau când va ieși din ou.\n\n- Lese: {gc_tiere_leash}, Îngrijirea animalelor: {gc_tiere_care}\n- [[gc.futtertrog|Hrănitoare]] în trei mărimi din care mănâncă animalele flămânde\n- Cu EpicLoot: [[gc.tiere.magic|vrăji]] și [[gc.tiere.unique|piese unice]]\n- Construite pe aceasta: [[gc.tierarten]], [[gc.walkuerentransport|Transport cu valkirie]], [[gc.futterfolge|Ordinea hrănirii]], [[gc.zuchtgrenze|Limită de înmulțire]]\n\nToate valorile sunt [[gc.serverrules|reguli de server]]. [[gc.kern.stufe|Nivel]] 5 „GC”; cât timp lesele sau Îngrijirea animalelor sunt pornite, modul adaugă 5 % pentru fiecare boss la [[gc.kern.bossscale|progresia boșilor]].",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Costul portalului pentru animale",
+    "short": "Trecerea animalelor de pe lesă prin portal costă resurse după biomul lor de origine; acum {gc_tiere_leash_portal_cost}.",
+    "body": "La portal, o fereastră arată costul total pentru toate animalele din [[gc.tiere.leash|lesele]] tale; doar cu Da plătești și treci. Dacă lipsește ceva, portalul îți spune ce, iar tu rămâi pe loc. Obiectele blocate cu roșu nu sunt folosite niciodată la plată.\n\nPentru fiecare animal, dacă serverul nu stabilește altceva:\n\n- Pajiște (mistreț, găină, cerb, Nek): 1 Corn tare\n- Pădurea Neagră (urs): 1 Miez de Surtling\n- Munte (lup): 1 Glandă de îngheț\n- Câmpii (lox, Bâhlit): 1 Metal negru\n- Tărâmurile Ceții (iepure): 1 Miez negru\n- Tărâmurile de cenușă (Asksvin): 1 Miez topit\n- Nordul Îndepărtat (elan, focă): 1 Bloodgold\n\nPuii, intrările în temnițe și animalele dintr-o Piatra sufletului trec gratuit.",
+    "aliases": [
+      "costul portalului",
+      "taxă de portal"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Lese",
+    "short": "Lesă în mână, E pe un animal îmblânzit: te urmează pe lesă, devine mai puternic și primește ordine prin clic.",
+    "body": "Există o lesă pentru fiecare biom, făcută la [[valheim.station.workbench|masa de lucru]]: Piele de cerb, Piele de căpcăun, Piele de lup, Piele de Lox, Piele solzoasă, Piele de asksvin și Piele de elan, de la Piele de lup în sus cu bare de metal. Pune-o în bara rapidă sau în [[gc.tiere.leashbar|bara de lese]] și ia-o în mână cu tasta ei: E pe un animal îmblânzit o atașează sau o scoate, clic stânga și dreapta dau [[gc.tiere.commands|ordine]]. Fiecare lesă ține un animal, iar în bara rapidă doar o lesă ține un animal.\n\n- Animalele pe lesă primesc [[gc.tiere.leashbonus|bonusul lesei]].\n- Cât de departe poate merge animalul și când se uzează lesa: [[gc.tiere.length|lungimea lesei]] și [[gc.tiere.leashload|sarcina lesei]].\n- [[gc.tiere.post|Leagă]] animalele de stâlpi, garduri și ziduri; [[gc.tiere.young|puii]] pot fi puși și ei pe lesă.\n- Animalul vine cu tine prin portaluri și în temnițe: {gc_tiere_leash_portal}.\n- Dacă îți călărești animalul de pe lesă, lesa rămâne pusă.\n\nAcum {gc_tiere_leash}. Oprit: lesele și fluierele nu mai pot fi fabricate și nu fac nimic; cele existente se păstrează.",
+    "aliases": [
+      "lesă",
+      "lese"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Îngrijirea animalelor",
+    "short": "Abilitate nouă: animalele îmblânzite din apropiere devin mai puternice, îmblânzirea e mai rapidă, iar puii moștenesc mai mult. Acum {gc_tiere_care}.",
+    "body": "Primești experiență pentru hrănirea cu mâncare aruncată sau culeasă ({gc_tiere_care_feed}, la fiecare {gc_tiere_care_feed_cd} pentru fiecare animal), pentru mângâiere fără lesă în mână ({gc_tiere_care_pet}, la fiecare {gc_tiere_care_pet_cd} pentru fiecare animal), pentru îmblânzire ({gc_tiere_care_tame}), reproducere ({gc_tiere_care_breed}) și când un animal din lesa ta omoară ceva ({gc_tiere_care_kill} pentru fiecare nivel al victimei).\n\nAnimalele îmblânzite pe o rază de {gc_tiere_care_radius} primesc mai multă viață, daune, viteză și vindecare, iar îmblânzirea e mai rapidă. De la nivelul 75 asta înseamnă +20 % viață, +10 % daune, +5 % viteză, 5 viață + 0,4 % pe secundă și de trei ori viteza de îmblânzire. Contează jucătorul cu cea mai înaltă îngrijire a animalelor; un animal în lesă primește îngrijirea celui care îl ține. Lista de abilități îți arată bonusurile, Alt+E pe un animal îmblânzit îi arată bonusurile.\n\n- **Vindecarea** acționează doar în afara luptei: când animalul nu are o țintă și de 10 secunde nu a fost lovit și nici nu a lovit ceva.\n- **Împotriva boșilor**, toate bonusurile unui animal contează doar pe jumătate, pentru daune și apărare: nivelurile, lesa, vrăjile, Piatra sufletului și stelele peste două.\n\nÎngrijirea animalelor deschide și locuri ale [[gc.tiere.leashbar|barei de lese]] și ridică [[gc.tiere.breedlevel|nivelul de reproducere]] al puilor. Oprit: fără experiență, fără bonusuri și fără niveluri de reproducere.",
+    "aliases": [
+      "Îngrijirea animalelor"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Lungimea lesei",
+    "short": "Fiecare lesă are o lungime minimă și una maximă; dincolo de ele se întinde, se uzează și în cele din urmă târăște animalul.",
+    "body": "Cât timp mergi, animalul rămâne la lungimea minimă; cât timp stai, umblă liber până la 90 % din lungimea maximă. Până la lungimea maximă nu costă nimic [[valheim.item.durability|durabilitate]], nici în luptă. Până la 15 % peste ea (limita de tragere) lesa se întinde și pierde la fiecare {gc_tiere_leash_interval} atâta durabilitate cât este [[gc.tiere.leashload|sarcina lesei]] a animalului. Dincolo de asta târăști animalul după tine, dar te miști la jumătate de viteză; dacă lesa nu îl poate trage, de exemplu peste un prag adânc, îți alunecă din mână {gc_tiere_leash_slip} dincolo de limita de tragere.\n\n- Lungimea minimă și cea maximă variază de la 2 și 5 m (Piele de cerb) la 10 și 54,5 m (Piele de elan, [[valheim.item.quality|calitate]] 4); tooltip-ul le arată ca lungime.\n- Shift + rotița mouse-ului scurtează lesa din mână până la 1 m, iar toate zonele se micșorează odată cu ea. Scurtată, se uzează mai repede când animalul trage și cedează până la lungimea ei normală pentru ordine.\n- Dacă lesa se rupe, animalul a scăpat: nu ascultă pe nimeni până îl prinzi din nou cu o altă lesă sau cu una reparată.",
+    "aliases": [
+      "lungimea lesei",
+      "lungime minimă",
+      "lungime maximă",
+      "limită de tragere"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Sarcina lesei",
+    "short": "Cât de tare trage un animal de lesă: o lesă prea întinsă pierde atâta durabilitate la fiecare verificare.",
+    "body": "Depinde de mărimea, puterea și greutatea animalului: găină 0,5, mistreț 1, lup 1,5, asksvin 2,5, elan 3, lox 3,5, puii jumătate. Cu [[gc.tierarten|GC_Tierarten]]: nek și iepure 0,5, cerb 1,5, focă 2, urs 3, Bâhlit 3,5. Costă durabilitate doar cât timp lesa este întinsă peste lungimea maximă ([[gc.tiere.length|lungimea lesei]]), atunci o dată la {gc_tiere_leash_interval}.\n\nAnimalele din alte moduri sunt estimate după datele lor din joc; adminii pot seta valori proprii în configurare (`AnimalRules`). Cu EpicLoot, vraja Sarcina lesei scade valoarea în pași de 0,5, cel mult până la 0,5.",
+    "aliases": [
+      "sarcina lesei"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Bonusul lesei",
+    "short": "Animalele pe lesă au mai multă viață și daune: de la +10 % (Piele de cerb) la +120 % (Piele de elan, calitate 4).",
+    "body": "Fiecare lesă dă cel puțin de 1,25 ori cât cea anterioară, iar fiecare nivel de [[valheim.item.quality|calitate]] puțin mai mult; tooltip-ul lesei arată valoarea. Bonusul se aplică cât timp animalul atârnă de o lesă funcțională sau este [[gc.tiere.post|legat]] cu ea și se adaugă la bonusurile din [[gc.tiere.care|Îngrijirea animalelor]]. Viața crește ca viață maximă reală, iar ponderea vieții curente rămâne aceeași, așa că punerea pe lesă nu vindecă.",
+    "aliases": [
+      "bonusul lesei"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Ordinele lesei",
+    "short": "Cu lesa în mână, clic stânga trimite animalul într-un loc, iar clic dreapta îl face să atace un inamic.",
+    "body": "Un animal primește ordine abia de la nivelul {gc_tiere_leash_cmd_level} ([[gc.tiere.leash_cmd_level|nivel minim]]); după fiecare ordin urmează o [[gc.tiere.leash_cmd_cooldown|pauză dintre comenzi]] de până la {gc_tiere_leash_cmd_cooldown}. Cât timp îi ții lesa, indicația de pe animal arată dacă este gata.\n\n- Clic stânga: animalul merge în locul țintit, cel mult atât cât îl lasă lesa să umble liber, și așteaptă acolo. Pe drum nu se lasă distras.\n- Clic dreapta: animalul atacă ținta la care te uiți dacă este un inamic (nu jucători, nu animale îmblânzite), la cel mult {gc_tiere_leash_chase} de animal și în raza lesei. Luptă până când inamicul moare sau ajunge prea departe.\n\nCu un [[gc.tiere.whistle|fluier pentru animale]], ordinele se aplică tuturor animalelor tale din apropiere. Puii atacă doar cât timp [[gc.tierarten.species_young_fight|Puii luptă]] este activat (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Legare",
+    "short": "E pe un stâlp, gard sau zid leagă animalul tău de acolo; lesa atârnă apoi de piesa de construcție ca un nod.",
+    "body": "Cu o lesă în mână, E pe piesă leagă animalul ei; fără lesă în mână, toate animalele tale de pe lese aflate la îndemână. Animalul rămâne în raza lesei lui și păstrează [[gc.tiere.leashbonus|bonusul lesei]]. Nodul lesei pierde durabilitate doar din daune directe, un sfert din ele, și poate fi reparat cu ciocanul; dacă este distrus, animalul este liber, iar lesa ruptă zace pe pământ.\n\nIa lesa înapoi cu E pe nod sau, cu o lesă în mână, cu E pe animalul legat; dacă mai multe animale atârnă de piesă, apare o selecție. Lesa merge într-un loc deschis al [[gc.tiere.leashbar|barei de lese]] sau în bara rapidă dacă nicio lesă de acolo nu ține încă un animal.",
+    "aliases": [
+      "nodul lesei"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Bara de lese",
+    "short": "Cinci locuri suplimentare în dreapta barei rapide pentru lese și fluiere; Alt+1 până la Alt+5 le ia în mână.",
+    "body": "Locurile se deschid cu [[gc.tiere.care|Îngrijirea animalelor]] la nivelurile 1, 20, 40, 60 și 75; dacă Îngrijirea animalelor este oprită, toate sunt deschise. Lesele și fluierele încap în orice loc, dar funcționează doar în cele deschise: acolo o lesă își ține animalul, iar Alt+număr ia lesa sau fluierul în mână. Împreună cu lesa din bara rapidă poți conduce până la șase animale.\n\n- O lesă care ține un animal nu poate fi pusă într-un loc blocat. Dacă Îngrijirea ta a animalelor scade, lesa rămâne în locul ei, dar animalul ei este liber.\n- Lesele luate de la un stâlp merg doar în locuri deschise.\n- Când mori, bara ajunge în mormânt. Când jefuiești mormântul, fiecare piesă revine la vechiul loc; ce se află acum acolo se mută în inventarul tău.\n\nTrage lesele înăuntru și afară în ecranul inventarului; masa de lucru le repară și acolo. În inventar poți trage bara de margine, iar afișarea din joc se mută odată cu ea; un dublu clic pe margine o pune înapoi.",
+    "aliases": [
+      "bara de lese",
+      "loc pentru lesă"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Fluier pentru animale",
+    "short": "Cu un fluier în mână, clic stânga și dreapta se aplică deodată tuturor animalelor tale din apropiere.",
+    "body": "Există patru fluiere: lemn fain la [[valheim.station.workbench|masa de lucru]], fier, [[gc.walkuerentransport.whistle|fluierul valkiriei]] (doar cu transportul cu valkirie) și Flametal la [[valheim.station.forge|forjă]]. Fluieratul ajunge la animalele din lesele tale și la toate [[gc.tiere.owner|animalele tale]] din rază: lemn fain 20 m, fier 30 m, fluierul valkiriei 40 m, Flametal 50 m. Clic stânga le trimite la țintă, răspândite în cerc în jurul ei; animalele fără lesă rămân acolo. Clic dreapta le face pe toate să atace; apoi continuă ca înainte. Pentru fiecare animal se aplică regulile [[gc.tiere.commands|ordinelor]]; animalele legate și cele călărite nu ascultă.\n\n- [[gc.tiere.leash_cmd_cooldown|Pauza dintre comenzi]] se scurtează: lemn fain −5%, fier −20%, fluierul valkiriei −35%, Flametal −50%.\n- Fiecare animal care ascultă este mai rapid timp de 5 s (+3% până la +25%), iar lesa lui nu primește daune în acest timp. [[gc.tiere.magic|Vrăjile]] fluierului afectează doar animalele în lesă.\n- După fiecare fluierat, fluierul e blocat 5 s.\n\nFluierele funcționează din bara rapidă și din locurile deschise ale [[gc.tiere.leashbar|barei de lese]]. Fluiere pentru animale: {gc_tiere_leash_whistles}; au nevoie ca lesele să fie activate.",
+    "aliases": [
+      "fluier pentru animale",
+      "fluiere pentru animale",
+      "fluier",
+      "fluiere",
+      "fluierat"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Puii pe lesă",
+    "short": "Porcușor, Pui de lup, Pui de Lox, puiul de găină, Pui de asksvin și puiul de elan pot fi puși pe lesă, legați și mângâiați.",
+    "body": "Valheim nu permite asta puilor; cu acest mod ei te urmează pe lesă ca adulții, cu jumătate din [[gc.tiere.leashload|sarcina lesei]]. Dacă un pui crește pe lesă sau la un stâlp, adultul rămâne pe ea, cu tot cu nume. Atacă doar cu [[gc.tierarten.species_young_fight|Puii luptă]] din GC_Tierarten; altfel refuză comenzile de atac.",
+    "aliases": [
+      "pui",
+      "pui de animal"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Nivel de reproducere",
+    "short": "Nivelul unui animal îmblânzit (Niv. după nume) din reproducere și experiență de luptă; îl face mai puternic definitiv.",
+    "body": "Un pui primește un nivel aleatoriu între ¾ din media părinților lui și nivelul părintelui mai înalt, plus până la 25 de niveluri din [[gc.tiere.care|Îngrijirea animalelor]] a crescătorului (toate cele 25 de la Îngrijirea animalelor 75). Crescătorul este cel a cărui mâncare, aruncată sau ridicată, a mâncat-o mama ultima dată; nu trebuie să fie de față la naștere. La ouă, nivelul este deja stocat în ou, iar ouăle de niveluri diferite nu se adună în teanc.\n\n- La fiecare 10 niveluri un animal are definitiv +4 % viață, +2 % daune, +1 % viteză și ceva mai multă vindecare, chiar și fără jucători în apropiere.\n- Nivelul continuă să urce prin [[gc.tiere.animalxp|experiența animalului]], până la maximul de 150 sau, cu [[gc.tierarten.maxlevel|GC_Tierarten]], cel al speciei lui.\n- Partenerul este cel mai apropiat animal îmblânzit de același fel, cu [[gc.futterfolge.partner|GC_Futterfolge]] cel mai bine hrănit partener.\n- Pentru teste, `gc_tierstufe` (consolă, cu devcommands) setează nivelul animalului de sub cursor.",
+    "aliases": [
+      "nivel de reproducere",
+      "nivelul animalului"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Experiența animalului",
+    "short": "Animalele îmblânzite câștigă experiență în luptă și urcă de nivel; este același nivel ca cel din reproducere.",
+    "body": "Fiecare atac care lovește un dușman dă 1 experiență, o ucidere adaugă de {gc_tiere_care_xp_kill} ori nivelul victimei (fără stea 1, o stea 2, două stele 3). Contează doar monștrii și animalele sălbatice, nu manechinele de antrenament. Un nivel costă cât [[valheim.skill.overview|abilitățile]] armelor din Valheim (1 la nivelul 1, 178 la 50, 501 la 100, 920 la 150), iar animalele învață de {gc_tiere_care_xp_factor} ori mai repede decât atât; se aplică și setarea lumii din Valheim pentru abilități.\n\nLa urcarea de nivel apare „Niv. X!” deasupra animalului, iar Alt+E arată progresul. Iluziile lui Loki își trec experiența animalului lor real, cele invocate nu primesc nimic. Acum {gc_tiere_care_xp}; experiența animalului are nevoie de [[gc.tiere.care|Îngrijirea animalelor]].",
+    "aliases": [
+      "experiența animalului"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Șei",
+    "short": "Călărit cu lesă și, cu EpicLoot, șei vrăjite ale căror efecte funcționează pe montură și pe călăreț în timpul călăritului.",
+    "body": "Dacă îți călărești animalul de pe lesă, lesa rămâne pusă, iar [[gc.tiere.leashbonus|bonusul lesei]] continuă să funcționeze; cât timp stai în șa, lesa nu trage, nu se uzează și nu primește ordine. Dacă îl călărește altcineva, lesa este scoasă.\n\nCu EpicLoot, șeile de Lox și de Asksvin și [[gc.tierarten.bearsaddle|șeile de urs]] primesc efectele de luptă ale fluierelor (fără strălucire și viteză de atac) plus efecte proprii pentru [[valheim.stat.stamina|energia]] montureii. În timpul [[valheim.skill.ride|călăritului]], viteza, viața, protecția și energia funcționează pe montură, iar daunele, elementele, furtul de viață și amețirea pe loviturile tale. Când te urci în șa, obiectul șa cu vraja lui se mută în animal și revine când șaua cade. Șeile cad și ca pradă (0,5 % per creatură), și există [[gc.tiere.unique|șei unice]].",
+    "aliases": [
+      "șa",
+      "șei"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Lese, fluiere și șei vrăjite",
+    "short": "Cu EpicLoot, lesele, fluierele pentru animale și șeile pot fi vrăjite; primesc efecte proprii pentru animale în loc de efecte de armă.",
+    "body": "Se aplică toate căile EpicLoot: vrăjire, augmentare, dezvrăjire, sacrificiu, rune și socluri. Ca pradă, o lesă a biomului cade cu 1 % per creatură, în Pajiște și Pădurea Neagră cel mult epică.\n\n- Lese: efecte pentru lesă (rază, durabilitate, [[gc.tiere.leashload|sarcina lesei]] …), pentru animal (daune, viață, viteză, mușcături elementare, [[gc.tiere.obedience|Ascultare]], [[gc.tiere.revive|Revenire]] …) și pentru tine. Funcționează cât timp lesa funcționează și un animal atârnă de ea; la un nod doar Indestructibil și durabilitatea.\n- [[gc.tiere.whistle|Fluiere]]: doar efecte de luptă pentru animale, timp de 5 s pe fiecare animal care ascultă fluierul.\n- [[gc.tiere.saddle|Șei]]: doar în timpul călăritului.\n- Daunele și viteza de atac din nivel, lesă, vrăji și Piatra sufletului se adună. Vindecarea se oprește în luptă, doar Furtul de viață continuă să acționeze. Protecția elementară acționează cu cel mult 75 %.\n\nEfectele rare au o scară fixă de stele proprie: ★ Mușcătură de foc, Degerătură, Mușcătură de venin, Mușcătură de spirit, Bubuitură de tunet, Furt de viață, Văl al înșelăciunii, Descurajare, Furia lui Fenrir și Peri de aur; ★★ Neclintit; ★★★ Revenire și Indestructibil. Fără EpicLoot, vrăjile rămân stocate, dar nu fac nimic.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Piese unice",
+    "short": "Lese, fluiere și șei legendare, mitice și străvechi cu efecte speciale fixe, doar cu EpicLoot.",
+    "body": "Fiecare piesă poartă un nume din mitologia nordică, cum ar fi Gleipnir, Mirajul lui Loki sau Gjallarhorn, și efecte fixe, multe dintre ele de negăsit în altă parte. EpicLoot o alege ca pradă sau la vrăjire abia după ce ai învins boss-ul ei, și doar pe o lesă sau un fluier cel puțin atât de bun cât cere acel boss, sau pe șaua potrivită. Lesele de specie funcționează doar pe specia lor, cea de urs doar cât timp [[gc.tierarten.species_tame_bjorn|urșii pot fi îmblânziți]].\n\nPentru teste, comanda de consolă `gc_einzigartig` (cu devcommands) pune o piesă în inventarul tău, de exemplu `gc_einzigartig gleipnir 4` pentru calitatea 4; fără argumente le listează pe toate.",
+    "aliases": [
+      "lesă de specie"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Ascultare",
+    "short": "Efect EpicLoot al unei lese: cât te miști, animalul merge cu tine și este mai greu de distras.",
+    "body": "La 100 % animalul nu atacă pe nimeni pe drum. Sub această valoare este mai probabil să atace dușmani apropiați decât depărtați: șansa este (100 % − Ascultare) × {gc_tiere_leash_chase} ÷ distanță, aruncată din nou la fiecare 2 s. Cât timp mergi, lasă și mâncarea să zacă cu probabilitatea ascultării lui. Când stai pe loc luptă normal și urmează mereu un ordin de atac.",
+    "aliases": [
+      "Ascultare"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Revenire",
+    "short": "Efect EpicLoot rar al unei lese: o lovitură fatală nu omoară animalul, doar cade inconștient pentru o vreme.",
+    "body": "Cât timp este inconștient, animalul este invizibil, nemișcat, invulnerabil și nu este țintă pentru dușmani; nu poate fi călărit sau pus pe lesă atunci. Apoi se ridică cu viață plină, dar lesa este scoasă. Pune-l din nou pe lesă și Revenirea funcționează din nou. Efectul se aruncă doar de la legendar în sus, iar cu cât raritatea este mai bună, cu atât inconștiența este mai scurtă.",
+    "aliases": [
+      "inconștient"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Iluziile lui Loki",
+    "short": "Lesa mitică Mirajul lui Loki invocă una sau două iluzii ale animalului care luptă alături (doar cu EpicLoot).",
+    "body": "Câte sunt se hotărăște o singură dată de EpicLoot, când lesa este creată. O iluzie este o copie a animalului cu aceleași stele și același nume; te urmează și luptă cu valorile de animal ale lesei, nu lasă nimic, nu mănâncă și nu se reproduce și nu poate fi pusă pe lesă sau comandată. Experiența ei merge la animalul real.\n\nO iluzie ucisă revine singură după {gc_tiere_leash_loki} cât timp animalul este pe lesă. Timpul continuă să curgă în lesă chiar dacă pui animalul din nou pe lesă; Loki îți spune cât durează când pui animalul pe lesă și când o iluzie moare. Dacă lesa este scoasă, animalul legat sau lesa pusă deoparte, iluziile dispar.",
+    "aliases": [
+      "Iluziile lui Loki",
+      "Iluzia lui Loki"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Ordine de la nivelul animalului",
+    "short": "Un animal primește ordine prin clic de la lese și fluiere doar de la acest nivel; acum de la {gc_tiere_leash_cmd_level}.",
+    "body": "Acesta este [[gc.tiere.breedlevel|nivelul de reproducere]] afișat ca Niv. după nume. Animalele crescute îl moștenesc; cele proaspăt îmblânzite au 0 și urcă doar prin [[gc.tiere.animalxp|experiența animalului]] în luptă. Limita se aplică doar cât timp [[gc.tiere.care|Îngrijirea animalelor]] este pornită; ordinele refuzate nu încep nicio pauză."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Pauza dintre comenzi",
+    "short": "După un ordin, un animal așteaptă până la {gc_tiere_leash_cmd_cooldown} înainte să primească următorul.",
+    "body": "Pauza este stocată în animal, așa că se aplică și după ce îl pui din nou pe lesă și pentru alți jucători. Este cu 1 % mai scurtă pentru fiecare 2 niveluri ale animalului, de la nivelul 200 nu mai există pauză. Un [[gc.tiere.whistle|fluier pentru animale]] o scurtează și mai mult, de la −5 % (Lemn fain) la −50 % (Flametal).",
+    "aliases": [
+      "pauza dintre comenzi"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Durabilitatea lesei",
+    "short": "Durabilitatea de bază a lesei: lesa din Piele de cerb are {gc_tiere_leash_durability}, fiecare mai bună un multiplu al ei.",
+    "body": "Piele de căpcăun ×2, Piele de lup ×3, Piele de Lox ×4, Piele solzoasă ×5, Piele de asksvin ×6, Piele de elan ×8. Fiecare nivel de [[valheim.item.quality|calitate]] adaugă jumătate din durabilitatea de bază, deci calitatea 4 are de 2,5 ori mai mult. Doar o lesă prea întinsă ([[gc.tiere.length|lungimea lesei]]) sau un nod lovit direct pierde durabilitate; [[valheim.station.workbench|masa de lucru]] repară lesele, ciocanul repară nodurile."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Ezitarea la plecare",
+    "short": "Când începi să mergi, un animal de pe lesă ezită scurt înainte să te urmeze: până la {gc_tiere_care_delay}, după nivelul lui.",
+    "body": "Întârzierea se aruncă din nou de fiecare dată; între timp animalul umblă mai departe, iar lesa trage ca de obicei. Cu cât [[gc.tiere.breedlevel|nivelul]] animalului este mai înalt, cu atât ezită mai puțin; de la nivelul {gc_tiere_care_delay_level} urmează imediat. O nouă întârziere apare abia după ce ai stat o clipă pe loc. Fără Îngrijirea animalelor, niciun animal nu ezită."
+  },
+  "gc.tiere.ride": {
+    "title": "Luptă în timpul călăritului",
+    "short": "Clic stânga, dreapta și mijloc fac montura să atace, A/D o întoarce pe loc. Acum {gc_tiere_ride}.",
+    "body": "Pe lox, asksvin, urs și [[gc.tierarten.unbjorn|Bâhlit]]: **clic stânga** este un atac ușor, **clic dreapta** unul puternic, **butonul din mijloc al mouse-ului** un al treilea, la dușmanul la care te uiți, altfel unde te uiți. Ursul și Bâhlitul mușcă, sar cu o izbitură și lovesc cu ghearele, loxul mușcă și calcă în picioare (nu are un al treilea atac), asksvinul mușcă, se aruncă și lovește cu capul. Fiecare atac are timpul de reîncărcare al animalului și costă energia monturii: ușor {gc_tiere_ride_stamina}, puternic {gc_tiere_ride_stamina_heavy} din 240. Șaua Hildisvíni (montură de război) atacă fără energie și este gata din nou de două ori mai repede.\n\n**A/D** întoarce montura pe loc când stă și o conduce când se mișcă; W, S și alergarea rămân ca în Valheim; descalecarea doar cu E, butoanele mouse-ului, săritura și fentarea nu te mai aruncă jos. Călăriți, ursul și Bâhlitul sunt cu {gc_tiere_ride_bear_speed} % mai rapizi și se întorc de {gc_tiere_ride_bear_turn} ori mai repede; loxul rămâne greoi.\n\nOprit: ca în Valheim, clic stânga, butonul din mijloc al mouse-ului, săritura și fentarea te fac să descaleci, iar butonul drept al mouse-ului întoarce animalul.",
+    "aliases": [
+      "luptă în timpul călăritului",
+      "luptă călare"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Hrănitoare",
+    "short": "Parte din GC_Tiere: hrănitoare în trei mărimi pentru hrană de animale, din care mănâncă animalele flămânde și care se reumplu din cufere.",
+    "body": "O [[gc.futtertrog.trough|hrănitoare]] este un cufăr doar pentru hrană de animale. Animalele flămânde din apropiere mănâncă din ea ca și cum mâncarea ar sta pe jos, atât cele îmblânzite, cât și cele sălbatice aflate în curs de îmblânzire ([[valheim.tame.taming|îmblânzire]]). Mâncarea de pe jos are prioritate. O hrănitoare se reumple cu aceeași mâncare din [[gc.futtertrog.refill|cufere din apropiere]].\n\nCu [[gc.tiere|GC_Tiere]], cine a pus mâncarea primește experiența pentru hrănire ([[gc.tiere.care|Îngrijirea animalelor]]); cu [[gc.futterfolge|GC_Futterfolge]], ordinea lui se aplică și la hrănitoare; cu [[gc.tierarten|GC_Tierarten]], mănâncă din ea și ursul, Nek-ul, cerbul, iepurele și foca.\n\nToate valorile sunt [[gc.serverrules|reguli de server]]. Hrănitoarele aparțin de [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|nivel]] 5 „GC”) și pot fi oprite acolo separat; serverul și toți jucătorii au nevoie de mod.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Hrănitoare",
+    "short": "Cufăr doar pentru hrană de animale din care mănâncă animalele flămânde: mică și medie câte 2, mare 4 locuri.",
+    "body": "O construiești cu ciocanul la categoria mobilier, la [[valheim.station.workbench|masa de lucru]]. E o deschide ca pe un cufăr. Încape doar ce mănâncă vreun animal: carne, pește, fructe de pădure, ciuperci, legume, semințe, miere și așa mai departe; refuză tot restul, și la depunerea tuturor obiectelor, și la stivuirea automată din ValheimPlus.\n\n**Mărimi:** Animalele mici ajung doar la hrănitoarea mică, cele medii și la cea medie, cele mari la toate ([[gc.futtertrog.sizematch]]).\n- mică, un iesle de lemn deasupra unui jgheab: pentru toate animalele; 10 lemn, 2 locuri\n- medie, un butoi tăiat în două cu cercuri de cupru pe pene: pentru animale medii și mari; 10 lemn fin, 3 cupru, 2 locuri\n- mare, două jumătăți de butoi cu cercuri de fier pe capre de lemn: doar pentru animale mari; 10 lemn fin, 4 cuie de bronz, 4 locuri\n\n**Mâncatul:** Un animal flămând care nu găsește mâncare pe jos caută cea mai apropiată hrănitoare din raza lui ([[gc.futtertrog.search]]) care conține ceva ce mănâncă și la care duce un drum. Merge acolo, mănâncă o bucată și este sătul exact ca după mâncarea de pe jos: îmblânzirea, împerecherea și [[valheim.tame.breeding|reproducerea]] funcționează ca de obicei. Nu mănâncă obiecte fixate ([[gc.schloesser.itemlock|lacăte]]), iar cât timp cineva ține hrănitoarea deschisă, așteaptă. Animalele din [[gc.tiere.leash|lesă]] sau de la [[gc.tiere.post|stâlp]] merg doar la hrănitoarele pe care le pot atinge de acolo.\n\n**Multiplayer:** Bucata o ia mereu jocul căruia îi aparține hrănitoarea în acel moment, și abia apoi mănâncă animalul; astfel nu se dublează nimic și nu se pierde nimic.",
+    "aliases": [
+      "hrănitoare",
+      "hrănitoare",
+      "Hrănitoare mică",
+      "Hrănitoare medie",
+      "Hrănitoare mare"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Hrănitoare",
+    "short": "Regulă de server pentru hrănitoare, acum {gc_futtertrog_enabled}. Oprit: nu se mai pot construi, cele existente sunt cufere obișnuite.",
+    "body": "Dacă această [[gc.serverrules|regulă de server]] este oprită, toate [[gc.futtertrog.trough|hrănitoarele]] dispar din ciocan. Cele deja construite rămân și își păstrează conținutul, dar sunt cufere obișnuite: animalele nu mănâncă din ele, nu se reumple nimic și încape orice în ele.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "Mărimea animalului se potrivește cu hrănitoarea",
+    "short": "Regulă de server, acum {gc_futtertrog_sizematch}: un animal mănâncă la hrănitoarea mărimii sale și la toate cele mai mici.",
+    "body": "Cât timp această [[gc.serverrules|regulă de server]] este pornită, nu orice animal ajunge la orice [[gc.futtertrog.trough|hrănitoare]]: mănâncă la hrănitoarea mărimii sale și la toate cele mai mici.\\n- **animalele mici** doar la hrănitoarea mică: găina, iepurele, Nek-ul și toate puii până când cresc mari (pui de găină, purcei, pui de lup, vițel de lox, pui de urs)\\n- **animalele medii** la cea mică și la cea medie: mistrețul, lupul, cerbul, foca\\n- **animalele mari** la toate trei: lox-ul, asksvin-ul, ursul, Vile-ul\\n\\nAnimalele din alte moduri sunt împărțite după mărimea corpului. Cât timp regula e oprită, orice animal mănâncă la orice hrănitoare.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Raza de vedere a animalelor",
+    "short": "Cât de departe vede un animal flămând o hrănitoare: {gc_futtertrog_search} raza din Valheim pentru mâncare.",
+    "body": "În Valheim fiecare animal caută mâncare în propria rază, la fiecare 10 secunde cât timp este flămând. La 1 vede o [[gc.futtertrog.trough|hrănitoare]] la fel de departe ca mâncarea de pe jos; mai mult îl face să găsească hrănitoare mai îndepărtate. Cu [[gc.futterfolge.enabled|ordinea hrănirii]] se adaugă raza acesteia pentru animalele îmblânzite, iar ordinea ei se aplică și la hrănitoare: animalele cu rang mai înalt de același fel care ajung la hrănitoare primesc mai întâi câte o bucată. Cerbul, iepurele și foca cu [[gc.tierarten|GC_Tierarten]] caută pe 10 m înmulțit cu această valoare. Trebuie să ducă mereu un drum până acolo. Această setare este o [[gc.serverrules|regulă de server]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Reumplere din cufere",
+    "short": "Hrănitoarele se reumplu cu aceeași mâncare la fiecare 10 secunde din cufere aflate în {gc_futtertrog_refillrange}. Acum {gc_futtertrog_refill}.",
+    "body": "Fiecare loc al unei [[gc.futtertrog.trough|hrănitoare]] își ține minte mâncarea. Când animalele îl golesc, se umple din nou exact cu acea mâncare până când stiva e plină, din cufere aflate în rază ([[gc.futtertrog.refillrange]]), mai întâi cel mai apropiat. Dacă scoți tu însuți tot dintr-un loc, uită mâncarea lui; dacă pui altceva în el, își amintește asta.\n\nRămân neatinse obiectele fixate ([[gc.schloesser.itemlock|lacăte]]), cuferele cu [[gc.schloesser.chestlock|lacăt de automatizare]], cuferele pe care cineva le ține deschise, alte hrănitoare, căruțele și navele, cuferele private ale altora și cuferele din zone protejate în care constructorul hrănitoarei nu are acces. Hrănirea contează pentru cel care a pus ultimul acel fel de mâncare, altfel pentru constructor ([[gc.tiere.care|Îngrijirea animalelor]]). Această setare este o [[gc.serverrules|regulă de server]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Raza cuferelor",
+    "short": "Hrănitoarele se reumplu din cufere aflate până la {gc_futtertrog_refillrange} în jurul lor.",
+    "body": "Această [[gc.serverrules|regulă de server]] se aplică la [[gc.futtertrog.refill|reumplerea]] fiecărei hrănitoare, măsurată de la centrul ei până la cufăr, de la 2 la 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Unul rămâne în cufăr",
+    "short": "La reumplere rămâne câte o bucată din fiecare fel în fiecare cufăr. Acum {gc_futtertrog_keepone}.",
+    "body": "Astfel cufărul știe în continuare ce îi aparține, iar depunerea tuturor obiectelor și sortarea pun felul înapoi acolo, ca la [[gc.kisten.keepone|Unul rămâne în cufăr]] din GC_Kisten. O bucată fixată din acel fel se numără ca aceea. Această setare este o [[gc.serverrules|regulă de server]] pentru [[gc.futtertrog.refill|reumplere]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Stăpânii animalelor",
+    "short": "Orice animal îmblânzit are un stăpân; lesa, fluierul și piatra sufletului merg doar la animalele tale și ale breslei tale.",
+    "body": "Un animal aparține celui cu a cărui mâncare a fost îmblânzit, iar un pui crescătorului. Oricine îl poate hrăni și mângâia și câștigă astfel afecțiune, cel mult 100 pe jucător și animal.\n\n- Hrănirea dă 5, mângâierea 10, cu pauzele din [[gc.tiere.care|Îngrijirea animalelor]].\n- La 100, animalul îi aparține noului prieten. Când stăpânul se ocupă de el, afecțiunea tuturor celorlalți scade.\n- Cât timp stăpânul este offline, nu se schimbă nimic. Membrii breslei lui pot folosi animalul, dar nu îl preiau niciodată.\n- Un animal cu [[gc.seelenstein|piatră a sufletului]] nu poate fi câștigat; aparține celui care îl invocă.\n- Alt+Shift+E pe un animal al tău îl dăruiește jucătorului de lângă tine.\n\nStăpânul apare pe animal, Alt+E arată afecțiunea. /gc_tiere în chat îți listează animalele. Stăpânii animalelor: {gc_tiere_owner}.",
+    "aliases": [
+      "Stăpânii animalelor"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

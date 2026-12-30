@@ -1,23 +1,24 @@
 <Project Sdk="Microsoft.NET.Sdk">
-  <!-- GC_Tiere (Gorduan): Tiere: Leinen, Pfeifen, Tierpflege. Steckbrief (Gc*) siehe ..\..\Directory.Build.targets -->
+  <!-- GC_Tiere (Gorduan): Tiere: Leinen, Pfeifen, Tierpflege, Futtertröge (seit 13.11.2026, vorher GC_Futtertrog). Steckbrief (Gc*) siehe ..\..\Directory.Build.targets -->
   <PropertyGroup>
     <AssemblyName>GC_Tiere</AssemblyName>
     <RootNamespace>GC.Server.ModTiere</RootNamespace>
     <Product>GC_Tiere</Product>
-    <Version>1.10.0</Version>
+    <Version>1.12.0</Version>
     <GcPaket>GC_Server</GcPaket>
     <GcId>tiere</GcId>
     <GcStufe>5</GcStufe>
     <GcSeite>Alle</GcSeite>
     <GcBraucht></GcBraucht>
     <GcPartner></GcPartner>
-    <GcFremd>randyknapp.mods.epicloot</GcFremd>
-    <GcAlteConfig>gorduan.gc_server.cfg</GcAlteConfig>
+    <GcFremd>randyknapp.mods.epicloot;org.bepinex.plugins.valheim_plus</GcFremd>
+    <GcAlteConfig>gorduan.gc_server.cfg;gorduan.gc.futtertrog.cfg</GcAlteConfig>
     <GcAusgleich>5</GcAusgleich>
-    <GcTitel>Tiere: Leinen, Pfeifen, Tierpflege</GcTitel>
-    <GcBeschreibung>Tierleinen wie in Minecraft, vier Tierpfeifen, der Skill Tierpflege, Tier-Erfahrung und Zucht-Stufen. Mit EpicLoot verzauberbare Leinen, Pfeifen und Sättel.</GcBeschreibung>
+    <GcTitel>Tiere: Leinen, Pfeifen, Tierpflege, Futtertröge</GcTitel>
+    <GcBeschreibung>Tierleinen wie in Minecraft, vier Tierpfeifen, der Skill Tierpflege, Tier-Erfahrung und Zucht-Stufen, Futtertröge in drei Größen, aus denen hungrige Tiere fressen. Mit EpicLoot verzauberbare Leinen, Pfeifen und Sättel.</GcBeschreibung>
   </PropertyGroup>
   <ItemGroup>
+    <!-- Tierpfeife, Leinen-Seil und die Futtertröge (futtertrog_*.gcm; Texturen liefert das Spiel: Holzkiste, Tonne, Kupferbarren) -->
     <EmbeddedResource Include="Assets\*.gcm" />
   </ItemGroup>
 </Project>

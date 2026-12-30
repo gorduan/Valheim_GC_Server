@@ -1,0 +1,330 @@
+{
+  "$locale": "lt",
+  "gc.tiere": {
+    "title": "Gyvūnai: pavadėliai, švilpukai, gyvūnų priežiūra, šėrimo loviai",
+    "short": "GC modifikacija prijaukintiems gyvūnams: veskite už pavadėlio, valdykite spustelėjimu ar švilpuku ir stiprinkite.",
+    "body": "Prijaukintus gyvūnus vedate už [[gc.tiere.leash|pavadėlio]], duodate jiems [[gc.tiere.commands|komandas]] spustelėjimu arba [[gc.tiere.whistle|gyvūnų švilpuku]] ir stiprinate juos įgūdžiu [[gc.tiere.care|Gyvūnų priežiūra]]. Išveisti gyvūnai gauna [[gc.tiere.breedlevel|veisimo lygį]], kuris toliau kyla kaupiant [[gc.tiere.animalxp|gyvūno patirtį]]. Atgalinis skaičiavimas virš gyvūnų ir kiaušinių (iki 20 m) rodo, kada gyvūnas bus prijaukintas, gims, užaugs ar išsiris.\n\n- Pavadėliai: {gc_tiere_leash}, Gyvūnų priežiūra: {gc_tiere_care}\n- Trijų dydžių [[gc.futtertrog|šėrimo loviai]], iš kurių ėda išalkę gyvūnai\n- Su EpicLoot: [[gc.tiere.magic|užkeikimai]] ir [[gc.tiere.unique|unikalūs daiktai]]\n- Tuo remiasi: [[gc.tierarten]], [[gc.walkuerentransport|Valkirijų transportas]], [[gc.futterfolge|Maitinimo eilė]], [[gc.zuchtgrenze|Veisimo riba]]\n\nVisos reikšmės yra [[gc.serverrules|serverio taisyklės]]. [[gc.kern.stufe|Lygis]] 5 „GC“; kol įjungti pavadėliai arba Gyvūnų priežiūra, modifikacija prideda po 5 % už kiekvieną bosą prie [[gc.kern.bossscale|bosų progreso]].",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Portalo kaina už gyvūnus",
+    "short": "Gyvūnų vedimas per portalą kainuoja išteklių pagal jų biomą; dabar {gc_tiere_leash_portal_cost}.",
+    "body": "Prie portalo langas parodo bendrą kainą už visus gyvūnus ant tavo [[gc.tiere.leash|pavadėlių]]; tik pasirinkęs Taip sumoki ir žengi per jį. Jei ko nors trūksta, portalas tai nurodo ir tu lieki vietoje. Raudonai užrakintais daiktais niekada nemokama.\n\nUž kiekvieną gyvūną, jei serveris nenustato kitaip:\n\n- Pievos (šernas, višta, elnias, neckas): 1 Kietas ragas\n- Tamsusis miškas (lokys): 1 Drebantis branduolys\n- Kalnai (vilkas): 1 Užšalimo liauka\n- Lygumos (loksas, Šlykštus): 1 Juodasis metalas\n- Miglos žemė (kiškis): 1 Juodoji šerdis\n- Pelenžemės (Pelenkiaulė): 1 Išlydytas branduolys\n- Tolimoji šiaurė (briedis, ruonis): 1 Bloodgold\n\nJaunikliai, įėjimai į požemius ir gyvūnai sielos akmenyje nemokami.",
+    "aliases": [
+      "portalo kaina"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Pavadėliai",
+    "short": "Pavadėlis rankoje, E ant prijaukinto gyvūno: jis seka jus ant pavadėlio, tampa stipresnis ir vykdo komandas spustelėjimu.",
+    "body": "Kiekvienam biomui yra po pavadėlį, gaminamą prie [[valheim.station.workbench|darbo stalo]]: Elnio oda, Trolio oda, Vilko kailis, Lokso kailis, Žvyninis kailis, Pelenkiaulės oda ir Briedžio oda, nuo Vilko kailio su metalo luitais. Įdėkite jį į greitąją juostą arba [[gc.tiere.leashbar|pavadėlių juostą]] ir paimkite į ranką jo klavišu: E ant prijaukinto gyvūno pririša arba atriša jį, kairysis ir dešinysis spustelėjimas duoda [[gc.tiere.commands|komandas]]. Kiekvienas pavadėlis laiko vieną gyvūną, o greitojoje juostoje gyvūną laiko tik vienas pavadėlis.\n\n- Ant pavadėlio vedami gyvūnai gauna [[gc.tiere.leashbonus|pavadėlio bonusą]].\n- Kiek toli gyvūnas gali nueiti ir kada pavadėlis dėvisi: [[gc.tiere.length|pavadėlio ilgis]] ir [[gc.tiere.leashload|pavadėlio apkrova]].\n- Gyvūnus galima [[gc.tiere.post|pririšti]] prie stulpų, tvorų ir sienų; vesti ant pavadėlio galima ir [[gc.tiere.young|jauniklius]].\n- Gyvūnas eina kartu per portalus ir į požemius: {gc_tiere_leash_portal}.\n- Jei joju savo gyvūną ant pavadėlio, pavadėlis lieka.\n\nDabar {gc_tiere_leash}. Išjungta: pavadėlių ir švilpukų pagaminti nebegalima, jie neveikia; turimi išlieka.",
+    "aliases": [
+      "pavadėlis",
+      "pavadėliai",
+      "gyvūnų pavadėlis",
+      "gyvūnų pavadėliai"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Gyvūnų priežiūra",
+    "short": "Naujas įgūdis: šalia jūsų esantys prijaukinti gyvūnai stiprėja, jaukinama greičiau, jaunikliai paveldi daugiau. Dabar {gc_tiere_care}.",
+    "body": "Patirties gaunate už šėrimą jūsų numestu ar nurinktu maistu ({gc_tiere_care_feed}, kas {gc_tiere_care_feed_cd} vienam gyvūnui), glostymą be pavadėlio rankoje ({gc_tiere_care_pet}, kas {gc_tiere_care_pet_cd} vienam gyvūnui), jaukinimą ({gc_tiere_care_tame}), veisimą ({gc_tiere_care_breed}) ir kai jūsų vedamas gyvūnas ką nors nužudo ({gc_tiere_care_kill} už kiekvieną aukos lygį).\n\nPrijaukinti gyvūnai {gc_tiere_care_radius} spinduliu gauna daugiau gyvybių, žalos, greičio ir gijimo, o jaukinama greičiau. Nuo 75 lygio tai yra +20 % gyvybių, +10 % žalos, +5 % greičio, 5 gyvybės + 0,4 % per sekundę ir trigubas jaukinimo greitis. Skaičiuojamas žaidėjas su aukščiausia gyvūnų priežiūra; už pavadėlio vedamas gyvūnas gauna vedančiojo priežiūrą. Įgūdžių sąrašas rodo jūsų premijas, Alt+E ant prijaukinto gyvūno rodo jo premijas.\n\n- **Gijimas** veikia tik ne kovos metu: kai gyvūnas neturi taikinio ir 10 sekundžių nei gavo smūgį, nei ką nors užgavo.\n- **Prieš bosus** visos gyvūno premijos skaičiuojamos tik per pusę, tiek žalai, tiek gynybai: lygiai, pavadėlis, užkeikimai, Sielos akmuo ir žvaigždės virš dviejų.\n\nGyvūnų priežiūra taip pat atveria [[gc.tiere.leashbar|pavadėlių juostos]] vietas ir pakelia jauniklių [[gc.tiere.breedlevel|veisimo lygį]]. Išjungus: nėra patirties, premijų ir veisimo lygių.",
+    "aliases": [
+      "Gyvūnų priežiūra"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Pavadėlio ilgis",
+    "short": "Kiekvienas pavadėlis turi mažiausią ir didžiausią ilgį; toliau jis tįsta, dėvisi ir galiausiai tempia gyvūną.",
+    "body": "Jums einant gyvūnas laikosi mažiausio ilgio; jums stovint, jis laisvai klajoja iki 90 % didžiausio ilgio aplink jus. Iki didžiausio ilgio niekas nekainuoja [[valheim.item.durability|patvarumo]], kovojant taip pat. Iki 15 % toliau (traukimo riba) pavadėlis tįsta ir kas {gc_tiere_leash_interval} praranda tiek patvarumo, kiek gyvūnas turi [[gc.tiere.leashload|pavadėlio apkrovos]]. Toliau tempiate gyvūną kartu, bet judate perpus lėčiau; jei pavadėlis negali jo patempti, pavyzdžiui, per gilią briauną, jis išslysta iš rankos {gc_tiere_leash_slip} už traukimo ribos.\n\n- Mažiausias ir didžiausias ilgis svyruoja nuo 2 ir 5 m (Elnio oda) iki 10 ir 54,5 m (Briedžio oda, [[valheim.item.quality|kokybė]] 4); aprašyme jie rodomi kaip ilgis.\n- Shift + pelės ratukas sutrumpina pavadėlį rankoje iki 1 m, ir visos zonos susitraukia kartu. Sutrumpintas jis labiau dėvisi gyvūnui tampant ir komandų metu nusileidžia iki įprasto ilgio.\n- Jei pavadėlis nutrūksta, gyvūnas ištrūko: jis niekieno neklauso, kol vėl jo nepagausite kitu ar pataisytu pavadėliu.",
+    "aliases": [
+      "pavadėlio ilgis",
+      "mažiausias ilgis",
+      "didžiausias ilgis",
+      "traukimo riba"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Pavadėlio apkrova",
+    "short": "Kaip stipriai gyvūnas tempia pavadėlį: perteemptas pavadėlis per patikrą praranda tiek patvarumo.",
+    "body": "Ji priklauso nuo gyvūno dydžio, jėgos ir svorio: višta 0,5, šernas 1, vilkas 1,5, pelenkiaulė 2,5, briedis 3, loksas 3,5, jaunikliai perpus. Su [[gc.tierarten|GC_Tierarten]]: neckas ir kiškis 0,5, elnias 1,5, ruonis 2, lokys 3, Šlykštusis 3,5. Ji kainuoja tik kol pavadėlis ištemptas virš didžiausio ilgio ([[gc.tiere.length|pavadėlio ilgis]]), tada kas {gc_tiere_leash_interval}.\n\nKitų modifikacijų gyvūnus modifikacija įvertina pagal jų žaidimo duomenis; adminai gali nustatyti savo vertes konfigūracijoje (`AnimalRules`). Su EpicLoot užkeikimas Pavadėlio apkrova sumažina vertę po 0,5, daugiausia iki 0,5.",
+    "aliases": [
+      "pavadėlio apkrova"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Pavadėlio bonusas",
+    "short": "Gyvūnai ant pavadėlio turi daugiau gyvybių ir žalos: nuo +10 % (Elnio oda) iki +120 % (Briedžio oda, kokybė 4).",
+    "body": "Kiekvienas pavadėlis suteikia mažiausiai 1,25 karto daugiau nei ankstesnis, o kiekviena [[valheim.item.quality|kokybės]] pakopa šiek tiek daugiau; pavadėlio aprašymas rodo vertę. Bonusas galioja, kol gyvūnas kabo ant veikiančio pavadėlio arba juo [[gc.tiere.post|pririštas]], ir pridedamas prie [[gc.tiere.care|Gyvūnų priežiūros]] bonusų. Gyvybės auga kaip tikros didžiausios gyvybės, o dabartinių gyvybių dalis lieka ta pati: vedimas ant pavadėlio negydo.",
+    "aliases": [
+      "pavadėlio bonusas"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Pavadėlio komandos",
+    "short": "Laikant pavadėlį rankoje, kairysis paspaudimas pasiunčia gyvūną į vietą, o dešinysis liepia pulti priešą.",
+    "body": "Gyvūnas vykdo komandas tik nuo {gc_tiere_leash_cmd_level} lygio ([[gc.tiere.leash_cmd_level|mažiausias lygis]]); po kiekvienos komandos būna iki {gc_tiere_leash_cmd_cooldown} trunkanti [[gc.tiere.leash_cmd_cooldown|komandų pauzė]]. Kai laikote jo pavadėlį, užuomina prie gyvūno rodo, ar jis pasiruošęs.\n\n- Kairysis paspaudimas: gyvūnas nueina į vietą, į kurią taikotės, ne toliau, nei pavadėlis leidžia jam laisvai vaikščioti, ir ten laukia. Pakeliui jis nesiblaško.\n- Dešinysis paspaudimas: gyvūnas puola taikinį, į kurį žiūrite, jei tai priešas (ne žaidėjai ir ne prijaukinti gyvūnai), ne toliau nei {gc_tiere_leash_chase} nuo gyvūno ir pavadėlio pasiekiamu atstumu. Jis kovoja, kol priešas žūsta arba nutolsta.\n\nSu [[gc.tiere.whistle|gyvūnų švilpuku]] komandos galioja visiems netoliese esantiems jūsų gyvūnams. Jaunikliai puola tik tada, kai įjungta [[gc.tierarten.species_young_fight|Jaunikliai kovoja]] (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Pririšimas",
+    "short": "E ant stulpo, tvoros ar sienos pririša jūsų gyvūną; pavadėlis tada kabo ant statinio dalies kaip mazgas.",
+    "body": "Su pavadėliu rankoje E ant statinio dalies pririša jo gyvūną, be pavadėlio rankoje – visus jūsų pasiekiamus gyvūnus ant pavadėlių. Gyvūnas lieka savo pavadėlio spinduliu ir išlaiko [[gc.tiere.leashbonus|pavadėlio bonusą]]. Pavadėlio mazgas patvarumo netenka tik nuo tiesioginės žalos, ketvirtadalio jos, ir jį galima taisyti plaktuku; jį sunaikinus, gyvūnas laisvas, o sugedęs pavadėlis guli ant žemės.\n\nPavadėlį atsiimate su E ant mazgo arba, turint pavadėlį rankoje, su E ant pririšto gyvūno; jei prie dalies kabo keli gyvūnai, pasirodo pasirinkimas. Jis patenka į laisvą [[gc.tiere.leashbar|pavadėlių juostos]] vietą arba į greitąją juostą, jei ten dar nėra pavadėlio, laikančio gyvūną.",
+    "aliases": [
+      "pavadėlio mazgas"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Pavadėlių juosta",
+    "short": "Penkios papildomos vietos dešinėje nuo greitosios juostos pavadėliams ir švilpukams; Alt+1–Alt+5 paima juos į ranką.",
+    "body": "Vietos atsiveria su [[gc.tiere.care|Gyvūnų priežiūra]] nuo 1, 20, 40, 60 ir 75 lygio; jei Gyvūnų priežiūra išjungta, visos atviros. Pavadėliai ir švilpukai telpa į bet kurią vietą, bet veikia tik atvirose: ten pavadėlis laiko savo gyvūną, o Alt+skaičius paima pavadėlį ar švilpuką į ranką. Kartu su vienu greitosios juostos pavadėliu taip galite vesti iki šešių gyvūnų.\n\n- Pavadėlio su gyvūnu į užrakintą vietą dėti negalima. Jei jūsų Gyvūnų priežiūra nukrenta, pavadėlis lieka savo vietoje, bet jo gyvūnas laisvas.\n- Nuo stulpo paimti pavadėliai patenka tik į atviras vietas.\n- Mirus juosta patenka į kapą. Surinkus kapą, kiekvienas daiktas grįžta į savo senąją vietą; kas ten dabar guli, keliauja į inventorių.\n\nPavadėlius įvilkite ir ištraukite inventoriaus ekrane; darbo stalas juos ten taip pat taiso. Inventoriuje juostą galima vilkti už krašto, o rodinys žaidime juda kartu; dukart spustelėjus kraštą ji grįžta.",
+    "aliases": [
+      "pavadėlių juosta",
+      "pavadėlio vieta"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Gyvūnų švilpukas",
+    "short": "Laikant švilpuką rankoje, kairysis ir dešinysis paspaudimai iškart galioja visiems netoliese esantiems jūsų gyvūnams.",
+    "body": "Yra keturi švilpukai: iš puikios medienos prie [[valheim.station.workbench|darbo stalo]], geležinis, [[gc.walkuerentransport.whistle|Valkirijos švilpukas]] (tik su Valkirijų transportu) ir flametalinis [[valheim.station.forge|kalvėje]]. Švilpuko klauso gyvūnai ant jūsų pavadėlių ir visi [[gc.tiere.owner|jūsų gyvūnai]] veikimo atstumu: puiki mediena 20 m, geležis 30 m, Valkirijos švilpukas 40 m, flametalinis 50 m. Kairysis paspaudimas pasiunčia juos prie taikinio ir išdėsto ratu aplink jį; gyvūnai be pavadėlio ten ir lieka. Dešinysis paspaudimas liepia visiems pulti; po to jie elgiasi kaip anksčiau. Kiekvienam gyvūnui galioja [[gc.tiere.commands|komandų]] taisyklės; pririšti ir jojami gyvūnai neklauso.\n\n- [[gc.tiere.leash_cmd_cooldown|Komandų pauzė]] sutrumpėja: puiki mediena −5 %, geležis −20 %, Valkirijos švilpukas −35 %, flametalinis −50 %.\n- Kiekvienas paklusęs gyvūnas 5 s būna greitesnis (nuo +3 % iki +25 %), o jo pavadėlis tuo metu nepatiria žalos. Švilpuko [[gc.tiere.magic|užkerėjimai]] veikia tik pavadėliu pririštus gyvūnus.\n- Po kiekvieno švilptelėjimo švilpukas 5 s užblokuojamas.\n\nŠvilpukai veikia iš greitosios juostos ir iš atvirų [[gc.tiere.leashbar|pavadėlių juostos]] vietų. Gyvūnų švilpukai: {gc_tiere_leash_whistles}; jiems reikia įjungtų pavadėlių.",
+    "aliases": [
+      "Gyvūnų švilpukas",
+      "Gyvūnų švilpukai",
+      "švilpukas",
+      "švilpukai",
+      "švilptelėjimas"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Jaunikliai ant pavadėlio",
+    "short": "Kiaulė, Vilko ir Lokso jaunikliai, viščiukas, Pelenparšis ir briedžio jauniklis gali būti vedami ant pavadėlio, pririšami ir glostomi.",
+    "body": "Valheim jauniklių tai neleidžia; su šia modifikacija jie seka ant pavadėlio kaip suaugę gyvūnai, su perpus mažesne [[gc.tiere.leashload|pavadėlio apkrova]]. Jei jauniklis užauga ant pavadėlio ar prie stulpo, suaugęs gyvūnas lieka prie jo, kartu su vardu. Pulti jie gali tik su [[gc.tierarten.species_young_fight|Jaunikliai kovoja]] iš GC_Tierarten; kitaip puolimo komandą atmeta.",
+    "aliases": [
+      "jauniklis",
+      "jaunikliai"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Veisimo lygis",
+    "short": "Prijaukinto gyvūno lygis (Lvl po vardo) iš veisimo ir kovos patirties; jis visam laikui stiprina gyvūną.",
+    "body": "Jauniklis gauna atsitiktinį lygį tarp ¾ tėvų vidurkio ir aukštesniojo tėvo lygio, plius iki 25 lygių iš savo veisėjo [[gc.tiere.care|Gyvūnų priežiūros]] (visus 25 nuo Gyvūnų priežiūros 75). Veisėjas yra tas, kurio maistą, išmestą ar nuskintą, motina valgė paskutinį kartą; jam gimimo metu būti nebūtina. Kiaušiniams lygis jau įrašytas kiaušinyje, skirtingo lygio kiaušiniai nesikrauna.\n\n- Už kiekvienus 10 lygių gyvūnas visam laikui turi +4 % gyvybių, +2 % žalos, +1 % greičio ir šiek tiek daugiau gijimo, net be žaidėjų netoliese.\n- Lygis toliau kyla per [[gc.tiere.animalxp|gyvūno patirtį]] iki didžiausio 150 arba su [[gc.tierarten.maxlevel|GC_Tierarten]] savo rūšies didžiausio.\n- Partneris yra artimiausias tos rūšies prijaukintas gyvūnas, su [[gc.futterfolge.partner|GC_Futterfolge]] – geriausias sotus partneris.\n- Bandymams `gc_tierstufe` (konsolė, su devcommands) nustato gyvūno po taikikliu lygį.",
+    "aliases": [
+      "veisimo lygis",
+      "gyvūno lygis"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Gyvūno patirtis",
+    "short": "Prijaukinti gyvūnai kovoje renka patirtį ir kyla lygiu; kyla tas pats lygis kaip iš veisimo.",
+    "body": "Kiekviena ataka, pataikanti į priešą, duoda 1 patirties, nukovimas prideda {gc_tiere_care_xp_kill} karto aukos lygio (be žvaigždutės 1, viena žvaigždutė 2, dvi žvaigždutės 3). Skaičiuojami tik monstrai ir laukiniai gyvūnai, ne treniruočių manekenai. Lygis kainuoja tiek pat, kiek Valheim ginklų [[valheim.skill.overview|įgūdžiai]] (1 esant lygiui 1, 178 esant 50, 501 esant 100, 920 esant 150), o gyvūnai mokosi {gc_tiere_care_xp_factor} to greičio; galioja ir Valheim pasaulio nustatymas įgūdžiams.\n\nKylant lygiu virš gyvūno pasirodo „Lvl X!“, o Alt+E rodo pažangą. Loki iliuzijos savo patirtį perduoda tikram gyvūnui, pasišauktieji jos negauna. Dabar {gc_tiere_care_xp}; gyvūno patirčiai reikia [[gc.tiere.care|Gyvūnų priežiūros]].",
+    "aliases": [
+      "gyvūno patirtis"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Balnai",
+    "short": "Jojimas su pavadėliu ir, su EpicLoot, užkeisti balnai, kurių efektai jojant veikia raitelį ir transporto gyvūną.",
+    "body": "Jei joju savo gyvūną ant pavadėlio, pavadėlis lieka, o [[gc.tiere.leashbonus|pavadėlio bonusas]] toliau veikia; kol sėdite balne, pavadėlis netempia, nesidėvi ir komandų nepriima. Jei joju kitas žmogus, pavadėlis nuimtas.\n\nSu EpicLoot Lokso ir Pelenkiaulės balnai bei [[gc.tierarten.bearsaddle|lokio balnai]] meta švilpukų kovos efektus (be švytėjimo ir atakos greičio) ir savus efektus transporto gyvūno [[valheim.stat.stamina|ištvermei]]. [[valheim.skill.ride|Jojant]] greitis, gyvybės, apsauga ir ištvermė veikia transporto gyvūną, žala, elementai, gyvybės vogimas ir išsukimas – jūsų smūgius. Apsibalnojant balno daiktas su užkeikimu persikelia į gyvūną ir sugrįžta, kai balnas nukrenta. Balnai taip pat iškrenta kaip grobis (0,5 % už būtybę), be to, yra [[gc.tiere.unique|unikalūs balnai]].",
+    "aliases": [
+      "balnas",
+      "balnai"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Užkeisti pavadėliai, švilpukai ir balnai",
+    "short": "Su EpicLoot pavadėlius, gyvūnų švilpukus ir balnus galima užkeikti; jie meta savus gyvūnų efektus vietoje ginklų efektų.",
+    "body": "Galioja visi EpicLoot keliai: užkeikimas, tobulinimas, išbūrimas, aukojimas, runos ir lizdai. Kaip grobis su 1 % už būtybę iškrenta biomo pavadėlis, Pievose ir Tamsiajame miške daugiausia epinis.\n\n- Pavadėliai: efektai pavadėliui (pasiekiamumas, patvarumas, [[gc.tiere.leashload|pavadėlio apkrova]] …), gyvūnui (žala, gyvybės, greitis, įkandimai su elementais, [[gc.tiere.obedience|Klusnumas]], [[gc.tiere.revive|Sugrįžimas]] …) ir jums. Jie veikia, kol veikia pavadėlis ir ant jo kabo gyvūnas; ties mazgu tik Nesunaikinama ir patvarumas.\n- [[gc.tiere.whistle|Švilpukai]]: tik kovos efektai gyvūnui, švilpiant 5 s kiekvienam gyvūnui, kuris klauso.\n- [[gc.tiere.saddle|Balnai]]: veikia tik jojant.\n- Žala ir atakos greitis iš lygio, pavadėlio, užkeikimų ir Sielos akmens sudedami. Kovos metu gijimas sustoja, toliau veikia tik Gyvybės vogimas. Apsauga nuo elementų veikia daugiausia 75 %.\n\nRetieji efektai turi savo nustatytą žvaigždučių skalę: ★ Ugnies, Šalčio, Nuodų ir Dvasinis įkandimas, Griaustinio smūgis, Gyvybės vogimas, Apgaulės šydas, Atgrasymas, Fenrio įniršis ir Auksiniai šereliai; ★★ Tvirtumas; ★★★ Sugrįžimas ir Nesunaikinama. Be EpicLoot užkeikimai lieka išsaugoti, bet neveikia.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Unikalūs daiktai",
+    "short": "Legendiniai, mitiniai ir senoviniai pavadėliai, švilpukai ir balnai su nustatytais ypatingais efektais, tik su EpicLoot.",
+    "body": "Kiekvienas daiktas turi vardą iš norvegų mitų, pavyzdžiui, Gleipnir, Loki miražas ar Gjallarhorn, ir nustatytus efektus, daugelis jų – niekur kitur. EpicLoot jį pasirenka kaip grobį ar užkeikiant tik tada, kai nugalėjote jo bosą, ir tik ant pavadėlio ar švilpuko, kuris yra bent tiek geras, kiek reikalauja tas bosas, arba ant tinkamo balno. Rūšių pavadėliai veikia tik savo gyvūnų rūšiai, lokio – tik kol [[gc.tierarten.species_tame_bjorn|lokiai jaukinami]].\n\nBandymams konsolės komanda `gc_einzigartig` (su devcommands) deda daiktą į inventorių, pavyzdžiui, `gc_einzigartig gleipnir 4` kokybei 4; be nurodymų ji išvardija visus daiktus.",
+    "aliases": [
+      "rūšies pavadėlis"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Klusnumas",
+    "short": "EpicLoot pavadėlio efektas: jums judant, gyvūnas eina su jumis ir rečiau blaškosi.",
+    "body": "Esant 100 % gyvūnas pakeliui nieko nepuola. Žemiau jis artimus priešus puola dažniau nei tolimus: šansas yra (100 % − Klusnumas) × {gc_tiere_leash_chase} ÷ atstumas, perkeliamas kas 2 s. Jums einant, jis taip pat palieka gulėti maistą klusnumo tikimybe. Jums sustojus, jis kovoja įprastai ir puolimo komandos klauso visada.",
+    "aliases": [
+      "Klusnumas"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Sugrįžimas",
+    "short": "Retas EpicLoot pavadėlio efektas: mirtinas smūgis gyvūno nenužudo, jis tik kuriam laikui apalpsta.",
+    "body": "Apalpęs gyvūnas yra nematomas, nejudantis, nepažeidžiamas ir ne priešų taikinys; tuo metu jo joti ar vesti ant pavadėlio negalima. Po to jis atsistoja su pilnomis gyvybėmis, bet pavadėlis nuimtas. Vėl pririšus, Sugrįžimas vėl veikia. Efektas metamas tik nuo legendinio, ir kuo geresnis retumas, tuo trumpesnis apalpimas.",
+    "aliases": [
+      "Grįžimas",
+      "apalpimas"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Loki iliuzijos",
+    "short": "Mitinis pavadėlis Loki miražas pašaukia vieną ar dvi gyvūno iliuzijas, kurios kovoja kartu (tik su EpicLoot).",
+    "body": "Kiek jų bus, vieną kartą sukuriant pavadėlį išmeta EpicLoot. Iliuzija yra gyvūno kopija su tomis pačiomis žvaigždutėmis ir tuo pačiu vardu; ji seka jus ir kovoja su pavadėlio gyvūno vertėmis, nieko nepalieka, nevalgo ir nesidaugina, jos negalima vesti ant pavadėlio ar jai vadovauti. Jos patirtį gauna tikras gyvūnas.\n\nNužudyta iliuzija grįžta pati po {gc_tiere_leash_loki}, kol gyvūnas ant pavadėlio. Laikas pavadėlyje eina toliau, net jei pririšate iš naujo; Loki praneša, kiek dar liko, kai pririšate gyvūną ir kai iliuzija žūsta. Jei pavadėlis nuimamas, pririšamas ar padedamas, iliuzijos dingsta.",
+    "aliases": [
+      "Loki iliuzijos",
+      "Loki iliuzija"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Komandos nuo gyvūno lygio",
+    "short": "Gyvūnas pavadėlio ir švilpuko komandas spustelėjimu priima tik nuo šio lygio; dabar nuo {gc_tiere_leash_cmd_level}.",
+    "body": "Turimas omenyje [[gc.tiere.breedlevel|veisimo lygis]], rodomas kaip Lvl po vardo. Išveisti gyvūnai jį paveldi, ką tik prijaukinti turi 0 ir kyla tik per [[gc.tiere.animalxp|gyvūno patirtį]] kovoje. Riba galioja tik kol [[gc.tiere.care|Gyvūnų priežiūra]] įjungta; atmestos komandos pauzės nepradeda."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Komandų pauzė",
+    "short": "Po komandos gyvūnas laukia iki {gc_tiere_leash_cmd_cooldown}, kol priima kitą.",
+    "body": "Pauzė saugoma gyvūne, todėl ji galioja ir iš naujo pririšus bei kitiems žaidėjams. Ji yra 1 % trumpesnė už kiekvienus 2 gyvūno lygius, nuo 200 lygio pauzės nėra. [[gc.tiere.whistle|Gyvūnų švilpukas]] ją sutrumpina dar labiau, nuo −5 % (Puikios medienos) iki −50 % (Flametalinis).",
+    "aliases": [
+      "komandų pauzė"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Pavadėlių patvarumas",
+    "short": "Pavadėlių bazinis patvarumas: Elnio odos pavadėlis turi {gc_tiere_leash_durability}, kiekvienas geresnis – jo kartotinį.",
+    "body": "Trolio oda ×2, Vilko kailis ×3, Lokso kailis ×4, Žvyninis kailis ×5, Pelenkiaulės oda ×6, Briedžio oda ×8. Kiekviena [[valheim.item.quality|kokybės]] pakopa prideda pusę bazinio patvarumo, taigi kokybė 4 turi 2,5 karto daugiau. Patvarumo netenka tik perteemptas pavadėlis ([[gc.tiere.length|pavadėlio ilgis]]) arba tiesiogiai pataikytas mazgas; pavadėlius taiso [[valheim.station.workbench|darbo stalas]], mazgus – plaktukas."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Dvejojimas pradedant eiti",
+    "short": "Jums pajudėjus, ant pavadėlio vedamas gyvūnas trumpai dvejoja prieš sekdamas: iki {gc_tiere_care_delay}, priklausomai nuo jo lygio.",
+    "body": "Apsisprendimo laikas kiekvieną kartą metamas iš naujo; tuo metu gyvūnas toliau klajoja, o pavadėlis tempia kaip visada. Kuo aukštesnis gyvūno [[gc.tiere.breedlevel|lygis]], tuo trumpiau jis dvejoja; nuo lygio {gc_tiere_care_delay_level} gyvūnas seka iškart. Naujas apsisprendimo laikas atsiranda tik trumpai pastovėjus. Be Gyvūnų priežiūros nė vienas gyvūnas nedvejoja."
+  },
+  "gc.tiere.ride": {
+    "title": "Kova jojant",
+    "short": "Kairysis, dešinysis ir vidurinis spustelėjimas liepia jūsų gyvūnui pulti, A/D apsuka jį vietoje. Dabar {gc_tiere_ride}.",
+    "body": "Ant lokso, pelenkiaulės, lokio ir [[gc.tierarten.unbjorn|Šlykščiojo]]: **kairysis spustelėjimas** yra lengva ataka, **dešinysis** – sunki, **vidurinis pelės mygtukas** – trečia, į priešą, į kurį žiūrite, kitaip ten, kur žiūrite. Lokys ir Šlykštusis kanda, šoka su smūgiu ir muša nagais, loksas kanda ir trypia (trečios atakos neturi), pelenkiaulė kanda, šoka ant priešo ir bado galva. Kiekviena ataka turi gyvūno atsigavimo laiką ir kainuoja transporto gyvūno ištvermės: lengva {gc_tiere_ride_stamina}, sunki {gc_tiere_ride_stamina_heavy} iš 240. Balnas Hildisvíni (karo gyvūnas) puola be ištvermės ir vėl paruoštas dvigubai greičiau.\n\n**A/D** apsuka gyvūną vietoje stovint ir vairuoja judant; W, S ir bėgimas lieka kaip Valheim; nulipti galima tik su E, pelės mygtukai, šuolis ir vengimas jūsų nebenumeta. Jojami lokys ir Šlykštusis yra {gc_tiere_ride_bear_speed} % greitesni ir sukasi {gc_tiere_ride_bear_turn} karto greičiau; loksas lieka vangus.\n\nIšjungta: kaip Valheim, kairysis spustelėjimas, vidurinis pelės mygtukas, šuolis ir vengimas nulipa, o dešinysis pelės mygtukas apsuka gyvūną.",
+    "aliases": [
+      "kova jojant",
+      "kova ant gyvūno"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Šėrimo loviai",
+    "short": "GC_Tiere dalis: trijų dydžių gyvūnų pašaro loviai, iš kurių ėda išalkę gyvūnai ir kurie pasipildo iš skrynių.",
+    "body": "[[gc.futtertrog.trough|Šėrimo lovys]] yra skrynia tik gyvūnų pašarui. Netoliese esantys išalkę gyvūnai ėda iš jo taip, tarsi maistas gulėtų ant žemės: tiek prijaukinti, tiek laukiniai, kurie dar jaukinami ([[valheim.tame.taming|jaukinimas]]). Pirmiausia ėdamas maistas ant žemės. Lovys pasipildo tuo pačiu maistu iš [[gc.futtertrog.refill|netoliese esančių skrynių]].\n\nSu [[gc.tiere|GC_Tiere]] patirtį už šėrimą ([[gc.tiere.care|Gyvūnų priežiūra]]) gauna tas, kas įdėjo maistą; su [[gc.futterfolge|GC_Futterfolge]] jos eilė galioja ir prie lovio; su [[gc.tierarten|GC_Tierarten]] iš jo ėda ir lokys, neckas, elnias, kiškis bei ruonis.\n\nVisos reikšmės yra [[gc.serverrules|serverio taisyklės]]. Šėrimo loviai priklauso [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|lygis]] 5 „GC“) ir ten gali būti išjungti atskirai; modifikacijos reikia serveriui ir visiems žaidėjams.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Šėrimo lovys",
+    "short": "Skrynia tik pašarui, iš kurios ėda išalkę gyvūnai: mažame ir vidutiniame po 2 vietas, dideliame 4.",
+    "body": "Jį pastatote plaktuku iš baldų skilties prie [[valheim.station.workbench|darbo stalo]]. E atidaro jį kaip skrynią. Telpa tik tai, ką ėda koks nors gyvūnas: mėsa, žuvis, uogos, grybai, daržovės, sėklos, medus ir panašiai; visa kita jis atmeta, taip pat dedant viską į krūvas ir naudojant ValheimPlus automatinį krovimą į krūvas.\n\n**Dydžiai:** Maži gyvūnai pasiekia tik mažą lovį, vidutiniai dar ir vidutinį, dideli visus ([[gc.futtertrog.sizematch]]).\n- mažas, medinės šieno ėdžios virš lovio: visiems gyvūnams; 10 medienos, 2 vietos\n- vidutinis, pusė statinės su varinėmis juostomis ant pleištų: vidutiniams ir dideliems gyvūnams; 10 kilniosios medienos, 3 vario, 2 vietos\n- didelis, dvi pusės statinių su geležinėmis juostomis ant medinių ožių: tik dideliems gyvūnams; 10 kilniosios medienos, 4 bronzinės vinys, 4 vietos\n\n**Ėdimas:** Išalkęs gyvūnas, neradęs maisto ant žemės, ieško artimiausio savo spinduliu ([[gc.futtertrog.search]]) esančio lovio, kuriame yra tai, ką jis ėda, ir iki kurio veda kelias. Jis nueina, suėda vieną vienetą ir pasisotina kaip nuo maisto ant žemės: jaukinimas, poravimasis ir [[valheim.tame.breeding|veisimas]] veikia kaip įprasta. Užrakintų daiktų ([[gc.schloesser.itemlock|spynos]]) jis neėda, o kol kas nors laiko lovį atidarytą, jis laukia. Gyvūnai su [[gc.tiere.leash|pavadėliu]] arba prie [[gc.tiere.post|stulpo]] eina tik prie lovių, kuriuos iš ten pasiekia.\n\n**Keli žaidėjai:** Vienetą visada paima tas žaidimas, kuriam tuo metu priklauso lovys, ir tik tada gyvūnas ėda; todėl niekas nesidubliuoja ir niekas nedingsta.",
+    "aliases": [
+      "šėrimo lovys",
+      "šėrimo loviai",
+      "Mažas šėrimo lovys",
+      "Vidutinis šėrimo lovys",
+      "Didelis šėrimo lovys"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Šėrimo loviai",
+    "short": "Šėrimo lovių serverio taisyklė, dabar {gc_futtertrog_enabled}. Išjungus: statyti nebegalima, esami loviai tampa paprastomis skryniomis.",
+    "body": "Jei ši [[gc.serverrules|serverio taisyklė]] išjungta, visi [[gc.futtertrog.trough|šėrimo loviai]] dingsta iš plaktuko. Jau pastatyti loviai lieka ir išsaugo turinį, bet tai paprastos skrynios: gyvūnai iš jų neėda, niekas nepapildoma ir telpa bet kas.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "Gyvūno dydis atitinka lovį",
+    "short": "Serverio taisyklė, dabar {gc_futtertrog_sizematch}: gyvūnas ėda iš savo dydžio ir visų mažesnių šėrimo lovių.",
+    "body": "Kol ši [[gc.serverrules|serverio taisyklė]] įjungta, ne kiekvienas gyvūnas pasiekia kiekvieną [[gc.futtertrog.trough|šėrimo lovį]]: jis ėda iš savo dydžio lovio ir visų mažesnių.\\n- **maži gyvūnai** tik iš mažo lovio: vištos, kiškiai, neckai ir visi jaunikliai, kol neužaugo (viščiukai, paršeliai, vilkiukai, loksų veršiukai, meškiukai)\\n- **vidutiniai gyvūnai** iš mažo ir vidutinio: šernai, vilkai, elniai, ruoniai\\n- **dideli gyvūnai** iš visų trijų: loksai, pelenkiaulės, lokiai, vile\\n\\nKitų modifikacijų gyvūnai skirstomi pagal kūno dydį. Kol taisyklė išjungta, kiekvienas gyvūnas ėda iš kiekvieno lovio.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Gyvūnų matymo nuotolis",
+    "short": "Kaip toli išalkęs gyvūnas mato šėrimo lovį: {gc_futtertrog_search} Valheim maisto paieškos spindulio.",
+    "body": "Valheim žaidime kiekvienas išalkęs gyvūnas kas 10 sekundžių ieško maisto savo spinduliu. Esant 1, jis mato [[gc.futtertrog.trough|šėrimo lovį]] taip pat toli kaip maistą ant žemės; didesnė reikšmė leidžia rasti tolimesnius lovius. Su [[gc.futterfolge.enabled|maitinimo eile]] prijaukintiems gyvūnams dar pridedamas jos nuotolis, o jos eilė galioja ir prie lovio: aukštesnio rango tos pačios rūšies gyvūnai, pasiekiantys lovį, pirmiausia gauna po vieną vienetą. Elnias, kiškis ir ruonis su [[gc.tierarten|GC_Tierarten]] ieško 10 m, padaugintų iš šios reikšmės. Visada turi būti kelias iki lovio. Šis nustatymas yra [[gc.serverrules|serverio taisyklė]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Papildymas iš skrynių",
+    "short": "Loviai kas 10 s pasipildo tuo pačiu maistu iš skrynių {gc_futtertrog_refillrange} atstumu. Dabar {gc_futtertrog_refill}.",
+    "body": "Kiekviena [[gc.futtertrog.trough|šėrimo lovio]] vieta įsimena savo maistą. Kai gyvūnai ją ištuština, ji vėl pripildoma būtent to maisto iki pilnos krūvos iš skrynių nuotolio ribose ([[gc.futtertrog.refillrange]]), pirmiausia iš artimiausios. Jei patys išimate viską iš vietos, ji pamiršta savo maistą; jei įdedate ką nors kita, ji tai įsimena.\n\nNeliečiami: užrakinti daiktai ([[gc.schloesser.itemlock|spynos]]), skrynios su [[gc.schloesser.chestlock|automatikos spyna]], kieno nors atidarytos skrynios, kiti loviai, vežimai ir laivai, kitų žaidėjų privačios skrynios ir skrynios apsaugotose zonose, kuriose lovio statytojas neturi priėjimo. Šėrimas įskaitomas tam, kas paskutinis įdėjo tą rūšį, kitu atveju statytojui ([[gc.tiere.care|Gyvūnų priežiūra]]). Šis nustatymas yra [[gc.serverrules|serverio taisyklė]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Skrynių spindulys",
+    "short": "Loviai pasipildo iš skrynių, esančių iki {gc_futtertrog_refillrange} aplink juos.",
+    "body": "Ši [[gc.serverrules|serverio taisyklė]] galioja kiekvieno šėrimo lovio [[gc.futtertrog.refill|papildymui]], matuojant nuo jo centro iki skrynios, nuo 2 iki 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Vienas daiktas lieka skrynioje",
+    "short": "Papildant kiekvienoje skrynioje paliekamas vienas kiekvienos rūšies vienetas. Dabar {gc_futtertrog_keepone}.",
+    "body": "Taip skrynia ir toliau žino, kas joje turi būti, o krūvų dėjimas ir rūšiavimas grąžina tą rūšį į ją, kaip GC_Kisten funkcijoje [[gc.kisten.keepone|vienas daiktas lieka skrynioje]]. Užrakintas tos rūšies vienetas laikomas šiuo vienu. Šis nustatymas yra [[gc.serverrules|serverio taisyklė]] [[gc.futtertrog.refill|papildymui]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Gyvūnų savininkai",
+    "short": "Prijaukintas gyvūnas priklauso vienam žaidėjui; pavadėlis, švilpukas ir sielos akmuo veikia tik jūsų ir jūsų gildijos gyvūnus.",
+    "body": "Gyvūnas priklauso tam, kieno maistas jį prijaukino, o jauniklis – veisėjui. Šerti ir glostyti gali visi ir taip pelno prieraišumą, daugiausia 100 vienam žaidėjui ir gyvūnui.\n\n- Šėrimas duoda 5, glostymas 10, su [[gc.tiere.care|Gyvūnų priežiūros]] pauzėmis.\n- Pasiekus 100, gyvūnas priklauso naujajam draugui. Kai savininkas pats juo rūpinasi, visų kitų prieraišumas mažėja.\n- Kol savininkas neprisijungęs, niekas nesikeičia. Savininko gildijos nariai gali naudotis gyvūnu, bet niekada jo neperima.\n- Gyvūno su [[gc.seelenstein|sielos akmeniu]] pervilioti negalima; jis priklauso tam, kas jį iškviečia.\n- Alt+Shift+E prie savo gyvūno padovanoja jį šalia stovinčiam žaidėjui.\n\nSavininkas nurodytas prie gyvūno, prieraišumą rodo Alt+E. /gc_tiere pokalbyje išvardija jūsų gyvūnus. Gyvūnų savininkai: {gc_tiere_owner}.",
+    "aliases": [
+      "Gyvūnų savininkai"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

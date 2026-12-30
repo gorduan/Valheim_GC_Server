@@ -1,0 +1,19 @@
+{
+  "$locale": "lv",
+  "gc.spitzhacke": {
+    "title": "Cērte kā ierocis",
+    "short": "Peles vidējā poga ar jebkuru cērti vēzē kā vāli; kreisais klikšķis joprojām rok.",
+    "body": "Ar peles vidējo pogu katra cērte veic Bronzas vāles galveno uzbrukumu: tā pati kustība, trīssitienu kombinācija, sasniedzamība un [[valheim.stat.stamina|izturība]]. Bojājums ir tavas cērtes, {gc_spitzhacke_pickaxe_enemy} pret ienaidniekiem un {gc_spitzhacke_pickaxe_ore} pret rūdu un akmeni; vērtība pret rūdu parasti ir zem 100 %, lai kaujas sitiens nebūtu ātrāks veids, kā rakt. Kreisais klikšķis paliek parastais racīšanas sitiens.\n\nModifikācija pieder pie GC Server ([[gc.kern.stufe|pakāpe]] 4 “GC light”), un tā vajadzīga serverim un visiem spēlētājiem. Kamēr tā darbojas, tā ar 1 % par katru priekšnieku tiek ieskaitīta [[gc.kern.bossscale|priekšnieku progresijas]] automātiskajā režīmā.",
+    "aliases": [
+      "vāles sitiens"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Cērte: vāles sitiens",
+    "short": "Servera noteikums: cērtes kaujas sitiens uz peles vidējās pogas. Atslēgts: cērtēm atkal nav sekundārā uzbrukuma.",
+    "body": "Šis [[gc.serverrules|servera noteikums]] ir {gc_spitzhacke_pickaxe}; kā darbojas sitiens, ir izskaidrots sadaļā [[gc.spitzhacke]]. Arī vērtības nosaka serveris, lai visi spēlētu ar vieniem un tiem pašiem skaitļiem:\n\n- Bojājums pret ienaidniekiem: {gc_spitzhacke_pickaxe_enemy} no cērtes bojājuma; kombinācijas pēdējais sitiens skaitās dubultā, kā ar vāli\n- Bojājums pret rūdu un akmeni: {gc_spitzhacke_pickaxe_ore}, katram kombinācijas sitienam vienāds"
+  }
+}

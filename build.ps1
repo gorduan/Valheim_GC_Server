@@ -20,9 +20,9 @@ $out = [IO.Path]::GetFullPath((Join-Path $outBase 'GCMods'))
 $zips = [IO.Path]::GetFullPath((Join-Path $outBase 'GCMods-zips'))
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 $bepinex = 'denikson-BepInExPack_Valheim-5.4.2350'
-$jotunn = 'ValheimModding-Jotunn-2.30.2'
+$jotunn = 'ValheimModding-Jotunn-2.30.3'
 # Seit 1.9.0 feste Abhängigkeit aller Pakete (Gorduan, 30.10.2026): Erklärfenster für jede GC-Funktion (GC_Kern, GcDeepTip)
-$deeptip = 'Gorduan-DeepTip-1.0.0'
+$deeptip = 'Gorduan-DeepTip-1.1.0'
 $stufen = @{ 0 = 'Kern'; 1 = 'Sehr Vanilla'; 2 = 'Vanilla'; 3 = 'Vanilla+'; 4 = 'GC leicht'; 5 = 'GC' }
 $seiten = @{
     'Spieler' = 'nur beim Spieler'
@@ -43,72 +43,84 @@ foreach ($line in Get-Content (Join-Path $root 'Kern\translations\kern.English.y
 }
 function English([string]$key, [string]$fallback) { if ($english.ContainsKey($key)) { $english[$key] } else { $fallback } }
 
+# Gorduan, 07.11.2026: Am Ende jeder Paket-README ein Dank an Vorbilder und ursprüngliche Entwickler, je Mod (nur belegte, mit
+# Link, Autor und einem Satz). Daten: inspirationen.json neben diesem Skript, Liste mit Quellen in
+# Valheim\3-Dokumente\Recherche\Inspirationen-und-Dank.md. Fehlt die Datei, bleibt der Abschnitt weg.
+$inspirationFile = Join-Path $root 'inspirationen.json'
+$inspiration = if (Test-Path $inspirationFile) { Get-Content $inspirationFile -Raw -Encoding UTF8 | ConvertFrom-Json } else { $null }
+function ThanksLink($entry) {
+    $label = if ($entry.url) { "[$($entry.name)]($($entry.url))" } else { $entry.name }
+    if ($entry.author) { "$label by $($entry.author)" } else { $label }
+}
+
 # Die Pakete: Version (einmal je Veröffentlichung erhöhen, ab der Version im Profil Default), dll = Name der Mod-DLL des
 # Pakets, description für manifest.json und README (englisch, Thunderstore nimmt höchstens 250 Zeichen), beschreibung für
 # den Katalog (deutsch). Beide Texte stehen auch in Valheim\Thunderstore-Beschreibungen.md. Freigabe-Satz (Gorduan,
 # 26.10.2026): jeder darf sie frei nutzen, verändern und hochladen. Gorduan, 27.10.2026: GC heißt Gorduan Community; jede
 # Beschreibung nennt nur die wichtigsten Funktionen des Pakets, die ganze Liste steht auf GitHub (README).
+# Gorduan, 30.12.2026: kurz und treffend, nur was die Mod kann; nichts über Neuerungen, keine Werbesprache.
 # Gorduan, 29.10.2026: Den freien Platz für weitere Funktionen nutzen und die Mods nennen, mit denen wir zusammenarbeiten.
-$freigabe = 'Gorduan Community (GC). Free to use, modify, re-upload (MIT).'
-$freigabeDe = 'Gorduan Community (GC). Frei nutzen, ändern, hochladen (MIT).'
 $pakete = [ordered]@{
     'GC_Server' = @{
-        version = '1.10.0'
+        version = '1.12.0'
         dll = 'GC_Server'
         titel = 'GC Server'
         website = 'https://github.com/gorduan/Valheim_GC_Server'
-        description = "Wardrobe outfits, leashes, whistles, saddles, Animal Care, more tameable animals, fields, ladders, Valkyrie carts. With EpicLoot (magic leashes), WAP, PlantEverything. More on GitHub. $freigabe"
-        beschreibung = "Kleiderschrank-Outfits, Leinen, Pfeifen, Sättel, Tierpflege, mehr zähmbare Tiere, Felder, Leitern, Walküren-Karren. Mit EpicLoot (magische Leinen), WAP, PlantEverything. Mehr auf GitHub. $freigabeDe"
+        description = "Leashes, whistles, saddles and feeding troughs for tamed animals. More tameable species, soul stones, wardrobe, supply slots, fields, ladders, large palisades, Valkyrie cart transport. Works with EpicLoot. All game languages. MIT license."
+        beschreibung = "Leinen, Pfeifen, Sättel und Futtertröge für zahme Tiere. Mehr zähmbare Arten, Seelensteine zum Mitnehmen, Kleiderschrank, Vorratsleiste, Felder, Leitern, große Palisaden, Karren-Transport per Walküre. Läuft mit EpicLoot. Alle Spielsprachen. MIT-Lizenz."
     }
     'GC_Client' = @{
-        version = '1.7.0'
+        version = '1.8.1'
         dll = 'GC_Client'
         titel = 'GC Client'
         website = 'https://github.com/gorduan/Valheim_GC_Client'
-        description = "Item comparison (EpicLoot too), compass, sorting, carry limit, trash, auto doors, area harvest, dungeon map. GC Option menu edits every mod's settings, replaces Mod Menu. More on GitHub. $freigabe"
-        beschreibung = "Ausrüstungs-Vergleich (auch EpicLoot), Kompass, Sortieren, Traglimit, Vernichten, Auto-Türen, Umkreis-Ernte, Dungeonkarte. Menü GC Option für alle Mods, ersetzt Mod Menu. Mehr auf GitHub. $freigabeDe"
+        description = "Compass, item comparison, sorting, trash slot, carry limit, automatic doors, area harvest and a dungeon map. Adds a menu that shows the settings of all installed mods and switches mods on or off. Works with EpicLoot. All game languages. MIT license."
+        beschreibung = "Kompass, Ausrüstungs-Vergleich, Sortieren, Vernichten, Traglimit, Auto-Türen, Umkreis-Ernte und Dungeonkarte. Dazu ein Menü mit den Einstellungen aller Mods, das Mods an- und abschaltet. Läuft mit EpicLoot. Alle Spielsprachen. MIT-Lizenz."
     }
     'ValheimPlusPlus' = @{
-        version = '1.7.0'
+        version = '1.8.1'
         dll = 'GC_ValheimPlusPlus'
         titel = 'ValheimPlusPlus'
         website = 'https://github.com/gorduan/Valheim_GC_ValheimPlusPlus'
-        description = "Extends ValheimPlus: item and chest locks, linked chests, chests that feed smelters, auto-stack for armor and EpicLoot items. Also tree regrowth and less hunger at base. More on GitHub. $freigabe"
-        beschreibung = "Erweitert ValheimPlus: Item- und Kistenschlösser, verbundene Kisten, Kisten für Schmelzen, Auto-Stapeln auch für Rüstung und EpicLoot. Dazu Baum-Nachwuchs, weniger Hunger daheim. Mehr auf GitHub. $freigabeDe"
+        description = "Add-on for ValheimPlus. Locks items and chests, links chests, lets you choose which chests feed your smelters, auto-stacks armor and EpicLoot materials, regrows trees and slows hunger at your base. All game languages. MIT license."
+        beschreibung = "Zusatz für ValheimPlus. Sperrt Items und Kisten, verbindet Kisten, wählt Kisten für Schmelzen, stapelt Rüstung und EpicLoot-Materialien automatisch ein, lässt Bäume nachwachsen und senkt den Hunger in der Basis. Alle Spielsprachen. MIT-Lizenz."
     }
 }
 
 # Je Mod ein Satz für die README (Gorduan, 27.10.2026: auf GitHub soll alles genannt sein, Thunderstore nennt nur das Wichtigste)
 $featuresEn = @{
-    'kern' = 'GC Option menu for all GC mods (pause and main menu), switch single mods off, server level, mod check on joining, optional boss progression. Explanations for every feature in DeepTip windows.'
-    'outfit' = 'A wardrobe (workbench, 10 fine wood, 10 bronze nails) holds your outfit: put gear in and your character shows its look, while stats stay those of the worn pieces. The outfit is kept on death, armor pieces can be hidden.'
-    'portalnamen' = 'List of portal names when renaming a portal: your own list and, if the server has the mod, the server list.'
-    'portalschutz' = 'Asks before a portal is renamed and remembers the previous name.'
-    'felder' = 'Draw fields with the cultivator and plant them automatically. The server stores the fields and sets the rules.'
-    'blitzspule' = 'Up to three lightning coils at the Obliterator divert its lightning and return 25, 55 or 85 % of the crafting materials, EpicLoot items also 50-80 % of their sacrifice products.'
-    'futterfolge' = 'Tamed animals see food twice as far when a path leads there. The highest level eats first, pregnant animals last.'
-    'leiter' = 'Buildable ladder pieces (1 m) with a fixed front. Stack them to any height, E takes you to the top or bottom.'
-    'parade' = 'A perfect parry throws arrows and projectiles back.'
-    'spitzhacke' = 'Pickaxes strike like a mace with the middle mouse button and work as a weapon.'
-    'zuchtgrenze' = 'More animals per area before breeding stops. With GC_Tiere, leashed animals count half.'
-    'tierarten' = 'Higher max levels per species (lox 300, wolf and bear 200), stars at birth, more loot, more tameable animals (bear, deer, hare, seal, Neck), bear cub and Unbjorn, bear and Unbjorn saddles, juveniles that fight.'
-    'tiere' = 'Minecraft-like leashes (one per biome) with posts and portal travel, four whistles to command your animals, the Animal Care skill, animal experience and breeding levels. With EpicLoot: enchantable leashes, whistles and saddles, including unique items.'
-    'walkuerentransport' = 'The Valkyrie whistle calls a valkyrie that picks up your cart for 20 lox meat and drops it near you later, followed by a raid. Includes an easter egg.'
-    'vergleich' = 'Shows next to the tooltip what you are wearing: gains in green, losses in red.'
-    'kompass' = 'Compass at the top of the screen with map markers, other players and a golden target set with Alt+left click on the map.'
-    'sortieren' = 'Sorts inventory and open chests by button or key. Locked items and the hotbar stay, equal stacks are merged.'
-    'kisteleeren' = 'Shift+E on a chest takes everything without opening it.'
-    'traglimit' = 'Picking up and Ctrl+click from chests take only as much as you can still carry.'
-    'vernichten' = 'Destroy items via a trash slot in the inventory or by key, with confirmation.'
-    'tueren' = 'Doors open in front of you and close behind you. They stay shut while enemies are near or during a raid.'
-    'umkreisernte' = 'Holding E harvests all plants and pickables of the same kind around you.'
-    'einsammeln' = 'Loose items go into your cart while you pull it, or into your ship.'
-    'dungeonkarte' = 'Map inside dungeons: small in the corner, large with the map key.'
-    'schloesser' = 'White and red locks for items, plus a chest lock against ValheimPlus automation.'
-    'kisten' = 'Linked chests show their contents together. The station menu shows smelters and co. and links input and output chests for ValheimPlus. The EpicLoot enchanting table also pays from chests.'
-    'stackfix' = 'ValheimPlus auto-stack also stores armor, trinkets and EpicLoot items. The hotbar stays protected. Needs ValheimPlus.'
-    'baeume' = 'Tree stumps grow back into trees after a sapling''s growth time.'
-    'basisessen' = 'Food drains slower at your workbench and inside a ward.'
+    'kern' = 'GC Option menu (pause and main menu) with the settings of all installed mods. Switches mods on or off, compares your mods with the server when you join. Optional: enemies get stronger with every boss you defeat.'
+    'outfit' = 'Put gear into the wardrobe to wear its look. Stats stay those of the gear you wear. Armor pieces can be hidden.'
+    'portalnamen' = 'Pick a portal name from a list when renaming. The server can offer its own list.'
+    'portalschutz' = 'Asks before a portal is renamed and remembers the old name.'
+    'vorratsleiste' = 'Extra slots below the inventory only for food, potions, meads and ammo. One click fills them from chests nearby.'
+    'palisaden' = 'Large corewood stakewall and gate, twice as high and wide as the normal ones and four times as sturdy.'
+    'felder' = 'Mark a field with the cultivator and it is planted for you.'
+    'blitzspule' = 'Lightning coils next to the Obliterator return 25, 50 or 75 % of the crafting materials (one, two or three coils).'
+    'futterfolge' = 'Tamed animals find food from twice as far. The highest level eats first, pregnant animals last.'
+    'leiter' = 'Ladder pieces of 1 m that stack to any height. E takes you to the top or bottom.'
+    'parade' = 'A perfect parry throws arrows, bolts and rocks back.'
+    'spitzhacke' = 'Pickaxes get a mace strike on the middle mouse button.'
+    'zuchtgrenze' = 'More animals per area before breeding stops. Leashed animals count half.'
+    'tierarten' = 'Tame bears, deer, hares, seals and Necks. Animals reach higher levels, can be born with stars and drop more. Adds bear cubs, saddles for bears and Viles, and young animals that fight. Summoned skeletons train on training dummies.'
+    'tiere' = 'Seven leashes, from deer hide to moose hide: animals follow you, get stronger, attack on command and can be tied to posts. Through a portal each animal costs one item from its home biome. Every tamed animal has an owner and can be won over by feeding and petting. Four whistles command all your animals nearby. Also the Animal Care skill, animal levels, and feeding troughs that refill from chests nearby.'
+    'seelenstein' = 'Stores one tamed animal and summons it where you look. Works through portals. If the animal dies, it returns to the stone and has to rest. If the stone is destroyed, the animal dies.'
+    'walkuerentransport' = 'Blow the whistle and a valkyrie carries your cart for 20 lox meat. Expect a raid when it lands.'
+    'vergleich' = 'Shows your equipped item next to the tooltip, gains in green, losses in red.'
+    'kompass' = 'Compass with map markers and other players. Alt+left click on the map sets a target.'
+    'sortieren' = 'Sorts inventory and chests by button or key. Locked items and the hotbar stay in place.'
+    'kisteleeren' = 'Shift+E takes everything out of a chest without opening it.'
+    'traglimit' = 'Picks up only as much as you can carry.'
+    'vernichten' = 'Trash slot in the inventory, asks before it destroys an item.'
+    'tueren' = 'Doors open in front of you and close behind you. They stay shut when enemies are near.'
+    'umkreisernte' = 'Hold E to harvest all plants of the same kind around you.'
+    'einsammeln' = 'Items on the ground go into the cart you pull or the ship you sail.'
+    'dungeonkarte' = 'Map inside dungeons, small in the corner, large with the map key.'
+    'schloesser' = 'Lock items so they are not stacked away, sorted or destroyed. Lock chests against ValheimPlus automation. Your own tombstone puts every item back into its old slot.'
+    'kisten' = 'Link chests and see their contents together. Choose input and output chests for smelters, kilns and other stations.'
+    'stackfix' = 'ValheimPlus auto-stack also stores armor, shields, jewelry and EpicLoot materials.'
+    'baeume' = 'Tree stumps grow back into trees.'
+    'basisessen' = 'Food lasts longer at your workbench and inside a ward.'
 }
 
 # Mods, mit denen wir zusammenarbeiten oder deren Funktionen wir erweitern (Gorduan, 29.10.2026: „muss in der
@@ -302,24 +314,39 @@ foreach ($name in $pakete.Keys) {
     $manifest = [ordered]@{ name = $name; version_number = $p.version; website_url = $p.website; description = $p.description; dependencies = @($bepinex, $jotunn, $deeptip) }
     [IO.File]::WriteAllText((Join-Path $folder 'manifest.json'), ($manifest | ConvertTo-Json -Depth 4), $utf8)
 
+    # Gorduan, 07.11.2026: Jede Mod zeigt, welche Sprachen sie kann. Sprachen = die, für die der Kern und jede Mod des Pakets
+    # Textdateien haben (translations\*.<Sprache>.yml); alle 35 von Valheim: „all 35 languages Valheim offers“, sonst die Liste.
+    # Je Sprache zählen, wie viele Übersetzungsordner sie haben; nur Sprachen in allen zählen (10.11.2026: die erste Fassung
+    # mit Mengen-Schnitt rollte PowerShell-Arrays auf und zählte nur die erste Mod, die README sagte dann fälschlich „35“).
+    $translationDirs = @(@($members) + @($byId['kern']) | Where-Object { $_ } | ForEach-Object { Join-Path $_.dir 'translations' } |
+        Where-Object { Test-Path $_ } | Select-Object -Unique)
+    $languageCount = @{}
+    foreach ($dir in $translationDirs) {
+        foreach ($lang in @(Get-ChildItem $dir -Filter '*.yml' | ForEach-Object { $_.BaseName.Split('.')[-1] } | Sort-Object -Unique)) {
+            $languageCount[$lang] = 1 + [int]$languageCount[$lang]
+        }
+    }
+    $languages = @($languageCount.Keys | Where-Object { $languageCount[$_] -eq $translationDirs.Count })
+    $languageNames = @{ 'Chinese' = 'Chinese (Simplified)'; 'Chinese_Trad' = 'Chinese (Traditional)'; 'Portuguese_Brazilian' = 'Portuguese (Brazilian)'; 'Portuguese_European' = 'Portuguese (European)' }
+    $shown = @('English', 'German') + @($languages | Where-Object { $_ -ne 'English' -and $_ -ne 'German' } | Sort-Object) | Where-Object { $languages -contains $_ } | ForEach-Object { if ($languageNames[$_]) { $languageNames[$_] } else { $_ } }
+    $languageLine = if ($languages.Count -ge 35) { "Available in all $($languages.Count) languages of Valheim." } else { "Languages: $($shown -join ', ')." }
+    if ($languages.Count -lt 35) { Write-Host "  $name`: nur $($languages.Count) Sprachen in allen Mods" -ForegroundColor Yellow }
     # Gorduan, 29.10.2026: Vorn muss stehen, dass jede Funktion einzeln abschaltbar und einstellbar ist.
-    $lines = @("# $($p.titel) $($p.version)", '', $p.description, '',
-        '**Every feature can be switched off on its own and adjusted.** Each feature in the table below is a mod of its own: switch it off in the GC Option menu (tab Mods, main menu) or with its GUID in `BepInEx/config/GC_Kern/aus.txt`, and change its settings in the GC Option menu (pause and main menu) or in `BepInEx/config/gorduan.gc.<id>.cfg`. Server rules are set by the server.', '',
-        '## Included mods', '',
-        "All mods of this package are in $($p.dll).dll, next to GC_Kern.dll (the shared core).", '',
-        '| Mod | Level | Runs on | Feature |', '|---|---|---|---|')
+    $lines = @("# $($p.titel)", '', ($p.description -replace ' MIT license\.$', ''), '',
+        '## Features', '',
+        '| Feature | What it does | Install on |', '|---|---|---|')
     $needs = @()
     foreach ($m in $members) {
         $what = English "gck_mod_$($m.id)" $m.titel
-        if ($featuresEn.ContainsKey($m.id)) { $what = "**$what**: $($featuresEn[$m.id])" }
-        $runs = if ($m.id -eq 'kern') { 'always, on server and clients' } else { $sides[$m.seite] }
+        $text = $featuresEn[$m.id]
+        if (-not $text) { Write-Host "  $($m.name): kein Satz in featuresEn" -ForegroundColor Red; exit 1 }
+        $runs = if ($m.id -eq 'kern') { 'server and all clients' } else { $sides[$m.seite] }
         if ($m.braucht.Count -gt 0) {
             $names = ($m.braucht | ForEach-Object { if ($byId[$_]) { $byId[$_].name } else { $_ } }) -join ', '
-            $what += " (requires $names)"
+            $text += " Needs $names."
             $needs += "$($m.name) requires $names"
         }
-        $level = English "gck_stufe$($m.stufe)" $stufen[$m.stufe]
-        $lines += "| $($m.name) | $($m.stufe) $level | $runs | $what |"
+        $lines += "| **$what** ($($m.name)) | $text | $runs |"
     }
     # Zusammenarbeit mit anderen Mods: nur die Zeilen der Mods dieses Pakets
     $compat = @()
@@ -331,21 +358,40 @@ foreach ($name in $pakete.Keys) {
         $compat += $rows
     }
     if ($compat.Count -gt 0) {
-        $lines += @('', '## Compatibility', '', 'Works together with these mods and extends some of them. All of them are optional, unless the table above says a mod requires one.', '') + $compat
+        $lines += @('', '## Compatibility', '', 'All optional unless the table says otherwise.', '') + $compat
     }
-    $lines += @('', '## Rules', '',
-        '- **Requires [DeepTip](https://thunderstore.io/c/valheim/p/Gorduan/DeepTip/)** (since 1.9.0): every GC feature explains itself in DeepTip windows. Rest the mouse on a function name in the GC Option menu or on a highlighted term in a tooltip.',
-        '- **GC_Kern.dll** must always stay. It ships in every GC package so that each package works on its own; BepInEx loads it once and reports the other copies as "duplicate". That is intended.',
-        '- **Switching mods off:** mods that run on "server and all clients" must be the same on the server and on every client, otherwise the server refuses the connection. If you switch such a mod off on the server, your players must switch it off too.')
-    if ($needs.Count -gt 0) { $lines += '- **Dependencies:** ' + ($needs -join '; ') + '.' }
-    $lines += '- **Settings:** GC Option menu (button in the pause and main menu) or `BepInEx/config/gorduan.gc.<id>.cfg`. On first start every mod takes over the values from the old cfg files.'
+    $lines += @('', '## Setup', '',
+        '- Every feature can be switched off and adjusted on its own in the GC Option menu or in `BepInEx/config/gorduan.gc.<id>.cfg`. The server sets the server rules.',
+        '- Features marked "server and all clients" must be installed and switched on in the same way everywhere, otherwise the server refuses the connection.',
+        '- Needs [DeepTip](https://thunderstore.io/c/valheim/p/Gorduan/DeepTip/), which explains every feature in the game.',
+        '- Keep `GC_Kern.dll`. Every GC package contains it; BepInEx loads it once and reports the others as "duplicate".')
+    $lines += "- $languageLine"
     # Namensnennung für frei lizenzierte Dateien (CC BY verlangt sie in der README, siehe Mods\WalkuerenTransport\CREDITS.md)
     $credits = @($members | ForEach-Object { Join-Path $_.dir 'CREDITS.md' } | Where-Object { Test-Path $_ })
     if ($credits.Count -gt 0) {
         $lines += @('', '## Credits', '')
         foreach ($file in $credits) { $lines += @(Get-Content $file -Encoding UTF8 | Select-Object -Skip 2) }
     }
-    $lines += @('', '## License', '', "MIT. Source code: $($p.website). Gorduan Community (GC): free for anyone to use, modify and re-upload.", '', 'Author: Gorduan.')
+    # Dank an Vorbilder und ursprüngliche Entwickler (Gorduan, 07.11.2026), je Mod dieses Pakets
+    # Je Mod eine Zeile, darunter je Vorbild eine Unterzeile (GC_Tiere hat 14); vorn, was für das ganze Paket gilt
+    # (z. B. das ursprüngliche ValheimPlus beim Paket ValheimPlusPlus), am Ende die Grundlage aller GC-Pakete.
+    if ($inspiration) {
+        $thanks = @()
+        foreach ($entry in @($inspiration.packages.$name | Where-Object { $_ })) { $thanks += "- $(ThanksLink $entry): $($entry.text)" }
+        foreach ($m in $members) {
+            $list = @($inspiration.mods.($m.id) | Where-Object { $_ })
+            if ($list.Count -eq 0) { continue }
+            $thanks += "- **$($m.name)**"
+            foreach ($entry in $list) { $thanks += "  - $(ThanksLink $entry): $($entry.text)" }
+        }
+        $general = @($inspiration.general | Where-Object { $_ } | ForEach-Object { ThanksLink $_ })
+        if ($thanks.Count -gt 0 -or $general.Count -gt 0) {
+            $lines += @('', '## Inspiration & thanks', '', 'Mods and games that inspired these features or that they build on.', '')
+            $lines += $thanks
+            if ($general.Count -gt 0) { $lines += @('', "Every GC package is built on $($general -join ', ').") }
+        }
+    }
+    $lines += @('', '## License', '', "MIT. Free to use, modify and re-upload. Source code: $($p.website)", '', 'Author: Gorduan.')
     [IO.File]::WriteAllText((Join-Path $folder 'README.md'), ($lines -join "`n") + "`n", $utf8)
     $icon = Join-Path $root "Pakete\$name\icon.png"
     if (Test-Path $icon) { Copy-Item $icon (Join-Path $folder 'icon.png') -Force }
@@ -371,6 +417,9 @@ foreach ($name in $pakete.Keys) {
 }
 
 foreach ($m in ($mods.Values | Sort-Object { $_.stufe }, { $_.name })) {
+    if ($m.id -ne 'kern' -and @($m.pakete).Count -eq 0) {
+        continue  # Mod ohne Paket (noch nicht veröffentlicht, z. B. GC_Seelenstein bis zum Spieltest): nicht im Katalog
+    }
     $catalog += [ordered]@{
         id = $m.id; name = $m.name; pakete = @($m.pakete | ForEach-Object { 'Gorduan-' + $_ }); version = $m.version; dll = $(if ($m.id -eq 'kern') { 'GC_Kern.dll' } else { $pakete[@($m.pakete)[0]].dll + '.dll' })
         guid = $(if ($m.id -eq 'kern') { 'gorduan.gc.kern' } else { 'gorduan.gc.' + $m.id })

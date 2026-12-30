@@ -1,0 +1,34 @@
+{
+  "$locale": "ro",
+  "gc.vorratsleiste": {
+    "title": "Bara de provizii",
+    "short": "Sub inventar, {gc_vorratsleiste_slots} locuri doar pentru mâncare, poțiuni, hidromeluri și muniție.",
+    "body": "În ecranul inventarului, sub locurile din rucsac, se află rândul **Provizii:** cu {gc_vorratsleiste_slots} locuri (serverul stabilește de la 1 la 64, opt pe rând, la fel pentru rucsac și garderobă). Intră doar mâncare, poțiuni și hidromeluri, săgeți, proiectile de arbaletă și momeală; niciun material, nicio armură sau armă. Un clic dreapta mănâncă sau bea ca în inventar, iar arcurile și arbaletele iau muniție și de aici când în inventar nu există niciuna potrivită. Bara nu are taste proprii: ce trebuie să fie rapid într-o luptă aparține barei rapide.\n\nBara se numără în greutatea ta de transport și ajunge în piatra funerară când mori; când o colectezi, totul revine la vechiul loc. Rețetele nu iau nimic din bară, pune ingredientele în inventar ca să fabrici. La [[gc.outfit.wardrobe|garderobă]], [[gc.outfit.sets|seturile de echipament]] își schimbă proviziile cu această bară. Modul face parte din GC Server ([[gc.kern.stufe|nivel]] 1), iar serverul și toți jucătorii au nevoie de el.\n\nSub locuri sunt două butoane. **Umple** completează teancurile din bară, mai întâi din cufărul deschis, apoi din cufere aflate la îndemână, cele mai apropiate primele; locurile goale sunt umplute doar din cufărul deschis. **Depozitează** pune proviziile pe teancurile potrivite din cufărul deschis, apoi în cufere aflate la îndemână care conțin deja obiectul, restul în cufărul deschis. Raza de acțiune și verificarea barierei vin de la ValheimPlus (Umple ca *Craft from Chest*, Depozitează ca *Auto Stack*, vezi [[gc.stackfix|reparare teancuri automate]]); fără ValheimPlus contează doar cufărul deschis. Un cufăr pe care altcineva îl are deschis este omis. [[gc.schloesser.itemlock|Obiectele blocate]] rămân unde sunt, teancurile blocate marcate cu roșu nu mai primesc nimic, iar [[gc.schloesser.chestlock|cuferele blocate]] nu sunt atinse niciodată.",
+    "aliases": [
+      "provizii",
+      "bara de provizii"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Bara de provizii",
+    "short": "Regulă de server: bara de provizii primește provizii. Oprit: poate fi doar golită.",
+    "body": "Această [[gc.serverrules|regulă de server]] este setată pe {gc_vorratsleiste_enabled}. Când este oprită, [[gc.vorratsleiste|bara de provizii]] nu mai primește nimic și nu mai dă muniție; ce se află în ea poate fi scos.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Umple lasă unul în cufăr",
+    "short": "Regulă de server: Umple lasă în fiecare cufăr cel puțin unul din fiecare fel.",
+    "body": "Acum {gc_vorratsleiste_keepone}. La umplerea [[gc.vorratsleiste|barei de provizii]], unul din fiecare fel rămâne în fiecare cufăr, și în cel deschis. Astfel cufărul știe în continuare ce îi aparține, iar Depozitează și sortarea pun felul înapoi acolo. Obiectele blocate contează ca acel unul. Setarea este o [[gc.serverrules|regulă de server]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Rânduri de provizii vizibile",
+    "short": "Câte rânduri din bara de provizii arată inventarul deodată; restul cu bara de derulare.",
+    "body": "Acum {gc_vorratsleiste_visiblerows}. Inventarul arată deodată atâtea rânduri din [[gc.vorratsleiste|bara de provizii]]; la celelalte ajungi cu bara de derulare de lângă ea sau cu rotița mouse-ului. Dacă un cufăr deschis nu ar încăpea altfel pe ecran, se arată mai puține, cel puțin un rând. Setarea este doar a ta."
+  }
+}

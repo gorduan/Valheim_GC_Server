@@ -1,0 +1,64 @@
+{
+  "$locale": "ro",
+  "gc.outfit": {
+    "title": "Ținută",
+    "short": "Poartă aspectul altui echipament: personajul tău arată ținuta, iar statisticile și atacurile rămân cele ale pieselor reale.",
+    "body": "La [[gc.outfit.wardrobe|garderobă]] pui armuri și arme în ținuta ta. Dacă porți o piesă al cărei [[gc.outfit.slots|loc]] din ținută este ocupat, personajul tău arată piesa din ținută; statisticile, atacurile și efectele rămân cele ale piesei reale. Un loc gol arată piesa reală, un loc fără piesă purtată nu arată nimic, iar armura o poți [[gc.outfit.hide|ascunde]] complet.\n\nObiectele din ținută nu sunt în inventarul tău: nu adaugă [[valheim.stat.carryweight|greutate]], rămân la tine când mori și pot fi schimbate doar la garderobă. Toți ceilalți jucători îți văd ținuta, chiar și fără mod, fiindcă Valheim trimite aspectul ca pe un echipament obișnuit; modul face parte din GC Server ([[gc.kern.stufe|nivel]] 1 „Foarte vanilla”).",
+    "aliases": [
+      "Ținută"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit.enabled"
+    ]
+  },
+  "gc.outfit.enabled": {
+    "title": "Ținute și garderobă",
+    "short": "Regulă de server pentru ținute. Oprit: toți văd echipamentul real, iar garderoba nu poate fi construită.",
+    "body": "Această [[gc.serverrules|regulă de server]] este {gc_outfit_enabled}. Când este oprită, toți văd echipamentul real, [[gc.outfit.wardrobe|garderoba]] dispare din ciocan, iar la o garderobă existentă poți doar să scoți obiecte; fereastra se numește atunci „Ținută (oprită pe acest server)”. [[gc.outfit|Ținuta]] ta rămâne salvată și apare din nou de îndată ce regula este pornită.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.wardrobe": {
+    "title": "Garderobă",
+    "short": "Mobilier unde îți schimbi ținuta; se construiește cu ciocanul la masa de lucru din 10 lemn fain și 10 cuie de bronz.",
+    "body": "O construiești cu ciocanul la categoria Mobilier, la [[valheim.station.workbench|masa de lucru]]. E pe garderobă îi deschide ușile și îți deschide inventarul; acolo unde ar fi un cufăr vezi cele 18 [[gc.outfit.slots|locuri]] ale ținutei tale în trei tabele: armură, arme cu o singură mână, arme cu două mâini și arme la distanță. Drag and drop funcționează ca la un cufăr, Shift+clic mută o piesă în locul ei sau înapoi în inventar, iar o piesă aflată deja în acel loc face schimb cu ea. Ochiul de lângă un loc sau un clic dreapta pe el [[gc.outfit.hide|îl ascunde]].\n\nGarderoba în sine nu păstrează nimic, nu se deschide în zona barierei altcuiva, iar dacă te îndepărtezi la mai mult de 4 m, fereastra se închide. Panoul garderobei îl poți trage de margine și rămâne acolo; un dublu clic pe margine îl pune înapoi lângă inventar.",
+    "aliases": [
+      "Garderobă"
+    ],
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.slots": {
+    "title": "Locurile ținutei",
+    "short": "18 locuri: șase pentru piese de armură, de la coif la centură, douăsprezece pentru tipuri de arme. Uneltele nu intră.",
+    "body": "Cele șase locuri de armură primesc doar piese de felul lor. Cele douăsprezece locuri de arme reprezintă sabia, toporul, buzduganul, cuțitul, sulița, arma cu prăjină (atgeir), sabia cu două mâini, toporul cu două mâini, bâta cu două mâini, arcul, arbaleta și toiagul; orice armă încape în ele, și se vede de îndată ce ții o armă de felul respectiv. Astfel o sabie din mâna ta poate arăta ca un topor.\n\nUneltele, cum sunt târnăcopul, plugul sau undița, nu au loc, iar torța rămâne mereu reală.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.hide": {
+    "title": "Ascunderea pieselor",
+    "short": "Ochiul de lângă un loc de la garderobă ascunde acea piesă: personajul tău nu arată nimic acolo.",
+    "body": "Funcționează pentru fiecare loc: la armură personajul tău nu arată nimic acolo, la arme o armă de felul respectiv este invizibilă în mâna ta și pe spate. Un clic dreapta pe loc face același lucru. Cât timp o piesă este ascunsă, ochiul este tăiat, iar rândul este gri; un al doilea clic arată din nou piesa. Statisticile piesei purtate rămân, dispare doar aspectul ei.",
+    "see": [
+      "gc.outfit.wardrobe"
+    ]
+  },
+  "gc.outfit.sets": {
+    "title": "Seturi de echipament",
+    "short": "Patru seturi la garderobă: armură, bară rapidă, opt provizii și bară de lese, schimbate cu un clic. Acum {gc_outfit_sets}.",
+    "body": "La [[gc.outfit.wardrobe|garderobă]], filele de sus sunt **Stil** ([[gc.outfit|ținuta]] ta, doar aspect) și patru **seturi**. Porți unul dintre ele: fila lui (verde) arată live ce ai la tine, iar ce pui acolo ajunge direct la tine, armura și armele se îmbracă imediat. Celelalte rămân în garderobă. Primul se numește la început „Obișnuit”, celelalte „Set 2” până la „Set 4”. Fiecare set își arată **echipamentul** în două tabele (armură: cap, piept, picioare, pelerină; mâini și accesorii: mâna dreaptă și stângă, centură, amuletă), sub ele **bara rapidă** pentru arme, unelte și provizii și **proviziile** (mâncare, poțiuni și hidromeluri, muniție; câte locuri are bara ta de provizii, opt pe rând). Bara rapidă este primul rând al inventarului din Valheim, proviziile sunt [[gc.vorratsleiste|bara ta de provizii]]. Locurile goale arată o imagine ștearsă cu ce aparține acolo.\n\n**Poartă** face schimb: ce se află în bara ta rapidă și în bara ta de provizii și ce porți ajunge în setul tău anterior, cel ales vine în aceleași locuri și este îmbrăcat. Ce se află mai jos rămâne la tine, ca și tot ce nu are voie să intre în set la locul respectiv. Cu [[gc.tiere.leashbar|bara de lese]], fiecare set are un al treilea tabel cu cele cinci locuri ale sale, doar pentru lese și fluiere; Poartă le schimbă cu bara. O lesă care ține un animal nu intră niciodată într-un set și rămâne la tine. Dacă nu este destul loc, nu se întâmplă nimic. **Redenumește** dă unui set un nume, de exemplu „Corp la corp” sau „Mag”.\n\nSeturile aparțin personajului tău ca ținuta: fiecare garderobă le arată, nu cântăresc nimic și rămân când mori. Materialele, minereul și trofeele nu intră niciodată, altfel fiecare garderobă ar fi un depozit fără greutate, disponibil la orice altă garderobă. Dacă [[gc.serverrules|regula de server]] este oprită, poți doar să golești seturile.",
+    "aliases": [
+      "set",
+      "seturi",
+      "set de echipament"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit"
+    ]
+  }
+}

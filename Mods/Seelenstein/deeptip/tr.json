@@ -1,0 +1,66 @@
+{
+  "$locale": "tr",
+  "gc.seelenstein": {
+    "title": "Ruh taşı",
+    "short": "Evcilleştirilmiş bir hayvanı içine alır ve baktığın yere çağırır; sonsuza dek o hayvana aittir.",
+    "body": "Ruh taşını [[valheim.station.magetable|Galdr masasında]] üretirsin: [[valheim.biome.mistlands|Sisli Topraklar]]'ın kara çekirdeği ve arıtılmış eitr'inden, ayrıca önceki her biyomdan birer patron eşyasından (sert çatal boynuz, bataklık anahtarı, lades kemiği, ejderha gözyaşı, parçalanmış ruh). Elindeyken sol tık, en fazla {gc_seelenstein_capturerange} uzaktaki [[valheim.tame.taming|evcilleştirilmiş]] bir hayvanı yakalar; o andan itibaren [[gc.seelenstein.binding|taş sonsuza dek o hayvana aittir]].\n\nHayvan taşın içindeyken sol tık onu baktığın yere, en fazla {gc_seelenstein_summonrange} uzağa çağırır. Bir düşmana bakıyorsan hayvan yanında belirir ve hemen saldırır, yoksa seni takip eder. Hayvana sol tık ya da sağ fare tuşu (en fazla {gc_seelenstein_recallrange}) onu geri çağırır. Taşın içinde zamanı durur: acıkmaz, büyümez ve gebeyse gebe kalır. İçinde hayvan varken taş geçitlerden geçebilir.\n\nHayvan ölürse [[gc.seelenstein.return|ruhu taşa geri döner]]. Mod GC Server'a aittir; sunucunun ve tüm oyuncuların buna ihtiyacı var.",
+    "aliases": [
+      "Ruh taşı",
+      "Ruh taşları"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Tek bir hayvana bağ",
+    "short": "Ruh taşı yalnızca içine ilk aldığı hayvanı alır ve bir hayvan yalnızca tek bir taşa aittir.",
+    "body": "Boş bir [[gc.seelenstein|ruh taşı]] içine aldığı ilk hayvana sonsuza dek bağlanır: o andan sonra yalnızca o hayvanı alır ve hayvan başka hiçbir taşla yakalanamaz. Vahşi hayvanlar, üzerine binilmiş hayvanlar ve başkasının nazarlık alanındaki hayvanlar yakalanamaz. Taşta hayvanla ilgili her şey korunur: seviye, yıldızlar, boyut, isim, eyer ile üreme ve deneyimden gelen değerler; tasması çıkar.\n\nTaş ile hayvan aynı kaderi paylaşır: taş yok edilir ya da kurban edilirse hayvan nerede olursa olsun ölür. Hayvanı kasap bıçağıyla kesersen taş ufalanır. Diğer her ölüm [[gc.seelenstein.return|ruhu taşa geri]] gönderir."
+  },
+  "gc.seelenstein.return": {
+    "title": "Ruhun dönüşü",
+    "short": "Taşın hayvanı ölürse ruhu geri döner ve taşın seviyesine göre 10, 8, 6 veya 5 dakika dinlenir.",
+    "body": "Çağrılan bir hayvan ölürse ne ganimet ne de eyer bırakır: ruhu, bir sandıkta duruyor olsa bile [[gc.seelenstein|ruh taşına]] döner. Orada dinlenir: [[valheim.item.quality|seviye]] 1 taşta {gc_seelenstein_rest1}, seviye 2'de {gc_seelenstein_rest2}, seviye 3'te {gc_seelenstein_rest3} ve seviye 4'te {gc_seelenstein_rest4} dünya süresi boyunca. Ruhun dinlenmesini kısaltan büyü bunu %80'e kadar azaltır, ama asla 60 saniyenin altına indirmez. Ardından taş hayvanı tam sağlıkla yeniden çağırır, son çağrıldığı haliyle; o zamandan beri öğrendikleri kaybolur. Taşı Galdr masasında efsun masası (seviye 2) ve sönmeyen mumlarla (seviye 3 ve 4) geliştirirsin."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Ruh taşı",
+    "short": "Sunucu kuralı: ruh taşları üretilebilir ve kullanılabilir.",
+    "body": "Bu [[gc.serverrules|sunucu kuralı]] {gc_seelenstein_enabled} olarak ayarlı. Kapalıysa [[gc.seelenstein|ruh taşları]] ne üretilebilir ne kullanılabilir; hayvanlar taşlarında kalır, çağrılmış hayvanlar bulundukları yerde durur."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Dinlenme süresi, seviye 1",
+    "short": "Sunucu kuralı: ruh, seviye 1 bir taşta ölümden sonra bu kadar dinlenir.",
+    "body": "Şu an {gc_seelenstein_rest1}. Seviye 1 bir [[gc.seelenstein|ruh taşında]] ölen hayvanın [[gc.seelenstein.return|ruhu]], yeniden çağrılabilmesinden önce bu kadar dinlenir. Ayar bir [[gc.serverrules|sunucu kuralıdır]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Dinlenme süresi, seviye 2",
+    "short": "Sunucu kuralı: seviye 2 bir taşta ölümden sonra dinlenme süresi (efsun masası).",
+    "body": "Şu an {gc_seelenstein_rest2}. Galdr masasında efsun masasıyla geliştirilmiş, seviye 2 bir [[gc.seelenstein|ruh taşında]] [[gc.seelenstein.return|ruh]] bu kadar dinlenir. Ayar bir [[gc.serverrules|sunucu kuralıdır]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Dinlenme süresi, seviye 3",
+    "short": "Sunucu kuralı: seviye 3 bir taşta ölümden sonra dinlenme süresi (sönmeyen mumlar).",
+    "body": "Şu an {gc_seelenstein_rest3}. Galdr masasında sönmeyen mumlarla geliştirilmiş, seviye 3 bir [[gc.seelenstein|ruh taşında]] [[gc.seelenstein.return|ruh]] bu kadar dinlenir. Ayar bir [[gc.serverrules|sunucu kuralıdır]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Yakalama menzili",
+    "short": "Sunucu kuralı: bir hayvan sol tıkla yakalanabilmesi ya da geri çağrılabilmesi için en fazla bu kadar uzakta olabilir.",
+    "body": "Şu an {gc_seelenstein_capturerange}. Bu uzaklığa kadar, [[gc.seelenstein|ruh taşıyla]] sol tık baktığın hayvanı yakalar ya da taşın hayvanını geri çağırır. Ayar bir [[gc.serverrules|sunucu kuralıdır]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Çağırma menzili",
+    "short": "Sunucu kuralı: ruh taşı bir hayvanı baktığın yere en fazla bu kadar uzağa çağırır.",
+    "body": "Şu an {gc_seelenstein_summonrange}. Bu uzaklığa kadar [[gc.seelenstein|ruh taşındaki]] hayvan baktığın yerde belirir; bir düşmanın üzerine çağrılırsa hemen saldırır. Ayar bir [[gc.serverrules|sunucu kuralıdır]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Geri çağırma menzili",
+    "short": "Sunucu kuralı: sağ fare tuşu ruh taşının hayvanını en fazla bu kadar uzaktan geri çağırır.",
+    "body": "Şu an {gc_seelenstein_recallrange}. Bu uzaklığa kadar sağ fare tuşu, hayvana bakmasan bile [[gc.seelenstein|ruh taşının]] hayvanını geri çağırır. Ayar bir [[gc.serverrules|sunucu kuralıdır]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "Dinlenme süresi, seviye 4",
+    "short": "Sunucu kuralı: seviye 4 bir taşta ölümden sonraki dinlenme süresi.",
+    "body": "Şu an: {gc_seelenstein_rest4}. Seviye 4 bir [[gc.seelenstein|ruh taşında]] [[gc.seelenstein.return|ruh bu kadar dinlenir]], büyüyle bile asla 60 saniyenin altında değil. Bu ayar bir [[gc.serverrules|sunucu kuralıdır]]."
+  }
+}

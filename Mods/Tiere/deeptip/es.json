@@ -1,0 +1,328 @@
+{
+  "$locale": "es",
+  "gc.tiere": {
+    "title": "Animales: correas, silbatos, cuidado de animales, comederos",
+    "short": "Mod GC para animales domados: llévalos con correa, dales órdenes con un clic o un silbato y hazlos más fuertes con Cuidado de animales.",
+    "body": "Llevas a los animales domados con una [[gc.tiere.leash|correa]], les das [[gc.tiere.commands|órdenes]] con un clic o con un [[gc.tiere.whistle|silbato para animales]] y los haces más fuertes con la habilidad [[gc.tiere.care|Cuidado de animales]]. Los animales criados reciben un [[gc.tiere.breedlevel|nivel de cría]] que sigue subiendo con la [[gc.tiere.animalxp|experiencia animal]]. Las cuentas atrás sobre animales y huevos (hasta 20 m) indican cuándo un animal quedará domado, nacerá, crecerá o eclosionará.\n\n- Correas: {gc_tiere_leash}, Cuidado de animales: {gc_tiere_care}\n- [[gc.futtertrog|Comederos]] en tres tamaños de los que comen los animales hambrientos\n- Con EpicLoot: [[gc.tiere.magic|encantamientos]] y [[gc.tiere.unique|piezas únicas]]\n- Construidos sobre ella: [[gc.tierarten]], [[gc.walkuerentransport|Transporte de valquirias]], [[gc.futterfolge|Orden de alimentación]], [[gc.zuchtgrenze|Límite de cría]]\n\nTodos los valores son [[gc.serverrules|reglas del servidor]]. [[gc.kern.stufe|Nivel]] 5 “GC”; mientras las correas o el Cuidado de animales estén activados, la mod suma un 5 % por jefe al [[gc.kern.bossscale|progreso de jefes]].",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Coste del portal para animales",
+    "short": "Llevar animales con correa por un portal cuesta recursos según su bioma de origen; ahora {gc_tiere_leash_portal_cost}.",
+    "body": "En el portal, una ventana muestra el coste total de todos los animales en tus [[gc.tiere.leash|correas]]; solo si eliges Sí pagas y cruzas. Si falta algo, el portal te dice qué es y te quedas donde estás. Los objetos bloqueados en rojo nunca se usan para pagar.\n\nPor animal, salvo que el servidor fije otra cosa:\n\n- Praderas (jabalí, gallina, ciervo, Nixe): 1 Cornamenta dura\n- Bosque negro (bjorn): 1 Corazón de surtling\n- Montaña (lobo): 1 Glándula congelada\n- Llanuras (luey, Vil): 1 Metal negro\n- Tierras Nubladas (liebre): 1 Núcleo negro\n- Tierra de Ceniza (Cenicerdo): 1 Núcleo fundido\n- Norte profundo (alce, foca): 1 Oro sanguino\n\nLas crías, las entradas de mazmorras y los animales dentro de una Piedra del alma son gratis.",
+    "aliases": [
+      "coste del portal",
+      "precio del portal"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Correas",
+    "short": "Con la correa en la mano, E sobre un animal domado: te sigue con la correa, se hace más fuerte y acepta órdenes con el clic.",
+    "body": "Hay una correa por bioma, que se elabora en el [[valheim.station.workbench|banco de trabajo]]: Piel de ciervo, Piel de trol, Piel de lobo, Piel de luey, Piel escamosa, Pellejo de cenicerdo y Piel de alce; a partir de la Piel de lobo, con barras de metal. Ponla en tu barra rápida o en la [[gc.tiere.leashbar|barra de correas]] y cógela con su tecla: E sobre un animal domado la ata o la quita; el clic izquierdo y el derecho dan [[gc.tiere.commands|órdenes]]. Cada correa sujeta a un animal, y en la barra rápida solo una correa sujeta a un animal.\n\n- Los animales con correa reciben la [[gc.tiere.leashbonus|bonificación de correa]].\n- Hasta dónde puede llegar el animal y cuándo se desgasta la correa: [[gc.tiere.length|longitud de la correa]] y [[gc.tiere.leashload|carga de la correa]].\n- [[gc.tiere.post|Ata]] a los animales a postes, vallas y paredes; también se pueden atar con correa las [[gc.tiere.young|crías]].\n- El animal te acompaña a través de portales y a las mazmorras: {gc_tiere_leash_portal}.\n- Si montas a tu animal con correa, la correa permanece puesta.\n\nAhora {gc_tiere_leash}. Desactivado: las correas y los silbatos ya no se pueden elaborar y no hacen nada; las existentes se conservan.",
+    "aliases": [
+      "correa",
+      "correas"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Cuidado de animales",
+    "short": "Nueva habilidad: los animales domados cercanos se hacen más fuertes, domar es más rápido y las crías heredan más. Ahora {gc_tiere_care}.",
+    "body": "Ganas experiencia al alimentar con comida que has soltado o recogido ({gc_tiere_care_feed}, cada {gc_tiere_care_feed_cd} por animal), al acariciar sin una correa en la mano ({gc_tiere_care_pet}, cada {gc_tiere_care_pet_cd} por animal), al domar ({gc_tiere_care_tame}), al criar ({gc_tiere_care_breed}) y cuando un animal con tu correa mata algo ({gc_tiere_care_kill} por nivel de la víctima).\n\nLos animales domados en un radio de {gc_tiere_care_radius} reciben más salud, daño, velocidad y curación, y domar es más rápido. Desde el nivel 75 son +20 % de salud, +10 % de daño, +5 % de velocidad, 5 de salud + 0,4 % por segundo y el triple de velocidad de doma. Cuenta el jugador con el Cuidado de animales más alto; un animal con correa recibe el de quien la sostiene. La lista de habilidades muestra tus bonificaciones; Alt+E sobre un animal domado muestra las suyas.\n\n- La **curación** solo actúa fuera de combate: cuando el animal no tiene objetivo y lleva 10 segundos sin haber sido golpeado ni haber golpeado nada.\n- **Contra los jefes**, todas las bonificaciones de un animal solo cuentan la mitad, para daño y defensa: niveles, correa, encantamientos, piedra del alma y las estrellas por encima de dos.\n\nAdemás, el Cuidado de animales abre huecos de la [[gc.tiere.leashbar|barra de correas]] y sube el [[gc.tiere.breedlevel|nivel de cría]] de las crías. Desactivado: sin experiencia, sin bonificaciones y sin niveles de cría.",
+    "aliases": [
+      "Cuidado de animales"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Longitud de la correa",
+    "short": "Cada correa tiene una longitud mínima y una máxima; más allá se estira, se desgasta y al final arrastra al animal.",
+    "body": "Mientras caminas, el animal mantiene la longitud mínima; cuando te detienes, se mueve libremente hasta el 90 % de la longitud máxima. Hasta la longitud máxima no se pierde nada de [[valheim.item.durability|resistencia]], ni siquiera al luchar. Hasta un 15 % más allá (el límite de tracción) la correa se estira y pierde por cada {gc_tiere_leash_interval} tanta resistencia como [[gc.tiere.leashload|carga de la correa]] tiene el animal. Más allá, arrastras al animal contigo, pero te mueves a la mitad de velocidad; si la correa no puede arrastrarlo, por ejemplo sobre un saliente profundo, se te escapa de la mano {gc_tiere_leash_slip} pasado el límite de tracción.\n\n- La longitud mínima y la máxima van de 2 y 5 m (Piel de ciervo) a 10 y 54,5 m (Piel de alce, [[valheim.item.quality|calidad]] 4); el tooltip las muestra como longitud.\n- Mayús + rueda del ratón acorta la correa que tienes en la mano hasta 1 m, y todas las zonas se reducen con ella. Acortada, se desgasta más cuando el animal tira y cede hasta su longitud normal para las órdenes.\n- Si la correa se rompe, el animal ha huido: no obedece a nadie hasta que lo vuelvas a atrapar con otra correa o con una reparada.",
+    "aliases": [
+      "longitud de la correa",
+      "longitud mínima",
+      "longitud máxima",
+      "límite de tracción"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Carga de la correa",
+    "short": "Con qué fuerza tira un animal de la correa: una correa demasiado estirada pierde esa resistencia en cada comprobación.",
+    "body": "Depende del tamaño, la fuerza y el peso del animal: gallina 0,5, jabalí 1, lobo 1,5, cenicerdo 2,5, alce 3, luey 3,5, las crías la mitad. Con [[gc.tierarten|GC_Tierarten]]: nixe y liebre 0,5, ciervo 1,5, foca 2, bjorn 3, Vil 3,5. Solo cuesta resistencia mientras la correa está estirada más allá de su longitud máxima ([[gc.tiere.length|longitud de la correa]]), y entonces una vez por cada {gc_tiere_leash_interval}.\n\nLos animales de otros mods se estiman a partir de sus datos del juego; los administradores pueden fijar valores propios en la configuración (`AnimalRules`). Con EpicLoot, el encantamiento Carga de la correa reduce el valor en pasos de 0,5, hasta 0,5 como mínimo.",
+    "aliases": [
+      "carga de la correa"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Bonificación de correa",
+    "short": "Los animales con correa tienen más salud y daño: de +10 % (Piel de ciervo) a +120 % (Piel de alce, calidad 4).",
+    "body": "Cada correa da al menos 1,25 veces la anterior, y cada nivel de [[valheim.item.quality|calidad]] algo más; el tooltip de la correa muestra el valor. La bonificación se aplica mientras el animal cuelga de una correa operativa o está [[gc.tiere.post|atado]] con ella, y se suma a las bonificaciones de [[gc.tiere.care|Cuidado de animales]]. La salud sube como salud máxima real y la proporción de salud actual se mantiene igual: atar con correa no cura.",
+    "aliases": [
+      "bonificación de correa"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Órdenes con la correa",
+    "short": "Con la correa en la mano, el clic izquierdo envía al animal a un punto y el clic derecho le hace atacar a un enemigo.",
+    "body": "Un animal solo acepta órdenes a partir del nivel {gc_tiere_leash_cmd_level} ([[gc.tiere.leash_cmd_level|nivel mínimo]]); tras cada orden hay una [[gc.tiere.leash_cmd_cooldown|pausa de órdenes]] de hasta {gc_tiere_leash_cmd_cooldown}. Mientras sostienes su correa, el aviso sobre el animal muestra si está listo.\n\n- Clic izquierdo: el animal va al punto al que apuntas, como mucho hasta donde la correa le deja moverse libremente, y espera allí. Por el camino no se distrae.\n- Clic derecho: el animal ataca al objetivo que miras si es un enemigo (ni jugadores ni animales domados), como mucho a {gc_tiere_leash_chase} del animal y al alcance de la correa. Lucha hasta que el enemigo muere o queda demasiado lejos.\n\nCon un [[gc.tiere.whistle|silbato para animales]] las órdenes valen para todos tus animales cercanos. Las crías solo atacan mientras [[gc.tierarten.species_young_fight|Las crías luchan]] esté activado (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Atar",
+    "short": "E sobre un poste, valla o pared ata allí a tu animal con correa; la correa queda en la pieza como un nudo.",
+    "body": "Con una correa en la mano, E sobre la pieza ata a su animal; sin correa en la mano, a todos tus animales con correa a tu alcance. El animal permanece dentro del radio de su correa y conserva la [[gc.tiere.leashbonus|bonificación de correa]]. El nudo de la correa solo pierde resistencia por daño directo, una cuarta parte de este, y se puede reparar con el martillo; si se destruye, el animal queda libre y la correa rota queda en el suelo.\n\nRecuperas la correa con E sobre el nudo o, con una correa en la mano, con E sobre el animal atado; si varios animales cuelgan de la pieza, aparece una selección. La correa va a una casilla libre de la [[gc.tiere.leashbar|barra de correas]], o a la barra rápida si ninguna correa de allí sujeta ya a un animal.",
+    "aliases": [
+      "nudo de la correa"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Barra de correas",
+    "short": "Cinco casillas extra a la derecha de la barra rápida para correas y silbatos; Alt+1 a Alt+5 las coge en la mano.",
+    "body": "Las casillas se abren con [[gc.tiere.care|Cuidado de animales]] en los niveles 1, 20, 40, 60 y 75; si Cuidado de animales está desactivado, todas están abiertas. Las correas y los silbatos caben en cualquier casilla, pero solo funcionan en las abiertas: allí una correa sujeta a su animal, y Alt+número coge la correa o el silbato en la mano. Junto con la única correa de la barra rápida, puedes guiar hasta seis animales.\n\n- Una correa que sujeta a un animal no se puede poner en una casilla bloqueada. Si baja tu Cuidado de animales, la correa se queda en su casilla, pero su animal queda libre.\n- Las correas tomadas de un poste solo van a casillas abiertas.\n- Al morir, la barra va a tu tumba. Cuando saqueas la tumba, cada pieza vuelve a su casilla anterior; lo que haya ahora allí pasa a tu inventario.\n\nArrastra las correas dentro y fuera en la pantalla del inventario; el banco de trabajo también las repara allí. En el inventario puedes arrastrar la barra por su borde, y la visualización en el juego se mueve con ella; un doble clic en el borde la devuelve a su sitio.",
+    "aliases": [
+      "barra de correas",
+      "casilla de correa"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Silbato para animales",
+    "short": "Con un silbato en la mano, los clics izquierdo y derecho valen a la vez para todos tus animales cercanos.",
+    "body": "Hay cuatro silbatos: madera noble en el [[valheim.station.workbench|banco de trabajo]], hierro, el [[gc.walkuerentransport.whistle|silbato de valquiria]] (solo con el transporte de valquirias) y llametal en la [[valheim.station.forge|forja]]. El silbido llega a los animales de tus correas y a todos [[gc.tiere.owner|tus propios animales]] dentro del alcance: madera noble 20 m, hierro 30 m, silbato de valquiria 40 m, llametal 50 m. El clic izquierdo los envía al objetivo, repartidos en círculo a su alrededor; los animales sin correa se quedan allí. El clic derecho hace que ataquen todos; después siguen como antes. Para cada animal valen las reglas de las [[gc.tiere.commands|órdenes]]; los animales atados y montados no hacen caso.\n\n- La [[gc.tiere.leash_cmd_cooldown|pausa de órdenes]] se acorta: madera noble −5 %, hierro −20 %, silbato de valquiria −35 %, llametal −50 %.\n- Cada animal que obedece es más rápido durante 5 s (de +3 % a +25 %), y mientras tanto su correa no sufre daño. Los [[gc.tiere.magic|encantamientos]] del silbato solo afectan a los animales con correa.\n- Después de cada silbido, el silbato queda bloqueado 5 s.\n\nLos silbatos funcionan desde la barra rápida y desde las casillas abiertas de la [[gc.tiere.leashbar|barra de correas]]. Silbatos para animales: {gc_tiere_leash_whistles}; necesitan que las correas estén activadas.",
+    "aliases": [
+      "silbato para animales",
+      "silbatos para animales",
+      "silbato",
+      "silbatos",
+      "silbido"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Crías con correa",
+    "short": "Cerdito, Lobo Cachorrillo, Cría de luey, polluelo, Cría de cenicerdo y Cervatillo de alce admiten correa, poste y caricias.",
+    "body": "Valheim no lo permite con las crías; con este mod te siguen con la correa como los adultos, con la mitad de [[gc.tiere.leashload|carga de la correa]]. Si una cría crece con la correa o en un poste, el adulto sigue con ella, nombre incluido. Solo atacan con [[gc.tierarten.species_young_fight|Las crías luchan]] de GC_Tierarten; si no, rechazan la orden de ataque.",
+    "aliases": [
+      "cría",
+      "crías"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Nivel de cría",
+    "short": "El nivel de un animal domado (Lvl tras el nombre) por cría y experiencia de combate; lo hace más fuerte de forma permanente.",
+    "body": "Una cría recibe un nivel aleatorio entre ¾ de la media de sus progenitores y el nivel del progenitor más alto, más hasta 25 niveles del [[gc.tiere.care|Cuidado de animales]] de su criador (los 25 completos desde Cuidado de animales 75). El criador es aquel cuya comida comió la madre por última vez, soltada o recogida; no tiene que estar presente en el parto. En los huevos, el nivel ya está guardado en el huevo, y los huevos de distinto nivel no se apilan.\n\n- Por cada 10 niveles, un animal tiene de forma permanente +4 % de salud, +2 % de daño, +1 % de velocidad y un poco más de curación, incluso sin jugadores cerca.\n- El nivel sigue subiendo con la [[gc.tiere.animalxp|experiencia animal]], hasta el máximo de 150 o, con [[gc.tierarten.maxlevel|GC_Tierarten]], el de su especie.\n- La pareja es el animal domado más cercano de la especie; con [[gc.futterfolge.partner|GC_Futterfolge]], la mejor pareja saciada.\n- Para probar, `gc_tierstufe` (consola, con devcommands) fija el nivel del animal bajo la mira.",
+    "aliases": [
+      "nivel de cría",
+      "nivel del animal"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Experiencia animal",
+    "short": "Los animales domados ganan experiencia en combate y suben de nivel; es el mismo nivel que el de la cría.",
+    "body": "Cada ataque que golpea a un enemigo da 1 de experiencia; una muerte suma {gc_tiere_care_xp_kill} veces el nivel de la víctima (sin estrella 1, con una estrella 2, con dos estrellas 3). Solo cuentan los monstruos y los animales salvajes, no los maniquíes de entrenamiento. Un nivel cuesta tanto como en las [[valheim.skill.overview|habilidades]] de armas de Valheim (1 en el nivel 1, 178 en el 50, 501 en el 100, 920 en el 150), y los animales aprenden a un ritmo de {gc_tiere_care_xp_factor} respecto a esas habilidades; también se aplica el ajuste del mundo de Valheim para las habilidades.\n\nAl subir de nivel aparece “Lvl X!” sobre el animal, y Alt+E muestra el progreso. Las ilusiones de Loki pasan su experiencia a su animal real; las invocaciones no reciben ninguna. Ahora {gc_tiere_care_xp}; la experiencia animal necesita [[gc.tiere.care|Cuidado de animales]].",
+    "aliases": [
+      "experiencia animal"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Sillas de montar",
+    "short": "Montar con correa y, con EpicLoot, sillas encantadas cuyos efectos actúan sobre la montura y el jinete al montar.",
+    "body": "Si montas a tu animal con correa, la correa permanece puesta y la [[gc.tiere.leashbonus|bonificación de correa]] sigue funcionando; mientras estás en la silla, la correa no tira, no se desgasta ni acepta órdenes. Si lo monta otra persona, la correa se quita.\n\nCon EpicLoot, las sillas de luey y de cenicerdo y las [[gc.tierarten.bearsaddle|sillas de montar de bjorn]] sortean los efectos de combate de los silbatos (sin brillo ni velocidad de ataque) más efectos propios para el [[valheim.stat.stamina|vigor]] de la montura. Al [[valheim.skill.ride|cabalgar]], la velocidad, la salud, la protección y el vigor actúan sobre la montura; el daño, los elementos, el robo de vida y el tambaleo, sobre tus golpes. Al ensillar, el objeto silla con su encantamiento pasa al animal y vuelve cuando la silla se cae. Las sillas también caen como botín (0,5 % por criatura), y existen [[gc.tiere.unique|sillas únicas]].",
+    "aliases": [
+      "silla de montar",
+      "sillas de montar"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Correas, silbatos y sillas de montar encantados",
+    "short": "Con EpicLoot se pueden encantar correas, silbatos para animales y sillas; sortean efectos animales propios en lugar de efectos de arma.",
+    "body": "Valen todas las vías de EpicLoot: encantar, mejorar, desencantar, sacrificar, runas y engastes. Como botín, cae con un 1 % por criatura una correa del bioma, en las Praderas y el Bosque negro como máximo épica.\n\n- Correas: efectos para la correa (alcance, resistencia, [[gc.tiere.leashload|carga de la correa]] …), para el animal (daño, salud, velocidad, mordiscos elementales, [[gc.tiere.obedience|Obediencia]], [[gc.tiere.revive|Retorno]] …) y para ti. Funcionan mientras la correa funciona y un animal cuelga de ella; en un nudo, solo Indestructible y resistencia.\n- [[gc.tiere.whistle|Silbatos]]: solo efectos de combate para los animales, durante 5 s en cada animal que obedece el silbato.\n- [[gc.tiere.saddle|Sillas de montar]]: solo al montar.\n- El daño y la velocidad de ataque del nivel, la correa, los encantamientos y la piedra del alma se suman. La curación se detiene en combate, solo el Robo de vida sigue actuando. La protección elemental actúa como máximo con un 75 %.\n\nLos efectos raros llevan una escala de estrellas fija propia: ★ Mordisco de fuego, de escarcha, de veneno y de espíritu, Trueno, Robo de vida, Velo de engaño, Disuasión, Ira de Fenrir y Cerdas doradas; ★★ Firmeza; ★★★ Retorno e Indestructible. Sin EpicLoot, los encantamientos se guardan pero no hacen nada.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Piezas únicas",
+    "short": "Correas, silbatos y sillas legendarios, míticos y ancestrales con efectos especiales fijos, solo con EpicLoot.",
+    "body": "Cada pieza lleva un nombre de la mitología nórdica, como Gleipnir, el Espejismo de Loki o Gjallarhorn, y efectos fijos, muchos de ellos únicos. EpicLoot solo la elige como botín o al encantar una vez que has derrotado a su jefe, y solo en una correa o silbato al menos tan buenos como exige ese jefe, o en la silla correspondiente. Las correas de especie solo funcionan con su especie; la de bjorn, solo mientras los [[gc.tierarten.species_tame_bjorn|bjorn sean domables]].\n\nPara probar, el comando de consola `gc_einzigartig` (con devcommands) coloca una pieza en tu inventario, por ejemplo `gc_einzigartig gleipnir 4` para calidad 4; sin argumentos, lista todas las piezas.",
+    "aliases": [
+      "correa de especie"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Obediencia",
+    "short": "Efecto de EpicLoot de una correa: mientras te mueves, el animal camina contigo y se distrae con menos facilidad.",
+    "body": "Con el 100 %, el animal no ataca a nadie por el camino. Por debajo, ataca más fácilmente a enemigos cercanos que a lejanos: la probabilidad es (100 % − Obediencia) × {gc_tiere_leash_chase} ÷ distancia, sorteada de nuevo cada 2 s. Mientras caminas, también deja la comida en el suelo con la probabilidad de su obediencia. Cuando te quedas quieto, lucha con normalidad, y siempre sigue una orden de ataque.",
+    "aliases": [
+      "Obediencia"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Retorno",
+    "short": "Efecto raro de EpicLoot de una correa: un golpe mortal no mata al animal, solo cae inconsciente un rato.",
+    "body": "Mientras está inconsciente, el animal es invisible, inmóvil, invulnerable y no es objetivo de los enemigos; entonces no se puede montar ni atar con correa. Después se levanta con la salud completa, pero la correa se quita. Átalo de nuevo con correa y el Retorno vuelve a funcionar. El efecto solo se sortea a partir de legendario, y cuanto mejor es la rareza, más corta es la inconsciencia.",
+    "aliases": [
+      "inconsciente"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Ilusiones de Loki",
+    "short": "La correa mítica Espejismo de Loki invoca una o dos ilusiones del animal que luchan a su lado (solo con EpicLoot).",
+    "body": "EpicLoot sortea cuántas hay una sola vez, al crear la correa. Una ilusión es una copia del animal con las mismas estrellas y el mismo nombre; te sigue y lucha con los valores animales de la correa, no suelta nada, no come ni se reproduce y no se puede atar con correa ni dar órdenes. Su experiencia va al animal real.\n\nUna ilusión muerta vuelve por sí sola tras {gc_tiere_leash_loki} mientras el animal esté en la correa. El tiempo sigue corriendo en la correa aunque vuelvas a atar al animal; Loki te avisa de cuánto falta cuando atas al animal y cuando muere una ilusión. Si la correa se quita, se ata a un poste o se guarda, las ilusiones desaparecen.",
+    "aliases": [
+      "Ilusiones de Loki",
+      "Ilusión de Loki"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Órdenes a partir del nivel del animal",
+    "short": "Un animal solo acepta órdenes con clic de correas y silbatos a partir de este nivel; ahora desde {gc_tiere_leash_cmd_level}.",
+    "body": "Es el [[gc.tiere.breedlevel|nivel de cría]] que aparece como Lvl tras el nombre. Los animales criados lo heredan; los recién domados tienen 0 y solo suben con la [[gc.tiere.animalxp|experiencia animal]] en combate. El límite solo se aplica mientras [[gc.tiere.care|Cuidado de animales]] esté activado; las órdenes rechazadas no inician ninguna pausa."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Pausa de órdenes",
+    "short": "Tras una orden, un animal espera hasta {gc_tiere_leash_cmd_cooldown} antes de aceptar la siguiente.",
+    "body": "La pausa se guarda en el animal, así que también se aplica tras volver a atarlo con correa y para otros jugadores. Es un 1 % más corta por cada 2 niveles del animal; desde el nivel 200 no hay pausa. Un [[gc.tiere.whistle|silbato para animales]] la acorta aún más, de −5 % (Madera noble) a −50 % (Llametal).",
+    "aliases": [
+      "pausa de órdenes"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Resistencia de las correas",
+    "short": "Resistencia base de las correas: la de Piel de ciervo tiene {gc_tiere_leash_durability}, cada una mejor, un múltiplo de ella.",
+    "body": "Piel de trol ×2, Piel de lobo ×3, Piel de luey ×4, Piel escamosa ×5, Pellejo de cenicerdo ×6, Piel de alce ×8. Cada nivel de [[valheim.item.quality|calidad]] añade la mitad de la resistencia base, así que la calidad 4 tiene 2,5 veces más. Solo pierde resistencia una correa demasiado estirada ([[gc.tiere.length|longitud de la correa]]) o un nudo al que golpean directamente; el [[valheim.station.workbench|banco de trabajo]] repara las correas y el martillo repara los nudos."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Vacilación al ponerse en marcha",
+    "short": "Cuando empiezas a andar, un animal con correa vacila un momento antes de seguirte: hasta {gc_tiere_care_delay}, según su nivel.",
+    "body": "El tiempo de espera se sortea de nuevo cada vez; mientras tanto, el animal sigue merodeando y la correa tira como siempre. Cuanto mayor sea el [[gc.tiere.breedlevel|nivel]] del animal, menos vacila; a partir del nivel {gc_tiere_care_delay_level} te sigue al instante. Un nuevo tiempo de espera solo llega cuando te has quedado quieto un momento. Sin Cuidado de animales, ningún animal vacila."
+  },
+  "gc.tiere.ride": {
+    "title": "Combate al montar",
+    "short": "El clic izquierdo, el derecho y el botón central hacen que tu montura ataque, A/D la gira sobre el sitio. Ahora {gc_tiere_ride}.",
+    "body": "En luey, cenicerdo, bjorn y [[gc.tierarten.unbjorn|Vil]]: el **clic izquierdo** es un ataque ligero, el **clic derecho** uno pesado y el **botón central del ratón** un tercero, contra el enemigo al que miras o, si no, hacia donde miras. El bjorn y el Vil muerden, saltan con un golpe contra el suelo y dan zarpazos; el luey muerde y pisotea (no tiene un tercer ataque); el cenicerdo muerde, se abalanza y embiste con la cabeza. Cada ataque tiene el tiempo de reutilización del animal y cuesta vigor de la montura: ligero {gc_tiere_ride_stamina}, pesado {gc_tiere_ride_stamina_heavy} de 240. La silla Hildisvíni (montura de guerra) ataca sin vigor y está lista de nuevo el doble de rápido.\n\n**A/D** gira la montura sobre el sitio cuando está parada y la dirige en movimiento; W, S y correr se quedan como en Valheim; para desmontar, solo con E; los botones del ratón, saltar y esquivar ya no te tiran. Montados, el bjorn y el Vil son un {gc_tiere_ride_bear_speed} % más rápidos y giran {gc_tiere_ride_bear_turn} veces más rápido; el luey sigue siendo pesado.\n\nDesactivado: como en Valheim, el clic izquierdo, el botón central del ratón, saltar y esquivar te hacen desmontar y el botón derecho del ratón gira al animal.",
+    "aliases": [
+      "combate al montar",
+      "combate montado"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Comederos",
+    "short": "Parte de GC_Tiere: comederos en tres tamaños para comida de animales; los animales hambrientos comen de ellos y se rellenan desde cofres.",
+    "body": "Un [[gc.futtertrog.trough|comedero]] es un cofre solo para comida de animales. Los animales hambrientos cercanos comen de él como si la comida estuviera en el suelo, tanto los domados como los salvajes que se están domando ([[valheim.tame.taming|domar]]). La comida del suelo tiene prioridad. Un comedero se rellena con la misma comida desde [[gc.futtertrog.refill|cofres cercanos]].\n\nCon [[gc.tiere|GC_Tiere]], quien puso la comida recibe la experiencia por alimentar ([[gc.tiere.care|Cuidado de animales]]); con [[gc.futterfolge|GC_Futterfolge]], su orden también se aplica en el comedero; con [[gc.tierarten|GC_Tierarten]], también comen de él el oso, la nixe, el ciervo, la liebre y la foca.\n\nTodos los valores son [[gc.serverrules|reglas del servidor]]. Los comederos pertenecen a [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|nivel]] 5 “GC”) y allí se pueden desactivar por separado; el servidor y todos los jugadores necesitan la mod.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Comedero",
+    "short": "Cofre solo para comida de animales del que comen los animales hambrientos: pequeño y mediano 2 huecos cada uno, grande 4.",
+    "body": "Lo construyes con el martillo en Decoración en el [[valheim.station.workbench|banco de trabajo]]. E lo abre como un cofre. Solo cabe lo que come algún animal: carne, pescado, bayas, setas, verduras, semillas, miel, etc.; rechaza todo lo demás, también al apilar todo y con el apilado automático de ValheimPlus.\n\n**Tamaños:** los animales pequeños solo llegan al comedero pequeño, los medianos también al mediano y los grandes a todos ([[gc.futtertrog.sizematch]]).\n- pequeño, un pesebre de madera sobre un comedero: para todos los animales; 10 de madera, 2 huecos\n- mediano, medio barril con aros de cobre sobre cuñas: para animales medianos y grandes; 10 de madera fina, 3 de cobre, 2 huecos\n- grande, dos medios barriles con aros de hierro sobre caballetes de madera: solo para animales grandes; 10 de madera fina, 4 clavos de bronce, 4 huecos\n\n**Comer:** un animal hambriento que no encuentra comida en el suelo busca el comedero más cercano dentro de su alcance ([[gc.futtertrog.search]]) que contenga algo que come y al que lleve un camino. Va hasta allí, come una pieza y queda saciado igual que con comida del suelo: domar, el apareamiento y la [[valheim.tame.breeding|cría]] funcionan como siempre. No come objetos fijados ([[gc.schloesser.itemlock|candados]]) y, mientras alguien tenga el comedero abierto, espera. Los animales con [[gc.tiere.leash|correa]] o en un [[gc.tiere.post|poste]] solo van a los comederos que alcanzan desde allí.\n\n**Multijugador:** la pieza siempre la toma el juego al que pertenece el comedero en ese momento, y solo después come el animal; así no se duplica nada y no se pierde nada.",
+    "aliases": [
+      "comedero",
+      "comederos",
+      "Comedero pequeño",
+      "Comedero mediano",
+      "Comedero grande"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Comederos",
+    "short": "Regla del servidor para los comederos, ahora {gc_futtertrog_enabled}. Desactivado: ya no se pueden construir y los existentes son cofres normales.",
+    "body": "Si esta [[gc.serverrules|regla del servidor]] está desactivada, todos los [[gc.futtertrog.trough|comederos]] desaparecen del martillo. Los que ya están construidos se quedan y conservan su contenido, pero son cofres normales: los animales no comen de ellos, no se rellena nada y cabe de todo.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "El tamaño del animal debe ser el del comedero",
+    "short": "Regla del servidor, ahora {gc_futtertrog_sizematch}: un animal come en el comedero de su tamaño y en todos los más pequeños.",
+    "body": "Mientras esta [[gc.serverrules|regla del servidor]] esté activada, no todos los animales llegan a todos los [[gc.futtertrog.trough|comederos]]: come en el comedero de su tamaño y en todos los más pequeños.\\n- **animales pequeños** solo en el comedero pequeño: gallinas, liebres, nixes y todas las crías hasta que crecen (pollitos, lechones, cachorros, crías de luey, crías de oso)\\n- **animales medianos** en el pequeño y el mediano: jabalíes, lobos, ciervos, focas\\n- **animales grandes** en los tres: lueyes, cenicerdos, osos, viles\\n\\nLos animales de otras mods se clasifican por el tamaño de su cuerpo. Con la regla desactivada, todos los animales comen en todos los comederos.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Alcance de la vista de los animales",
+    "short": "A qué distancia ve un animal hambriento un comedero: {gc_futtertrog_search} veces el radio de Valheim para comida.",
+    "body": "En Valheim cada animal busca comida dentro de su propio radio, cada 10 segundos mientras tiene hambre. Con 1 ve un [[gc.futtertrog.trough|comedero]] tan lejos como la comida del suelo; con más encuentra comederos más lejanos. Con el [[gc.futterfolge.enabled|orden de alimentación]], su alcance se suma para los animales domados, y su orden también se aplica en el comedero: los animales de la misma especie con mayor rango que lleguen al comedero reciben primero una pieza cada uno. El ciervo, la liebre y la foca con [[gc.tierarten|GC_Tierarten]] buscan en 10 m multiplicados por este valor. Siempre debe llevar un camino hasta allí. Este ajuste es una [[gc.serverrules|regla del servidor]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Rellenar desde cofres",
+    "short": "Los comederos se rellenan con la misma comida cada 10 segundos desde cofres a menos de {gc_futtertrog_refillrange}. Ahora {gc_futtertrog_refill}.",
+    "body": "Cada hueco de un [[gc.futtertrog.trough|comedero]] recuerda su comida. Cuando los animales lo vacían, se vuelve a llenar con exactamente esa comida hasta completar la pila, desde cofres dentro del radio ([[gc.futtertrog.refillrange]]), empezando por el más cercano. Si tú mismo sacas todo de un hueco, olvida su comida; si metes otra cosa, recuerda esa.\n\nNo se tocan los objetos fijados ([[gc.schloesser.itemlock|candados]]), los cofres con [[gc.schloesser.chestlock|cerradura de automatización]], los cofres que alguien tiene abiertos, otros comederos, carros y barcos, los cofres privados de otros y los cofres en zonas protegidas donde el constructor del comedero no tiene permiso. Se alimenta con la comida de quien metió ese tipo por última vez; si no, con la del constructor ([[gc.tiere.care|Cuidado de animales]]). Este ajuste es una [[gc.serverrules|regla del servidor]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Radio de los cofres",
+    "short": "Los comederos se rellenan desde cofres hasta {gc_futtertrog_refillrange} a su alrededor.",
+    "body": "Esta [[gc.serverrules|regla del servidor]] se aplica al [[gc.futtertrog.refill|rellenado]] de cada comedero, medido desde su centro hasta el cofre, de 2 a 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Una unidad se queda en el cofre",
+    "short": "Al rellenar se deja una pieza de cada tipo en cada cofre. Ahora {gc_futtertrog_keepone}.",
+    "body": "Así el cofre sigue sabiendo qué le corresponde, y apilar todo y ordenar devuelven ese tipo allí, igual que [[gc.kisten.keepone|una pieza se queda en el cofre]] de GC_Kisten. Una pieza fijada de ese tipo cuenta como esa. Este ajuste es una [[gc.serverrules|regla del servidor]] para el [[gc.futtertrog.refill|rellenado]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Dueños de animales",
+    "short": "Cada animal domado tiene dueño; correa, silbato y piedra del alma solo valen con tus animales y los de tu gremio.",
+    "body": "Un animal pertenece a quien lo domó con su comida; una cría, a su criador. Cualquiera puede alimentarlo y acariciarlo y así gana cariño, como mucho 100 por jugador y animal.\n\n- Alimentar da 5, acariciar 10, con las pausas del [[gc.tiere.care|Cuidado de animales]].\n- Al llegar a 100, el animal pertenece a su nuevo amigo. Cuando el dueño lo cuida, el cariño de todos los demás baja.\n- Mientras el dueño está desconectado, nada cambia. Los miembros de su gremio pueden usar el animal, pero nunca se lo quedan.\n- A un animal con una [[gc.seelenstein|piedra del alma]] no se le puede ganar; pertenece a quien lo invoca.\n- Alt+Mayús+E sobre un animal tuyo se lo regala al jugador que tienes al lado.\n\nEl dueño aparece en el animal, Alt+E muestra el cariño. /gc_tiere en el chat lista tus animales. Dueños de animales: {gc_tiere_owner}.",
+    "aliases": [
+      "Dueños de animales"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

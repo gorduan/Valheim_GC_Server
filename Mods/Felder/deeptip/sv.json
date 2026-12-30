@@ -1,0 +1,22 @@
+{
+  "$locale": "sv",
+  "gc.felder": {
+    "title": "Fält för grepen",
+    "short": "Staka ut ett fält med grepen: inuti hoppar förhandsvisningen till nästa lediga plats, och att hålla E planterar rad för rad.",
+    "body": "Välj ”Markera fält” i grepens byggmeny: vänsterklick sätter hörnpunkter, ett klick på startpunkten sluter fältet, högerklick tar tillbaka den sista punkten, och Esc kastar ritningen. När du sedan väljer ett frö hoppar förhandsvisningen inuti fältet till nästa lediga plats där växten kan gro, i rader parallella med den första kanten och så tätt som Valheim tillåter. Håller du E planteras en plats efter en annan, även medan du går, med Valheims eget klick: kostnader, [[valheim.stat.stamina|uthållighet]] och [[valheim.skill.farming|Jordbruk]] räknas som vanligt.\n\nAlla som håller en grep ser fälten; med ”Markera fält” valt tar ett högerklick på ett fält bort det efter en bekräftelse, och växterna står kvar. Modden ingår i GC Server ([[gc.kern.stufe|nivå]] 3 ”Vanilla+”) och fungerar bara om servern också har den; med PlantEasily planterar den inte automatiskt.",
+    "aliases": [
+      "Markera fält"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Slå på och av fält",
+    "short": "Två omkopplare: serverregeln tillåter fält på servern, och din egen omkopplare visar och använder dem åt dig.",
+    "body": "”Fält för grepen” är [[gc.serverrules|serverregeln]]: när den är av försvinner ”Markera fält” för alla, och fält varken visas eller planteras. ”Visa och plantera fält” under ”Fält: visning” gäller bara dig, och det gör även färg och opacitet för ytan ({gc_felder_fields_fill}) och kanten ({gc_felder_fields_line}); på natten dämpas färgen.\n\nServern bestämmer de övriga reglerna:\n- Vem som får ta bort fält: alla, skaparen och admins, skaparen med sina guildledare och admins, eller bara admins; utan en guildmod räknas inte guildledare\n- högst {gc_felder_fields_points} hörnpunkter per fält och kanter upp till {gc_felder_fields_edge} (0 = obegränsat)\n- planteringen når {gc_felder_fields_reach} runt dig, var {gc_felder_fields_interval} medan du håller E\n- avstånd för växter utan egen växtregel: buskar {gc_felder_fields_bush}, svampar {gc_felder_fields_mushroom}, övrigt {gc_felder_fields_other}\n- alltid: kanter får inte korsa varandra, fält får inte överlappa, och ingen hörnpunkt ligger mer än 100 m från mitten",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

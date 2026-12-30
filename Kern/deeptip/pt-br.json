@@ -1,0 +1,109 @@
+{
+  "$locale": "pt-br",
+  "gc.about": {
+    "title": "Mods GC",
+    "short": "Os mods da Gorduan Community: três pacotes, cada função é um mod próprio, tudo configurável no menu GC Option.",
+    "body": "Os mods GC são os mods de Valheim da Gorduan Community. Eles vêm em três pacotes: **GC Server**, **GC Client** e **ValheimPlusPlus**. Cada função deles é um pequeno mod próprio, com um [[gc.kern.stufe|nível]] que vai de Muito vanilla a GC; cada um pode ser [[gc.modswitch|desligado]] individualmente, e todos precisam do [[gc.kern]].\n\nTudo é configurado no menu [[gc.option]]. Os mods são gratuitos e têm licença MIT: qualquer pessoa pode usá-los, modificá-los e republicá-los.",
+    "aliases": [
+      "Mods GC",
+      "Mod GC",
+      "Gorduan Community"
+    ],
+    "see": [
+      "gc.option",
+      "gc.kern"
+    ]
+  },
+  "gc.option": {
+    "title": "GC Option",
+    "short": "O menu de configurações compartilhado de todos os mods GC, com um botão no menu de pausa e no menu principal.",
+    "body": "Você encontra o botão “GC Option” no menu de pausa e no menu principal, logo abaixo de “Configurações”; se quiser, uma [[gc.kern.menukey|tecla própria]] também abre o menu. A aba **Configurações** lista os mods GC ordenados por [[gc.kern.stufe|nível]], seguidos das configurações de todos os outros mods, e o campo de busca filtra por nome, descrição e mod. Nas abas **Mods** e **Perfis** você [[gc.modswitch|desliga mods]].\n\nSem a marca em “Mostrar regras do servidor” você vê apenas suas próprias configurações; com ela, vê também as [[gc.serverrules|regras do servidor]]. As alterações valem na hora, mas alguns mods só as assumem após uma reinicialização; todos os valores também ficam em `BepInEx/config`.",
+    "aliases": [
+      "GC Option"
+    ],
+    "see": [
+      "gc.serverrules",
+      "gc.modswitch"
+    ]
+  },
+  "gc.serverrules": {
+    "title": "Regras do servidor",
+    "short": "Configurações que o servidor define para todos: o valor dele sempre vale, e só administradores podem alterá-las.",
+    "body": "Uma regra do servidor é igual para todos os jogadores. O servidor envia o valor dela a quem se conecta e, enquanto você joga lá, ele substitui o valor da sua própria config. No menu [[gc.option]], as regras do servidor só aparecem com a marca em “Mostrar regras do servidor”; em um mundo, só um administrador do servidor pode alterá-las, e somente se o servidor tiver o mod.\n\nEm um mundo que você mesmo hospeda, você pode alterá-las. No menu principal você edita sua própria config, que vale assim que você hospedar um mundo.",
+    "aliases": [
+      "regras do servidor",
+      "regra do servidor"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.modswitch": {
+    "title": "Desligar mods",
+    "short": "Cada mod pode ser desligado individualmente: na aba “Mods” do GC Option ou, em um servidor, pelo arquivo aus.txt.",
+    "body": "Na aba **Mods** do menu [[gc.option]], cada mod instalado tem uma marca; desmarque-a e ele não será mais carregado após a próxima reinicialização pelo r2modman. Mods que precisam de um mod desligado são desligados junto, e o que o próprio menu precisa, como o [[gc.kern]], fica sempre ligado.\n\nA lista fica em `BepInEx/config/GC_Kern/aus.txt`, um GUID por linha; em um servidor, você insere os mods ali manualmente. Para desligar, é preciso o pré-carregador GC_ModSchalter em `BepInEx/patchers`; sem ele, as marcas ficam bloqueadas. Em **Perfis** você guarda quais mods estão desligados e carrega essas combinações novamente mais tarde.",
+    "aliases": [
+      "perfil de mods",
+      "perfis de mods"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.kern": {
+    "title": "Núcleo GC",
+    "short": "A base comum de todos os mods GC: o menu GC Option, os textos, o nível do servidor e a verificação de mods.",
+    "body": "O núcleo GC (GC_Kern) vem em todo pacote, e todo [[gc.about|mod GC]] precisa dele; ele próprio precisa do Jötunn e do [[deeptip.about|DeepTip]]. Ele fornece o menu [[gc.option]], os textos de todos os mods GC em alemão e inglês e o [[gc.modswitch|desligamento de mods individuais]], e registra as explicações de cada mod no DeepTip.\n\nSuas próprias configurações são o [[gc.kern.stufe|nível para mods de jogador]], a [[gc.kern.bossscale|progressão dos chefes]], a [[gc.kern.modcheck|verificação de mods]] e a [[gc.kern.menukey|tecla do GC Option]]. Você as encontra na seção “Núcleo GC”, abaixo dos níveis.",
+    "aliases": [
+      "Núcleo GC",
+      "GC_Kern"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.kern.stufe": {
+    "title": "Nível",
+    "short": "Cada mod GC tem um nível de 1 Muito vanilla a 5 GC; o servidor decide até qual nível os mods de jogador funcionam.",
+    "body": "Os níveis são 1 **Muito vanilla**, 2 **Vanilla**, 3 **Vanilla+**, 4 **GC leve** e 5 **GC**; eles indicam o quanto um mod se afasta do jogo normal e ordenam o menu [[gc.option]].\n\nOs mods GC que rodam no jogador se desligam em um servidor quando o nível deles está acima do limite dele; na linha deles aparece então “Desligado neste servidor”. O limite “Nível para mods de jogador” é uma [[gc.serverrules|regra do servidor]], atualmente definida como {gc_kern_stufe}; 0 significa automático, ou seja, o nível mais alto dos mods GC no servidor. O nível 1 sempre funciona, assim como todo mod com parte de servidor que o próprio servidor possui; um servidor sem o [[gc.kern|núcleo GC]] não define limite. A linha no menu mostra qual nível vale no momento.",
+    "aliases": [
+      "Nível para mods de jogador",
+      "Muito vanilla",
+      "GC leve"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.bossscale": {
+    "title": "Progressão dos chefes",
+    "short": "Os inimigos ficam mais fortes a cada chefe principal derrotado; quanto, depende dos mods ativos ou de um valor fixo.",
+    "body": "Para cada um dos oito chefes principais, de Eikthyr a Kall Fimbulbringer, que você derrotou, inimigos e chefes ficam mais fortes por uma porcentagem, somada: eles acertam você e seus animais domesticados com mais força e sofrem menos dano, como se tivessem mais vida. Vale o seu próprio progresso, com World Advancement Progression ou Guilds_Progress o estado deles, caso contrário o do mundo; isso vale no seu próprio mundo e em servidores com o [[gc.kern|núcleo GC]].\n\nO modo automático está {gc_kern_bossscale}: ele usa a maior compensação dos mods GC ativos, no mínimo 10% com EpicLoot, 0% como em Valheim sem mods que facilitam o jogo. Quando está desligado, vale um valor fixo, atualmente {gc_kern_bossscale_percent} por chefe; enquanto está ligado, esse valor fica bloqueado. Ambos são uma [[gc.serverrules|regra do servidor]], e a linha no menu mostra o que vale no momento.",
+    "aliases": [
+      "Progressão dos chefes"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.modcheck": {
+    "title": "Verificação de mods",
+    "short": "Compara seus mods com os do servidor ao se conectar e mostra o que está faltando ou diferente.",
+    "body": "Um servidor com o [[gc.kern|núcleo GC]] envia a lista de mods dele quando você se conecta. Se a conexão falhar, o menu principal mostra uma janela com os mods que estão faltando, os de outra versão e os que só rodam no seu lado (em geral inofensivos); um botão copia a lista, por exemplo para o Discord. Se, depois de entrar, faltarem mods do servidor, a janela aparece uma vez por sessão, e no jogo o comando de console `modcheck` a abre.\n\nAs duas exibições podem ser desligadas separadamente; a verificação vale só para você e está atualmente {gc_kern_modcheck}. Se o servidor a desligou, não há janela.",
+    "aliases": [
+      "Verificação de mods",
+      "Comparação de mods"
+    ],
+    "see": [
+      "gc.modswitch"
+    ]
+  },
+  "gc.kern.menukey": {
+    "title": "Tecla do GC Option",
+    "short": "Uma tecla própria abre e fecha o menu GC Option; sem ela, apenas o botão funciona.",
+    "body": "Para definir, clique no valor no menu [[gc.option]] e pressione a tecla desejada, também junto com Shift, Ctrl ou Alt, ou um dos botões do mouse de 3 a 7; clicar com o botão direito remove a atribuição, Esc cancela. A tecla funciona no menu principal e no jogo, mas não no chat, no console nem em outros campos de texto. No modo de um jogador, o jogo pausa enquanto o menu está aberto. A atribuição vale só para você.",
+    "aliases": [
+      "Tecla do GC Option"
+    ]
+  }
+}

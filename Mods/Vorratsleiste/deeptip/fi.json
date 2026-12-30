@@ -1,0 +1,34 @@
+{
+  "$locale": "fi",
+  "gc.vorratsleiste": {
+    "title": "Tarvikepalkki",
+    "short": "Repun alla {gc_vorratsleiste_slots} paikkaa vain ruoalle, juomille, meadille ja ammuksille.",
+    "body": "Repun näytössä reppupaikkojesi alla on rivi **Tarvikkeet:**, jossa on {gc_vorratsleiste_slots} paikkaa (palvelin asettaa 1–64, kahdeksan riviä kohti, sekä reppuun että vaatekaappiin). Sisään saa vain ruokaa, juomia ja meadia, nuolia, vasamia ja syöttejä; ei materiaaleja, panssareita eikä aseita. Oikea napsautus syö tai juo kuten repussa, ja jouset ja varsijouset ottavat ammuksia myös täältä, kun repussa ei ole sopivia. Palkilla ei ole omia näppäimiä: mitä taistelussa pitää saada nopeasti, kuuluu pikapalkkiin.\n\nPalkki lasketaan kantopainoosi ja se päätyy hautaan kuollessasi; kun keräät sen, kaikki palaa vanhalle paikalleen. Reseptit eivät ota mitään palkista, valmistusta varten laita ainekset reppuun. [[gc.outfit.wardrobe|Vaatekaapilla]] [[gc.outfit.sets|varustesarjat]] vaihtavat tarvikkeensa tämän palkin kanssa. Modi kuuluu GC Serveriin ([[gc.kern.stufe|taso]] 1), ja palvelin sekä kaikki pelaajat tarvitsevat sen.\n\nPaikkojen alla on kaksi painiketta. **Täytä** täyttää palkin pinot ensin avoimesta arkusta, sitten kantamalla olevista arkuista lähin ensin; tyhjät paikat täytetään vain avoimesta arkusta. **Varastoi** laittaa tarvikkeet avoimen arkun vastaaville pinoille, sitten kantamalla oleviin arkkuihin, joissa on jo kyseinen esine, loput avoimeen arkkuun. Kantaman ja suojeluskivitarkistuksen määrää ValheimPlus (Täytä kuten *Craft from Chest*, Varastoi kuten *Auto Stack*, ks. [[gc.stackfix|automaattipinon korjaus]]); ilman ValheimPlusia lasketaan vain avoin arkku. Arkku, jonka joku muu on juuri avannut, jää pois. [[gc.schloesser.itemlock|Lukitut esineet]] pysyvät paikoillaan, punaisella lukittuihin pinoihin ei tule lisää, ja [[gc.schloesser.chestlock|lukittuihin arkkuihin]] ei koskaan kosketa.",
+    "aliases": [
+      "tarvikkeet",
+      "tarvikepalkki"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Tarvikepalkki",
+    "short": "Palvelimen sääntö: tarvikepalkki ottaa vastaan tarvikkeita. Pois: voi enää vain tyhjentää.",
+    "body": "Tämä [[gc.serverrules|palvelimen sääntö]] on {gc_vorratsleiste_enabled}. Kun se on pois päältä, [[gc.vorratsleiste|tarvikepalkki]] ei ota enää mitään vastaan eikä anna ammuksia; mitä siinä on, voi ottaa ulos.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Täyttö jättää yhden arkkuun",
+    "short": "Palvelimen sääntö: Täytä ottaa jokaisesta arkusta jokaista lajia korkeintaan kaiken yhtä kappaletta lukuun ottamatta.",
+    "body": "Nyt {gc_vorratsleiste_keepone}. [[gc.vorratsleiste|Tarvikepalkkia]] täytettäessä jokaista lajia jää yksi kappale jokaiseen arkkuun, avoimeenkin. Näin arkku tietää edelleen, mitä sinne kuuluu, ja Varastoi ja lajittelu panevat lajin takaisin sinne. Lukitut esineet lasketaan tuoksi kappaleeksi. Asetus on [[gc.serverrules|palvelimen sääntö]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Näkyvät tarvikerivit",
+    "short": "Kuinka monta riviä tarvikepalkista reppu näyttää kerralla; loput vierityspalkilla.",
+    "body": "Tällä hetkellä {gc_vorratsleiste_visiblerows}. Reppu näyttää näin monta riviä [[gc.vorratsleiste|tarvikepalkista]] kerralla; muihin pääset vieressä olevalla vierityspalkilla tai hiiren rullalla. Jos avoin arkku ei muuten mahtuisi ruudulle, rivejä näytetään vähemmän, vähintään yksi. Asetus koskee vain sinua."
+  }
+}

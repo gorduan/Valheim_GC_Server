@@ -1,0 +1,19 @@
+{
+  "$locale": "nl",
+  "gc.spitzhacke": {
+    "title": "Houweel als wapen",
+    "short": "De middelste muisknop zwaait met elk houweel als met een strijdknots; linksklikken blijft delven.",
+    "body": "Met de middelste muisknop voert elk houweel de hoofdaanval van een bronzen strijdknots uit: dezelfde beweging, driehitscombo, bereik en [[valheim.stat.stamina|conditie]]. De schade is die van je houweel, {gc_spitzhacke_pickaxe_enemy} tegen vijanden en {gc_spitzhacke_pickaxe_ore} tegen erts en steen; de ertswaarde blijft normaal onder de 100 %, zodat de gevechtszwaai geen snellere manier is om te delven. Linksklikken blijft de normale delfzwaai.\n\nDe mod maakt deel uit van GC Server ([[gc.kern.stufe|level]] 4 “GC licht”), en de server en alle spelers hebben hem nodig. Zolang hij draait, telt hij mee met 1 % per baas voor de automatische modus van de [[gc.kern.bossscale|baasvoortgang]].",
+    "aliases": [
+      "Strijdknotszwaai"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Houweel: strijdknotszwaai",
+    "short": "Serverregel: gevechtszwaai van het houweel op de middelste muisknop. Uit: houwelen hebben weer geen secundaire aanval.",
+    "body": "Deze [[gc.serverrules|serverregel]] staat op {gc_spitzhacke_pickaxe}; hoe de zwaai werkt, wordt uitgelegd onder [[gc.spitzhacke]]. De server bepaalt ook de waarden, zodat iedereen met dezelfde getallen speelt:\n\n- Schade tegen vijanden: {gc_spitzhacke_pickaxe_enemy} van de houweelschade; de laatste slag van de combo telt dubbel, zoals bij een strijdknots\n- Schade tegen erts en steen: {gc_spitzhacke_pickaxe_ore}, bij elke slag van de combo hetzelfde"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "$locale": "it",
+  "gc.walkuerentransport": {
+    "title": "Trasporto della Valchiria (mod)",
+    "short": "Mod GC: una valchiria porta il tuo carretto carico per aria, anche un carico che non può passare dai portali.",
+    "body": "Fischia con il [[gc.walkuerentransport.whistle|fischietto della Valchiria]] accanto a un carretto: una valchiria lo [[gc.walkuerentransport.pickup|preleva]] e il tuo fischio successivo lo [[gc.walkuerentransport.delivery|chiama]] dove ti trovi. Nel mezzo c'è un [[gc.walkuerentransport.courier_raid|raid]] e, a richiesta, un [[gc.walkuerentransport.courier_easter|easter egg]].\n\nLa mod richiede [[gc.tiere|GC_Tiere]], perché il fischietto della Valchiria è uno dei fischietti per animali. Tutti i valori sono [[gc.serverrules|regole del server]]; [[gc.kern.stufe|livello]] 5 “GC”.",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Trasporto della Valchiria",
+    "short": "Fischia al carretto carico: una valchiria lo preleva, il fischio dopo lo chiama da te. Ora {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Prelievo]]: il carretto contiene {gc_walkuerentransport_courier_meat} Carne di Lox e {gc_walkuerentransport_courier_ymir} Carne di Ymir e fischi a non più di 1 m di distanza.\n- [[gc.walkuerentransport.courier_raid|Raid]] nel punto di prelievo: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Consegna]]: il tuo fischio successivo fa cadere il carretto ovunque ti trovi all'aperto.\n\nCosì viaggia anche un carico che non può passare dai portali ([[valheim.item.noteleport]]). Ogni giocatore può avere un carretto in aria e solo chi lo ha mandato può chiamarlo. Disattivo: niente prelievi e il fischietto della Valchiria non si può più creare.",
+    "aliases": [
+      "Trasporto della Valchiria"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Fischietto della Valchiria",
+    "short": "Il terzo dei quattro fischietti per animali (Metallo nero + Pietra del tuono, forgia); chiama anche la valchiria per il tuo carretto.",
+    "body": "Per gli animali funziona come un [[gc.tiere.whistle|fischietto per animali]] (pausa tra gli ordini −35%, +18% di velocità al fischio); inoltre gli animali che obbediscono infliggono per 5 s il 5% in più come [[valheim.damage.lightning|danno da fulmine]] e il 5% in meno di danno normale. A non più di 1 m da un carretto carico, o con un carretto in aria, chiama la valchiria al posto degli animali ([[gc.walkuerentransport.courier]]). Così facendo non si rompe; si può creare solo mentre il trasporto della Valchiria è attivo.",
+    "aliases": [
+      "fischietto della Valchiria",
+      "fischietti della Valchiria"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Prelievo",
+    "short": "Fischia a non più di 1 m dal tuo carretto con Carne di Lox e Carne di Ymir dentro: una valchiria lo porta via.",
+    "body": "Il carretto deve contenere {gc_walkuerentransport_courier_meat} Carne di Lox e {gc_walkuerentransport_courier_ymir} Carne di Ymir; la valchiria prende entrambe come compenso, il resto del carico arriva più tardi. Il carretto non deve essere trascinato né aperto, nessuno deve sedervisi sopra e non funziona nella zona protetta di un altro. Si fa buio, arriva un temporale e dopo 3 s un fulmine colpisce il carretto e infligge danno: allontanati dopo il fischio. Se la valchiria sta recuperando un altro carretto, il tuo aspetta in coda.\n\nPoi nel punto di prelievo inizia un [[gc.walkuerentransport.courier_raid|raid]]; solo quando è finito puoi far [[gc.walkuerentransport.delivery|consegnare]] il carretto.",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Consegna",
+    "short": "Il fischio successivo con il fischietto della Valchiria chiama il carretto: cade dal cielo e si frantuma, il carico finisce a terra.",
+    "body": "Funziona ovunque all'aperto, non nei dungeon, e solo quando il [[gc.walkuerentransport.courier_raid|raid]] dopo il prelievo è finito. Dopo il fischio un segno avverte sul terreno, dopo 3 s cade un fulmine, poi il carretto precipita esattamente lì: l'impatto infligge [[valheim.damage.blunt|danno contundente]] pari al peso del carretto, ridotto da armatura, [[valheim.combat.block|blocco]] e schivata. Quindi togliti di mezzo dopo il fischio. Gli animali addomesticati e gli edifici vengono risparmiati; la Carne di Lox e la Carne di Ymir la valchiria le ha tenute.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Raid dopo il prelievo",
+    "short": "Dopo il prelievo, al carretto inizia un raid attualmente possibile, anche senza edifici. Ora {gc_walkuerentransport_courier_raid}.",
+    "body": "Quali raid sono possibili lo decide Valheim in base ai boss sconfitti e al bioma. Valheim conosce un solo raid alla volta: se ne è già in corso uno, questo aspetta fino a 10 minuti; se al carretto non c'è più nessuno, salta. Il carretto si può [[gc.walkuerentransport.delivery|consegnare]] solo quando il raid è finito. Con l'[[gc.walkuerentransport.courier_easter|easter egg]] arrivano galline da battaglia. Disattivo: nessun raid e il carico è subito libero."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Easter egg",
+    "short": "Prelievo esagerato: guardiani, un gabbiano al posto della valchiria e galline da battaglia. Ora {gc_walkuerentransport_courier_easter}.",
+    "body": "Otto scene di rumore, fulmini, terremoti e fuoco nel cielo; sembrano pericolose, ma come al solito infligge danno solo l'unico fulmine. Poi si alzano tre guardiani con barre da boss: Nano grigio, Nano grigio spietato e Nano grigio sciamano, con due stelle e salute e danno doppi. Solo quando tutti e tre sono caduti un gabbiano porta via il carretto e il raid successivo è composto da galline da battaglia che colpiscono come cinghiali, attaccano solo i giocatori e non lasciano bottino. La consegna resta uguale.",
+    "aliases": [
+      "gallina da battaglia",
+      "galline da battaglia"
+    ]
+  }
+}

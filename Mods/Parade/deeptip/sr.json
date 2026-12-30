@@ -1,0 +1,16 @@
+{
+  "$locale": "sr",
+  "gc.parade": {
+    "title": "Odbrana sa vraćanjem",
+    "short": "Savršena odbrana vraća strele, bolce i čvrste projektile poput kamenja nazad onome ko ih je bacio.",
+    "body": "Ako [[valheim.combat.parry|pariraš]] projektil i [[valheim.combat.block|blok]] izdrži, novi projektil poleti od tebe ka mestu na kojem je bacač stajao u tom trenutku. Ne traži cilj: ko izbegne, nije pogođen. Nazad lete strele i bolci, i vatrene, otrovne i ledene strele (podesivo), kao i čvrsti projektili sa isključivo fizičkim oštećenjem, poput kamenja i gromada; vatrene kugle i druga magija nikad.\n\nMod je deo paketa GC Server ([[gc.kern.stufe|nivo]] 4 „GC light“), a server i svi igrači ga moraju imati. Dok radi, računa se sa 2 % po bossu za automatski režim [[gc.kern.bossscale|napretka bossova]].",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "Odbrana vraća projektile",
+    "short": "Pravilo servera: savršene odbrane vraćaju projektile. Isključeno: odbrane deluju kao u Valheimu.",
+    "body": "Ovo [[gc.serverrules|pravilo servera]] je {gc_parade_deflect}; kako vraćanje radi objašnjeno je pod [[gc.parade]]. Vrednosti ispod takođe zadaje server:\n\n- I strele i bolci: {gc_parade_deflect_arrows}. Uključeno, uvek lete nazad, uključujući vatrene, otrovne i ledene strele; isključeno, računaju se kao svi ostali projektili.\n- Faktor na prvobitno oštećenje projektila: {gc_parade_deflect_damage}"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$locale": "tr",
+  "gc.spitzhacke": {
+    "title": "Silah olarak kazma",
+    "short": "Orta fare tuşu herhangi bir kazmayı topuz gibi savurur; sol tık yine kazar.",
+    "body": "Orta fare tuşuyla her kazma, tunç topuzun ana saldırısını yapar: aynı hareket, üç vuruşluk kombo, erişim ve [[valheim.stat.stamina|enerji]]. Hasar kazmanın kendi hasarıdır; düşmanlara karşı {gc_spitzhacke_pickaxe_enemy}, cevhere ve kayaya karşı {gc_spitzhacke_pickaxe_ore}; cevher değeri normalde %100'ün altında kalır, böylece dövüş savurması daha hızlı bir kazma yolu olmaz. Sol tık normal kazma savurması olarak kalır.\n\nMod, GC Server'ın bir parçasıdır ([[gc.kern.stufe|seviye]] 4 “GC hafif”) ve sunucunun ve tüm oyuncuların buna ihtiyacı vardır. Çalışırken [[gc.kern.bossscale|boss ilerlemesinin]] otomatik modu için boss başına %1 ile sayılır.",
+    "aliases": [
+      "topuz savurması"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Kazma: topuz savurması",
+    "short": "Sunucu kuralı: kazmanın orta fare tuşundaki dövüş savurması. Kapalı: kazmaların yine ikincil saldırısı olmaz.",
+    "body": "Bu [[gc.serverrules|sunucu kuralı]] {gc_spitzhacke_pickaxe}; savurmanın nasıl çalıştığı [[gc.spitzhacke]] altında açıklanır. Sunucu değerleri de belirler, böylece herkes aynı sayılarla oynar:\n\n- Düşmanlara karşı hasar: kazma hasarının {gc_spitzhacke_pickaxe_enemy} kadarı; komboda son vuruş, topuzda olduğu gibi iki sayılır\n- Cevhere ve kayaya karşı hasar: {gc_spitzhacke_pickaxe_ore}, komboda her vuruş için aynı"
+  }
+}

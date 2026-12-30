@@ -1,0 +1,22 @@
+{
+  "$locale": "nl",
+  "gc.zuchtgrenze": {
+    "title": "Fokgrens (mod)",
+    "short": "GC-mod: meer dieren per gebied voordat het fokken stopt; dieren aan een lijn tellen minder.",
+    "body": "Valheim stopt het [[valheim.tame.breeding|fokken]] zodra te veel dieren van een soort bij elkaar staan. Deze mod verhoogt de grens ([[gc.zuchtgrenze.breed]]); met [[gc.tiere|GC_Tiere]] tellen dieren aan een lijn of aan een paal maar gedeeltelijk mee.\n\nAlle waarden zijn [[gc.serverrules|serverregels]]. [[gc.kern.stufe|Level]] 4 “GC licht”; zolang de mod aan staat, telt hij met 1 % per baas mee voor de [[gc.kern.bossscale|baasvoortgang]].",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Fokgrens",
+    "short": "Hoeveel dieren van een soort in de buurt mogen staan voordat er geen meer drachtig wordt. Nu {gc_zuchtgrenze_breed}.",
+    "body": "Valheim telt volwassen dieren en jongen van dezelfde soort in de omgeving, ook wilde, en laat alleen nakomelingen toe onder een grens per soort, bijvoorbeeld 4 wolven binnen 10 m. Hier geldt:\n\n- Grens: {gc_zuchtgrenze_breed_factor} de waarde van Valheim, bereik: {gc_zuchtgrenze_breed_radius} de waarde van Valheim\n- Een dier aan een lijn of aan een paal telt {gc_zuchtgrenze_breed_leashed} (met GC_Tiere).\n- Bij kippen tellen hennen en gelegde eieren, geen kuikens, met eigen waarden: grens {gc_zuchtgrenze_breed_chicken_factor} en bereik {gc_zuchtgrenze_breed_chicken_radius} de waarde van Valheim, een hen aan een lijn telt {gc_zuchtgrenze_breed_chicken_leashed}.\n\nUit: precies zoals in Valheim. De grenzen per soort staan bij het starten van de server in het logboek.",
+    "aliases": [
+      "Fokgrens"
+    ]
+  }
+}

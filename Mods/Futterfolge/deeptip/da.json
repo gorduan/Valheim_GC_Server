@@ -1,0 +1,34 @@
+{
+  "$locale": "da",
+  "gc.futterfolge": {
+    "title": "Fodringsrækkefølge (mod)",
+    "short": "GC-mod: tamme dyr opdager mad længere væk, og dyret med det højeste niveau spiser først.",
+    "body": "Modden sørger for, at de bedste dyr bliver fodret og parrer sig, når maden er knap ([[gc.futterfolge.enabled]]). Med [[gc.tiere|GC_Tiere]] tæller [[gc.tiere.breedlevel|avlsniveauet]], ellers Valheims stjerner; med GC_Tiere tæller den [[gc.futterfolge.partner|bedste partner]] også for avlen.\n\nAlle værdier undtagen rangvisningen er [[gc.serverrules|serverregler]]. [[gc.kern.stufe|Niveau]] 4 “GC let”; mens den er slået til, lægger modden 1 % pr. boss til [[gc.kern.bossscale|boss-fremskridt]].",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Fodringsrækkefølge",
+    "short": "Tamme dyr opdager mad {gc_futterfolge_range} så langt som i Valheim, hvis en vej fører derhen; højeste niveau spiser først.",
+    "body": "Sultne tamme dyr af samme art stiller sig i kø, efter niveau og derefter efter stjerner. Unger er en art for sig; fodrede dyr og dyr i kamp eller under en rytter stiller sig ikke i kø. Efter tur tager hvert dyr ét stykke af den nærmeste mad, det kan nå. Et dyr lader højere rangerede dyr spise først i højst {gc_futterfolge_wait}, derefter spiser det alligevel.\n\n- Drægtige til sidst: {gc_futterfolge_pregnant}\n- Vilde dyr, der er ved at blive tæmmet, opdager mad lige så langt væk, uden rækkefølge: {gc_futterfolge_wild}\n- Dyr i snor eller ved en pæl tæller kun for mad, de kan nå dér.\n\nLige nu {gc_futterfolge_enabled}. Fra: som i Valheim.",
+    "aliases": [
+      "fodringsrækkefølge",
+      "fodringsrang"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Bedste partner",
+    "short": "Med GC_Tiere bruger ungens niveau den bedst fodrede partner ved undfangelsen. Lige nu {gc_futterfolge_partner}.",
+    "body": "Når et dyr bliver drægtigt, husker det det højeste [[gc.tiere.breedlevel|avlsniveau]] blandt de fodrede partnere af sin art inden for parringsrækkevidde, i stedet for at tage det nærmeste dyr ved fødslen. Ud fra det og dets eget niveau slår GC_Tiere ungens niveau. Teksten på det drægtige dyr viser “Partner: niv. X”. Uden GC_Tiere findes der ingen avlsniveauer, og indstillingen vises ikke."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Vis fodringsrang",
+    "short": "Viser på et sultent tamt dyr, hvor det står i fodringsrækkefølgen; din egen indstilling, lige nu {gc_futterfolge_rank}.",
+    "body": "Teksten lyder f.eks. “Fodringsrang 2 af 5”, plus “Lader højere rangerede dyr spise først”, mens dyret venter. Denne indstilling gælder kun dig, ikke serveren. Selve rækkefølgen: [[gc.futterfolge.enabled]]."
+  }
+}

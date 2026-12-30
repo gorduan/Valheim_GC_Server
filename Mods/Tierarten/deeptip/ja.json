@@ -1,0 +1,197 @@
+{
+  "$locale": "ja",
+  "gc.tierarten": {
+    "title": "動物の種類と鞍",
+    "short": "GC Mod：種類ごとの最高レベル、誕生時の星、より多い戦利品、馴らせる動物の追加、熊の子、ヴァイル、熊の鞍。",
+    "body": "このModは[[gc.tiere|GC_Tiere]]を拡張するもので、GC_Tiereが必要です。動物の種類ごとに独自の[[gc.tierarten.maxlevel|最高レベル]]が設定され、幼獣には[[gc.tierarten.stars|星が1つ増える]]小さな確率があり、レベルのある動物は[[gc.tierarten.loot|より多くの戦利品]]をドロップします。オプションで、[[gc.tierarten.species_tame_bjorn|熊]]、[[gc.tierarten.species_tame_neck|ネック]]、[[gc.tierarten.species_tame_deer|鹿]]、[[gc.tierarten.species_tame_hare|野兎]]、[[gc.tierarten.species_tame_seal|アザラシ]]を馴らせるようになり、それぞれに専用の幼獣がいます（[[gc.tierarten.bearcub|熊の子]]と[[gc.tierarten.young|その他]]）。熊には[[gc.tierarten.unbjorn|ヴァイル]]と[[gc.tierarten.bearsaddle|鞍]]も加わります。さらに、[[gc.tierarten.species_young_fight|幼獣も戦える]]ようになり、馴らした動物は[[gc.tierarten.peace|同じ種類とは争いません]]。\n\nすべての値は[[gc.serverrules|サーバールール]]です。[[gc.kern.stufe|レベル]]は5「GC」で、リードまたは動物の世話がオンの間、このModは[[gc.kern.bossscale|ボス進行]]にボス1体につき5%を加算します。",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "種類ごとの最高レベル",
+    "short": "動物は繁殖と経験でこのレベルまで上がります。ロックスとヴァイルは300、狼と熊は200、その他は150です。",
+    "body": "この上限は、誕生時と卵の中の[[gc.tiere.breedlevel|繁殖レベル]]、[[gc.tiere.animalxp|動物の経験値]]によるレベルアップ、テストコマンド`gc_tierstufe`に適用されます。幼獣はその種類として数えられます。レベルが高いほど動物は強くなりますが、その上昇はゆるやかです。詳しくは[[gc.tierarten.species_cap]]をご覧ください。現在の値：\n\n- 狼 {gc_tierarten_species_max_wolf}、ロックス {gc_tierarten_species_max_lox}、猪 {gc_tierarten_species_max_boar}、雌鶏 {gc_tierarten_species_max_hen}\n- アスクスヴィン {gc_tierarten_species_max_asksvin}、ヘラジカ {gc_tierarten_species_max_moose}、熊 {gc_tierarten_species_max_bjorn}、ヴァイル {gc_tierarten_species_max_unbjorn}\n- ネック {gc_tierarten_species_max_neck}、鹿 {gc_tierarten_species_max_deer}、野兎 {gc_tierarten_species_max_hare}、アザラシ {gc_tierarten_species_max_seal}、その他の動物 {gc_tierarten_species_max_other}",
+    "aliases": [
+      "最高レベル"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "自分のレベル＋世話役の上限",
+    "short": "ボーナスの計算では、動物のレベルの半分と世話役の動物の世話を合わせた値がここまで反映されます。現在は{gc_tierarten_species_cap}です。",
+    "body": "世話役とは、リードにつながれた動物の持ち主のことです。そうでない場合は、近くにいて[[gc.tiere.care|動物の世話]]が最も高いプレイヤーです。動物自身の[[gc.tiere.breedlevel|繁殖レベル]]が高いほど、世話役が上乗せする分は小さくなります。上限が150で動物のレベルが300なら、上乗せはゼロです。高いレベルが強すぎにならないよう、レベルによるボーナスはすべて5/12倍で計算されます。[[gc.tiere.leashbonus|リードボーナス]]は、これとは別に加算されます。"
+  },
+  "gc.tierarten.species_star1": {
+    "title": "星の確率 0 → 1",
+    "short": "星のない幼獣や卵に、それでも星が1つ付く確率。現在は{gc_tierarten_species_star1}です。",
+    "body": "誕生のたびと、卵を産むときに抽選されます。繁殖した人にはメッセージで知らされます。詳しくは：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.species_star2": {
+    "title": "星の確率 1 → 2",
+    "short": "星1つの幼獣や卵に、星が2つ付く確率。現在は{gc_tierarten_species_star2}です。",
+    "body": "星が1つの母親の幼獣に適用され、卵を産むときにも適用されます。繁殖した人にはメッセージが届きます。詳しくは：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.stars": {
+    "title": "誕生時の星",
+    "short": "幼獣は母親の星を最大2つ受け継ぎます。星3〜5は、運と強い親が必要です。",
+    "body": "Valheimは母親の星を幼獣に与えますが、確実に受け継がれるのは最大2つです。母親に星がなければ、幼獣は{gc_tierarten_species_star1}の確率で星を1つ得ます。母親に星が1つあれば、{gc_tierarten_species_star2}の確率で2つになります。\n\n**星3〜5**は非常にまれで、両方の親が関係します。母親と、母親が妊娠したときに近くにいた、星が最も多いパートナーです。両方が、幼獣が得るはずの数の星をすでに持っている場合、確率は星3つが{gc_tierarten_species_star3}、星4つが{gc_tierarten_species_star4}、星5つが{gc_tierarten_species_star5}です。そうでなければ、星はそれより少なくなります。星が1つ足りない親がいるごとに確率は5分の1に下がり、2つ足りない場合は50分の1になります。\n\nこれらの確率はすべて、繁殖した人の[[gc.tiere.care|動物の世話]]で上がります（繁殖した人とは、母親が最後に食べたエサを与えた人です）。レベル50から2倍、レベル75から{gc_tierarten_species_star_skill}倍になります。さらに、幼獣が誕生時に持つレベル100ごとに2倍になります（[[gc.tiere.breedlevel|繁殖レベル]]）。この2つは掛け合わされ、どの確率も100%を超えることはありません。卵は、産むときに抽選されます。幼獣の星が想定より多い場合は、繁殖した人にメッセージが届き、そうでなければ30m以内の最寄りのプレイヤーに届きます。星3〜5は野生にも現れることがあります：[[gc.tierarten.species_wild_stars]]。星の効果については：[[valheim.tame.breeding]]。\n\nこれらの種類の動物は、星によって、その動物自身の大きさを基準に大きくなります。野生でも馴らしていても、幼獣でも同じです。星1つで5%、2つで15%、3つで30%、4つで50%、5つで75%大きくなり、色も一緒に変わります。色は星に合わせて決まった道筋で変わります。星が増えるごとに毛色が濃くなり、星2つからはどんどん赤くなり、星5つでは真っ赤で威圧的になります。他のすべての生き物では、星1つと2つはValheimと同じで、星3つからは同じ赤への変化が適用されます。コマンドを使えば星は最大15個まで付けられます。星6つからは、ボスのように上部に大きなバーで体力が表示され、色は黄色から緑、ターコイズ、青を経てピンクへと変わり、星15個では星5つのときの2倍の大きさになります。体力とダメージは、レベルが上がるごとに上がり続けます。星はすべて体力バーの上に表示されます。"
+  },
+  "gc.tierarten.loot": {
+    "title": "レベルに応じた戦利品の増加",
+    "short": "繁殖レベル50以上の動物は、死亡時に50%の確率で戦利品を2倍ドロップします。レベル300からは3倍です。",
+    "body": "基準になるのは[[gc.tiere.breedlevel|繁殖レベル]]です。Valheimの星はいつもどおり加算され、戦利品の項目ごとにドロップするのは最大100個までです。"
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "幼獣が戦う",
+    "short": "馴らした幼獣は、馴らした成獣と同じように敵を攻撃します。リードや笛の命令にも従います。現在は{gc_tierarten_species_young_fight}です。",
+    "body": "猪の子、狼の子、子ロックス、アスクスヴィンの幼体、ヘラジカの仔、[[gc.tierarten.bearcub|熊の子]]に適用され、ひよこには適用されません。同じレベルの成獣のダメージの{gc_tierarten_species_young_damage}を与えますが、体力と速度は幼獣のままです。プレイヤーや馴らした動物は攻撃しません。オフの場合、敵を探さず、攻撃命令も拒否します。",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "狼の最高レベル",
+    "short": "狼と狼の子は、繁殖と経験でこのレベルまで上がります。現在は{gc_tierarten_species_max_wolf}です。",
+    "body": "初期値は200で、ほとんどの動物より高く設定されています。レベルが高いと何が得られるかは：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "ロックスの最高レベル",
+    "short": "ロックスと子ロックスは、繁殖と経験でこのレベルまで上がります。現在は{gc_tierarten_species_max_lox}です。",
+    "body": "初期値は300で、ヴァイルと並んで最も高い上限です。レベルが高いと何が得られるかは：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "猪の最高レベル",
+    "short": "猪と猪の子は、繁殖と経験でこのレベルまで上がります。現在は{gc_tierarten_species_max_boar}です。",
+    "body": "初期値は150です。レベルが高いと何が得られるかは：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "鶏の最高レベル",
+    "short": "雌鶏とひよこは、繁殖と経験でこのレベルまで上がります。現在は{gc_tierarten_species_max_hen}です。",
+    "body": "初期値は150です。卵のレベルは、産まれた時点ですでにこの値で制限されています。レベルが高いと何が得られるかは：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "アスクスヴィンの最高レベル",
+    "short": "アスクスヴィンとアスクスヴィンの幼体は、繁殖と経験でこのレベルまで上がります。現在は{gc_tierarten_species_max_asksvin}です。",
+    "body": "初期値は150です。レベルが高いと何が得られるかは：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "ヘラジカの最高レベル",
+    "short": "ヘラジカとヘラジカの仔は、繁殖と経験でこのレベルまで上がります。現在は{gc_tierarten_species_max_moose}です。",
+    "body": "初期値は150です。レベルが高いと何が得られるかは：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "ヴァイルの最高レベル",
+    "short": "ヴァイルは経験でこのレベルまで上がります。現在は{gc_tierarten_species_max_unbjorn}です。",
+    "body": "初期値は300です。[[gc.tierarten.unbjorn|ヴァイル]]は熊からしか生まれず、そのレベルを引き継ぎ、その後も戦闘で上がり続けます。幼獣は生まれません。レベルが高いと何が得られるかは：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "その他の動物の最高レベル",
+    "short": "他のModの動物も含め、その他すべての馴らした動物がこのレベルまで上がります。現在は{gc_tierarten_species_max_other}です。",
+    "body": "初期値は150です。レベルが高いと何が得られるかは：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "熊を馴らせる",
+    "short": "熊は馴らしたり、リードでつないだり、乗ったりでき、子を産み、ヴァイルになることもあります。現在は{gc_tierarten_species_tame_bjorn}です。",
+    "body": "熊はハチミツとあらゆる種類の生肉を食べ、ベリー類は食べません。Valheimでの[[valheim.tame.taming|馴らし方]]と同様に、30分間、満腹で怯えていない状態が必要で、[[gc.tiere.care|動物の世話]]があればそれより短くなります。最後に食べたエサも関係します。ハチミツなら2倍の速さ（15分）、ロックス肉なら1.5倍の速さ（20分）で馴らせます。ロックス肉は、狼を含むすべての肉食動物に同様に効きます。馴らした熊は、野生の熊とは、相手が攻撃してくるかあなたが命令するまで[[gc.tierarten.peace|争いません]]。最高レベルは{gc_tierarten_species_max_bjorn}です。\n\n- 繁殖で[[gc.tierarten.bearcub|熊の子]]が生まれる\n- 腐った肉を食べると、熊は[[gc.tierarten.unbjorn|ヴァイル]]になる\n- [[gc.tierarten.bearsaddle|熊とヴァイルの鞍]]は鍛冶場で作れる\n\nオフ（初期値）の場合、熊はValheimと同じように振る舞い、鞍は作れません。"
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "ネックを馴らせる",
+    "short": "ネックは生魚を食べ、30分で馴らせます。リードでつないだり、繁殖させたりもできます。現在は{gc_tierarten_species_tame_neck}です。",
+    "body": "ネックの近く（10m以内）に生魚を投げます。ネックが空腹で、そこに魚がある間は、あなたから逃げず、火も恐れず、食べに行きます。その後はまた臆病になりますが、逃げている間も馴らす進行は続きます。6mより近づかないでください。近づくと攻撃してきて、馴らす進行が止まります。満腹であれば30分で馴れ、[[gc.tiere.care|動物の世話]]があればもっと早く馴れます。馴れたあとは二度と逃げません。馴らしたネックは[[gc.tierarten.young|子]]（ネックの子）を産み、他の馴らした動物と同様にリードでつなげます。最高レベルは{gc_tierarten_species_max_neck}です。オフ（初期値）の場合：Valheimと同じです。"
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "鹿を馴らせる",
+    "short": "鹿は地面のベリー類やキノコを食べ、馴らしたり、リードでつないだり、繁殖させたりできます。現在は{gc_tierarten_species_tame_deer}です。",
+    "body": "エサ：ラズベリー、ブルーベリー、キノコ。鹿はあなたから逃げます。エサを置いて距離を保つと、10m以内でそれを食べ、30分で馴れます。[[gc.tiere.care|動物の世話]]があれば早くなります。馴れたあとはもう逃げず、空腹になると自分でエサを探し、[[gc.tierarten.young|子鹿]]を産みます。攻撃はできず、攻撃命令も拒否します。最高レベルは{gc_tierarten_species_max_deer}です。オフ（初期値）の場合：Valheimと同じです。"
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "野兎を馴らせる",
+    "short": "野兎は地面のヨトゥンパフやニンジンを食べ、馴らしたり、リードでつないだり、繁殖させたりできます。現在は{gc_tierarten_species_tame_hare}です。",
+    "body": "エサ：ヨトゥンパフとニンジン。馴らすときも繁殖のときも同じです。野兎は[[valheim.biome.mistlands|霧の地]]に生息し、あなたから逃げます。エサを置いて距離を保つと、10m以内でそれを食べて馴れます。ヨトゥンパフなら30分、ニンジンなら半分の速さの60分で、[[gc.tiere.care|動物の世話]]があれば早くなります。馴れたあとはもう逃げず、[[gc.tierarten.young|子野兎]]を産みます。攻撃はできません。最高レベルは{gc_tierarten_species_max_hare}です。オフ（初期値）の場合：Valheimと同じです。"
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "アザラシを馴らせる",
+    "short": "極北のアザラシは地面の生魚を食べ、馴らしたり、リードでつないだり、繁殖させたりできます。現在は{gc_tierarten_species_tame_seal}です。",
+    "body": "アザラシは[[valheim.biome.deepnorth|極北]]に生息し、あなたから逃げます。魚を置いて距離を保つと、10m以内でそれを食べ、30分で馴れます。[[gc.tiere.care|動物の世話]]があれば早くなります。馴れたあとはもう逃げず、[[gc.tierarten.young|アザラシの子]]を産みます。攻撃はできません。最高レベルは{gc_tierarten_species_max_seal}です。オフ（初期値）の場合：Valheimと同じです。"
+  },
+  "gc.tierarten.bearcub": {
+    "title": "熊の子",
+    "short": "馴らした熊の子：大きさは3分の1、体力も3分の1で、100分後に熊になります。",
+    "body": "[[gc.tierarten.species_tame_bjorn|熊を馴らせる]]間、馴らした満腹の熊は、ロックスと同じように子を産みます。子は他の動物と同じように[[gc.tiere.breedlevel|繁殖レベル]]を引き継ぎ、リードでつなぐことができ、[[gc.tierarten.species_young_fight|幼獣が戦う]]がオンの間は、熊のダメージの{gc_tierarten_species_young_damage}で戦います。成長しても、レベル、名前、リードはそのままです。",
+    "aliases": [
+      "熊の子"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "ヴァイル（Unbjørn）",
+    "short": "熊が腐った肉を食べると、30分後にたいていは死にます。そうならなかった場合だけ、馴らしているかどうかにかかわらずヴァイルになります。",
+    "body": "これは[[gc.tierarten.species_tame_bjorn|熊を馴らせる]]間だけ起こります。{gc_tierarten_species_unbjorn_death}の確率で、熊は肉に耐えきれません。戦闘で倒れたときと同様に死亡し、戦利品をドロップします。そうでなければ変身します。レベル、星、名前、リード、杭、馴らした状態は引き継がれ、熊の鞍は外れて落ち、40m以内のプレイヤーにメッセージが届きます。近くに誰もいない場合は、その周辺が再び読み込まれた時点で熊が変身します。馴らしたヴァイルは、野生のものすべてを自分から攻撃しますが、プレイヤーや馴らした動物は決して攻撃しません。ヴァイルは熊と同様にハチミツや肉を食べ、馴らすことはできず、子も産みません。最高レベルは{gc_tierarten_species_max_unbjorn}で、[[gc.tierarten.bearsaddle|ヴァイルの鞍]]に乗って騎乗します。",
+    "aliases": [
+      "Unbjørn",
+      "Unbjorn"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "熊の鞍",
+    "short": "馴らした熊とヴァイル用の鞍。熊を馴らせる間だけ、鍛冶場で作れます。ロックスと同じように乗ります。",
+    "body": "- 熊の鞍：熊の毛皮5個、青銅10個\n- ヴァイルの鞍：ヴァイルリブケージ5個、熊の毛皮5個、黒い金属20個\n\n馴らした熊またはヴァイルに鞍を載せると、鞍ではなく体を見ていても、Eでその動物に乗れます。リードを手に持っているときは、Eはリードの操作のままです。鞍を付けた熊がヴァイルに変身すると、鞍は外れて落ちます。EpicLootがあれば、他のすべての[[gc.tiere.saddle|鞍]]と同じように、どちらもエンチャントできます。",
+    "aliases": [
+      "熊の鞍",
+      "ヴァイルの鞍"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "新しい種類の子",
+    "short": "馴らした鹿、野兎、アザラシ、ネックは子を産みます：子鹿、子野兎、アザラシの子、ネックの子。",
+    "body": "子は半分の大きさで体力も半分で、50分で成長して動物になります。子野兎は25分です。親と同じように馴れています。繁殖するのはその種類を馴らせる間だけで、他の動物と同様に[[gc.tiere.breedlevel|繁殖レベル]]を引き継ぎます。すべての[[gc.tiere.young|幼獣]]と同じように、リードでつなぐことができます。",
+    "aliases": [
+      "子鹿",
+      "子野兎",
+      "アザラシの子",
+      "ネックの子"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "繁殖で星3つ",
+    "short": "両親とも星3つのときに、星3つの子が生まれる確率。現在は{gc_tierarten_species_star3}です。",
+    "body": "親の星が1つ足りないと確率は5分の1に下がり、2つ足りないと50分の1になります。詳しくは：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.species_star4": {
+    "title": "繁殖で星4つ",
+    "short": "両親とも星4つのときに、星4つの子が生まれる確率。現在は{gc_tierarten_species_star4}です。",
+    "body": "星3つの親2頭では、その20分の1になります。詳しくは：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.species_star5": {
+    "title": "繁殖で星5つ",
+    "short": "両親とも星5つのときに、星5つの子が生まれる確率。現在は{gc_tierarten_species_star5}です。",
+    "body": "星4つの親2頭では、その20分の1になります。詳しくは：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "ワールドでの星3〜5",
+    "short": "ワールドに星2つで現れたものは、{gc_tierarten_species_wild_stars}の確率で星3つになります。",
+    "body": "ボスを除くすべての動物と敵に適用され、ワールドに出現するときが対象です（繁殖時は対象外）。星3つのうち10体に1体が星4つ、そのうちの10体に1体が星5つになります。Valheimは星で補正をかけます。体力は（星の数＋1）倍、ダメージは星1つにつき50%増、戦利品は（星の数＋1）倍です。星5つの敵は、体力が6倍、ダメージが3.5倍、戦利品が6倍になります。詳しくは：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "動物の世話と星",
+    "short": "動物の世話が75だと、繁殖によるすべての星の確率が{gc_tierarten_species_star_skill}倍になります。",
+    "body": "動物の世話50から繁殖によるすべての星の確率が2倍になり、75からはこの係数が適用されます。どの確率も100%を超えることはありません。基準になるのは繁殖した人、つまり母親が最後に食べたエサを与えた人です。詳しくは：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.peace": {
+    "title": "同じ種類とは争わない",
+    "short": "馴らした動物は、同じ種類の野生動物がプレイヤーや馴らした動物を攻撃するか、あなたが命令するまで、その野生動物を放っておきます。",
+    "body": "馴らした動物は、同じ種類の野生動物を自分から攻撃せず、野生動物のほうも馴らした動物を放っておきます。これは狼や熊を含む、馴らしたすべての動物に当てはまります。幼獣もその種類として数えられます。\n\n野生動物がプレイヤーや馴らした動物を攻撃した場合は、30秒間敵になります。その種類の馴らした動物のうち、20m以内にいるものがその動物に向かっていきます。[[gc.tiere.leash|リード]]や[[gc.tiere.whistle|笛]]による「攻撃」命令では、いつでも攻撃します。他の種類の野生動物は、Valheimと同様に敵のままです。",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "骸骨と訓練用ダミー",
+    "short": "サーバールール：近くに敵がいないとき、召喚した骸骨が訓練用ダミーを攻撃する。",
+    "body": "現在は{gc_tierarten_species_skeleton_dummy}。近くに敵がいないとき、召喚した骸骨は15 m以内の訓練用ダミーを攻撃し、そのヒットで[[valheim.skill.bloodmagic|血の魔術]]が鍛えられる。その代わり、ダミーから受ける攻撃は2倍になり、ダミーの攻撃を受けるたびに10秒間は回復しない。この設定は[[gc.serverrules|サーバールール]]だ。"
+  }
+}

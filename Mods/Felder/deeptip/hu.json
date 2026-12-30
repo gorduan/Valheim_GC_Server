@@ -1,0 +1,22 @@
+{
+  "$locale": "hu",
+  "gc.felder": {
+    "title": "Parcellák a gereblyéhez",
+    "short": "Jelölj ki parcellát a gereblyével: benne az előnézet a következő szabad helyre ugrik, és az E nyomva tartása sorról sorra ültet.",
+    "body": "Válaszd a „Parcella kijelölése” lehetőséget a gereblye építési menüjében: a bal kattintás sarokpontokat tesz le, a kezdőpontra kattintás lezárja a parcellát, a jobb kattintás visszavonja az utolsó pontot, az Esc pedig elveti a rajzot. Ha ezután kiválasztasz egy magot, a parcellán belül az előnézet a következő szabad helyre ugrik, ahol a növény megnőhet, az első éllel párhuzamos sorokban, olyan sűrűn, ahogy a Valheim megengedi. Az E nyomva tartása egyik helyről a másikra ültet, járás közben is, a Valheim saját kattintásával: a költségek, a [[valheim.stat.stamina|kitartás]] és a [[valheim.skill.farming|Földművelés]] a megszokott módon számítanak.\n\nMinden gereblyét tartó játékos látja a parcellákat; a „Parcella kijelölése” kiválasztásakor egy parcellán jobb gombbal kattintva megerősítés után törölheted, a növények maradnak. A mod a GC Server része ([[gc.kern.stufe|szint]] 3 „Vanilla+”), és csak akkor működik, ha a szerveren is megvan; a PlantEasilyvel nem ültet automatikusan.",
+    "aliases": [
+      "Parcella kijelölése"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Parcellák be- és kikapcsolása",
+    "short": "Két kapcsoló: a szerverszabály engedélyezi a parcellákat a szerveren, a saját kapcsolód pedig megmutatja és használja őket nálad.",
+    "body": "A „Parcellák a gereblyéhez” a [[gc.serverrules|szerverszabály]]: ha ki van kapcsolva, a „Parcella kijelölése” mindenkinél eltűnik, a parcellákat pedig nem mutatja és nem ülteti senki. A „Parcellák: megjelenítés” alatti „Parcellák mutatása és ültetése” csak rád vonatkozik, ahogy a terület ({gc_felder_fields_fill}) és az él ({gc_felder_fields_line}) színe és átlátszatlansága is; éjszaka a szín tompított.\n\nA többi szabályt a szerver adja meg:\n- Ki távolíthat el parcellákat: bárki, a létrehozó és az adminok, a létrehozó a gildavezetőivel és az adminokkal, vagy csak az adminok; gildamod nélkül a gildavezetők nem számítanak\n- parcellánként legfeljebb {gc_felder_fields_points} sarokpont és legfeljebb {gc_felder_fields_edge} hosszú élek (0 = korlátlan)\n- az ültetés {gc_felder_fields_reach} körzetben hat körülötted, {gc_felder_fields_interval} időközönként, amíg az E-t nyomva tartod\n- távolság a saját növekedési szabály nélküli növényeknél: bokrok {gc_felder_fields_bush}, gombák {gc_felder_fields_mushroom}, egyéb {gc_felder_fields_other}\n- mindig: az élek nem keresztezhetik egymást, a parcellák nem fedhetik egymást, és egyetlen sarok sem lehet 100 m-nél messzebb a középponttól",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

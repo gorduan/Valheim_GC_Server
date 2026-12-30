@@ -1,0 +1,22 @@
+{
+  "$locale": "da",
+  "gc.felder": {
+    "title": "Marker til kultivatoren",
+    "short": "Afmærk en mark med kultivatoren: Forhåndsvisningen hopper til næste ledige plads, og E holdt nede planter række for række.",
+    "body": "Vælg “Afmærk mark” i kultivatorens byggemenu: Venstreklik sætter hjørnepunkter, et klik på startpunktet lukker marken, højreklik tager det sidste punkt tilbage, og Esc forkaster tegningen. Når du så vælger et frø, hopper forhåndsvisningen inde i marken til det næste ledige sted, hvor planten kan vokse, i rækker parallelle med den første kant og så tæt, som Valheim tillader. Hold E nede for at plante ét sted efter det andet, også mens du går, med Valheims eget klik: omkostninger, [[valheim.stat.stamina|energi]] og [[valheim.skill.farming|Landbrug]] tæller som sædvanlig.\n\nAlle, der holder en kultivator, ser markerne; med “Afmærk mark” valgt fjerner et højreklik på en mark den efter en bekræftelse, og planterne bliver stående. Modden er en del af GC Server ([[gc.kern.stufe|niveau]] 3 “Vanilla+”) og virker kun, hvis serveren også har den; med PlantEasily planter den ikke automatisk.",
+    "aliases": [
+      "Afmærk mark"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Slå marker til og fra",
+    "short": "To kontakter: serverreglen tillader marker på serveren, og din egen kontakt viser og bruger dem for dig.",
+    "body": "“Marker til kultivatoren” er [[gc.serverrules|serverreglen]]: Er den slået fra, forsvinder “Afmærk mark” for alle, og marker vises og plantes ikke. “Vis og plant marker” under “Marker: visning” gælder kun dig, og det samme gælder farve og gennemsigtighed for fladen ({gc_felder_fields_fill}) og kanten ({gc_felder_fields_line}); om natten dæmpes farven.\n\nServeren fastsætter de øvrige regler:\n- Hvem der må fjerne marker: alle, skaberen og admins, skaberen med sine guildeledere og admins, eller kun admins; uden en guild-mod tæller guildeledere ikke\n- højst {gc_felder_fields_points} hjørnepunkter pr. mark og kanter op til {gc_felder_fields_edge} (0 = uendelig)\n- plantning når {gc_felder_fields_reach} omkring dig, hver {gc_felder_fields_interval}, mens du holder E nede\n- afstand for planter uden egen vækstregel: buske {gc_felder_fields_bush}, svampe {gc_felder_fields_mushroom}, andet {gc_felder_fields_other}\n- altid: kanter må ikke krydse hinanden, marker må ikke overlappe, og intet hjørne ligger mere end 100 m fra midten",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

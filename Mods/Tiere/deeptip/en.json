@@ -1,11 +1,17 @@
 {
   "$locale": "en",
   "gc.tiere": {
-    "title": "Animals: leashes, whistles, animal care",
+    "title": "Animals: leashes, whistles, animal care, feeding troughs",
     "short": "GC mod for tamed animals: lead them on a leash, command them by click or whistle and make them stronger with Animal Care.",
-    "body": "You lead tamed animals on a [[gc.tiere.leash|leash]], give them [[gc.tiere.commands|orders]] with a click or an [[gc.tiere.whistle|animal whistle]] and make them stronger with the [[gc.tiere.care|Animal Care]] skill. Bred animals get a [[gc.tiere.breedlevel|breeding level]] that keeps rising through [[gc.tiere.animalxp|animal experience]]. Countdowns above animals and eggs (within 20 m) show when an animal will be tame, be born, grow up or hatch.\n\n- Leashes: {gc_tiere_leash}, Animal Care: {gc_tiere_care}\n- With EpicLoot: [[gc.tiere.magic|enchantments]] and [[gc.tiere.unique|unique pieces]]\n- Built on top of it: [[gc.tierarten]], [[gc.walkuerentransport|Valkyrie transport]], [[gc.futterfolge|Feeding order]], [[gc.zuchtgrenze|Breeding limit]]\n\nAll values are [[gc.serverrules|server rules]]. [[gc.kern.stufe|Level]] 5 “GC”; while leashes or Animal Care are on, the mod adds 5 % per boss to the [[gc.kern.bossscale|boss progression]].",
+    "body": "You lead tamed animals on a [[gc.tiere.leash|leash]], give them [[gc.tiere.commands|orders]] with a click or an [[gc.tiere.whistle|animal whistle]] and make them stronger with the [[gc.tiere.care|Animal Care]] skill. Bred animals get a [[gc.tiere.breedlevel|breeding level]] that keeps rising through [[gc.tiere.animalxp|animal experience]]. Countdowns above animals and eggs (within 20 m) show when an animal will be tame, be born, grow up or hatch.\n\n- Leashes: {gc_tiere_leash}, Animal Care: {gc_tiere_care}\n- [[gc.futtertrog|Feeding troughs]] in three sizes that hungry animals eat from\n- With EpicLoot: [[gc.tiere.magic|enchantments]] and [[gc.tiere.unique|unique pieces]]\n- Built on top of it: [[gc.tierarten]], [[gc.walkuerentransport|Valkyrie transport]], [[gc.futterfolge|Feeding order]], [[gc.zuchtgrenze|Breeding limit]]\n\nAll values are [[gc.serverrules|server rules]]. [[gc.kern.stufe|Level]] 5 “GC”; while leashes or Animal Care are on, the mod adds 5 % per boss to the [[gc.kern.bossscale|boss progression]].",
     "aliases": ["GC_Tiere"],
     "see": ["gc.about", "gc.modswitch"]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Portal cost for animals",
+    "short": "Taking leashed animals through a portal costs resources by their home biome; currently {gc_tiere_leash_portal_cost}.",
+    "body": "At the portal a window shows the total cost for all animals on your [[gc.tiere.leash|leashes]]; only with Yes do you pay and step through. If something is missing, the portal names it and you stay where you are. Red-locked items never pay.\n\nPer animal, unless the server sets something else:\n\n- Meadows (boar, hen, deer, neck): 1 Hard Antler\n- Black Forest (bear): 1 Surtling Core\n- Mountain (wolf): 1 Freeze Gland\n- Plains (lox, Vile): 1 Black Metal\n- Mistlands (hare): 1 Black Core\n- Ashlands (Asksvin): 1 Molten Core\n- Deep North (moose, seal): 1 Bloodgold\n\nYoung animals, dungeon entrances and animals inside a soulstone are free.",
+    "aliases": ["portal cost"]
   },
   "gc.tiere.leash": {
     "title": "Leashes",
@@ -17,14 +23,14 @@
   "gc.tiere.care": {
     "title": "Animal Care",
     "short": "New skill: tamed animals near you grow stronger, taming is faster and young animals inherit more. Currently {gc_tiere_care}.",
-    "body": "You gain experience for feeding with food you dropped or picked ({gc_tiere_care_feed}, every {gc_tiere_care_feed_cd} per animal), petting without a leash in hand ({gc_tiere_care_pet}, every {gc_tiere_care_pet_cd} per animal), taming ({gc_tiere_care_tame}), breeding ({gc_tiere_care_breed}) and when an animal on your leash kills something ({gc_tiere_care_kill} per level of the victim).\n\nTamed animals within {gc_tiere_care_radius} of you get more health, damage, speed and healing, and taming is faster; at level 100 that is +42 % health, +21 % damage, +10 % speed, 5 health + 0.42 % per second and three times the taming speed. The player with the highest level nearby counts, and a leashed animal gets its holder's level. The skill list shows your bonuses, Alt+E on a tamed animal shows its bonuses.\n\nAnimal Care also opens slots of the [[gc.tiere.leashbar|leash bar]], shortens the [[gc.tiere.leash_cmd_cooldown|command pause]] and the [[gc.tiere.care_delay|hesitation]] and raises the [[gc.tiere.breedlevel|breeding level]] of young animals. Off: no experience, no bonuses and no breeding levels.",
+    "body": "You gain experience for feeding with food you dropped or picked ({gc_tiere_care_feed}, every {gc_tiere_care_feed_cd} per animal), petting without a leash in hand ({gc_tiere_care_pet}, every {gc_tiere_care_pet_cd} per animal), taming ({gc_tiere_care_tame}), breeding ({gc_tiere_care_breed}) and when an animal on your leash kills something ({gc_tiere_care_kill} per level of the victim).\n\nTamed animals within {gc_tiere_care_radius} get more health, damage, speed and healing, and taming is faster. From level 75 that is +20 % health, +10 % damage, +5 % speed, 5 health + 0.4 % per second and three times the taming speed. The player with the highest animal care counts; a leashed animal gets its holder's. The skill list shows your bonuses, Alt+E on a tamed animal shows its bonuses.\n\n- **Healing** works only out of combat: when the animal has no target and has neither been hit nor hit anything for 10 seconds.\n- **Against bosses** all bonuses of an animal count only half, for damage and defence: levels, leash, enchantments, soul stone and the stars above two.\n\nAnimal Care also opens slots of the [[gc.tiere.leashbar|leash bar]] and raises the [[gc.tiere.breedlevel|breeding level]] of young animals. Off: no experience, no bonuses and no breeding levels.",
     "aliases": ["Animal Care"],
     "see": ["gc.tiere.animalxp", "valheim.skill.overview", "valheim.tame.taming"]
   },
   "gc.tiere.length": {
     "title": "Leash length",
     "short": "Every leash has a minimum and a maximum length; beyond that it stretches, wears and finally drags the animal along.",
-    "body": "While you walk, the animal keeps to the minimum length; while you stand, it roams freely up to 90 % of the maximum length. Up to the maximum length nothing costs [[valheim.item.durability|durability]], fighting included. Up to 15 % beyond it (the pull limit) the leash stretches and loses as much durability per {gc_tiere_leash_interval} as the animal has [[gc.tiere.leashload|leash load]]. Beyond that you drag the animal along but move at half speed; if the leash cannot pull it, for example over a deep ledge, it slips out of your hand {gc_tiere_leash_slip} past the pull limit.\n\n- Minimum and maximum length range from 2 and 5 m (Deer Hide) to 10 and 27.25 m (Moose Hide, [[valheim.item.quality|quality]] 4); the tooltip shows them as length.\n- Shift + mouse wheel shortens the leash in your hand down to 1 m, and all zones shrink with it. Shortened, it wears faster when the animal tugs and gives way up to its normal length for orders.\n- If the leash snaps, the animal has escaped: it obeys no one until you catch it again with another or a repaired leash.",
+    "body": "While you walk, the animal keeps to the minimum length; while you stand, it roams freely up to 90 % of the maximum length. Up to the maximum length nothing costs [[valheim.item.durability|durability]], fighting included. Up to 15 % beyond it (the pull limit) the leash stretches and loses as much durability per {gc_tiere_leash_interval} as the animal has [[gc.tiere.leashload|leash load]]. Beyond that you drag the animal along but move at half speed; if the leash cannot pull it, for example over a deep ledge, it slips out of your hand {gc_tiere_leash_slip} past the pull limit.\n\n- Minimum and maximum length range from 2 and 5 m (Deer Hide) to 10 and 54.5 m (Moose Hide, [[valheim.item.quality|quality]] 4); the tooltip shows them as length.\n- Shift + mouse wheel shortens the leash in your hand down to 1 m, and all zones shrink with it. Shortened, it wears faster when the animal tugs and gives way up to its normal length for orders.\n- If the leash snaps, the animal has escaped: it obeys no one until you catch it again with another or a repaired leash.",
     "aliases": ["leash length", "minimum length", "maximum length", "pull limit"],
     "see": ["gc.tiere.care_delay"]
   },
@@ -43,7 +49,7 @@
   "gc.tiere.commands": {
     "title": "Leash orders",
     "short": "With the leash in hand, left click sends the animal to a spot and right click makes it attack an enemy.",
-    "body": "An animal only takes orders from level {gc_tiere_leash_cmd_level} on ([[gc.tiere.leash_cmd_level|minimum level]]); after every order there is a [[gc.tiere.leash_cmd_cooldown|command pause]] of up to {gc_tiere_leash_cmd_cooldown}. While you hold its leash, the hint on the animal shows whether it is ready.\n\n- Left click: the animal walks to the spot you aim at, at most as far as the leash lets it roam freely, and waits there. It ignores distractions on the way.\n- Right click: the animal attacks the target you look at if the target is an enemy (no players, no tamed animals), at most {gc_tiere_leash_chase} from the animal and within reach of the leash. It fights until the enemy is dead or farther away.\n\nWith an [[gc.tiere.whistle|animal whistle]] the orders apply to all animals on your leashes. Young animals only attack while [[gc.tierarten.species_young_fight|Young animals fight]] is on (GC_Tierarten).",
+    "body": "An animal only takes orders from level {gc_tiere_leash_cmd_level} on ([[gc.tiere.leash_cmd_level|minimum level]]); after every order there is a [[gc.tiere.leash_cmd_cooldown|command pause]] of up to {gc_tiere_leash_cmd_cooldown}. While you hold its leash, the hint on the animal shows whether it is ready.\n\n- Left click: the animal walks to the spot you aim at, at most as far as the leash lets it roam freely, and waits there. It ignores distractions on the way.\n- Right click: the animal attacks the target you look at if the target is an enemy (no players, no tamed animals), at most {gc_tiere_leash_chase} from the animal and within reach of the leash. It fights until the enemy is dead or farther away.\n\nWith an [[gc.tiere.whistle|animal whistle]] the orders apply to all your animals nearby. Young animals only attack while [[gc.tierarten.species_young_fight|Young animals fight]] is on (GC_Tierarten).",
     "see": ["gc.tiere.obedience"]
   },
   "gc.tiere.post": {
@@ -55,13 +61,13 @@
   "gc.tiere.leashbar": {
     "title": "Leash bar",
     "short": "Five extra slots right of the hotbar for leashes and whistles; Alt+1 to Alt+5 takes them in hand.",
-    "body": "The slots open with [[gc.tiere.care|Animal Care]] at levels 1, 25, 50, 75 and 90; if Animal Care is off, all are open. Leashes and whistles fit into every slot but only work in open ones: there a leash holds its animal, and Alt+number takes the leash or whistle in hand. Together with the one leash in the hotbar you can lead up to six animals.\n\n- A leash holding an animal can't be put into a locked slot. If your Animal Care drops, the leash stays in its slot, but its animal is free.\n- Leashes taken from a post only go into open slots.\n- When you die, the bar goes into your grave. When you loot the grave, every piece returns to its old slot; whatever lies there now moves to your inventory.\n\nDrag leashes in and out in the inventory screen; the workbench repairs them there too. In the inventory you can drag the bar by its edge, and the display in the game moves along; a double click on the edge puts it back.",
+    "body": "The slots open with [[gc.tiere.care|Animal Care]] at levels 1, 20, 40, 60 and 75; if Animal Care is off, all are open. Leashes and whistles fit into every slot but only work in open ones: there a leash holds its animal, and Alt+number takes the leash or whistle in hand. Together with the one leash in the hotbar you can lead up to six animals.\n\n- A leash holding an animal can't be put into a locked slot. If your Animal Care drops, the leash stays in its slot, but its animal is free.\n- Leashes taken from a post only go into open slots.\n- When you die, the bar goes into your grave. When you loot the grave, every piece returns to its old slot; whatever lies there now moves to your inventory.\n\nDrag leashes in and out in the inventory screen; the workbench repairs them there too. In the inventory you can drag the bar by its edge, and the display in the game moves along; a double click on the edge puts it back.",
     "aliases": ["leash bar", "leash slot"]
   },
   "gc.tiere.whistle": {
     "title": "Animal whistle",
-    "short": "With a whistle in hand, left and right click apply to all animals on your leashes at once.",
-    "body": "There are four whistles: Finewood at the [[valheim.station.workbench|workbench]], Iron, the [[gc.walkuerentransport.whistle|valkyrie whistle]] (only with the valkyrie transport) and Flametal at the [[valheim.station.forge|forge]]. Left click sends all animals on your leashes to the target, spread in a circle around it; right click makes them all attack. The rules for [[gc.tiere.commands|orders]] apply to each animal; tied and ridden animals don't listen.\n\n- The [[gc.tiere.leash_cmd_cooldown|command pause]] gets shorter: Finewood −6 %, Iron −21 %, valkyrie whistle −35 %, Flametal −50 %.\n- Every animal that obeys is faster for 5 s (+3 % to +25 %), its leash takes no damage meanwhile, and the whistle's [[gc.tiere.magic|enchantments]] apply too.\n- After each whistle the whistle is locked for 5 s.\n\nWhistles work from the hotbar and from open slots of the [[gc.tiere.leashbar|leash bar]]. Animal whistles: {gc_tiere_leash_whistles}; they need leashes to be on.",
+    "short": "With a whistle in hand, left and right click apply to all your animals nearby at once.",
+    "body": "There are four whistles: Finewood at the [[valheim.station.workbench|workbench]], Iron, the [[gc.walkuerentransport.whistle|valkyrie whistle]] (only with the valkyrie transport) and Flametal at the [[valheim.station.forge|forge]]. The whistle reaches the animals on your leashes and all [[gc.tiere.owner|your own animals]] in range: Finewood 20 m, Iron 30 m, valkyrie whistle 40 m, Flametal 50 m. Left click sends them to the target, spread in a circle around it; animals without a leash stay there. Right click makes them all attack; afterwards they go on as before. The rules for [[gc.tiere.commands|orders]] apply to each animal; tied and ridden animals don't listen.\n\n- The [[gc.tiere.leash_cmd_cooldown|command pause]] gets shorter: Finewood −5 %, Iron −20 %, valkyrie whistle −35 %, Flametal −50 %.\n- Every animal that obeys is faster for 5 s (+3 % to +25 %), and its leash takes no damage meanwhile. The whistle's [[gc.tiere.magic|enchantments]] only affect leashed animals.\n- After each whistle the whistle is locked for 5 s.\n\nWhistles work from the hotbar and from open slots of the [[gc.tiere.leashbar|leash bar]]. Animal whistles: {gc_tiere_leash_whistles}; they need leashes to be on.",
     "aliases": ["animal whistle", "animal whistles", "whistle", "whistles"]
   },
   "gc.tiere.young": {
@@ -73,7 +79,7 @@
   "gc.tiere.breedlevel": {
     "title": "Breeding level",
     "short": "A tamed animal's level (Lvl after its name) from breeding and combat experience; it makes the animal stronger for good.",
-    "body": "A young animal gets a random level between ¾ of its parents' average and the level of the higher parent, plus 0 to ¼ of its breeder's [[gc.tiere.care|Animal Care]]. The breeder is whoever's food the mother ate last, dropped or picked; they need not be there at the birth. For eggs the level is already stored in the egg, and eggs of different levels don't stack.\n\n- An animal with a level has more health, damage, speed and healing for good, even without players nearby. Half the animal's level and the caretaker's Animal Care count together up to 150 (adjustable with GC_Tierarten).\n- The level keeps rising through [[gc.tiere.animalxp|animal experience]], up to the maximum of 150 or, with [[gc.tierarten.maxlevel|GC_Tierarten]], that of its species.\n- The mate is the nearest tamed animal of the kind, with [[gc.futterfolge.partner|GC_Futterfolge]] the best fed mate.\n- For testing, `gc_tierstufe` (console, with devcommands) sets the level of the animal under the crosshair.",
+    "body": "A young animal gets a random level between ¾ of its parents' average and the level of the higher parent, plus up to 25 levels from its breeder's [[gc.tiere.care|Animal Care]] (the full 25 from Animal Care 75). The breeder is whoever's food the mother ate last, dropped or picked; they need not be there at the birth. For eggs the level is already stored in the egg, and eggs of different levels don't stack.\n\n- For every 10 levels an animal has +4 % health, +2 % damage, +1 % speed and a little more healing for good, even without players nearby.\n- The level keeps rising through [[gc.tiere.animalxp|animal experience]], up to the maximum of 150 or, with [[gc.tierarten.maxlevel|GC_Tierarten]], that of its species.\n- The mate is the nearest tamed animal of the kind, with [[gc.futterfolge.partner|GC_Futterfolge]] the best fed mate.\n- For testing, `gc_tierstufe` (console, with devcommands) sets the level of the animal under the crosshair.",
     "aliases": ["breeding level", "animal level"],
     "see": ["valheim.tame.breeding"]
   },
@@ -93,7 +99,7 @@
   "gc.tiere.magic": {
     "title": "Enchanted leashes, whistles and saddles",
     "short": "With EpicLoot, leashes, animal whistles and saddles can be enchanted; they roll their own animal effects instead of weapon effects.",
-    "body": "All EpicLoot ways apply: enchanting, augmenting, disenchanting, sacrificing, runes and sockets. As loot, a leash of the biome drops with 1 % per creature, in the Meadows and Black Forest at most epic.\n\n- Leashes: effects for the leash (reach, durability, [[gc.tiere.leashload|leash load]] …), for the animal (damage, health, speed, elemental bites, [[gc.tiere.obedience|Obedience]], [[gc.tiere.revive|Return]] …) and for you. They work while the leash works and an animal hangs on it; at a knot only Indestructible and durability.\n- [[gc.tiere.whistle|Whistles]]: only combat effects for animals, for 5 s on every animal that obeys the whistle.\n- [[gc.tiere.saddle|Saddles]]: only while riding.\n\nRare effects carry a fixed star scale of their own: ★ Fire bite, Frostbite, Venom bite, Spirit bite, Thunderclap, Life steal, Veil of deceit, Deterrence, Fenrir's Wrath and Golden Bristles; ★★ Steadfast; ★★★ Return and Indestructible. Without EpicLoot, enchantments stay stored but do nothing.",
+    "body": "All EpicLoot ways apply: enchanting, augmenting, disenchanting, sacrificing, runes and sockets. As loot, a leash of the biome drops with 1 % per creature, in the Meadows and Black Forest at most epic.\n\n- Leashes: effects for the leash (reach, durability, [[gc.tiere.leashload|leash load]] …), for the animal (damage, health, speed, elemental bites, [[gc.tiere.obedience|Obedience]], [[gc.tiere.revive|Return]] …) and for you. They work while the leash works and an animal hangs on it; at a knot only Indestructible and durability.\n- [[gc.tiere.whistle|Whistles]]: only combat effects for animals, for 5 s on every animal that obeys the whistle.\n- [[gc.tiere.saddle|Saddles]]: only while riding.\n- Damage and attack speed from level, leash, enchantments and soul stone are added up. Healing pauses in combat, only life steal keeps working. Elemental protection works with at most 75 %.\n\nRare effects carry a fixed star scale of their own: ★ Fire bite, Frostbite, Venom bite, Spirit bite, Thunderclap, Life steal, Veil of deceit, Deterrence, Fenrir's Wrath and Golden Bristles; ★★ Steadfast; ★★★ Return and Indestructible. Without EpicLoot, enchantments stay stored but do nothing.",
     "see": ["gc.tiere.unique", "gc.tiere.leash_loki"]
   },
   "gc.tiere.unique": {
@@ -130,30 +136,79 @@
   "gc.tiere.leash_cmd_cooldown": {
     "title": "Command pause",
     "short": "After an order, an animal waits up to {gc_tiere_leash_cmd_cooldown} before it takes the next one.",
-    "body": "The pause is stored in the animal, so it also applies after leashing it again and for other players. It gets shorter by the average of the animal's level and half your [[gc.tiere.care|Animal Care]] in percent: animal level 20 and Animal Care 20 make it 15 % shorter, from 100 % there is no pause. An [[gc.tiere.whistle|animal whistle]] shortens it further, from −6 % (Finewood) to −50 % (Flametal).",
+    "body": "The pause is stored in the animal, so it also applies after leashing it again and for other players. It is 1 % shorter for every 2 levels of the animal, from level 200 there is no pause. An [[gc.tiere.whistle|animal whistle]] shortens it further, from −5 % (Finewood) to −50 % (Flametal).",
     "aliases": ["command pause"]
   },
   "gc.tiere.leash_durability": {
     "title": "Leash durability",
     "short": "Base durability of the leashes: the Deer Hide leash has {gc_tiere_leash_durability}, every better one a multiple of it.",
-    "body": "Troll Hide ×2, Wolf Pelt ×3, Lox Pelt ×4, Scale Hide ×5, Asksvin Hide ×6⅓, Moose Hide ×8. Every [[valheim.item.quality|quality]] level adds half the base durability, so quality 4 has 2.5 times as much. Only an overstretched leash ([[gc.tiere.length|leash length]]) or a knot that is hit directly loses durability; the [[valheim.station.workbench|workbench]] repairs leashes, the hammer repairs knots."
+    "body": "Troll Hide ×2, Wolf Pelt ×3, Lox Pelt ×4, Scale Hide ×5, Asksvin Hide ×6, Moose Hide ×8. Every [[valheim.item.quality|quality]] level adds half the base durability, so quality 4 has 2.5 times as much. Only an overstretched leash ([[gc.tiere.length|leash length]]) or a knot that is hit directly loses durability; the [[valheim.station.workbench|workbench]] repairs leashes, the hammer repairs knots."
   },
   "gc.tiere.care_delay": {
     "title": "Hesitation when setting off",
-    "short": "When you start walking, a leashed animal hesitates briefly before following: up to {gc_tiere_care_delay}, depending on the mixed level.",
-    "body": "The delay is rolled anew each time; meanwhile the animal keeps roaming and the leash pulls as usual. It gets shorter with the mixed level = (animal level + 2 × half the holder's [[gc.tiere.care|Animal Care]]) ÷ 3; from mixed level {gc_tiere_care_delay_level} on, the animal follows at once. A new delay only comes after you have stood still for a moment. Without Animal Care no animal hesitates.",
-    "aliases": ["mixed level"]
+    "short": "When you start walking, a leashed animal hesitates briefly before following: up to {gc_tiere_care_delay}, depending on its level.",
+    "body": "The delay is rolled anew each time; meanwhile the animal keeps roaming and the leash pulls as usual. The higher the animal's [[gc.tiere.breedlevel|level]], the shorter it hesitates; from level {gc_tiere_care_delay_level} on it follows at once. A new delay only comes after you have stood still for a moment. Without Animal Care no animal hesitates."
   },
   "gc.tiere.ride": {
     "title": "Combat while riding",
     "short": "Left, right and middle click make your mount attack, A/D turns it on the spot. Currently {gc_tiere_ride}.",
     "body": "On lox, asksvin, bear and [[gc.tierarten.unbjorn|Vile]]: **left click** is a light attack, **right click** a heavy one, the **middle mouse button** a third one, at the enemy you look at, otherwise where you look. Bear and Vile bite, jump with a slam and swipe with their claws, the lox bites and stomps (it has no third attack), the asksvin bites, pounces and headbutts. Every attack has the animal's cooldown and costs mount stamina: light {gc_tiere_ride_stamina}, heavy {gc_tiere_ride_stamina_heavy} of 240. The saddle Hildisvíni (war mount) attacks without stamina and is ready again twice as fast.\n\n**A/D** turns the mount on the spot when standing and steers it while moving; W, S and running stay as in Valheim; dismount only with E, mouse buttons, jump and dodge no longer throw you off. Ridden, bear and Vile are {gc_tiere_ride_bear_speed} % faster and turn {gc_tiere_ride_bear_turn} times as fast; the lox stays sluggish.\n\nOff: as in Valheim, left click, middle mouse button, jump and dodge dismount and the right mouse button turns the animal.",
-    "aliases": [
-      "combat while riding",
-      "mounted combat"
-    ],
-    "see": [
-      "gc.tiere.saddle"
-    ]
+    "aliases": ["combat while riding", "mounted combat"],
+    "see": ["gc.tiere.saddle"]
+  },
+  "gc.futtertrog": {
+    "title": "Feeding troughs",
+    "short": "Part of GC_Tiere: feeding troughs in three sizes for animal food that hungry animals eat from and that refill from chests.",
+    "body": "A [[gc.futtertrog.trough|feeding trough]] is a chest for animal food only. Hungry animals nearby eat from it as if the food lay on the ground, tamed ones as well as wild ones being tamed ([[valheim.tame.taming|taming]]). Food on the ground comes first. A trough refills with the same food from [[gc.futtertrog.refill|chests nearby]].\n\nWith [[gc.tiere|GC_Tiere]] whoever put the food in gets the experience for feeding ([[gc.tiere.care|Animal Care]]); with [[gc.futterfolge|GC_Futterfolge]] its order also applies at the trough; with [[gc.tierarten|GC_Tierarten]] bear, Neck, deer, hare and seal eat from it too.\n\nAll values are [[gc.serverrules|server rules]]. The feeding troughs belong to [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|level]] 5 “GC”) and can be switched off there on their own; the server and all players need the mod.",
+    "aliases": ["GC_Futtertrog"],
+    "see": ["gc.tiere", "gc.futtertrog.trough", "gc.futtertrog.enabled"]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Feeding trough",
+    "short": "Chest for animal food only that hungry animals eat from: small and medium 2 each, large 4 slots.",
+    "body": "You build it with the hammer under furniture at the [[valheim.station.workbench|workbench]]. E opens it like a chest. Only what some animal eats fits in: meat, fish, berries, mushrooms, vegetables, seeds, honey and so on; it refuses everything else, also when stacking all and with ValheimPlus auto-stack.\n\n**Sizes:** Small animals only reach the small trough, medium ones also the medium trough, large ones all of them ([[gc.futtertrog.sizematch]]).\n- small, a wooden hay rack over a trough: for all animals; 10 wood, 2 slots\n- medium, half a barrel with copper hoops on wedges: for medium and large animals; 10 fine wood, 3 copper, 2 slots\n- large, two half barrels with iron hoops on wooden trestles: only for large animals; 10 fine wood, 4 bronze nails, 4 slots\n\n**Eating:** A hungry animal that finds no food on the ground looks for the nearest trough within its range ([[gc.futtertrog.search]]) that holds something it eats and that a path leads to. It walks there, eats one piece and is fed just as with food from the ground: taming, mating and [[valheim.tame.breeding|breeding]] work as usual. It does not eat locked items ([[gc.schloesser.itemlock|locks]]), and while someone has the trough open it waits. Animals on a [[gc.tiere.leash|leash]] or at a [[gc.tiere.post|post]] only go to troughs they can reach there.\n\n**Multiplayer:** The piece is always taken by the game that currently owns the trough, and only then does the animal eat; so nothing is duplicated and nothing gets lost.",
+    "aliases": ["feeding trough", "feeding troughs", "Small feeding trough", "Medium feeding trough", "Large feeding trough"],
+    "see": ["gc.futtertrog.sizematch", "gc.futtertrog.refill", "gc.futtertrog"]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Feeding troughs",
+    "short": "Server rule for the feeding troughs, currently {gc_futtertrog_enabled}. Off: no longer buildable, existing troughs are ordinary chests.",
+    "body": "If this [[gc.serverrules|server rule]] is off, all [[gc.futtertrog.trough|feeding troughs]] disappear from the hammer. Troughs already built stay and keep their contents, but they are ordinary chests: animals don't eat from them, nothing is refilled, and anything fits in.",
+    "see": ["gc.futtertrog"]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "Animal size matches the trough",
+    "short": "Server rule, now {gc_futtertrog_sizematch}: an animal eats at the feeding trough of its size and all smaller ones.",
+    "body": "While this [[gc.serverrules|server rule]] is on, not every animal reaches every [[gc.futtertrog.trough|feeding trough]]: it eats at the trough of its size and at all smaller ones.\\n- **small animals** only at the small trough: hens, hares, necks and all young animals until they are grown (chicks, piglets, cubs, lox calves, bear cubs)\\n- **medium animals** at the small and medium ones: boars, wolves, deer, seals\\n- **large animals** at all three: lox, asksvin, bears, viles\\n\\nAnimals of other mods are sorted by their body size. While the rule is off, every animal eats at every trough.",
+    "see": ["gc.futtertrog.trough", "gc.futtertrog"]
+  },
+  "gc.futtertrog.search": {
+    "title": "Animals' sight range",
+    "short": "How far a hungry animal sees a feeding trough: {gc_futtertrog_search} Valheim's radius for food.",
+    "body": "In Valheim every animal looks for food within its own radius, every 10 seconds while it is hungry. At 1 it sees a [[gc.futtertrog.trough|feeding trough]] as far as food on the ground; more lets it find troughs further away. With the [[gc.futterfolge.enabled|feeding order]] its range comes on top for tamed animals, and its order also applies at the trough: higher-ranked animals of the same kind that can reach the trough get one piece each first. Deer, hare and seal with [[gc.tierarten|GC_Tierarten]] look within 10 m times this value. A path must always lead there. This setting is a [[gc.serverrules|server rule]].",
+    "see": ["gc.futtertrog.trough"]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Refill from chests",
+    "short": "Troughs refill with the same food every 10 seconds from chests within {gc_futtertrog_refillrange}. Currently {gc_futtertrog_refill}.",
+    "body": "Every slot of a [[gc.futtertrog.trough|feeding trough]] remembers its food. When animals eat it empty, it fills up again with exactly that food until the stack is full, from chests within range ([[gc.futtertrog.refillrange]]), the nearest first. If you take everything out of a slot yourself, it forgets its food; if you put something else in, it remembers that.\n\nLeft untouched are locked items ([[gc.schloesser.itemlock|locks]]), chests with the [[gc.schloesser.chestlock|automation lock]], chests someone has open, other troughs, carts and ships, other players' private chests and chests in wards where the trough's builder has no access. The feeding counts for whoever last put that kind in, otherwise for the builder ([[gc.tiere.care|Animal Care]]). This setting is a [[gc.serverrules|server rule]].",
+    "see": ["gc.futtertrog.keepone"]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Chest radius",
+    "short": "Troughs refill from chests up to {gc_futtertrog_refillrange} around them.",
+    "body": "This [[gc.serverrules|server rule]] applies to the [[gc.futtertrog.refill|refilling]] of every feeding trough, measured from its center to the chest, from 2 to 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "One stays in the chest",
+    "short": "Refilling leaves one piece of each kind in every chest. Currently {gc_futtertrog_keepone}.",
+    "body": "That way the chest still knows what belongs in it, and stacking all and sorting put the kind back there, like [[gc.kisten.keepone|one piece stays in the chest]] of GC_Kisten. A locked piece of that kind counts as this one. This setting is a [[gc.serverrules|server rule]] for [[gc.futtertrog.refill|refilling]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Animal owners",
+    "short": "Every tamed animal belongs to one player; leash, whistle and soul stone only work on your own animals and those of your guild.",
+    "body": "An animal belongs to whoever's food tamed it, a young one to its breeder. Everyone may feed and pet it and earns affection that way, at most 100 per player and animal.\n\n- Feeding gives 5, petting 10, with the pauses of [[gc.tiere.care|Animal Care]].\n- At 100 the animal belongs to its new friend. When the owner takes care of it, everyone else's affection drops.\n- While the owner is offline, nothing changes. Members of the owner's guild may use the animal but never take it over.\n- An animal with a [[gc.seelenstein|soul stone]] cannot be won over; it belongs to whoever summons it.\n- Alt+Shift+E on your own animal gives it to the player next to you.\n\nThe owner is shown on the animal, Alt+E shows the affection. /gc_tiere in the chat lists your animals. Animal owners: {gc_tiere_owner}.",
+    "aliases": ["Animal owners"],
+    "see": ["gc.tiere.whistle", "gc.tiere.leash"]
   }
 }

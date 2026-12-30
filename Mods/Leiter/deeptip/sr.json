@@ -1,0 +1,19 @@
+{
+  "$locale": "sr",
+  "gc.leiter": {
+    "title": "Merdevine",
+    "short": "Uspravne merdevine za gradnju: E te vodi do njihovog gornjeg ili donjeg kraja, više delova se može složiti.",
+    "body": "Grade se čekićem pod Razno kod [[valheim.station.workbench|radnog stola]]; svaki deo je visok 1 m, a delovi postavljeni jedan na drugi računaju se kao jedne duge merdevine. Nema animacije penjanja: E na donjim prečkama vodi te sasvim gore, na gornjim sasvim dole, Shift+E uvek dole. Gore sletiš na platformu iza merdevina, dole ispred njih na slobodnoj strani, bez oštećenja od pada i nikad u zoni tuđeg zaštitnog kamena.\n\nMod je deo paketa GC Server ([[gc.kern.stufe|nivo]] 4 „GC light“), a server i svi igrači ga moraju imati. Cenu drveta i rastojanje podešavaju njegova [[gc.leiter.ladder|podešavanja]].",
+    "aliases": [
+      "uspravne merdevine"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Merdevine",
+    "short": "Pravilo servera: merdevine se mogu graditi i koristiti. Isključeno: ne mogu se graditi, sagrađene ostaju.",
+    "body": "Ovo [[gc.serverrules|pravilo servera]] je {gc_leiter_ladder}. Kad je isključeno, [[gc.leiter|merdevine]] nestaju iz čekića; sagrađene merdevine ostaju da stoje, ali te nikud ne vode.\n\n- Drvo na 2 m merdevina: {gc_leiter_ladder_cost}; deo od 1 m košta pola, zaokruženo naviše (pravilo servera)\n- Rastojanje pri silasku: {gc_leiter_ladder_exit}, koliko ispred ili iza merdevina sletiš (važi samo za tebe)"
+  }
+}

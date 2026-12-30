@@ -1,0 +1,22 @@
+{
+  "$locale": "sv",
+  "gc.portalnamen": {
+    "title": "Portalnamn",
+    "short": "När du byter namn på en portal visas en lista med sparade namn bredvid; ett klick byter namn på portalen.",
+    "body": "När du öppnar dialogen för att byta namn på en portal visas en lista vid skärmens högra kant: dina egna namn överst, under dem serverlistan om servern har modden. Ett klick på ett namn byter namn på portalen direkt, ”+ Spara namnet från fältet” behåller namnet du skrev, och ”×” tar bort en post. Eftersom portaler med samma namn är länkade till varandra träffar du på så sätt alltid ett namn exakt.\n\nDin egen lista stannar på din dator; serverlistan är densamma för alla, och en [[gc.serverrules|serverregel]] avgör vem som får redigera den. Modden ingår i GC Server ([[gc.kern.stufe|nivå]] 1 ”Mycket vanilla”).",
+    "aliases": [
+      "portalnamn"
+    ],
+    "see": [
+      "gc.portalnamen.portalnames"
+    ]
+  },
+  "gc.portalnamen.portalnames": {
+    "title": "Slå på och av portalnamn",
+    "short": "Två omkopplare: din egen namnlista vid namnbyte och den delade serverlistan.",
+    "body": "”Portalnamnslista” gäller bara dig och visar listan bredvid dialogen. När ”Ett klick byter namn direkt” är av (just nu {gc_portalnamen_portalnames_click}) skriver ett klick bara in namnet i inmatningsfältet; dina namn sparas i `BepInEx/config/gorduan.gc_client.portalnames.txt`.\n\n”Serverlista över portalnamn” är en [[gc.serverrules|serverregel]]: den ger alla spelare samma lista med upp till 200 namn, sparad på servern per värld. Under den ser du vem som får redigera den, bara admins eller alla; alla kan alltid se och använda den.",
+    "see": [
+      "gc.portalnamen"
+    ]
+  }
+}

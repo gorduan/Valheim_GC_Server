@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- GC_Seelenstein (Gorduan): ein Stein nimmt ein gezähmtes Tier auf und beschwört es. Steckbrief (Gc*) siehe ..\..\Directory.Build.targets -->
+  <PropertyGroup>
+    <AssemblyName>GC_Seelenstein</AssemblyName>
+    <RootNamespace>GC.Server.ModSeelenstein</RootNamespace>
+    <Product>GC_Seelenstein</Product>
+    <Version>1.12.0</Version>
+    <GcPaket>GC_Server</GcPaket>
+    <GcId>seelenstein</GcId>
+    <GcStufe>5</GcStufe>
+    <GcSeite>Alle</GcSeite>
+    <GcBraucht></GcBraucht>
+    <GcPartner></GcPartner>
+    <GcFremd>randyknapp.mods.epicloot</GcFremd>
+    <GcAlteConfig></GcAlteConfig>
+    <GcAusgleich>0</GcAusgleich>
+    <GcTitel>Seelenstein</GcTitel>
+    <GcBeschreibung>Ein Seelenstein vom Galdr-Tisch nimmt ein gezähmtes Tier auf und beschwört es dorthin, wohin du schaust, auf einen Gegner auch gleich zum Angriff. Jeder Stein gehört für immer zu einem Tier; stirbt es, kehrt seine Seele nach einer Ruhezeit zurück. Mit Tier darin durch Portale.</GcBeschreibung>
+  </PropertyGroup>
+</Project>

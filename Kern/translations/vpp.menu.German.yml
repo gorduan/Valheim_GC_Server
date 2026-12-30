@@ -38,7 +38,7 @@ vpp_t_itemlock_stacking_desc: "Fixierte Items bleiben bei Stapel ablegen, E halt
 vpp_t_itemlock_takeall_name: "Bei 'Alles nehmen' in der Kiste lassen"
 vpp_t_itemlock_takeall_desc: "Fixierte Items in Kisten und Fahrzeugen bleiben liegen. Grabsteine ausgenommen."
 vpp_t_itemlock_grave_name: "Nach dem Tod auf den alten Platz"
-vpp_t_itemlock_grave_desc: "Beim Leeren des eigenen Grabsteins kommen fixierte Items auf ihren Platz. Was dort liegt, rückt auf einen freien Platz."
+vpp_t_itemlock_grave_desc: "Beim Leeren des eigenen Grabsteins kommen alle Items auf ihren alten Platz, auch in der Hauptleiste. Was dort liegt, rückt auf einen freien Platz."
 vpp_t_itemlock_white_new_name: "Weiße Stapel nehmen neue Items auf"
 vpp_t_itemlock_white_new_desc: "Aufgehobene oder gecraftete Items gleicher Art landen im weiß fixierten Stapel. Aus: eigener Stapel."
 vpp_t_itemlock_red_new_name: "Rote Stapel nehmen neue Items auf"

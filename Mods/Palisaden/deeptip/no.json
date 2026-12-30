@@ -1,0 +1,24 @@
+{
+  "$locale": "no",
+  "gc.palisaden": {
+    "title": "Store palisader",
+    "short": "Stor palisade og port av kjerneved: dobbelt så høy og bred som Valheims originaler, fire ganger så robust.",
+    "body": "Den **store palisaden av kjerneved** er Valheims palisade i dobbelt høyde og bredde: 4 m bred, nesten 7 m høy, 4000 varighet i stedet for 1000, for 12 i stedet for 4 kjerneved. Den **store porten av kjerneved** er Valheims treport i dobbel størrelse: én fløy nesten 3,4 m bred og 6 m høy, 1600 varighet i stedet for 400, for 36 kjerneved. Som i Valheim er porten svakere enn veggen. Begge ser ut som originalene, bare mørkere, og stakene er dobbelt så tykke.\n\nDet finnes også den **halve palisaden av kjerneved** (halvparten så høy og bred som den store, altså Valheims størrelse, 2000 varighet, 6 kjerneved) og **porten av kjerneved** (like bred som Valheims treport, like høy som den halve palisaden, 800 varighet, 18 kjerneved), begge like mørke. En port av kjerneved med en halv palisade oppå er like høy som den store veggen. Alle fire har festepunkter i starten, midten og enden av hver kant, så to halve deler passer nøyaktig mot en stor.\n\nDu bygger dem med hammeren ved [[valheim.station.workbench|sløydbenken]], i samme kategori som originalene. Modden er en del av GC Server ([[gc.kern.stufe|nivå]] 3 «Vanilla+»), og serveren og alle spillere trenger den.",
+    "aliases": [
+      "stor palisade",
+      "palisade av kjerneved",
+      "port av kjerneved"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Stor palisade og port",
+    "short": "Serverregel: den store palisaden og porten kan bygges. Av: kan ikke lenger bygges, bygde deler blir stående.",
+    "body": "Denne [[gc.serverrules|serverregelen]] er satt til {gc_palisaden_enabled}. Er den av, forsvinner begge [[gc.palisaden|store palisadene]] fra hammeren; det som allerede står, blir stående og kan repareres.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

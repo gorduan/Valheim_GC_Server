@@ -1,0 +1,22 @@
+{
+  "$locale": "zh-tw",
+  "gc.felder": {
+    "title": "耙子的田地",
+    "short": "用耙子劃出一片田地：預覽會在其中跳到下一個空位，按住 E 則一排一排地種植。",
+    "body": "在耙子的建造選單中選擇「標記田地」：點擊左鍵設定角點，點擊起點會封閉田地，點擊右鍵收回最後一個點，按 Esc 則放棄繪製。接著當你選擇種子時，田地內的預覽會跳到植物可以生長的下一個空位，排成與第一條邊平行的列，並且密到 Valheim 允許的程度。按住 E 會一個接一個地種植，走動時也可以，採用 Valheim 自己的點擊方式：費用、[[valheim.stat.stamina|體力]]與[[valheim.skill.farming|耕作]]照常計算。\n\n每個手持耙子的人都看得到田地；選擇「標記田地」時，對田地點擊右鍵，經過確認後會移除它，植物則會保留。此模組屬於 GC Server（[[gc.kern.stufe|等級]] 3「原版+」），只有伺服器也有它時才會生效；搭配 PlantEasily 時，它不會自動種植。",
+    "aliases": [
+      "標記田地"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "開啟與關閉田地",
+    "short": "兩個開關：伺服器規則允許伺服器上有田地，你自己的開關則為你顯示並使用它們。",
+    "body": "「耙子的田地」是[[gc.serverrules|伺服器規則]]：關閉時，所有人的「標記田地」都會消失，田地既不顯示也無法種植。「田地：顯示」下的「顯示並種植田地」只對你自己有效，區域（{gc_felder_fields_fill}）與邊緣（{gc_felder_fields_line}）的顏色與不透明度也是如此；夜晚時顏色會變暗。\n\n其他規則由伺服器決定：\n- 誰可以移除田地：所有人、建立者與管理員、建立者連同其公會領袖與管理員，或僅限管理員；沒有公會模組時，公會領袖不算\n- 每塊田地最多 {gc_felder_fields_points} 個角點，邊長最多 {gc_felder_fields_edge}（0 = 無限制）\n- 種植範圍為你周圍 {gc_felder_fields_reach}，按住 E 時每 {gc_felder_fields_interval} 種一次\n- 沒有自己生長規則的植物的間距：灌木 {gc_felder_fields_bush}，蘑菇 {gc_felder_fields_mushroom}，其他 {gc_felder_fields_other}\n- 一律適用：邊不能交叉，田地不能重疊，且沒有任何角點離中心超過 100 公尺",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

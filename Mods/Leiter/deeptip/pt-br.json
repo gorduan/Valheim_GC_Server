@@ -1,0 +1,19 @@
+{
+  "$locale": "pt-br",
+  "gc.leiter": {
+    "title": "Escada",
+    "short": "Uma escada vertical para construir: E leva você até a extremidade superior ou inferior, e várias peças se empilham.",
+    "body": "Você a constrói com o martelo, em Outros, na [[valheim.station.workbench|bancada]]; cada peça tem 1 m de altura, e peças colocadas umas sobre as outras contam como uma única escada longa. Não há animação de escalada: E nos degraus inferiores leva você até o topo, nos superiores até a base, e Shift+E sempre para baixo. No topo você pousa na plataforma atrás da escada, embaixo, na frente dela, no lado livre, sem dano de queda e nunca dentro da área da proteção de outra pessoa.\n\nO mod faz parte do GC Server ([[gc.kern.stufe|nível]] 4 “GC leve”), e o servidor e todos os jogadores precisam dele. O custo de madeira e a distância são definidos em suas [[gc.leiter.ladder|configurações]].",
+    "aliases": [
+      "escada vertical"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Escada",
+    "short": "Regra do servidor: a escada pode ser construída e usada. Desligado: não pode mais ser construída; as já feitas ficam.",
+    "body": "Esta [[gc.serverrules|regra do servidor]] está {gc_leiter_ladder}. Quando está desligada, a [[gc.leiter|escada]] desaparece do martelo; as escadas já construídas continuam de pé, mas não levam você a lugar nenhum.\n\n- Madeira por 2 m de escada: {gc_leiter_ladder_cost}; uma peça de 1 m custa metade, arredondada para cima (regra do servidor)\n- Distância ao descer: {gc_leiter_ladder_exit}, a que distância na frente ou atrás da escada você pousa (vale só para você)"
+  }
+}

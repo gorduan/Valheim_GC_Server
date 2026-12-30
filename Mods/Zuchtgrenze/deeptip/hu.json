@@ -1,0 +1,22 @@
+{
+  "$locale": "hu",
+  "gc.zuchtgrenze": {
+    "title": "Tenyésztési határ (mod)",
+    "short": "GC mod: több állat egy területen, mielőtt a tenyésztés leáll; a pórázon lévő állatok kevésbé számítanak.",
+    "body": "A Valheim leállítja a [[valheim.tame.breeding|tenyésztést]], amint egy faj túl sok állata áll együtt. Ez a mod megemeli a határt ([[gc.zuchtgrenze.breed]]); a [[gc.tiere|GC_Tiere]] mellett a pórázon vagy cövekhez kötött állatok csak részben számítanak.\n\nMinden érték [[gc.serverrules|szerverszabály]]. [[gc.kern.stufe|Szint]] 4 „GC light”; bekapcsolt állapotában a mod bossonként 1 %-ot ad a [[gc.kern.bossscale|boss-előrehaladáshoz]].",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Tenyésztési határ",
+    "short": "Hány azonos fajú állat állhat a közelben, mielőtt egy sem lesz többé vemhes. Jelenleg {gc_zuchtgrenze_breed}.",
+    "body": "A Valheim megszámolja a közelben lévő azonos fajú felnőtt és kölyök állatokat, a vadakat is, és fajonként csak egy határ alatt enged utódot, például 10 m-en belül 4 farkast. Itt:\n\n- Határ: {gc_zuchtgrenze_breed_factor} a Valheim értékéhez képest, hatótávolság: {gc_zuchtgrenze_breed_radius} a Valheim értékéhez képest\n- A pórázon vagy cövekhez kötött állat {gc_zuchtgrenze_breed_leashed} számít (a GC_Tiere mellett).\n- A tyúkoknál a tyúkok és a lerakott tojások számítanak, a csibék nem, saját értékekkel: határ {gc_zuchtgrenze_breed_chicken_factor} és hatótávolság {gc_zuchtgrenze_breed_chicken_radius} a Valheim értékéhez képest, a pórázon lévő tyúk {gc_zuchtgrenze_breed_chicken_leashed} számít.\n\nKi: pontosan úgy, mint a Valheimben. A fajonkénti határok induláskor kikerülnek a szerver naplójába.",
+    "aliases": [
+      "tenyésztési határ"
+    ]
+  }
+}

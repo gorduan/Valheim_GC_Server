@@ -200,15 +200,17 @@ internal static class Control
 	/// Gorduan: Befehle nimmt ein Tier erst ab Stufe 10 an (Zucht-Stufe aus der Tierpflege; nur wenn sie an ist). Danach gilt
 	/// je Tier eine Pause (Cooldown).
 	/// </summary>
-	internal static bool Ready(Link link, string name, out string refusal)
+	internal static bool Ready(Link link, string name, out string refusal) => Ready(link.Tame, name, out refusal);
+
+	internal static bool Ready(Tameable tame, string name, out string refusal)
 	{
 		refusal = "";
-		if (Care.Enabled.Value && Care.AnimalLevelExact(link.Tame) < Plugin.CommandMinLevel.Value)
+		if (Care.Enabled.Value && Care.AnimalLevelExact(tame) < Plugin.CommandMinLevel.Value)
 		{
 			refusal = GcLoc.Get("gcls_cmd_level", name, Plugin.CommandMinLevel.Value);
 			return false;
 		}
-		float wait = Remaining(link);
+		float wait = Remaining(tame.m_nview);
 		if (wait > 0f)
 		{
 			refusal = GcLoc.Get("gcls_cmd_wait", name, Mathf.CeilToInt(wait));
@@ -222,21 +224,24 @@ internal static class Control
 	/// Prozent; die Tierpflege zählt seit 19.10.2026 halb (Gorduan). Stufe 20 und 20 ergeben 15 % kürzer; über 100 % zählt wie
 	/// 100 %, also keine Pause.
 	/// </summary>
-	internal static float Cooldown(Player player, Link link)
+	internal static float Cooldown(Player player, Link link) => Cooldown(link.Tame);
+
+	private static float Cooldown(Tameable tame)
 	{
-		float skill = Care.Enabled.Value && Care.Skill != Skills.SkillType.None ? player.GetSkillLevel(Care.Skill) : 0f;
-		float percent = (Care.AnimalLevelExact(link.Tame) + Care.SkillShare * skill) * 0.5f;
+		float percent = Care.AnimalLevelExact(tame) * 0.5f; // Gorduan, 30.12.2026: 1 % per 2 levels of the animal, nothing else
 		return Plugin.CommandCooldown.Value * Mathf.Clamp01(1f - percent / 100f);
 	}
 
 	/// <summary>Sekunden, bis das Tier wieder einen Befehl annimmt (0 = jetzt). Steht im Tier, gilt also auch nach neuem Anleinen.</summary>
-	internal static float Remaining(Link link)
+	internal static float Remaining(Link link) => Remaining(link.View);
+
+	private static float Remaining(ZNetView? view)
 	{
-		if (ZNet.instance == null || link.View == null || !link.View.IsValid())
+		if (ZNet.instance == null || view == null || !view.IsValid())
 		{
 			return 0f;
 		}
-		long ready = link.View.GetZDO().GetLong(ReadyHash, 0L);
+		long ready = view.GetZDO().GetLong(ReadyHash, 0L);
 		if (ready <= 0L)
 		{
 			return 0f;
@@ -246,14 +251,16 @@ internal static class Control
 	}
 
 	/// <summary>Befehl angenommen: Pause beginnt (mit der Tierpfeife kürzer, pauseFactor &lt; 1).</summary>
-	private static void Obeyed(Player player, Link link, float pauseFactor)
+	private static void Obeyed(Player player, Link link, float pauseFactor) => StartPause(link.Tame, pauseFactor);
+
+	internal static void StartPause(Tameable tame, float pauseFactor)
 	{
-		if (ZNet.instance == null || link.View == null || !link.View.IsValid())
+		if (ZNet.instance == null || tame.m_nview == null || !tame.m_nview.IsValid())
 		{
 			return;
 		}
-		float cooldown = Cooldown(player, link) * Mathf.Clamp01(pauseFactor);
-		link.View.GetZDO().Set(ReadyHash, cooldown > 0f ? ZNet.instance.GetTime().AddSeconds(cooldown).Ticks : 0L);
+		float cooldown = Cooldown(tame) * Mathf.Clamp01(pauseFactor);
+		tame.m_nview.GetZDO().Set(ReadyHash, cooldown > 0f ? ZNet.instance.GetTime().AddSeconds(cooldown).Ticks : 0L);
 	}
 
 	/// <summary>
@@ -366,18 +373,11 @@ internal static class Control
 		{
 			return false;
 		}
-		if (target == null || target.IsDead() || target == link.Animal)
+		if (!ValidTarget(link.Animal, name, target, out message))
 		{
-			message = GcLoc.Get("gcls_cmd_no_target", name);
 			return false;
 		}
-		if (target.IsPlayer() || target.IsTamed() || !SpeciesLink.EnemyForOrder(link.Animal, target)
-			|| target.GetFaction() == Character.Faction.TrainingDummy || target.m_aiSkipTarget)
-		{
-			message = GcLoc.Get("gcls_cmd_not_enemy", name, target.GetHoverName());
-			return false; // keine Spieler, keine zahmen Tiere, nichts, was das Tier nicht als Gegner sieht, keine Trainingspuppe
-		}
-		float distance = Vector3.Distance(link.Animal.transform.position, target.transform.position);
+		float distance = Vector3.Distance(link.Animal.transform.position, target!.transform.position);
 		if (distance > Plugin.ChaseDistance.Value)
 		{
 			message = GcLoc.Get("gcls_cmd_too_far", name, Plugin.ChaseDistance.Value.ToString("0"));
@@ -394,6 +394,24 @@ internal static class Control
 		link.AttackSince = Time.time;
 		Obeyed(player, link, pauseFactor);
 		message = GcLoc.Get("gcls_cmd_attack", name, target.GetHoverName());
+		return true;
+	}
+
+	/// <summary>Ist das ein Ziel für einen Angriffsbefehl? Sonst false mit der Meldung.</summary>
+	internal static bool ValidTarget(Character animal, string name, Character? target, out string message)
+	{
+		message = "";
+		if (target == null || target.IsDead() || target == animal)
+		{
+			message = GcLoc.Get("gcls_cmd_no_target", name);
+			return false;
+		}
+		if (target.IsPlayer() || target.IsTamed() || !SpeciesLink.EnemyForOrder(animal, target)
+			|| target.GetFaction() == Character.Faction.TrainingDummy || target.m_aiSkipTarget)
+		{
+			message = GcLoc.Get("gcls_cmd_not_enemy", name, target.GetHoverName());
+			return false; // keine Spieler, keine zahmen Tiere, nichts, was das Tier nicht als Gegner sieht, keine Trainingspuppe
+		}
 		return true;
 	}
 

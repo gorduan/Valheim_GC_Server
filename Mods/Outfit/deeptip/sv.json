@@ -1,0 +1,64 @@
+{
+  "$locale": "sv",
+  "gc.outfit": {
+    "title": "Outfit",
+    "short": "Bär utseendet från annan utrustning: din karaktär visar outfiten, medan värden och attacker är de riktiga delarnas.",
+    "body": "Vid [[gc.outfit.wardrobe|garderoben]] lägger du rustning och vapen i din outfit. Om du bär en del vars [[gc.outfit.slots|plats]] i outfiten är fylld visar din karaktär outfitdelen; värden, attacker och effekter är den riktiga delens. En tom plats visar den riktiga delen, en plats utan buren del visar ingenting, och du kan [[gc.outfit.hide|dölja]] rustning helt.\n\nFöremål i outfiten finns inte i ditt inventarium: de ger ingen [[valheim.stat.carryweight|vikt]], stannar hos dig när du dör och kan bara ändras vid garderoben. Alla andra spelare ser din outfit, även utan modden, eftersom Valheim skickar utseendet som vanlig utrustning; modden ingår i GC Server ([[gc.kern.stufe|nivå]] 1 ”Mycket vanilla”).",
+    "aliases": [
+      "Outfit"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit.enabled"
+    ]
+  },
+  "gc.outfit.enabled": {
+    "title": "Outfits och garderob",
+    "short": "Serverregel för outfits. Av: alla ser den riktiga utrustningen, och garderoben kan inte byggas.",
+    "body": "Den här [[gc.serverrules|serverregeln]] är {gc_outfit_enabled}. När den är av ser alla den riktiga utrustningen, [[gc.outfit.wardrobe|garderoben]] försvinner från hammaren, och vid en befintlig garderob kan du bara ta ut föremål; fönstret heter då ”Outfit (av på den här servern)”. Din [[gc.outfit|outfit]] förblir sparad och visas igen så fort regeln är på.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.wardrobe": {
+    "title": "Garderob",
+    "short": "Möbel där du byter outfit; byggs med hammaren vid arbetsbänken av 10 ädelträ och 10 bronsspikar.",
+    "body": "Du bygger den med hammaren under Möbler vid [[valheim.station.workbench|arbetsbänken]]. E på garderoben öppnar dess dörrar och ditt inventarium; där en kista skulle vara ser du de 18 [[gc.outfit.slots|platserna]] i din outfit i tre tabeller: rustning, enhandsvapen, tvåhandsvapen och avståndsvapen. Dra och släpp fungerar som med en kista, Skift-klick flyttar en del till sin plats eller tillbaka till inventariet, och en del som redan ligger på den platsen byter plats med den. Ögat bredvid en plats eller ett högerklick på den [[gc.outfit.hide|döljer den]].\n\nGarderoben själv rymmer ingenting, den öppnas inte inom någon annans gårdsvakts område, och om du går längre bort än 4 m stängs fönstret. Du kan dra garderobspanelen i kanten och den stannar där; ett dubbelklick på kanten sätter tillbaka den bredvid inventariet.",
+    "aliases": [
+      "Garderob"
+    ],
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.slots": {
+    "title": "Outfitplatser",
+    "short": "18 platser: sex för rustningsdelar från hjälm till bälte, tolv för vapenslag. Verktyg hör inte hit.",
+    "body": "De sex rustningsplatserna tar bara delar av sitt slag. De tolv vapenplatserna står för svärd, yxa, klubba, kniv, spjut, stångvapen (atgeir), tvåhandssvärd, tvåhandsyxa, tvåhandsklubba, pilbåge, armborst och stav; vilket vapen som helst passar i dem, och det visas så fort du håller ett vapen av det slaget. På så sätt kan ett svärd i din hand se ut som en yxa.\n\nVerktyg som hacka, grep eller fiskespö har ingen plats, och facklan förblir alltid riktig.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.hide": {
+    "title": "Dölja delar",
+    "short": "Ögat bredvid en plats vid garderoben döljer den delen: din karaktär visar ingenting där.",
+    "body": "Det fungerar för varje plats: för rustning visar din karaktär ingenting där, för vapen är ett vapen av det slaget osynligt i din hand och på din rygg. Ett högerklick på platsen gör detsamma. Medan en del är dold är ögat överstruket och raden grå; ett andra klick visar delen igen. Värdena för den bärda delen finns kvar, bara dess utseende försvinner.",
+    "see": [
+      "gc.outfit.wardrobe"
+    ]
+  },
+  "gc.outfit.sets": {
+    "title": "Utrustningsuppsättningar",
+    "short": "Fyra uppsättningar vid garderoben: rustning, snabbfält, åtta förråd och koppelrad, byts med ett klick. Just nu {gc_outfit_sets}.",
+    "body": "Vid [[gc.outfit.wardrobe|garderoben]] är flikarna högst upp **Stil** (din [[gc.outfit|outfit]], bara utseende) och fyra **uppsättningar**. Du bär en av dem: dess flik (grön) visar live vad du har på dig, och det du lägger där går direkt till dig, rustning och vapen tas på direkt. De andra stannar i garderoben. Den första heter ”Vardag” från början, de andra ”Uppsättning 2” till ”Uppsättning 4”. Varje uppsättning visar sin **utrustning** i två tabeller (rustning: huvud, bröst, ben, mantel; händer och tillbehör: höger och vänster hand, bälte, smycke), under dem **snabbfältet** för vapen, verktyg och förråd och **förrådet** (mat, drycker och mjöd, ammunition; lika många platser som din förrådsrad, åtta per rad). Snabbfältet är den översta raden i Valheims inventarium, förrådet är din [[gc.vorratsleiste|förrådsrad]]. Tomma platser visar en svag bild av vad som hör dit.\n\n**Ta på** byter: det som ligger i ditt snabbfält och din förrådsrad och det du bär går till din förra uppsättning, den valda kommer till samma platser och tas på. Det som ligger längre ner stannar hos dig, liksom allt som inte får gå in i uppsättningen på sin plats. Med [[gc.tiere.leashbar|koppelraden]] har varje uppsättning en tredje tabell med sina fem platser, bara för koppel och visslor; Ta på byter dem mot raden. Ett koppel som håller ett djur går aldrig in i en uppsättning och stannar hos dig. Om det inte finns tillräckligt med plats händer ingenting. **Byt namn** ger en uppsättning ett namn, till exempel ”Närstrid” eller ”Magiker”.\n\nUppsättningar tillhör din karaktär som outfiten: varje garderob visar dem, de väger ingenting och finns kvar när du dör. Material, malm och troféer går aldrig in, annars skulle varje garderob vara ett viktlöst lager som finns vid varje annan garderob. Om [[gc.serverrules|serverregeln]] är av kan du bara tömma uppsättningar.",
+    "aliases": [
+      "uppsättning",
+      "uppsättningar",
+      "utrustningsuppsättning"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit"
+    ]
+  }
+}

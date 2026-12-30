@@ -1,0 +1,22 @@
+{
+  "$locale": "cs",
+  "gc.portalnamen": {
+    "title": "Jména portálů",
+    "short": "Při přejmenování portálu se vedle něj objeví seznam uložených jmen; kliknutí portál přejmenuje.",
+    "body": "Když otevřeš dialog pro přejmenování portálu, u pravého okraje obrazovky se objeví seznam: nahoře tvá vlastní jména, pod nimi seznam serveru, pokud server mod má. Kliknutí na jméno portál okamžitě přejmenuje, „+ Uložit jméno z pole“ si zapamatuje jméno, které jsi napsal, a „×“ položku smaže. Protože portály se stejným označením jsou navzájem propojené, takto vždy trefíš jméno přesně.\n\nTvůj vlastní seznam zůstává jen na tvém PC; seznam serveru je pro všechny stejný a kdo ho smí upravovat, určuje [[gc.serverrules|pravidlo serveru]]. Mod je součástí GC Server ([[gc.kern.stufe|úroveň]] 1 „Velmi vanilla“).",
+    "aliases": [
+      "jména portálů"
+    ],
+    "see": [
+      "gc.portalnamen.portalnames"
+    ]
+  },
+  "gc.portalnamen.portalnames": {
+    "title": "Zapnutí a vypnutí jmen portálů",
+    "short": "Dva přepínače: tvůj vlastní seznam jmen při přejmenování a společný seznam serveru.",
+    "body": "„Seznam jmen portálů“ platí jen pro tebe a zobrazuje seznam vedle dialogu. Když je „Kliknutí přejmenuje hned“ vypnuto (právě {gc_portalnamen_portalnames_click}), kliknutí jen zapíše jméno do vstupního pole; tvá jména jsou uložena v `BepInEx/config/gorduan.gc_client.portalnames.txt`.\n\n„Seznam jmen portálů na serveru“ je [[gc.serverrules|pravidlo serveru]]: dává všem hráčům stejný seznam až 200 jmen, uložený na serveru pro každý svět. Pod ním najdeš, kdo ho smí upravovat, jen admini nebo všichni; zobrazit a používat ho mohou vždy všichni.",
+    "see": [
+      "gc.portalnamen"
+    ]
+  }
+}

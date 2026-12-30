@@ -1,0 +1,22 @@
+{
+  "$locale": "it",
+  "gc.portalnamen": {
+    "title": "Nomi dei portali",
+    "short": "Quando rinomini un portale, accanto compare un elenco di nomi salvati; un clic rinomina il portale.",
+    "body": "Quando apri la finestra per rinominare un portale, al bordo destro dello schermo compare un elenco: in alto i tuoi nomi, sotto l'elenco del server, se il server ha la mod. Un clic su un nome rinomina subito il portale, “+ Salva il nome dal campo” conserva il nome che hai digitato e “×” elimina una voce. Poiché i portali con la stessa etichetta sono collegati tra loro, così centri sempre esattamente un nome.\n\nIl tuo elenco resta solo sul tuo PC; l'elenco del server è uguale per tutti e una [[gc.serverrules|regola del server]] stabilisce chi può modificarlo. La mod fa parte di GC Server ([[gc.kern.stufe|livello]] 1 “Molto Vanilla”).",
+    "aliases": [
+      "nomi dei portali"
+    ],
+    "see": [
+      "gc.portalnamen.portalnames"
+    ]
+  },
+  "gc.portalnamen.portalnames": {
+    "title": "Attivare e disattivare i nomi dei portali",
+    "short": "Due interruttori: il tuo elenco di nomi quando rinomini e l'elenco condiviso del server.",
+    "body": "“Elenco dei nomi dei portali” vale solo per te e mostra l'elenco accanto alla finestra. Se “Il clic rinomina subito” è disattivo (al momento {gc_portalnamen_portalnames_click}), un clic scrive il nome solo nel campo di inserimento; i tuoi nomi si trovano in `BepInEx/config/gorduan.gc_client.portalnames.txt`.\n\n“Elenco del server dei nomi dei portali” è una [[gc.serverrules|regola del server]]: dà a tutti i giocatori lo stesso elenco di fino a 200 nomi, salvato sul server per ogni mondo. Sotto trovi chi può modificarlo, solo gli admin o tutti; vederlo e usarlo possono sempre tutti.",
+    "see": [
+      "gc.portalnamen"
+    ]
+  }
+}

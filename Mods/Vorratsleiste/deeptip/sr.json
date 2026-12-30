@@ -1,0 +1,34 @@
+{
+  "$locale": "sr",
+  "gc.vorratsleiste": {
+    "title": "Traka zaliha",
+    "short": "Ispod inventara {gc_vorratsleiste_slots} mesta samo za hranu, napitke, medovine i municiju.",
+    "body": "Na ekranu inventara, ispod mesta u tvom rancu, nalazi se red **Zalihe:** sa {gc_vorratsleiste_slots} mesta (server podešava 1 do 64, po osam u redu, jednako za ranac i ormar). Unutra smeju samo hrana, napici i medovine, strele, bolci i mamci; ne materijal, oklop i oružje. Desni klik jede ili pije kao u inventaru, a lukovi i samostreli uzimaju municiju i odavde ako u inventaru nema odgovarajuće. Traka nema sopstvene tastere: ono što u borbi mora brzo, pripada brzoj traci.\n\nTraka se računa u tvoju nosivost i pri smrti ide u grob; kad je pokupiš, sve se vraća na staro mesto. Recepti ne uzimaju ništa iz trake, za izradu stavi sastojke u inventar. Kod [[gc.outfit.wardrobe|ormara]] [[gc.outfit.sets|kompleti opreme]] menjaju svoje zalihe sa ovom trakom. Mod je deo paketa GC Server ([[gc.kern.stufe|nivo]] 1), a server i svi igrači ga moraju imati.\n\nIspod mesta su dva dugmeta. **Dopuni** dopunjava gomile trake, prvo iz otvorenog sanduka, zatim iz sanduka u dometu, najbliži prvi; prazna mesta puni samo otvoreni sanduk. **Uskladišti** stavlja zalihe na odgovarajuće gomile otvorenog sanduka, zatim u sanduke u dometu koji već imaju taj predmet, a ostatak u otvoreni sanduk. Domet i proveru zaštitnog kamena daje ValheimPlus (Dopuni kao *Craft from Chest*, Uskladišti kao *Auto Stack*, vidi [[gc.stackfix|ispravku automatskog slaganja]]); bez ValheimPlus-a računa se samo otvoreni sanduk. Sanduk koji neko drugi trenutno ima otvoren izostavlja se. [[gc.schloesser.itemlock|Zaključani predmeti]] ostaju gde jesu, na crveno zaključane gomile ništa više ne stiže, a [[gc.schloesser.chestlock|zaključane sanduke]] niko ne dira.",
+    "aliases": [
+      "zalihe",
+      "traka zaliha"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Traka zaliha",
+    "short": "Pravilo servera: traka zaliha prima zalihe. Isključeno: može se samo prazniti.",
+    "body": "Ovo [[gc.serverrules|pravilo servera]] je podešeno na {gc_vorratsleiste_enabled}. Kad je isključeno, [[gc.vorratsleiste|traka zaliha]] ništa više ne prima i ne daje municiju; ono što je u njoj može se izvaditi.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Dopunjavanje ostavlja jedan u sanduku",
+    "short": "Pravilo servera: Dopuni iz svakog sanduka uzima najviše sve osim jednog komada svake vrste.",
+    "body": "Trenutno {gc_vorratsleiste_keepone}. Pri dopunjavanju [[gc.vorratsleiste|trake zaliha]] po jedan komad svake vrste ostaje u svakom sanduku, i u otvorenom. Tako sanduk i dalje zna šta mu pripada, a Uskladišti i sortiranje vraćaju vrstu tamo. Zaključani predmeti računaju se kao taj komad. Podešavanje je [[gc.serverrules|pravilo servera]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Vidljivi redovi zaliha",
+    "short": "Koliko redova trake zaliha inventar prikazuje odjednom; ostale dohvataš klizačem.",
+    "body": "Trenutno {gc_vorratsleiste_visiblerows}. Inventar odjednom prikazuje toliko redova [[gc.vorratsleiste|trake zaliha]]; do ostalih dolaziš klizačem pored nje ili točkićem miša. Ako se otvoreni sanduk inače ne bi ceo video na ekranu, prikazuje se manje redova, najmanje jedan. Podešavanje važi samo za tebe."
+  }
+}

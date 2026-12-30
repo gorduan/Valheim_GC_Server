@@ -1,0 +1,66 @@
+{
+  "$locale": "pl",
+  "gc.seelenstein": {
+    "title": "Kamień duszy",
+    "short": "Przyjmuje oswojone zwierzę i przywołuje je tam, gdzie patrzysz; na zawsze należy do tego zwierzęcia.",
+    "body": "Kamień duszy tworzysz przy [[valheim.station.magetable|stole do Galdr]]: z czarnego rdzenia i rafinowanego eitru z [[valheim.biome.mistlands|Krainy Mgieł]] oraz po jednym przedmiocie od bossa z każdego wcześniejszego biomu (twarde poroże, klucz na mokradła, kość pomyślności, smocza łza, rozdarta dusza). Gdy trzymasz go w dłoni, kliknięcie lewym przyciskiem myszy łapie [[valheim.tame.taming|oswojone]] zwierzę z odległości do {gc_seelenstein_capturerange}; od tej chwili [[gc.seelenstein.binding|kamień na zawsze należy do tego zwierzęcia]].\n\nGdy zwierzę jest w kamieniu, kliknięcie lewym przyciskiem myszy przywołuje je tam, gdzie patrzysz, na odległość do {gc_seelenstein_summonrange}. Jeśli patrzysz na wroga, zwierzę pojawia się obok niego i od razu go atakuje, a w przeciwnym razie podąża za tobą. Kliknięcie lewym przyciskiem myszy na zwierzę albo prawy przycisk myszy (z odległości do {gc_seelenstein_recallrange}) odwołuje je do kamienia. W kamieniu czas zwierzęcia stoi w miejscu: nie głoduje, nie rośnie, a jeśli było w ciąży, nadal w niej pozostaje. Ze zwierzęciem w środku kamień może przechodzić przez portale.\n\nJeśli zwierzę zginie, [[gc.seelenstein.return|jego dusza wraca do kamienia]]. Mod należy do GC Server, potrzebują go serwer i wszyscy gracze.",
+    "aliases": [
+      "Kamień duszy",
+      "Kamienie duszy"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Więź z jednym zwierzęciem",
+    "short": "Kamień duszy przyjmuje tylko zwierzę, które przyjął jako pierwsze, a zwierzę należy tylko do jednego kamienia.",
+    "body": "Pierwsze zwierzę, które przyjmie pusty [[gc.seelenstein|kamień duszy]], wiąże go na zawsze: od tej pory przyjmuje tylko to zwierzę, a zwierzęcia nie da się schwytać żadnym innym kamieniem. Nie można schwytać dzikich zwierząt, zwierząt, na których ktoś jedzie, ani zwierząt w zasięgu cudzego kamienia strażniczego. W kamieniu zachowuje się wszystko o zwierzęciu: poziom, gwiazdki, rozmiar, imię, siodło oraz wartości z hodowli i doświadczenia; smycz przy tym się odczepia.\n\nKamień i zwierzę dzielą jeden los: jeśli kamień zostanie zniszczony lub złożony w ofierze, zwierzę ginie, gdziekolwiek jest. Jeśli zarżniesz zwierzę nożem rzeźnika, kamień się rozpadnie. Każda inna śmierć odsyła [[gc.seelenstein.return|duszę z powrotem do kamienia]]."
+  },
+  "gc.seelenstein.return": {
+    "title": "Powrót duszy",
+    "short": "Gdy zwierzę z kamienia duszy ginie, jego dusza wraca i zależnie od poziomu kamienia odpoczywa 10, 8, 6 lub 5 minut.",
+    "body": "Gdy przyzwane zwierzę ginie, nie upuszcza łupu ani siodła: jego dusza wraca do [[gc.seelenstein|kamienia duszy]], nawet jeśli leży on akurat w skrzyni. Tam odpoczywa, w kamieniu o [[valheim.item.quality|poziomie]] 1 przez {gc_seelenstein_rest1}, na poziomie 2 przez {gc_seelenstein_rest2}, na poziomie 3 przez {gc_seelenstein_rest3}, a na poziomie 4 przez {gc_seelenstein_rest4} czasu świata. Zaklęcie skracające odpoczynek duszy skraca ten czas nawet o 80%, ale nigdy poniżej 60 sekund. Potem kamień znów przyzywa zwierzę z pełnym życiem, takie jakie było przy ostatnim przyzwaniu; to, czego nauczyło się od tamtej pory, przepada. Kamień ulepszysz przy stole do Galdr ze stołem runicznym (poziom 2) i niegasnącymi świecami (poziomy 3 i 4)."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Kamień duszy",
+    "short": "Reguła serwera: kamienie duszy można tworzyć i ich używać.",
+    "body": "Ta [[gc.serverrules|reguła serwera]] jest ustawiona na {gc_seelenstein_enabled}. Gdy jest wyłączona, [[gc.seelenstein|kamieni duszy]] nie można ani tworzyć, ani używać; zwierzęta zostają w swoich kamieniach, a przywołane zwierzęta pozostają tam, gdzie są."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Czas odpoczynku (poziom 1)",
+    "short": "Reguła serwera: tyle odpoczywa dusza po śmierci w kamieniu na poziomie 1.",
+    "body": "Obecnie {gc_seelenstein_rest1}. Tak długo [[gc.seelenstein.return|odpoczywa dusza]] zwierzęcia, które zginęło, w [[gc.seelenstein|kamieniu duszy]] na poziomie 1, zanim znowu będzie można je przywołać. To ustawienie jest [[gc.serverrules|regułą serwera]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Czas odpoczynku (poziom 2)",
+    "short": "Reguła serwera: czas odpoczynku po śmierci w kamieniu na poziomie 2 (stół runiczny).",
+    "body": "Obecnie {gc_seelenstein_rest2}. Tak długo [[gc.seelenstein.return|odpoczywa dusza]] w [[gc.seelenstein|kamieniu duszy]] na poziomie 2, ulepszonym przy stole do Galdr dzięki stołowi runicznemu. To ustawienie jest [[gc.serverrules|regułą serwera]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Czas odpoczynku (poziom 3)",
+    "short": "Reguła serwera: czas odpoczynku po śmierci w kamieniu na poziomie 3 (niegasnące świece).",
+    "body": "Obecnie {gc_seelenstein_rest3}. Tak długo [[gc.seelenstein.return|odpoczywa dusza]] w [[gc.seelenstein|kamieniu duszy]] na poziomie 3, ulepszonym przy stole do Galdr dzięki niegasnącym świecom. To ustawienie jest [[gc.serverrules|regułą serwera]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Zasięg łapania",
+    "short": "Reguła serwera: z takiej odległości można złapać zwierzę lub odwołać je lewym przyciskiem myszy.",
+    "body": "Obecnie {gc_seelenstein_capturerange}. Do tej odległości kliknięcie lewym przyciskiem myszy z [[gc.seelenstein|kamieniem duszy]] łapie zwierzę, na które patrzysz, albo odwołuje zwierzę kamienia. To ustawienie jest [[gc.serverrules|regułą serwera]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Zasięg przywołania",
+    "short": "Reguła serwera: na taką odległość kamień duszy przywołuje zwierzę tam, gdzie patrzysz.",
+    "body": "Obecnie {gc_seelenstein_summonrange}. Do tej odległości zwierzę z [[gc.seelenstein|kamienia duszy]] pojawia się tam, gdzie patrzysz; przywołane na wroga od razu go atakuje. To ustawienie jest [[gc.serverrules|regułą serwera]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Zasięg odwołania",
+    "short": "Reguła serwera: z takiej odległości prawy przycisk myszy odwołuje zwierzę kamienia duszy.",
+    "body": "Obecnie {gc_seelenstein_recallrange}. Do tej odległości prawy przycisk myszy odwołuje zwierzę z [[gc.seelenstein|kamienia duszy]], nawet jeśli na nie nie patrzysz. To ustawienie jest [[gc.serverrules|regułą serwera]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "Czas odpoczynku poziomu 4",
+    "short": "Zasada serwera: czas odpoczynku po śmierci w kamieniu poziomu 4.",
+    "body": "Obecnie {gc_seelenstein_rest4}. Tak długo [[gc.seelenstein.return|dusza odpoczywa]] w [[gc.seelenstein|kamieniu duszy]] poziomu 4, z zaklęciem nigdy krócej niż 60 sekund. To ustawienie jest [[gc.serverrules|zasadą serwera]]."
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "$locale": "nl",
+  "gc.tiere": {
+    "title": "Dieren: lijnen, fluiten, dierenverzorging, voederbakken",
+    "short": "GC-mod voor tamme dieren: leid ze aan een lijn, geef ze bevelen met een klik of fluit en maak ze sterker met Dierenverzorging.",
+    "body": "Je leidt tamme dieren aan een [[gc.tiere.leash|lijn]], geeft ze met een klik of een [[gc.tiere.whistle|dierenfluit]] [[gc.tiere.commands|bevelen]] en maakt ze sterker met de skill [[gc.tiere.care|Dierenverzorging]]. Gefokte dieren krijgen een [[gc.tiere.breedlevel|foklevel]] dat blijft stijgen door [[gc.tiere.animalxp|dierenervaring]]. Aftellers boven dieren en eieren (binnen 20 m) tonen wanneer een dier tam wordt, geboren wordt, volgroeid is of uitkomt.\n\n- Dierenlijnen: {gc_tiere_leash}, Dierenverzorging: {gc_tiere_care}\n- [[gc.futtertrog|Voederbakken]] in drie maten waaruit hongerige dieren eten\n- Met EpicLoot: [[gc.tiere.magic|betoveringen]] en [[gc.tiere.unique|unieke stukken]]\n- Hierop bouwen voort: [[gc.tierarten]], [[gc.walkuerentransport|Valkyrie-transport]], [[gc.futterfolge|Voedervolgorde]], [[gc.zuchtgrenze|Fokgrens]]\n\nAlle waarden zijn [[gc.serverrules|serverregels]]. [[gc.kern.stufe|Level]] 5 “GC”; zolang lijnen of Dierenverzorging aan staan, telt de mod met 5 % per baas mee voor de [[gc.kern.bossscale|baasvoortgang]].",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Portaalkosten voor dieren",
+    "short": "Aangelijnde dieren door een portaal kosten grondstoffen per thuisbioom; nu {gc_tiere_leash_portal_cost}.",
+    "body": "Bij het portaal toont een venster de totale kosten voor alle dieren aan je [[gc.tiere.leash|lijnen]]; alleen met Ja betaal je en stap je erdoorheen. Ontbreekt er iets, dan noemt het portaal het en blijf je waar je bent. Met voorwerpen met een rood slot wordt nooit betaald.\n\nPer dier, tenzij de server iets anders instelt:\n\n- Weiden (everzwijn, hen, hert, Neck): 1 Hard gewei\n- Zwarte bos (beer): 1 Surtlingkern\n- Berg (wolf): 1 Bevriezingsklier\n- Vlakten (lox, Vile): 1 Zwart metaal\n- Mistlanden (haas): 1 Zwarte kern\n- Aslanden (Asksvin): 1 Gesmolten kern\n- Diepe noorden (eland, zeehond): 1 Bloodgold\n\nJonge dieren, ingangen van dungeons en dieren in een zielensteen zijn gratis.",
+    "aliases": [
+      "portaalkosten"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Dierenlijnen",
+    "short": "Lijn in je hand, E op een getemd dier: het volgt je aan de lijn, wordt sterker en neemt klikbevelen aan.",
+    "body": "Er is één lijn per biome, gemaakt bij de [[valheim.station.workbench|werkbank]]: Hertenpels, Trollenhuid, Wolvenpels, Hossenpels, Schubbenhuid, Asksvinhuid en Elandenhuid, vanaf Wolvenpels met metaalstaven. Leg ze in je snelbalk of de [[gc.tiere.leashbar|lijnbalk]] en neem ze met hun toets in je hand: E op een getemd dier maakt het vast of weer los, linker- en rechtermuisklik geven [[gc.tiere.commands|bevelen]]. Elke lijn houdt één dier vast, en in de snelbalk houdt maar één lijn een dier vast.\n\n- Aangelijnde dieren krijgen de [[gc.tiere.leashbonus|lijnbonus]].\n- Hoe ver het dier mag gaan en wanneer de lijn slijt: [[gc.tiere.length|lijnlengte]] en [[gc.tiere.leashload|lijnbelasting]].\n- Dieren kun je aan palen, hekken en muren [[gc.tiere.post|vastbinden]]; ook [[gc.tiere.young|jonge dieren]] kunnen worden aangelijnd.\n- Het dier komt mee door portalen en in dungeons: {gc_tiere_leash_portal}.\n- Rijd je je aangelijnde dier, dan blijft de lijn eraan.\n\nNu {gc_tiere_leash}. Uit: lijnen en fluiten kunnen niet meer worden gemaakt en doen niets; bestaande blijven behouden.",
+    "aliases": [
+      "Lijn",
+      "Lijnen",
+      "Dierenlijn",
+      "Dierenlijnen"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Dierenverzorging",
+    "short": "Nieuwe skill: tamme dieren bij je in de buurt worden sterker, temmen gaat sneller en jongen erven meer. Nu {gc_tiere_care}.",
+    "body": "Je krijgt ervaring voor voeren met voer dat je hebt neergegooid of geplukt ({gc_tiere_care_feed}, per dier elke {gc_tiere_care_feed_cd}), voor aaien zonder lijn in je hand ({gc_tiere_care_pet}, per dier elke {gc_tiere_care_pet_cd}), voor temmen ({gc_tiere_care_tame}), fokken ({gc_tiere_care_breed}) en wanneer een dier aan je lijn iets doodt ({gc_tiere_care_kill} per level van het slachtoffer).\n\nTamme dieren binnen {gc_tiere_care_radius} krijgen meer gezondheid, schade, snelheid en genezing, en temmen gaat sneller. Vanaf level 75 is dat +20 % gezondheid, +10 % schade, +5 % snelheid, 5 gezondheid + 0,4 % per seconde en drie keer zo snel temmen. De speler met de hoogste dierenverzorging telt; een dier aan een lijn krijgt die van zijn houder. De skilllijst toont je bonussen, Alt+E op een tam dier toont de bonussen van dat dier.\n\n- **Genezing** werkt alleen buiten gevechten: als het dier geen doelwit heeft en 10 seconden lang niet geraakt is en niets geraakt heeft.\n- **Tegen bazen** tellen alle bonussen van een dier maar voor de helft, voor schade en verdediging: levels, lijn, betoveringen, zielensteen en de sterren boven twee.\n\nDierenverzorging opent ook plaatsen van de [[gc.tiere.leashbar|lijnbalk]] en verhoogt het [[gc.tiere.breedlevel|foklevel]] van jongen. Uit: geen ervaring, geen bonussen en geen foklevels.",
+    "aliases": [
+      "Dierenverzorging"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Lijnlengte",
+    "short": "Elke lijn heeft een minimale en een maximale lengte; daarboven rekt ze op, slijt en sleept uiteindelijk het dier mee.",
+    "body": "Terwijl je loopt, houdt het dier de minimale lengte aan; terwijl je stilstaat, dwaalt het vrij tot 90 % van de maximale lengte om je heen. Tot de maximale lengte kost niets [[valheim.item.durability|duurzaamheid]], vechten ook niet. Tot 15 % erboven (de trekgrens) rekt de lijn op en verliest ze per {gc_tiere_leash_interval} evenveel duurzaamheid als het dier [[gc.tiere.leashload|lijnbelasting]] heeft. Daarachter sleep je het dier mee, maar je bent dan maar half zo snel; kan de lijn het niet meetrekken, bijvoorbeeld over een diepe rand, dan glipt ze {gc_tiere_leash_slip} voorbij de trekgrens uit je hand.\n\n- Minimale en maximale lengte lopen van 2 en 5 m (Hertenpels) tot 10 en 54,5 m (Elandenhuid, [[valheim.item.quality|kwaliteit]] 4); de tooltip toont ze als lengte.\n- Shift + muiswiel verkort de lijn in je hand tot 1 m, alle zones krimpen mee. Ingekort slijt ze sneller bij trekken en geeft ze bij bevelen mee tot de normale lengte.\n- Breekt de lijn, dan is het dier ontsnapt: het gehoorzaamt niemand totdat je het met een andere of gerepareerde lijn weer vangt.",
+    "aliases": [
+      "Lijnlengte",
+      "Minimale lengte",
+      "Maximale lengte",
+      "Trekgrens"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Lijnbelasting",
+    "short": "Hoe hard een dier aan de lijn trekt: zoveel duurzaamheid verliest een overrekte lijn per controle.",
+    "body": "Ze hangt af van grootte, kracht en gewicht van het dier: kip 0,5, everzwijn 1, wolf 1,5, asksvin 2,5, eland 3, hos 3,5, jonge dieren de helft. Met [[gc.tierarten|GC_Tierarten]]: neck en haas 0,5, hert 1,5, zeehond 2, beer 3, Vile 3,5. Ze kost alleen zolang de lijn voorbij haar maximale lengte is opgerekt ([[gc.tiere.length|lijnlengte]]), dan per {gc_tiere_leash_interval}.\n\nDieren van andere mods schat de mod aan de hand van hun speldata; admins kunnen eigen waarden in de config instellen (`AnimalRules`). Met EpicLoot verlaagt de betovering Lijnbelasting de waarde in stappen van 0,5, hooguit tot 0,5.",
+    "aliases": [
+      "Lijnbelasting"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Lijnbonus",
+    "short": "Dieren aan een lijn hebben meer gezondheid en schade: van +10 % (Hertenpels) tot +120 % (Elandenhuid, kwaliteit 4).",
+    "body": "Elke lijn geeft minstens 1,25 keer die van de vorige, elk niveau [[valheim.item.quality|kwaliteit]] iets meer; de tooltip van de lijn toont de waarde. De bonus geldt zolang het dier aan een werkende lijn hangt of ermee [[gc.tiere.post|vastgebonden]] is, en komt bovenop de bonussen van [[gc.tiere.care|Dierenverzorging]]. De gezondheid stijgt als echte maximale gezondheid, het aandeel van de huidige gezondheid blijft gelijk: aanlijnen geneest dus niet.",
+    "aliases": [
+      "Lijnbonus"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Bevelen via de lijn",
+    "short": "Met de lijn in je hand stuurt linkerklik het dier naar een plek en laat rechterklik het een vijand aanvallen.",
+    "body": "Een dier neemt pas bevelen aan vanaf level {gc_tiere_leash_cmd_level} ([[gc.tiere.leash_cmd_level|minimumlevel]]); na elk bevel volgt een [[gc.tiere.leash_cmd_cooldown|bevelpauze]] van maximaal {gc_tiere_leash_cmd_cooldown}. Zolang je zijn lijn vasthoudt, toont de hint bij het dier of het klaar is.\n\n- Linkerklik: het dier loopt naar de plek waarop je richt, hoogstens zo ver als de lijn het vrij laat rondlopen, en wacht daar. Onderweg laat het zich niet afleiden.\n- Rechterklik: het dier valt het doel aan waarnaar je kijkt als dat een vijand is (geen spelers, geen tamme dieren), hoogstens {gc_tiere_leash_chase} van het dier en binnen bereik van de lijn. Het vecht tot de vijand dood of verder weg is.\n\nMet een [[gc.tiere.whistle|dierenfluit]] gelden de bevelen voor al je dieren in de buurt. Jonge dieren vallen alleen aan als [[gc.tierarten.species_young_fight|Jonge dieren vechten]] aan staat (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Vastbinden",
+    "short": "E op een paal, hek of muur bindt je aangelijnde dier daar vast; de lijn hangt dan als knoop aan het bouwdeel.",
+    "body": "Met een lijn in je hand bindt E op het bouwdeel het dier ervan vast, zonder lijn in je hand al je aangelijnde dieren binnen bereik. Het dier blijft binnen het bereik van zijn lijn en behoudt de [[gc.tiere.leashbonus|lijnbonus]]. De lijnknoop verliest alleen door directe schade duurzaamheid, een kwart ervan, en kan met de hamer worden gerepareerd; wordt hij vernietigd, dan is het dier vrij en ligt de lijn kapot op de grond.\n\nDe lijn pak je terug met E op de knoop of, met een lijn in je hand, met E op het vastgebonden dier; hangen er meerdere dieren aan het bouwdeel, dan verschijnt een keuze. Ze komt in een open plek van de [[gc.tiere.leashbar|lijnbalk]] of in de snelbalk als daar nog geen lijn een dier vasthoudt.",
+    "aliases": [
+      "Lijnknoop"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Lijnbalk",
+    "short": "Vijf extra plekken rechts van de snelbalk voor lijnen en fluiten; Alt+1 tot Alt+5 neemt ze in je hand.",
+    "body": "De plekken gaan open met [[gc.tiere.care|Dierenverzorging]] op level 1, 20, 40, 60 en 75; staat Dierenverzorging uit, dan zijn ze allemaal open. Lijnen en fluiten passen in elke plek maar werken alleen in open plekken: daar houdt een lijn zijn dier vast, en Alt+cijfer neemt de lijn of fluit in je hand. Samen met de ene lijn in de snelbalk leid je zo tot zes dieren.\n\n- Een lijn met een dier kan niet in een vergrendelde plek worden gelegd. Daalt je Dierenverzorging, dan blijft de lijn liggen, maar haar dier is vrij.\n- Lijnen van een paal komen alleen in open plekken.\n- Als je sterft, gaat de balk mee in het graf. Bij het ophalen keert elk stuk terug naar zijn oude plek; wat daar inmiddels ligt, verhuist naar je inventaris.\n\nIn het inventarisscherm sleep je lijnen erin en eruit; de werkbank repareert ze daar ook. In de inventaris kun je de balk aan de rand verslepen, ook de weergave in het spel schuift mee; een dubbelklik op de rand zet hem terug.",
+    "aliases": [
+      "Lijnbalk",
+      "Lijnplek"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Dierenfluit",
+    "short": "Met een fluitje in je hand gelden linker- en rechterklik voor al je dieren in de buurt tegelijk.",
+    "body": "Er zijn vier fluitjes: fijn hout aan de [[valheim.station.workbench|werkbank]], ijzer, de [[gc.walkuerentransport.whistle|Valkyriefluit]] (alleen met het Valkyrie-transport) en vlammetaal aan de [[valheim.station.forge|smidse]]. Het fluiten bereikt de dieren aan je lijnen en al [[gc.tiere.owner|je eigen dieren]] binnen bereik: fijn hout 20 m, ijzer 30 m, Valkyriefluit 40 m, vlammetaal 50 m. Linkerklik stuurt ze naar het doel, verspreid in een cirkel eromheen; dieren zonder lijn blijven daar. Rechterklik laat ze allemaal aanvallen; daarna gaan ze verder zoals voorheen. Voor elk dier gelden de regels van de [[gc.tiere.commands|bevelen]]; vastgebonden en bereden dieren luisteren niet.\n\n- De [[gc.tiere.leash_cmd_cooldown|bevelpauze]] wordt korter: fijn hout −5%, ijzer −20%, Valkyriefluit −35%, vlammetaal −50%.\n- Elk dier dat gehoorzaamt is 5 s sneller (+3% tot +25%), en zijn lijn loopt zolang geen schade op. De [[gc.tiere.magic|betoveringen]] van het fluitje werken alleen op aangelijnde dieren.\n- Na elk fluitsignaal is het fluitje 5 s geblokkeerd.\n\nFluitjes werken vanaf de snelbalk en vanuit open plekken van de [[gc.tiere.leashbar|lijnbalk]]. Dierenfluitjes: {gc_tiere_leash_whistles}; hiervoor moeten de dierenlijnen aan staan.",
+    "aliases": [
+      "dierenfluit",
+      "dierenfluitje",
+      "dierenfluitjes",
+      "fluitje",
+      "fluitjes"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Jonge dieren aan de lijn",
+    "short": "Varken, Wolvenjong, Hossenkalf, kuiken, Asksvin-jong en elandkalf kunnen worden aangelijnd, vastgebonden en geaaid.",
+    "body": "In Valheim kan dat bij jonge dieren niet; met deze mod volgen ze aan de lijn net als de grote dieren, met de helft van de [[gc.tiere.leashload|lijnbelasting]]. Groeit een jong dier aan de lijn of aan een paal op, dan blijft het grote dier eraan zitten, naam inbegrepen. Ze vallen alleen aan met [[gc.tierarten.species_young_fight|Jonge dieren vechten]] uit GC_Tierarten; anders weigeren ze het aanvalsbevel.",
+    "aliases": [
+      "Jong dier",
+      "Jonge dieren"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Foklevel",
+    "short": "Het level van een getemd dier (Lvl achter de naam) door fokken en gevechtservaring; het maakt het dier blijvend sterker.",
+    "body": "Een jong krijgt willekeurig een level tussen ¾ van het gemiddelde van zijn ouders en het level van de hogere ouder, plus tot 25 levels door de [[gc.tiere.care|Dierenverzorging]] van zijn fokker (de volle 25 vanaf Dierenverzorging 75). Fokker is van wie het voer de moeder het laatst heeft gegeten, neergegooid of geplukt; hij hoeft er bij de geboorte niet bij te zijn. Bij eieren staat het level al in het ei, eieren van verschillend level stapelen niet.\n\n- Voor elke 10 levels heeft een dier blijvend +4 % gezondheid, +2 % schade, +1 % snelheid en iets meer genezing, ook zonder spelers in de buurt.\n- Het level blijft stijgen door [[gc.tiere.animalxp|dierenervaring]], tot het hoogste level 150 of, met [[gc.tierarten.maxlevel|GC_Tierarten]], dat van hun soort.\n- Als partner telt het dichtstbijzijnde getemde dier van de soort, met [[gc.futterfolge.partner|GC_Futterfolge]] de beste verzadigde partner.\n- Om te testen stelt `gc_tierstufe` (console, met devcommands) het level in van het dier onder het dradenkruis.",
+    "aliases": [
+      "Foklevel",
+      "Dierlevel"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Dierenervaring",
+    "short": "Getemde dieren doen in gevechten ervaring op en stijgen in level; het is hetzelfde level als van het fokken.",
+    "body": "Elke aanval die een vijand raakt, levert 1 ervaring op, een kill voegt daar {gc_tiere_care_xp_kill} maal het level van het slachtoffer aan toe (zonder ster 1, één ster 2, twee sterren 3). Alleen monsters en wilde dieren tellen, geen trainingspoppen. Een level kost evenveel als bij de [[valheim.skill.overview|vaardigheden]] voor wapens van Valheim (1 bij level 1, 178 bij 50, 501 bij 100, 920 bij 150), en de dieren leren {gc_tiere_care_xp_factor} zo snel als daar; de wereldinstelling van Valheim voor vaardigheden werkt mee.\n\nBij een levelstijging verschijnt “Lvl X!” boven het dier, Alt+E toont de voortgang. De schijnbeelden van Loki geven hun ervaring door aan hun echte dier, oproepingen krijgen er geen. Nu {gc_tiere_care_xp}; dierenervaring heeft [[gc.tiere.care|Dierenverzorging]] nodig.",
+    "aliases": [
+      "Dierenervaring"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Zadels",
+    "short": "Rijden met een lijn en, met EpicLoot, betoverde zadels waarvan de effecten tijdens het rijden op rijdier en ruiter werken.",
+    "body": "Rijd je je aangelijnde dier, dan blijft de lijn eraan en blijft de [[gc.tiere.leashbonus|lijnbonus]] werken; zolang je in het zadel zit, trekt, slijt en gehoorzaamt de lijn niet. Rijdt iemand anders, dan is de lijn losgemaakt.\n\nMet EpicLoot dobbelen het Hossen- en Asksvin-zadel en de [[gc.tierarten.bearsaddle|berenzadels]] de gevechtseffecten van de fluiten (zonder gloed en aanvalssnelheid) en eigen effecten voor de [[valheim.stat.stamina|conditie]] van het rijdier. Tijdens het [[valheim.skill.ride|rijden]] werken snelheid, gezondheid, bescherming en conditie op het rijdier, schade, elementen, levensdiefstal en wankelkracht op je treffers. Bij het zadelen verhuist het zadelitem met zijn betovering het dier in en komt het terug als het zadel afvalt. Zadels vallen ook als buit (0,5 % per wezen), en er zijn [[gc.tiere.unique|unieke zadels]].",
+    "aliases": [
+      "Zadel",
+      "Zadels"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Betoverde lijnen, fluiten en zadels",
+    "short": "Met EpicLoot kunnen lijnen, dierenfluiten en zadels worden betoverd; ze dobbelen eigen diereneffecten in plaats van wapeneffecten.",
+    "body": "Alle EpicLoot-wegen gelden: betoveren, versterken, onttoveren, offeren, runen en sockets. Als buit valt met 1 % per wezen een lijn van het biome, in de Weiden en het Zwarte bos hooguit episch.\n\n- Lijnen: effecten voor de lijn (bereik, duurzaamheid, [[gc.tiere.leashload|lijnbelasting]] …), voor het dier (schade, gezondheid, snelheid, beten met elementen, [[gc.tiere.obedience|Gehoorzaamheid]], [[gc.tiere.revive|Terugkeer]] …) en voor jou. Ze werken zolang de lijn werkt en er een dier aan hangt; bij een knoop alleen Onverwoestbaar en duurzaamheid.\n- [[gc.tiere.whistle|Fluiten]]: alleen gevechtseffecten voor dieren, bij het fluiten 5 s lang voor elk dier dat gehoorzaamt.\n- [[gc.tiere.saddle|Zadels]]: werken alleen tijdens het rijden.\n- Schade en aanvalssnelheid uit level, lijn, betoveringen en zielensteen worden bij elkaar opgeteld. Genezing rust tijdens gevechten, alleen Levensdiefstal blijft werken. Elementbescherming werkt met hooguit 75 %.\n\nZeldzame effecten dragen een vaste eigen sterrenschaal: ★ Vuurbeet, Vorstbeet, Gifbeet, Geestbeet, Donderslag, Levensdiefstal, Sluier van bedrog, Afschrikking, Fenrirs toorn en Gouden borstels; ★★ Standvastig; ★★★ Terugkeer en Onverwoestbaar. Zonder EpicLoot blijven betoveringen opgeslagen, maar werken ze niet.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Unieke stukken",
+    "short": "Legendarische, mythische en oeroude lijnen, fluiten en zadels met vaste speciale effecten, alleen met EpicLoot.",
+    "body": "Elk stuk draagt een naam uit de Noordse sage, zoals Gleipnir, Lokis Luchtspiegeling of Gjallarhorn, en vaste effecten, waarvan vele nergens anders voorkomen. EpicLoot kiest het als buit of bij het betoveren pas als je zijn baas hebt verslagen, en alleen op een lijn of fluit die minstens bij die baas past, of op het bijpassende zadel. Soortenlijnen werken alleen bij hun diersoort, de berenlijn alleen als [[gc.tierarten.species_tame_bjorn|beren te temmen]] zijn.\n\nOm te testen legt het consolecommando `gc_einzigartig` (met devcommands) een stuk in je inventaris, bijvoorbeeld `gc_einzigartig gleipnir 4` voor kwaliteit 4; zonder opgave toont het alle stukken.",
+    "aliases": [
+      "Soortenlijn"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Gehoorzaamheid",
+    "short": "EpicLoot-effect van een lijn: zolang je beweegt, loopt het dier met je mee en laat het zich minder snel afleiden.",
+    "body": "Bij 100 % valt het dier onderweg niemand aan. Daaronder valt het nabije vijanden eerder aan dan verre: de kans is (100 % − Gehoorzaamheid) × {gc_tiere_leash_chase} ÷ afstand, elke 2 s opnieuw gedobbeld. Zolang je loopt, laat het ook voer liggen met de kans van zijn gehoorzaamheid. Blijf je staan, dan vecht het normaal, en een aanvalsbevel volgt het altijd.",
+    "aliases": [
+      "Gehoorzaamheid"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Terugkeer",
+    "short": "Zeldzaam EpicLoot-effect van een lijn: een dodelijke klap doodt het dier niet, het valt alleen een tijdje flauw.",
+    "body": "Tijdens het flauwvallen is het dier onzichtbaar, bewegingloos, onkwetsbaar en geen doelwit voor vijanden; rijden of aanlijnen kan dan niet. Daarna staat het met volle gezondheid op, maar de lijn is losgemaakt. Lijn je het opnieuw aan, dan werkt Terugkeer weer. Het effect wordt pas vanaf legendarisch gedobbeld, en hoe beter de zeldzaamheid, hoe korter het flauwvallen.",
+    "aliases": [
+      "Wederopstanding",
+      "Bewusteloos"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Lokis schijnbeelden",
+    "short": "De mythische lijn Lokis Luchtspiegeling roept een of twee schijnbeelden van het dier op die meevechten (alleen met EpicLoot).",
+    "body": "Hoeveel het er zijn, dobbelt EpicLoot één keer bij het maken van de lijn. Een schijnbeeld is een kopie van het dier met dezelfde sterren en dezelfde naam; het volgt je en vecht met de dierwaarden van de lijn, laat niets vallen, eet niet en plant zich niet voort en kan noch worden aangelijnd noch bevolen. Zijn ervaring gaat naar het echte dier.\n\nEen gedood schijnbeeld keert na {gc_tiere_leash_loki} vanzelf terug zolang het dier aan de lijn hangt. De tijd loopt in de lijn door, ook als je opnieuw aanlijnt; Loki meldt bij het aanlijnen en bij de dood hoe lang het nog duurt. Wordt de lijn losgemaakt, vastgebonden of weggelegd, dan verdwijnen de schijnbeelden.",
+    "aliases": [
+      "Lokis schijnbeelden",
+      "Lokis schijnbeeld"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Bevelen vanaf dierlevel",
+    "short": "Klikbevelen van lijnen en fluiten neemt een dier pas vanaf dit level aan; nu vanaf {gc_tiere_leash_cmd_level}.",
+    "body": "Bedoeld is het [[gc.tiere.breedlevel|foklevel]] dat als Lvl achter de naam staat. Gefokte dieren erven het, pas getemde hebben 0 en stijgen pas door [[gc.tiere.animalxp|dierenervaring]] in gevechten. De grens geldt alleen zolang [[gc.tiere.care|Dierenverzorging]] aan staat; geweigerde bevelen starten geen pauze."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Bevelpauze",
+    "short": "Na een bevel wacht een dier tot {gc_tiere_leash_cmd_cooldown} voordat het het volgende aanneemt.",
+    "body": "De pauze wordt in het dier opgeslagen, dus ze geldt ook na opnieuw aanlijnen en voor andere spelers. Ze is 1 % korter voor elke 2 levels van het dier, vanaf level 200 is er geen pauze. Een [[gc.tiere.whistle|dierenfluit]] verkort haar nog verder, van −5 % (Fijn hout) tot −50 % (Vlammetaal).",
+    "aliases": [
+      "Bevelpauze"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Duurzaamheid van lijnen",
+    "short": "Basisduurzaamheid van de lijnen: de Hertenpels-lijn heeft {gc_tiere_leash_durability}, elke betere een veelvoud daarvan.",
+    "body": "Trollenhuid ×2, Wolvenpels ×3, Hossenpels ×4, Schubbenhuid ×5, Asksvinhuid ×6, Elandenhuid ×8. Elk niveau [[valheim.item.quality|kwaliteit]] voegt de helft van de basisduurzaamheid toe, kwaliteit 4 heeft dus 2,5 keer zoveel. Duurzaamheid verliest alleen een overrekte lijn ([[gc.tiere.length|lijnlengte]]) of een knoop die direct wordt geraakt; lijnen repareert de [[valheim.station.workbench|werkbank]], knopen de hamer."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Aarzelen bij het vertrekken",
+    "short": "Begin je te lopen, dan aarzelt een dier aan de lijn even voordat het volgt: tot {gc_tiere_care_delay}, afhankelijk van zijn level.",
+    "body": "De bedenktijd wordt elke keer opnieuw gedobbeld; zolang dwaalt het dier verder rond, en de lijn trekt zoals altijd. Hoe hoger het [[gc.tiere.breedlevel|level]] van het dier, hoe korter het aarzelt; vanaf level {gc_tiere_care_delay_level} volgt het meteen. Een nieuwe bedenktijd komt pas als je even hebt stilgestaan. Zonder Dierenverzorging aarzelt geen enkel dier."
+  },
+  "gc.tiere.ride": {
+    "title": "Gevecht tijdens het rijden",
+    "short": "Linker-, rechter- en middelste muisknop laten je rijdier aanvallen, A/D draait het ter plekke. Nu {gc_tiere_ride}.",
+    "body": "Op hos, asksvin, beer en [[gc.tierarten.unbjorn|Vile]]: **linkermuisklik** is een lichte aanval, **rechtermuisklik** een zware, de **middelste muisknop** een derde, op de vijand waar je naar kijkt, anders in je kijkrichting. Beer en Vile bijten, springen met een klap en slaan met hun klauwen, de hos bijt en stampt (een derde aanval heeft hij niet), de asksvin bijt, springt toe en stoot met zijn kop. Elke aanval heeft de afkoeltijd van het dier en kost conditie van het rijdier: licht {gc_tiere_ride_stamina}, zwaar {gc_tiere_ride_stamina_heavy} van 240. Het zadel Hildisvíni (oorlogsrijdier) valt aan zonder conditie en is twee keer zo snel weer klaar.\n\n**A/D** draait het rijdier in stilstand ter plekke en stuurt het tijdens het rijden; W, S en rennen blijven zoals in Valheim; afstijgen kan alleen met E, muisknoppen, springen en ontwijken gooien je er niet meer af. Beer en Vile zijn bereden {gc_tiere_ride_bear_speed} % sneller en draaien {gc_tiere_ride_bear_turn} keer zo snel; de hos blijft log.\n\nUit: zoals in Valheim, linkermuisklik, middelste muisknop, springen en ontwijken laten je afstijgen en de rechtermuisknop draait het dier om.",
+    "aliases": [
+      "Gevecht tijdens het rijden",
+      "Rijgevecht"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Voederbakken",
+    "short": "Onderdeel van GC_Tiere: voederbakken in drie maten voor dierenvoer waaruit hongerige dieren eten en die zich vanuit kisten bijvullen.",
+    "body": "Een [[gc.futtertrog.trough|voederbak]] is een kist alleen voor dierenvoer. Hongerige dieren in de buurt eten ervan alsof het voer op de grond lag, zowel tamme als wilde die net getemd worden ([[valheim.tame.taming|temmen]]). Voer op de grond gaat voor. Een bak vult zich met hetzelfde voer bij uit [[gc.futtertrog.refill|kisten in de buurt]].\n\nMet [[gc.tiere|GC_Tiere]] krijgt wie het voer erin legde de ervaring voor het voeren ([[gc.tiere.care|Dierenverzorging]]); met [[gc.futterfolge|GC_Futterfolge]] geldt de volgorde ervan ook bij de bak; met [[gc.tierarten|GC_Tierarten]] eten ook beer, nek, hert, haas en zeehond ervan.\n\nAlle waarden zijn [[gc.serverrules|serverregels]]. De voederbakken horen bij [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|level]] 5 “GC”) en kunnen daar afzonderlijk worden uitgezet; de server en alle spelers hebben de mod nodig.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Voederbak",
+    "short": "Kist alleen voor dierenvoer waaruit hongerige dieren eten: klein en gemiddeld elk 2, groot 4 plaatsen.",
+    "body": "Je bouwt hem met de hamer onder meubilair bij de [[valheim.station.workbench|werkbank]]. E opent hem als een kist. Er past alleen in wat een of ander dier eet: vlees, vis, bessen, paddenstoelen, groenten, zaden, honing enzovoort; al het andere weigert hij, ook bij alles stapelen en met auto-stapelen van ValheimPlus.\n\n**Maten:** Kleine dieren komen alleen bij de kleine bak, gemiddelde ook bij de gemiddelde, grote bij alle ([[gc.futtertrog.sizematch]]).\n- klein, een houten ruif boven een bak: voor alle dieren; 10 hout, 2 plaatsen\n- gemiddeld, een half vat met koperen banden op wiggen: voor gemiddelde en grote dieren; 10 fijn hout, 3 koper, 2 plaatsen\n- groot, twee halve vaten met ijzeren banden op houten schragen: alleen voor grote dieren; 10 fijn hout, 4 bronzen spijkers, 4 plaatsen\n\n**Eten:** Een hongerig dier dat op de grond geen voer vindt, zoekt de dichtstbijzijnde bak binnen zijn bereik ([[gc.futtertrog.search]]) die iets bevat wat het eet en waar een pad naartoe leidt. Het loopt erheen, eet één stuk en is verzadigd zoals na voer van de grond: temmen, paren en [[valheim.tame.breeding|fokken]] werken zoals gewoonlijk. Vastgezette items ([[gc.schloesser.itemlock|sloten]]) eet het niet, en zolang iemand de bak open heeft, wacht het. Dieren aan een [[gc.tiere.leash|lijn]] of bij een [[gc.tiere.post|paal]] gaan alleen naar bakken die ze daar kunnen bereiken.\n\n**Multiplayer:** Het stuk wordt altijd genomen door het spel dat de bak op dat moment bezit, en pas daarna eet het dier; zo wordt niets verdubbeld en gaat niets verloren.",
+    "aliases": [
+      "voederbak",
+      "voederbakken",
+      "Kleine voederbak",
+      "Gemiddelde voederbak",
+      "Grote voederbak"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Voederbakken",
+    "short": "Serverregel voor de voederbakken, nu {gc_futtertrog_enabled}. Uit: niet meer te bouwen, bestaande bakken zijn gewone kisten.",
+    "body": "Als deze [[gc.serverrules|serverregel]] uit staat, verdwijnen alle [[gc.futtertrog.trough|voederbakken]] uit de hamer. Wat al staat, blijft staan en behoudt zijn inhoud, maar is een gewone kist: dieren eten er niet van, niets wordt bijgevuld en alles past erin.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "Diergrootte past bij de bak",
+    "short": "Serverregel, nu {gc_futtertrog_sizematch}: een dier eet bij de voederbak van zijn grootte en bij alle kleinere.",
+    "body": "Als deze [[gc.serverrules|serverregel]] aan staat, komt niet elk dier bij elke [[gc.futtertrog.trough|voederbak]]: het eet bij de bak van zijn grootte en bij alle kleinere.\\n- **kleine dieren** alleen bij de kleine bak: kip, haas, nek en alle jonge dieren tot ze volwassen zijn (kuikens, biggen, welpen, lox-kalf, berenjong)\\n- **gemiddelde dieren** bij de kleine en gemiddelde: zwijn, wolf, hert, zeehond\\n- **grote dieren** bij alle drie: lox, asksvin, beer, vile\\n\\nDieren van andere mods deelt de mod in naar hun lichaamsgrootte. Als de regel uit staat, eet elk dier bij elke bak.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Zichtbereik van de dieren",
+    "short": "Zo ver ziet een hongerig dier een voederbak: {gc_futtertrog_search} keer Valheims straal voor voer.",
+    "body": "In Valheim zoekt elk dier voer binnen zijn eigen straal, elke 10 seconden zolang het hongerig is. Bij 1 ziet het een [[gc.futtertrog.trough|voederbak]] zo ver als voer op de grond; meer laat het bakken verder weg vinden. Met de [[gc.futterfolge.enabled|voedervolgorde]] komt het bereik ervan erbovenop voor tamme dieren, en de volgorde geldt ook bij de bak: dieren van hogere rang van dezelfde soort die de bak kunnen bereiken, krijgen eerst elk één stuk. Hert, haas en zeehond met [[gc.tierarten|GC_Tierarten]] zoeken binnen 10 m maal deze waarde. Er moet altijd een pad naartoe leiden. Deze instelling is een [[gc.serverrules|serverregel]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Bijvullen uit kisten",
+    "short": "Bakken vullen zich elke 10 seconden met hetzelfde voer bij uit kisten binnen {gc_futtertrog_refillrange}. Nu {gc_futtertrog_refill}.",
+    "body": "Elke plaats van een [[gc.futtertrog.trough|voederbak]] onthoudt zijn voer. Als dieren hem leegeten, vult hij zich weer met precies dat voer tot de stapel vol is, uit kisten binnen bereik ([[gc.futtertrog.refillrange]]), de dichtstbijzijnde eerst. Haal je zelf alles uit een plaats, dan vergeet hij zijn voer; leg je iets anders erin, dan onthoudt hij dat.\n\nOngemoeid blijven vastgezette items ([[gc.schloesser.itemlock|sloten]]), kisten met het [[gc.schloesser.chestlock|automatiseringsslot]], kisten die iemand open heeft, andere bakken, karren en schepen, privékisten van anderen en kisten in beschermde gebieden waar de bouwer van de bak niets mag. Er wordt gevoerd met het voer van wie die soort het laatst erin legde, anders van de bouwer ([[gc.tiere.care|Dierenverzorging]]). Deze instelling is een [[gc.serverrules|serverregel]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Straal van de kisten",
+    "short": "Bakken vullen zich bij uit kisten tot {gc_futtertrog_refillrange} om de voederbak heen.",
+    "body": "Deze [[gc.serverrules|serverregel]] geldt voor het [[gc.futtertrog.refill|bijvullen]] van elke voederbak, gemeten van het midden ervan tot de kist, van 2 tot 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Eén stuk blijft in de kist",
+    "short": "Bijvullen laat van elke soort één stuk in elke kist. Nu {gc_futtertrog_keepone}.",
+    "body": "Zo weet de kist nog wat erin hoort, en alles stapelen en sorteren leggen de soort weer daar neer, zoals bij [[gc.kisten.keepone|één stuk blijft in de kist]] van GC_Kisten. Een vastgezet stuk van die soort telt als dit ene. Deze instelling is een [[gc.serverrules|serverregel]] voor het [[gc.futtertrog.refill|bijvullen]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Eigenaren van dieren",
+    "short": "Elk getemd dier is van één speler; lijn, fluitje en zielensteen werken alleen bij je eigen dieren en die van je gilde.",
+    "body": "Een dier is van degene wiens voer het temde, een jong van de fokker. Iedereen mag het voeren en aaien en verdient zo genegenheid, hoogstens 100 per speler en dier.\n\n- Voeren geeft 5, aaien 10, met de pauzes van [[gc.tiere.care|Dierenverzorging]].\n- Bij 100 is het dier van zijn nieuwe vriend. Als de eigenaar er zelf voor zorgt, daalt de genegenheid van alle anderen.\n- Zolang de eigenaar offline is, verandert er niets. Leden van zijn gilde mogen het dier gebruiken, maar nemen het nooit over.\n- Een dier met een [[gc.seelenstein|zielensteen]] kun je niet voor je winnen; het is van degene die het oproept.\n- Alt+Shift+E op je eigen dier geeft het aan de speler naast je.\n\nDe eigenaar staat bij het dier, Alt+E toont de genegenheid. /gc_tiere in de chat toont een lijst van je dieren. Eigenaren van dieren: {gc_tiere_owner}.",
+    "aliases": [
+      "Eigenaren van dieren"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

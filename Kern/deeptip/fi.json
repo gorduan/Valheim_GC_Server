@@ -1,0 +1,109 @@
+{
+  "$locale": "fi",
+  "gc.about": {
+    "title": "GC-modit",
+    "short": "Gorduan Communityn modit: kolme pakettia, jokainen ominaisuus oma modinsa, kaikki asetettavissa GC Option -valikossa.",
+    "body": "GC-modit ovat Gorduan Communityn Valheim-modeja. Ne tulevat kolmena pakettina: **GC Server**, **GC Client** ja **ValheimPlusPlus**. Jokainen ominaisuus on pieni oma modinsa, jolla on [[gc.kern.stufe|taso]] välillä Hyvin vanilja – GC; jokaisen voi [[gc.modswitch|kytkeä pois päältä]] erikseen, ja kaikki tarvitsevat [[gc.kern|GC-ytimen]].\n\nKaikki asetetaan [[gc.option]]-valikossa. Modit ovat ilmaisia ja MIT-lisensoituja: kuka tahansa saa käyttää, muokata ja ladata niitä uudelleen.",
+    "aliases": [
+      "GC-modit",
+      "GC-modi",
+      "Gorduan Community"
+    ],
+    "see": [
+      "gc.option",
+      "gc.kern"
+    ]
+  },
+  "gc.option": {
+    "title": "GC Option",
+    "short": "Kaikkien GC-modien yhteinen asetusvalikko, jonka painike on taukovalikossa ja päävalikossa.",
+    "body": "”GC Option” -painike löytyy taukovalikosta ja päävalikosta heti ”Asetukset”-painikkeen alta; halutessasi valikon avaa myös [[gc.kern.menukey|oma näppäin]]. **Asetukset**-välilehti listaa GC-modit [[gc.kern.stufe|tason]] mukaan järjestettyinä, sen alla kaikkien muiden modien asetukset, ja hakukenttä suodattaa nimen, kuvauksen ja modin mukaan. **Modit**- ja **Profiilit**-välilehdillä [[gc.modswitch|kytket modeja pois päältä]].\n\nIlman rastia kohdassa ”Näytä palvelimen säännöt” näet vain omat asetuksesi; rastin kanssa näet myös [[gc.serverrules|palvelimen säännöt]]. Muutokset tulevat voimaan heti, osa modeista ottaa ne käyttöön vasta uudelleenkäynnistyksen jälkeen; kaikki arvot ovat myös kansiossa `BepInEx/config`.",
+    "aliases": [
+      "GC Option"
+    ],
+    "see": [
+      "gc.serverrules",
+      "gc.modswitch"
+    ]
+  },
+  "gc.serverrules": {
+    "title": "Palvelimen säännöt",
+    "short": "Asetuksia, jotka palvelin määrää kaikille: sen arvo pätee aina, ja vain ylläpitäjät saavat muuttaa niitä.",
+    "body": "Palvelimen sääntö on sama kaikille pelaajille. Palvelin lähettää arvonsa jokaiselle, joka yhdistää, ja niin kauan kuin pelaat siellä, se korvaa oman config-tiedostosi arvon. [[gc.option]]-valikossa palvelimen säännöt näkyvät vasta, kun ”Näytä palvelimen säännöt” on rastitettu; maailmassa niitä saa muuttaa vain palvelimen ylläpitäjä, ja vain jos palvelimella on kyseinen modi.\n\nItse isännöimässäsi maailmassa saat muuttaa niitä. Päävalikossa muokkaat omaa config-tiedostoasi, joka pätee heti kun isännöit itse maailmaa.",
+    "aliases": [
+      "palvelimen säännöt",
+      "palvelimen sääntö"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.modswitch": {
+    "title": "Modien kytkeminen pois päältä",
+    "short": "Jokaisen modin voi kytkeä pois erikseen: GC Optionin ”Modit”-välilehdellä, palvelimella tiedoston aus.txt kautta.",
+    "body": "[[gc.option]]-valikon **Modit**-välilehdellä jokaisella asennetulla modilla on rasti; poista se, niin modi ei enää lataudu seuraavan r2modman-uudelleenkäynnistyksen jälkeen. Modit, jotka tarvitsevat pois kytketyn modin, menevät sen mukana pois, ja se, mitä itse valikko tarvitsee, kuten [[gc.kern|GC-ydin]], pysyy aina päällä.\n\nLista on tiedostossa `BepInEx/config/GC_Kern/aus.txt`, yksi GUID riviä kohti; palvelimella lisäät modit sinne käsin. Kytkeminen vaatii esilataajan GC_ModSchalter kansiossa `BepInEx/patchers`; ilman sitä rastit on lukittu. **Profiilit**-kohdassa tallennat, mitkä modit ovat pois päältä, ja lataat tällaiset kokonaisuudet myöhemmin uudelleen.",
+    "aliases": [
+      "modiprofiili",
+      "modiprofiilit"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.kern": {
+    "title": "GC-ydin",
+    "short": "Kaikkien GC-modien yhteinen perusta: GC Option -valikko, tekstit, palvelimen taso ja modien vertailu.",
+    "body": "GC-ydin (GC_Kern) tulee jokaisen paketin mukana, ja jokainen [[gc.about|GC-modi]] tarvitsee sitä; se itse tarvitsee Jötunnin ja [[deeptip.about|DeepTipin]]. Se tuo [[gc.option]]-valikon, kaikkien GC-modien tekstit saksaksi ja englanniksi sekä [[gc.modswitch|yksittäisten modien kytkemisen pois]], ja se ilmoittaa jokaisen modin selitykset DeepTipille.\n\nSen omat asetukset ovat [[gc.kern.stufe|pelaajamodien taso]], [[gc.kern.bossscale|pomojen eteneminen]], [[gc.kern.modcheck|modien vertailu]] ja [[gc.kern.menukey|GC Optionin näppäin]]. Löydät ne ”GC-ydin”-osiosta tasojen alta.",
+    "aliases": [
+      "GC-ydin",
+      "GC_Kern"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.kern.stufe": {
+    "title": "Taso",
+    "short": "Jokaisella GC-modilla on taso 1 Hyvin vanilja – 5 GC; palvelin päättää, mihin tasoon asti pelaajamodit toimivat.",
+    "body": "Tasot ovat 1 **Hyvin vanilja**, 2 **Vanilja**, 3 **Vanilja+**, 4 **GC-kevyt** ja 5 **GC**; ne kertovat, kuinka paljon modi poikkeaa normaalista pelistä, ja järjestävät [[gc.option]]-valikon.\n\nPelaajalla toimivat GC-modit kytkeytyvät palvelimella pois, jos niiden taso ylittää palvelimen rajan; niiden rivillä lukee silloin ”Pois päältä tällä palvelimella”. Raja ”Pelaajamodien taso” on [[gc.serverrules|palvelimen sääntö]], jonka arvo on nyt {gc_kern_stufe}; 0 tarkoittaa automaattista eli palvelimen GC-modien korkeinta tasoa. Taso 1 toimii aina, samoin jokainen modi, jolla on palvelinosa ja jonka palvelin itse omistaa; palvelin ilman [[gc.kern|GC-ydintä]] ei aseta rajaa. Valikon rivi näyttää, mikä taso on voimassa juuri nyt.",
+    "aliases": [
+      "Pelaajamodien taso",
+      "Hyvin vanilja",
+      "GC-kevyt"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.bossscale": {
+    "title": "Pomojen eteneminen",
+    "short": "Viholliset vahvistuvat jokaisesta kukistetusta pääpomosta; kuinka paljon, riippuu käynnissä olevista modeista tai kiinteästä arvosta.",
+    "body": "Jokaisesta kahdeksasta pääpomosta Eikthyristä Kall Fimbulbringeriin, jonka olet kukistanut, viholliset ja pomot vahvistuvat tietyn prosenttimäärän verran, summattuna: ne iskevät sinuun ja kesytettyihin eläimiisi kovempaa ja ottavat vähemmän vahinkoa, ikään kuin niillä olisi enemmän elämää. Oma edistymisesi lasketaan, World Advancement Progressionin tai Guilds_Progressin kanssa niiden tila, muuten maailman tila; tämä pätee omassa maailmassasi ja palvelimilla, joilla on [[gc.kern|GC-ydin]].\n\nAutomatiikka on {gc_kern_bossscale}: se ottaa käynnissä olevien GC-modien suurimman tasoituksen, EpicLootin kanssa vähintään 10 %, ilman helpottavia modeja 0 % kuten Valheimissa. Kun se on pois päältä, pätee kiinteä arvo, nyt {gc_kern_bossscale_percent} pomoa kohti; niin kauan kuin automatiikka on päällä, tämä arvo pysyy lukittuna. Molemmat ovat [[gc.serverrules|palvelimen sääntö]], ja valikon rivi näyttää, mikä on voimassa juuri nyt.",
+    "aliases": [
+      "Pomojen eteneminen"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.modcheck": {
+    "title": "Modien vertailu",
+    "short": "Vertaa yhdistäessä modejasi palvelimen modeihin ja näyttää, mitä sinulta puuttuu tai mikä eroaa.",
+    "body": "Palvelin, jolla on [[gc.kern|GC-ydin]], lähettää modilistansa, kun yhdistät. Jos yhteys epäonnistuu, päävalikko näyttää ikkunan, jossa on modit, jotka sinulta puuttuvat, joilla on eri versio ja jotka toimivat vain sinulla (yleensä vaarattomia); painike kopioi listan esimerkiksi Discordia varten. Jos liityttyäsi sinulta puuttuu palvelimen modeja, ikkuna ilmestyy kerran istuntoa kohti, ja pelissä sen avaa konsolikomento `modcheck`.\n\nMolemmat näytöt voi kytkeä pois erikseen; vertailu koskee vain sinua ja on nyt {gc_kern_modcheck}. Jos palvelin on kytkenyt sen pois, ikkunaa ei tule.",
+    "aliases": [
+      "Modien vertailu",
+      "Modivertailu"
+    ],
+    "see": [
+      "gc.modswitch"
+    ]
+  },
+  "gc.kern.menukey": {
+    "title": "GC Optionin näppäin",
+    "short": "Oma näppäin avaa ja sulkee GC Option -valikon; ilman sitä valikon saa auki vain painikkeella.",
+    "body": "Asetat sen klikkaamalla arvoa [[gc.option]]-valikossa ja painamalla haluamaasi näppäintä, myös yhdessä Shiftin, Ctrlin tai Altin kanssa, tai jotakin hiiren painikkeista 3–7; oikea napsautus tyhjentää määrityksen, Esc peruu. Näppäin toimii päävalikossa ja pelissä, mutta ei chatissa, konsolissa eikä muissa tekstikentissä. Yksinpelissä peli pysähtyy, kun valikko on auki. Määritys koskee vain sinua.",
+    "aliases": [
+      "GC Optionin näppäin"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$locale": "cs",
+  "gc.felder": {
+    "title": "Pole pro hrábě",
+    "short": "Vyznač hráběmi pole: uvnitř náhled skáče na další volné místo a podržení E sází řádek po řádku.",
+    "body": "Ve stavebním menu hrábí vyber „Označit pole“: levé kliknutí nastaví rohové body, kliknutí na počáteční bod pole uzavře, pravé kliknutí vrátí poslední bod zpět a Esc kresbu zahodí. Když pak vybereš semínko, náhled v poli skočí na další volné místo, kde rostlina může růst, v řadách rovnoběžných s první hranou a tak hustě, jak Valheim dovolí. Podržením E sázíš jedno místo po druhém, i za chůze, vlastním kliknutím Valheimu: náklady, [[valheim.stat.stamina|výdrž]] a [[valheim.skill.farming|Farmaření]] se počítají jako obvykle.\n\nPole vidí každý, kdo drží hrábě; s vybraným „Označit pole“ pravé kliknutí na pole po potvrzení odstraní, rostliny zůstanou. Mod je součástí GC Server ([[gc.kern.stufe|úroveň]] 3 „Vanilla+“) a funguje jen tehdy, když ho má i server; s PlantEasily nesází automaticky.",
+    "aliases": [
+      "Označit pole"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Zapnutí a vypnutí polí",
+    "short": "Dva přepínače: pravidlo serveru povoluje pole na serveru a tvůj vlastní přepínač je u tebe zobrazuje a používá.",
+    "body": "„Pole pro hrábě“ je [[gc.serverrules|pravidlo serveru]]: když je vypnuté, „Označit pole“ zmizí všem a pole se nezobrazují ani se na nich nesází. „Zobrazit pole a sázet na nich“ v části „Pole: zobrazení“ platí jen pro tebe, stejně jako barva a průhlednost plochy ({gc_felder_fields_fill}) a okraje ({gc_felder_fields_line}); v noci je barva ztlumená.\n\nOstatní pravidla určuje server:\n- Kdo smí pole odstraňovat: všichni, tvůrce a admini, tvůrce spolu s vedením jeho gildy a admini, nebo jen admini; bez modu pro gildy se vedení gildy nepočítá\n- nejvýše {gc_felder_fields_points} rohových bodů na pole a hrany až do {gc_felder_fields_edge} (0 = neomezené)\n- sází se do vzdálenosti {gc_felder_fields_reach} kolem tebe, při držení E každých {gc_felder_fields_interval}\n- rozestup pro rostliny bez vlastního pravidla růstu: keře {gc_felder_fields_bush}, houby {gc_felder_fields_mushroom}, ostatní {gc_felder_fields_other}\n- vždy: hrany se nesmějí křížit, pole se nesmějí překrývat a žádný roh neleží dál než 100 m od středu",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

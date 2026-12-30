@@ -1,0 +1,327 @@
+{
+  "$locale": "fr",
+  "gc.tiere": {
+    "title": "Animaux : laisses, sifflets, soin des animaux, mangeoires",
+    "short": "Mod GC pour les animaux apprivoisés : les mener en laisse, les commander par clic ou sifflet, les renforcer avec le Soin des animaux.",
+    "body": "Vous menez les animaux apprivoisés en [[gc.tiere.leash|laisse]], vous leur donnez des [[gc.tiere.commands|ordres]] par clic ou avec un [[gc.tiere.whistle|sifflet pour animaux]] et vous les renforcez grâce à la compétence [[gc.tiere.care|Soin des animaux]]. Les animaux élevés reçoivent un [[gc.tiere.breedlevel|niveau de reproduction]] qui continue de monter grâce à l'[[gc.tiere.animalxp|expérience des animaux]]. Des comptes à rebours au-dessus des animaux et des œufs (jusqu'à 20 m) indiquent quand un animal sera apprivoisé, naîtra, finira de grandir ou éclora.\n\n- Laisses : {gc_tiere_leash}, Soin des animaux : {gc_tiere_care}\n- [[gc.futtertrog|Mangeoires]] en trois tailles où les animaux qui ont faim viennent manger\n- Avec EpicLoot : [[gc.tiere.magic|enchantements]] et [[gc.tiere.unique|pièces uniques]]\n- Construits sur cette base : [[gc.tierarten]], [[gc.walkuerentransport|Transport par valkyrie]], [[gc.futterfolge|Ordre de nourrissage]], [[gc.zuchtgrenze|Limite de reproduction]]\n\nToutes les valeurs sont des [[gc.serverrules|règles du serveur]]. [[gc.kern.stufe|Niveau]] 5 « GC » ; tant que les laisses ou le Soin des animaux sont activés, le mod ajoute 5 % par boss à la [[gc.kern.bossscale|progression des boss]].",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Coût du portail pour les animaux",
+    "short": "Passer un portail avec des animaux en laisse coûte des ressources selon leur biome ; actuellement {gc_tiere_leash_portal_cost}.",
+    "body": "Au portail, une fenêtre affiche le coût total pour tous les animaux au bout de vos [[gc.tiere.leash|laisses]] ; vous ne payez et ne passez qu'en choisissant Oui. S'il manque quelque chose, le portail le précise et vous restez sur place. Les objets verrouillés en rouge ne servent jamais à payer.\n\nPar animal, sauf si le serveur a défini autre chose :\n\n- Prairies (sanglier, cocotte, cerf, nixe) : 1 Bois dur\n- Forêt noire (ours) : 1 Cœur de surtling\n- Montagne (loup) : 1 Glande gelée\n- Plaines (lox, Ours maudit) : 1 Sombracier\n- Terres brumeuses (lièvre) : 1 Noyau noir\n- Terres de cendres (Asksvin) : 1 Noyau en fusion\n- Grand nord (élan, phoque) : 1 Or-sang\n\nLes jeunes animaux, les entrées de donjon et les animaux dans une Pierre d'âme sont gratuits.",
+    "aliases": [
+      "coût du portail",
+      "prix du portail"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Laisses",
+    "short": "Laisse en main, E sur un animal apprivoisé : il vous suit en laisse, se renforce et accepte les ordres par clic.",
+    "body": "Il existe une laisse par biome, fabriquée à la [[valheim.station.workbench|table de fabrication]] : Peau de cerf, Peau de troll, Peau de loup, Peau de Lox, Peau écailleuse, Peau d'asksvin et Peau d'élan, à partir de la Peau de loup avec des lingots. Placez-la dans vos raccourcis ou la [[gc.tiere.leashbar|barre de laisses]] et prenez-la en main avec sa touche : E sur un animal apprivoisé la fixe ou la retire, le clic gauche et le clic droit donnent des [[gc.tiere.commands|ordres]]. Chaque laisse retient un animal, et dans les raccourcis, une seule laisse retient un animal.\n\n- Les animaux en laisse reçoivent le [[gc.tiere.leashbonus|bonus de laisse]].\n- Jusqu'où l'animal peut aller et quand la laisse s'use : [[gc.tiere.length|longueur de la laisse]] et [[gc.tiere.leashload|charge de la laisse]].\n- [[gc.tiere.post|Attachez]] les animaux à des poteaux, clôtures et murs ; les [[gc.tiere.young|jeunes animaux]] peuvent aussi être mis en laisse.\n- L'animal vous accompagne à travers les portails et dans les donjons : {gc_tiere_leash_portal}.\n- Si vous montez votre animal en laisse, la laisse reste en place.\n\nActuellement {gc_tiere_leash}. Désactivé : les laisses et sifflets ne peuvent plus être fabriqués et ne font rien ; ceux qui existent sont conservés.",
+    "aliases": [
+      "laisse",
+      "laisses"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Soin des animaux",
+    "short": "Nouvelle compétence : animaux apprivoisés plus forts près de vous, apprivoisement plus rapide, petits plus doués. Actuel : {gc_tiere_care}.",
+    "body": "Vous gagnez de l'expérience en nourrissant avec de la nourriture jetée ou cueillie ({gc_tiere_care_feed}, pour chaque animal toutes les {gc_tiere_care_feed_cd}), en câlinant sans laisse en main ({gc_tiere_care_pet}, pour chaque animal toutes les {gc_tiere_care_pet_cd}), en apprivoisant ({gc_tiere_care_tame}), en élevant ({gc_tiere_care_breed}) et lorsqu'un animal tenu en laisse par vous tue quelque chose ({gc_tiere_care_kill} par niveau de la victime).\n\nLes animaux apprivoisés dans un rayon de {gc_tiere_care_radius} reçoivent plus de vie, de dégâts, de vitesse et de régénération, et l'apprivoisement est plus rapide. À partir du niveau 75, cela donne +20 % de vie, +10 % de dégâts, +5 % de vitesse, 5 de vie + 0,4 % par seconde et une vitesse d'apprivoisement triplée. C'est le joueur au Soin des animaux le plus élevé qui compte ; un animal en laisse reçoit celui de son maître. La liste des compétences affiche vos bonus, Alt+E sur un animal apprivoisé affiche les siens.\n\n- La **régénération** n'agit que hors combat : quand l'animal n'a pas de cible et n'a ni été touché ni touché quoi que ce soit depuis 10 secondes.\n- **Contre les boss**, tous les bonus d'un animal ne comptent qu'à moitié, pour les dégâts et la défense : niveaux, laisse, enchantements, Pierre d'âme et les étoiles au-delà de deux.\n\nLe Soin des animaux ouvre aussi des emplacements de la [[gc.tiere.leashbar|barre de laisses]] et augmente le [[gc.tiere.breedlevel|niveau de reproduction]] des petits. Désactivé : pas d'expérience, pas de bonus et pas de niveaux de reproduction.",
+    "aliases": [
+      "Soin des animaux"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Longueur de la laisse",
+    "short": "Chaque laisse a une longueur minimale et maximale ; au-delà, elle s'étire, s'use et finit par entraîner l'animal.",
+    "body": "Tant que vous marchez, l'animal respecte la longueur minimale ; quand vous êtes immobile, il rôde librement jusqu'à 90 % de la longueur maximale autour de vous. Jusqu'à la longueur maximale, rien ne coûte de [[valheim.item.durability|durabilité]], même en combat. Jusqu'à 15 % au-delà (la limite de traction), la laisse s'étire et perd, tous les {gc_tiere_leash_interval}, autant de durabilité que l'animal a de [[gc.tiere.leashload|charge de la laisse]]. Au-delà, vous entraînez l'animal, mais vous n'allez qu'à demi-vitesse ; si la laisse ne peut pas le tirer, par exemple par-dessus un rebord profond, elle vous glisse des mains {gc_tiere_leash_slip} au-delà de la limite de traction.\n\n- Les longueurs minimale et maximale vont de 2 et 5 m (Peau de cerf) à 10 et 54,5 m (Peau d'élan, [[valheim.item.quality|qualité]] 4) ; l'infobulle les affiche comme longueur.\n- Maj + molette de la souris raccourcit la laisse en main jusqu'à 1 m, et toutes les zones rétrécissent avec elle. Raccourcie, elle s'use plus vite quand l'animal tire et cède jusqu'à sa longueur normale pour les ordres.\n- Si la laisse se rompt, l'animal s'est échappé : il n'obéit à personne tant que vous ne l'avez pas rattrapé avec une autre laisse ou une laisse réparée.",
+    "aliases": [
+      "longueur de la laisse",
+      "longueur minimale",
+      "longueur maximale",
+      "limite de traction"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Charge de la laisse",
+    "short": "À quel point un animal tire sur la laisse : une laisse trop tendue perd autant de durabilité à chaque vérification.",
+    "body": "Elle dépend de la taille, de la force et du poids de l'animal : cocotte 0,5, sanglier 1, loup 1,5, asksvin 2,5, élan 3, Lox 3,5, jeunes animaux la moitié. Avec [[gc.tierarten|GC_Tierarten]] : Nixe et lièvre 0,5, cerf 1,5, phoque 2, ours 3, Ours maudit 3,5. Elle ne coûte que tant que la laisse est étirée au-delà de sa longueur maximale ([[gc.tiere.length|longueur de la laisse]]), puis une fois tous les {gc_tiere_leash_interval}.\n\nLes animaux d'autres mods sont estimés d'après leurs données de jeu ; les admins peuvent définir leurs propres valeurs dans la config (`AnimalRules`). Avec EpicLoot, l'enchantement Charge de la laisse abaisse la valeur par pas de 0,5, jusqu'à 0,5 au minimum.",
+    "aliases": [
+      "charge de la laisse"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Bonus de laisse",
+    "short": "Les animaux en laisse ont plus de vie et de dégâts : de +10 % (Peau de cerf) à +120 % (Peau d'élan, qualité 4).",
+    "body": "Chaque laisse donne au moins 1,25 fois la précédente, et chaque niveau de [[valheim.item.quality|qualité]] un peu plus ; l'infobulle de la laisse affiche la valeur. Le bonus s'applique tant que l'animal est retenu par une laisse efficace ou y est [[gc.tiere.post|attaché]], et s'ajoute aux bonus du [[gc.tiere.care|Soin des animaux]]. La vie augmente comme vie maximale réelle et la part de vie actuelle reste la même : mettre en laisse ne soigne donc pas.",
+    "aliases": [
+      "bonus de laisse"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Ordres à la laisse",
+    "short": "Laisse en main, le clic gauche envoie l'animal à un endroit et le clic droit lui fait attaquer un ennemi.",
+    "body": "Un animal n'accepte des ordres qu'à partir du niveau {gc_tiere_leash_cmd_level} ([[gc.tiere.leash_cmd_level|niveau minimum]]) ; après chaque ordre suit une [[gc.tiere.leash_cmd_cooldown|pause entre les ordres]] pouvant aller jusqu'à {gc_tiere_leash_cmd_cooldown}. Tant que vous tenez sa laisse, l'indication sur l'animal montre s'il est prêt.\n\n- Clic gauche : l'animal va à l'endroit visé, au plus aussi loin que la laisse le laisse aller librement, et y attend. En chemin, il ne se laisse pas distraire.\n- Clic droit : l'animal attaque la cible que vous regardez si c'est un ennemi (ni joueurs ni animaux apprivoisés), à {gc_tiere_leash_chase} au maximum de l'animal et à portée de la laisse. Il combat jusqu'à ce que l'ennemi soit mort ou trop loin.\n\nAvec un [[gc.tiere.whistle|sifflet pour animaux]], les ordres s'appliquent à tous vos animaux proches. Les jeunes animaux n'attaquent que si [[gc.tierarten.species_young_fight|Les jeunes animaux se battent]] est activé (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Attacher",
+    "short": "E sur un poteau, une clôture ou un mur y attache votre animal en laisse ; la laisse pend alors comme un nœud à la pièce.",
+    "body": "Avec une laisse en main, E sur la pièce attache son animal ; sans laisse en main, tous vos animaux en laisse à portée. L'animal reste dans le rayon de sa laisse et conserve le [[gc.tiere.leashbonus|bonus de laisse]]. Le nœud de la laisse ne perd de la durabilité que par des dégâts directs, à hauteur d'un quart, et peut être réparé avec le marteau ; s'il est détruit, l'animal est libre et la laisse cassée gît au sol.\n\nReprenez la laisse avec E sur le nœud ou, une laisse en main, avec E sur l'animal attaché ; si plusieurs animaux sont attachés à la pièce, une sélection apparaît. La laisse va dans un emplacement libre de la [[gc.tiere.leashbar|barre de laisses]], ou dans les raccourcis si aucune laisse n'y retient encore d'animal.",
+    "aliases": [
+      "nœud de laisse"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Barre de laisses",
+    "short": "Cinq emplacements supplémentaires à droite des raccourcis pour laisses et sifflets ; Alt+1 à Alt+5 les prend en main.",
+    "body": "Les emplacements s'ouvrent avec le [[gc.tiere.care|Soin des animaux]] aux niveaux 1, 20, 40, 60 et 75 ; si le Soin des animaux est désactivé, tous sont ouverts. Les laisses et sifflets entrent dans chaque emplacement, mais ne fonctionnent que dans les ouverts : là, une laisse retient son animal, et Alt+chiffre prend la laisse ou le sifflet en main. Avec l'unique laisse des raccourcis, vous pouvez ainsi mener jusqu'à six animaux.\n\n- Une laisse retenant un animal ne peut pas être mise dans un emplacement verrouillé. Si votre Soin des animaux baisse, la laisse reste dans son emplacement, mais son animal est libre.\n- Les laisses reprises d'un poteau n'entrent que dans des emplacements ouverts.\n- À votre mort, la barre part dans la tombe. Lorsque vous la récupérez, chaque pièce retourne à son ancien emplacement ; ce qui s'y trouve entre-temps va dans l'inventaire.\n\nFaites glisser les laisses dans l'écran d'inventaire et hors de celui-ci ; la table de fabrication les y répare aussi. Dans l'inventaire, vous pouvez faire glisser la barre par son bord, et l'affichage en jeu suit ; un double-clic sur le bord la remet en place.",
+    "aliases": [
+      "barre de laisses",
+      "emplacement de laisse"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Sifflet pour animaux",
+    "short": "Sifflet en main, les clics gauche et droit s'appliquent d'un coup à tous vos animaux proches.",
+    "body": "Il existe quatre sifflets : bois précieux à la [[valheim.station.workbench|table de fabrication]], fer, le [[gc.walkuerentransport.whistle|sifflet de valkyrie]] (uniquement avec le transport par valkyrie) et Flametal à la [[valheim.station.forge|forge]]. Le sifflet atteint les animaux au bout de vos laisses et tous [[gc.tiere.owner|vos propres animaux]] à portée : bois précieux 20 m, fer 30 m, sifflet de valkyrie 40 m, Flametal 50 m. Le clic gauche les envoie vers la cible, répartis en cercle autour d'elle ; les animaux sans laisse y restent. Le clic droit les fait tous attaquer ; ensuite, ils reprennent comme avant. Les règles des [[gc.tiere.commands|ordres]] s'appliquent à chaque animal ; les animaux attachés ou montés n'écoutent pas.\n\n- La [[gc.tiere.leash_cmd_cooldown|pause entre les ordres]] raccourcit : bois précieux −5 %, fer −20 %, sifflet de valkyrie −35 %, Flametal −50 %.\n- Chaque animal qui obéit est plus rapide pendant 5 s (+3 % à +25 %), et sa laisse ne subit aucun dégât pendant ce temps. Les [[gc.tiere.magic|enchantements]] du sifflet n'agissent que sur les animaux tenus en laisse.\n- Après chaque coup de sifflet, le sifflet est bloqué pendant 5 s.\n\nLes sifflets fonctionnent depuis les raccourcis et depuis les emplacements ouverts de la [[gc.tiere.leashbar|barre de laisses]]. Sifflets pour animaux : {gc_tiere_leash_whistles} ; les laisses doivent être activées.",
+    "aliases": [
+      "sifflet pour animaux",
+      "sifflets pour animaux",
+      "sifflet",
+      "sifflets"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Jeunes animaux en laisse",
+    "short": "Marcassin, Louveteau, Petit de Lox, poussin, Jeune asksvin et Faon d'élan peuvent être mis en laisse, attachés et câlinés.",
+    "body": "Valheim ne le permet pas pour les jeunes animaux ; avec ce mod, ils suivent en laisse comme les adultes, avec une [[gc.tiere.leashload|charge de la laisse]] deux fois moindre. Si un jeune animal grandit en laisse ou à un poteau, l'adulte y reste, nom compris. Ils n'attaquent qu'avec [[gc.tierarten.species_young_fight|Les jeunes animaux se battent]] de GC_Tierarten ; sinon ils refusent les ordres d'attaque.",
+    "aliases": [
+      "jeune animal",
+      "jeunes animaux"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Niveau de reproduction",
+    "short": "Le niveau d'un animal apprivoisé (Niv. après son nom) issu de la reproduction et de l'expérience de combat ; il le renforce durablement.",
+    "body": "Un petit reçoit un niveau aléatoire entre ¾ de la moyenne de ses parents et le niveau du parent le plus élevé, plus jusqu'à 25 niveaux grâce au [[gc.tiere.care|Soin des animaux]] de son éleveur (les 25 en entier à partir de 75 de Soin des animaux). L'éleveur est celui dont la nourriture a été mangée en dernier par la mère, jetée ou cueillie ; il n'a pas besoin d'être présent à la naissance. Pour les œufs, le niveau est déjà inscrit dans l'œuf, et les œufs de niveaux différents ne s'empilent pas.\n\n- Tous les 10 niveaux, un animal a durablement +4 % de vie, +2 % de dégâts, +1 % de vitesse et un peu plus de régénération, même sans joueur à proximité.\n- Le niveau continue de monter grâce à l'[[gc.tiere.animalxp|expérience des animaux]], jusqu'au niveau maximal de 150 ou, avec [[gc.tierarten.maxlevel|GC_Tierarten]], celui de son espèce.\n- Le partenaire est l'animal apprivoisé le plus proche de l'espèce, avec [[gc.futterfolge.partner|GC_Futterfolge]] le meilleur partenaire rassasié.\n- Pour les tests, `gc_tierstufe` (console, avec devcommands) définit le niveau de l'animal sous le réticule.",
+    "aliases": [
+      "niveau de reproduction",
+      "niveau d'animal"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Expérience des animaux",
+    "short": "Les animaux apprivoisés gagnent de l'expérience en combat et montent de niveau ; c'est le même niveau que celui de la reproduction.",
+    "body": "Chaque attaque qui touche un ennemi donne 1 d'expérience, un kill ajoute {gc_tiere_care_xp_kill} fois le niveau de la victime (sans étoile 1, une étoile 2, deux étoiles 3). Seuls comptent les monstres et les animaux sauvages, pas les mannequins d'entraînement. Un niveau coûte autant que pour les [[valheim.skill.overview|compétences]] d'armes de Valheim (1 au niveau 1, 178 à 50, 501 à 100, 920 à 150), et les animaux apprennent {gc_tiere_care_xp_factor} aussi vite que cela ; le réglage de monde de Valheim pour les compétences s'applique aussi.\n\nÀ la montée de niveau, « Niv. X ! » apparaît au-dessus de l'animal, et Alt+E affiche la progression. Les illusions de Loki transmettent leur expérience à leur véritable animal, les invocations n'en reçoivent aucune. Actuellement {gc_tiere_care_xp} ; l'expérience des animaux nécessite le [[gc.tiere.care|Soin des animaux]].",
+    "aliases": [
+      "expérience des animaux"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Selles",
+    "short": "Monter avec une laisse et, avec EpicLoot, des selles enchantées dont les effets agissent sur la monture et le cavalier.",
+    "body": "Si vous montez votre animal en laisse, la laisse reste en place et le [[gc.tiere.leashbonus|bonus de laisse]] continue de fonctionner ; tant que vous êtes en selle, la laisse ne tire pas, ne s'use pas et n'accepte aucun ordre. Si quelqu'un d'autre le monte, la laisse est retirée.\n\nAvec EpicLoot, les selles de Lox et d'asksvin et les [[gc.tierarten.bearsaddle|selles d'ours]] tirent au sort les effets de combat des sifflets (sans lueur ni vitesse d'attaque) ainsi que des effets propres pour l'[[valheim.stat.stamina|endurance]] de la monture. En [[valheim.skill.ride|équitation]], la vitesse, la vie, la protection et l'endurance agissent sur la monture, les dégâts, les éléments, le vol de vie et l'étourdissement sur vos coups. Quand vous sellez, l'objet selle avec son enchantement passe dans l'animal et revient quand la selle tombe. Les selles tombent aussi en butin (0,5 % par créature), et il existe des [[gc.tiere.unique|selles uniques]].",
+    "aliases": [
+      "selle",
+      "selles"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Laisses, sifflets et selles enchantés",
+    "short": "Avec EpicLoot, laisses, sifflets pour animaux et selles peuvent être enchantés ; ils tirent des effets d'animaux, pas d'armes.",
+    "body": "Toutes les voies d'EpicLoot s'appliquent : enchanter, augmenter, désenchanter, sacrifier, runes et châsses. En butin, une laisse du biome tombe avec 1 % par créature, dans les Prairies et la Forêt noire au plus épique.\n\n- Laisses : effets pour la laisse (portée, durabilité, [[gc.tiere.leashload|charge de la laisse]] …), pour l'animal (dégâts, vie, vitesse, morsures élémentaires, [[gc.tiere.obedience|Obéissance]], [[gc.tiere.revive|Retour]] …) et pour vous. Ils agissent tant que la laisse fonctionne et qu'un animal y est retenu ; sur un nœud, seulement Indestructible et durabilité.\n- [[gc.tiere.whistle|Sifflets]] : uniquement des effets de combat pour l'animal, pendant 5 s sur chaque animal qui obéit au sifflet.\n- [[gc.tiere.saddle|Selles]] : agissent seulement en équitation.\n- Les dégâts et la vitesse d'attaque issus du niveau, de la laisse, des enchantements et de la Pierre d'âme s'additionnent. La régénération s'interrompt en combat, seul le Vol de vie continue d'agir. La protection élémentaire agit au maximum à 75 %.\n\nLes effets rares portent une échelle d'étoiles fixe qui leur est propre : ★ Morsure de feu, de glace, venimeuse et d'esprit, Coup de tonnerre, Vol de vie, Voile de tromperie, Dissuasion, Colère de Fenrir et Soies dorées ; ★★ Inébranlable ; ★★★ Retour et Indestructible. Sans EpicLoot, les enchantements restent enregistrés mais ne font rien.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Pièces uniques",
+    "short": "Laisses, sifflets et selles légendaires, mythiques et ancestraux aux effets spéciaux fixes, seulement avec EpicLoot.",
+    "body": "Chaque pièce porte un nom issu de la mythologie nordique, comme Gleipnir, Mirage de Loki ou Gjallarhorn, et des effets fixes, dont beaucoup ne se trouvent qu'ici. EpicLoot ne la choisit comme butin ou lors de l'enchantement qu'une fois son boss vaincu, et seulement sur une laisse ou un sifflet au moins aussi bon que ce boss l'exige, ou sur la selle correspondante. Les laisses d'espèce ne fonctionnent que sur leur espèce, celle de l'ours seulement tant que les [[gc.tierarten.species_tame_bjorn|ours sont apprivoisables]].\n\nPour les tests, la commande de console `gc_einzigartig` (avec devcommands) place une pièce dans votre inventaire, par exemple `gc_einzigartig gleipnir 4` pour la qualité 4 ; sans argument, elle liste toutes les pièces.",
+    "aliases": [
+      "laisse d'espèce"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Obéissance",
+    "short": "Effet EpicLoot d'une laisse : tant que vous bougez, l'animal marche avec vous et se laisse moins distraire.",
+    "body": "À 100 %, l'animal n'attaque personne en chemin. En dessous, il attaque plus volontiers les ennemis proches que les lointains : la chance est de (100 % − Obéissance) × {gc_tiere_leash_chase} ÷ distance, retirée au sort toutes les 2 s. Tant que vous marchez, il laisse aussi la nourriture au sol avec la probabilité de son obéissance. Quand vous restez immobile, il se bat normalement, et il suit toujours un ordre d'attaque.",
+    "aliases": [
+      "Obéissance"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Retour",
+    "short": "Effet EpicLoot rare d'une laisse : un coup fatal ne tue pas l'animal, il tombe seulement inconscient un moment.",
+    "body": "Inconscient, l'animal est invisible, immobile, invulnérable et n'est pas une cible pour les ennemis ; on ne peut alors ni le monter ni le mettre en laisse. Ensuite, il se relève avec toute sa vie, mais la laisse est retirée. Remettez-lui la laisse et Retour fonctionne de nouveau. L'effet n'apparaît qu'à partir de légendaire, et meilleure est la rareté, plus courte est l'inconscience.",
+    "aliases": [
+      "inconscient"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Illusions de Loki",
+    "short": "La laisse mythique Mirage de Loki invoque une ou deux illusions de l'animal qui combattent à ses côtés (seulement avec EpicLoot).",
+    "body": "Leur nombre est tiré au sort par EpicLoot une seule fois à la création de la laisse. Une illusion est une copie de l'animal avec les mêmes étoiles et le même nom ; elle vous suit et combat avec les valeurs d'animal de la laisse, ne laisse rien tomber, ne mange ni ne se reproduit et ne peut être ni mise en laisse ni commandée. Son expérience va à l'animal réel.\n\nUne illusion tuée revient d'elle-même après {gc_tiere_leash_loki} tant que l'animal est en laisse. Le temps continue de s'écouler dans la laisse même si vous la remettez ; Loki vous indique combien de temps cela prend quand vous mettez l'animal en laisse et quand une illusion meurt. Si la laisse est retirée, attachée ou rangée, les illusions disparaissent.",
+    "aliases": [
+      "Illusions de Loki",
+      "Illusion de Loki"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Ordres à partir du niveau de l'animal",
+    "short": "Un animal n'accepte les ordres par clic qu'à partir de ce niveau ; actuellement dès {gc_tiere_leash_cmd_level}.",
+    "body": "Il s'agit du [[gc.tiere.breedlevel|niveau de reproduction]] affiché comme Niv. après le nom. Les animaux élevés en héritent ; ceux fraîchement apprivoisés ont 0 et ne montent que grâce à l'[[gc.tiere.animalxp|expérience des animaux]] en combat. La limite ne s'applique que tant que le [[gc.tiere.care|Soin des animaux]] est activé ; les ordres refusés ne déclenchent aucune pause."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Pause entre les ordres",
+    "short": "Après un ordre, un animal attend jusqu'à {gc_tiere_leash_cmd_cooldown} avant d'accepter le suivant.",
+    "body": "La pause est enregistrée dans l'animal : elle s'applique donc aussi après un nouvel attachement en laisse et pour les autres joueurs. Elle raccourcit de 1 % tous les 2 niveaux de l'animal, à partir du niveau 200 il n'y a plus de pause. Un [[gc.tiere.whistle|sifflet pour animaux]] la raccourcit encore, de −5 % (Bois précieux) à −50 % (Flamétal).",
+    "aliases": [
+      "pause entre les ordres"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Durabilité des laisses",
+    "short": "Durabilité de base des laisses : la laisse en Peau de cerf a {gc_tiere_leash_durability}, chaque meilleure un multiple de celle-ci.",
+    "body": "Peau de troll ×2, Peau de loup ×3, Peau de Lox ×4, Peau écailleuse ×5, Peau d'asksvin ×6, Peau d'élan ×8. Chaque niveau de [[valheim.item.quality|qualité]] ajoute la moitié de la durabilité de base, la qualité 4 en a donc 2,5 fois plus. Seule une laisse trop tendue ([[gc.tiere.length|longueur de la laisse]]) ou un nœud directement touché perd de la durabilité ; la [[valheim.station.workbench|table de fabrication]] répare les laisses, le marteau les nœuds."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Hésitation au départ",
+    "short": "Quand vous partez, un animal en laisse hésite brièvement avant de suivre : jusqu'à {gc_tiere_care_delay}, selon son niveau.",
+    "body": "Le temps de réflexion est retiré au sort à chaque fois ; pendant ce temps, l'animal continue de rôder et la laisse tire comme d'habitude. Plus le [[gc.tiere.breedlevel|niveau]] de l'animal est élevé, plus il hésite brièvement ; à partir du niveau {gc_tiere_care_delay_level}, il suit aussitôt. Un nouveau temps de réflexion n'arrive qu'après que vous êtes resté immobile un instant. Sans Soin des animaux, aucun animal n'hésite."
+  },
+  "gc.tiere.ride": {
+    "title": "Combat à dos de monture",
+    "short": "Clic gauche, clic droit et bouton central font attaquer votre monture, A/D la fait pivoter sur place. Actuellement {gc_tiere_ride}.",
+    "body": "Sur le Lox, l'asksvin, l'ours et l'[[gc.tierarten.unbjorn|Ours maudit]] : le **clic gauche** est une attaque légère, le **clic droit** une attaque lourde, le **bouton central de la souris** une troisième, sur l'ennemi que vous regardez, sinon dans la direction de votre regard. L'ours et l'Ours maudit mordent, sautent avec un impact et frappent de leurs griffes, le Lox mord et piétine (il n'a pas de troisième attaque), l'asksvin mord, bondit et donne des coups de tête. Chaque attaque a le temps de recharge de l'animal et coûte de l'endurance de la monture : légère {gc_tiere_ride_stamina}, lourde {gc_tiere_ride_stamina_heavy} sur 240. La selle Hildisvíni (monture de guerre) attaque sans endurance et est de nouveau prête deux fois plus vite.\n\n**A/D** fait pivoter la monture sur place à l'arrêt et la dirige en mouvement ; W, S et la course restent comme dans Valheim ; on ne descend qu'avec E, les boutons de la souris, le saut et l'esquive ne vous désarçonnent plus. Montés, l'ours et l'Ours maudit sont {gc_tiere_ride_bear_speed} % plus rapides et tournent {gc_tiere_ride_bear_turn} fois plus vite ; le Lox reste pataud.\n\nDésactivé : comme dans Valheim, le clic gauche, le bouton central de la souris, le saut et l'esquive vous font descendre et le bouton droit de la souris fait tourner l'animal.",
+    "aliases": [
+      "combat à dos de monture",
+      "combat monté"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Mangeoires",
+    "short": "Partie de GC_Tiere : mangeoires en trois tailles pour la nourriture des animaux, remplies depuis les coffres.",
+    "body": "Une [[gc.futtertrog.trough|mangeoire]] est un coffre réservé à la nourriture des animaux. Les animaux qui ont faim à proximité y mangent comme si la nourriture était au sol, aussi bien les animaux apprivoisés que les sauvages en cours d'[[valheim.tame.taming|apprivoisement]]. La nourriture au sol passe en premier. Une mangeoire se remplit avec la même nourriture depuis les [[gc.futtertrog.refill|coffres à proximité]].\n\nAvec [[gc.tiere|GC_Tiere]], celui qui a mis la nourriture reçoit l'expérience de nourrissage ([[gc.tiere.care|Soin des animaux]]) ; avec [[gc.futterfolge|GC_Futterfolge]], son ordre s'applique aussi à la mangeoire ; avec [[gc.tierarten|GC_Tierarten]], l'ours, la nixe, le cerf, le lièvre et le phoque y mangent aussi.\n\nToutes les valeurs sont des [[gc.serverrules|règles du serveur]]. Les mangeoires font partie de [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|niveau]] 5 « GC ») et peuvent y être désactivées séparément ; le serveur et tous les joueurs ont besoin du mod.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Mangeoire",
+    "short": "Coffre réservé à la nourriture des animaux où les animaux affamés mangent : petite et moyenne 2 emplacements, grande 4.",
+    "body": "Vous la construisez avec le marteau, dans Meuble, à la [[valheim.station.workbench|table de fabrication]]. E l'ouvre comme un coffre. Seul ce que mange un animal y entre : viande, poisson, baies, champignons, légumes, graines, miel, etc. ; tout le reste est refusé, y compris avec Ranger la pile et avec l'empilage automatique de ValheimPlus.\n\n**Tailles :** les petits animaux n'accèdent qu'à la petite mangeoire, les moyens aussi à la moyenne, les grands à toutes ([[gc.futtertrog.sizematch]]).\n- petite, un râtelier en bois au-dessus d'une auge : pour tous les animaux ; 10 Bois, 2 emplacements\n- moyenne, un demi-tonneau à cerclages de cuivre sur des cales : pour les animaux moyens et grands ; 10 Bois fin, 3 Cuivre, 2 emplacements\n- grande, deux demi-tonneaux à cerclages de fer sur des tréteaux en bois : uniquement pour les grands animaux ; 10 Bois fin, 4 Clous en bronze, 4 emplacements\n\n**Manger :** un animal affamé qui ne trouve pas de nourriture au sol cherche la mangeoire la plus proche dans son rayon ([[gc.futtertrog.search]]) qui contient quelque chose qu'il mange et vers laquelle un chemin mène. Il s'y rend, mange un morceau et est rassasié comme avec de la nourriture au sol : l'apprivoisement, l'accouplement et la [[valheim.tame.breeding|reproduction]] fonctionnent comme d'habitude. Il ne mange pas les objets verrouillés ([[gc.schloesser.itemlock|verrous]]), et tant que quelqu'un a la mangeoire ouverte, il attend. Les animaux en [[gc.tiere.leash|laisse]] ou attachés à un [[gc.tiere.post|poteau]] ne vont qu'aux mangeoires qu'ils peuvent atteindre depuis là.\n\n**Multijoueur :** le morceau est toujours prélevé par la partie à laquelle appartient actuellement la mangeoire, et ce n'est qu'ensuite que l'animal mange ; ainsi rien n'est dupliqué et rien ne se perd.",
+    "aliases": [
+      "mangeoire",
+      "mangeoires",
+      "Petite mangeoire",
+      "Mangeoire moyenne",
+      "Grande mangeoire"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Mangeoires",
+    "short": "Règle du serveur, actuellement {gc_futtertrog_enabled}. Désactivé : plus constructibles, les existantes sont de simples coffres.",
+    "body": "Si cette [[gc.serverrules|règle du serveur]] est désactivée, toutes les [[gc.futtertrog.trough|mangeoires]] disparaissent du marteau. Celles déjà construites restent en place et conservent leur contenu, mais ce sont de simples coffres : les animaux n'y mangent pas, rien n'est rempli et tout y entre.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "La taille de l'animal correspond à la mangeoire",
+    "short": "Règle du serveur, actuellement {gc_futtertrog_sizematch} : un animal mange à la mangeoire de sa taille et à toutes les plus petites.",
+    "body": "Tant que cette [[gc.serverrules|règle du serveur]] est activée, tous les animaux n'accèdent pas à toutes les [[gc.futtertrog.trough|mangeoires]] : un animal mange à la mangeoire de sa taille et à toutes les plus petites.\\n- **petits animaux** uniquement à la petite mangeoire : poules, lièvres, nixes et tous les jeunes animaux jusqu'à l'âge adulte (poussins, porcelets, louveteaux, petits de lox, oursons)\\n- **animaux moyens** à la petite et à la moyenne : sangliers, loups, cerfs, phoques\\n- **grands animaux** aux trois : lox, asksvin, ours, viles\\n\\nLes animaux d'autres mods sont classés selon leur taille. Tant que la règle est désactivée, tous les animaux mangent à toutes les mangeoires.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Champ de vision des animaux",
+    "short": "Distance à laquelle un animal affamé voit une mangeoire : {gc_futtertrog_search} fois le rayon de Valheim pour la nourriture.",
+    "body": "Dans Valheim, chaque animal cherche de la nourriture dans son propre rayon, toutes les 10 secondes tant qu'il a faim. À 1, il voit une [[gc.futtertrog.trough|mangeoire]] aussi loin que la nourriture au sol ; une valeur plus élevée lui permet de trouver des mangeoires plus éloignées. Avec l'[[gc.futterfolge.enabled|ordre de nourrissage]], sa portée s'y ajoute pour les animaux apprivoisés, et son ordre s'applique aussi à la mangeoire : les animaux de rang supérieur de la même espèce qui atteignent la mangeoire reçoivent d'abord un morceau chacun. Le cerf, le lièvre et le phoque avec [[gc.tierarten|GC_Tierarten]] cherchent dans 10 m multipliés par cette valeur. Un chemin doit toujours y mener. Ce réglage est une [[gc.serverrules|règle du serveur]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Remplir depuis les coffres",
+    "short": "Toutes les 10 s, les mangeoires se remplissent depuis les coffres dans {gc_futtertrog_refillrange}. Actuel : {gc_futtertrog_refill}.",
+    "body": "Chaque emplacement d'une [[gc.futtertrog.trough|mangeoire]] mémorise sa nourriture. Quand les animaux la vident, il se remplit à nouveau avec exactement cette nourriture jusqu'à ce que la pile soit pleine, depuis les coffres à portée ([[gc.futtertrog.refillrange]]), le plus proche d'abord. Si vous retirez vous-même tout d'un emplacement, il oublie sa nourriture ; si vous y mettez autre chose, il le mémorise.\n\nRestent intacts : les objets verrouillés ([[gc.schloesser.itemlock|verrous]]), les coffres avec le [[gc.schloesser.chestlock|verrou d'automatisation]], les coffres que quelqu'un a ouverts, les autres mangeoires, les chariots et les bateaux, les coffres privés d'autres joueurs et les coffres situés dans des zones protégées où le constructeur de la mangeoire n'a aucun droit. Le nourrissage compte pour celui qui a mis en dernier cette sorte de nourriture, sinon pour le constructeur ([[gc.tiere.care|Soin des animaux]]). Ce réglage est une [[gc.serverrules|règle du serveur]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Rayon des coffres",
+    "short": "Les mangeoires se remplissent depuis les coffres situés jusqu'à {gc_futtertrog_refillrange} autour d'elles.",
+    "body": "Cette [[gc.serverrules|règle du serveur]] s'applique au [[gc.futtertrog.refill|remplissage]] de chaque mangeoire, mesuré du centre de la mangeoire au coffre, de 2 à 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Un exemplaire reste dans le coffre",
+    "short": "Le remplissage laisse un morceau de chaque sorte dans chaque coffre. Actuel : {gc_futtertrog_keepone}.",
+    "body": "Ainsi le coffre sait toujours ce qui doit y être rangé, et Ranger la pile ainsi que le Tri y remettent la sorte, comme pour [[gc.kisten.keepone|un exemplaire reste dans le coffre]] de GC_Kisten. Un morceau verrouillé de cette sorte compte comme celui-ci. Ce réglage est une [[gc.serverrules|règle du serveur]] pour le [[gc.futtertrog.refill|remplissage]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Propriétaires d'animaux",
+    "short": "Chaque animal apprivoisé appartient à un joueur ; laisse, sifflet et pierre d'âme ne marchent que sur les vôtres et ceux de votre guilde.",
+    "body": "Un animal appartient à celui dont la nourriture l'a apprivoisé, un petit à son éleveur. Tout le monde peut le nourrir et le câliner et gagne ainsi de l'affection, au plus 100 par joueur et par animal.\n\n- Nourrir donne 5, câliner 10, avec les pauses du [[gc.tiere.care|Soin des animaux]].\n- À 100, l'animal appartient à son nouvel ami. Quand le propriétaire s'en occupe lui-même, l'affection de tous les autres baisse.\n- Tant que le propriétaire est hors ligne, rien ne change. Les membres de sa guilde peuvent utiliser l'animal, mais ne le reprennent jamais.\n- Un animal avec une [[gc.seelenstein|pierre d'âme]] ne peut pas être détourné ; il appartient à celui qui l'invoque.\n- Alt+Maj+E sur un de vos animaux l'offre au joueur à côté de vous.\n\nLe propriétaire est indiqué sur l'animal, Alt+E affiche l'affection. /gc_tiere dans le chat liste vos animaux. Propriétaires d'animaux : {gc_tiere_owner}.",
+    "aliases": [
+      "Propriétaires d'animaux"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

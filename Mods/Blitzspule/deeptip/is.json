@@ -1,0 +1,41 @@
+{
+  "$locale": "is",
+  "gc.blitzspule": {
+    "title": "Eldingarspólur",
+    "short": "Allt að þrjár spólur við hlið Þrumusprengis beina eldingu hans frá og láta eytt hluti skila smíðaefnum.",
+    "body": "Þrumusprengir eyðir öllu sem liggur inni í honum með eldingu. Ef þú byggir eldingarspólur við hlið hans með hamrinum undir Smíði við [[valheim.station.forge|smiðjuna]], tekur hvert þrep [[gc.blitzspule.chain|spólukeðjunnar]] þriðjung af eldingarskaðanum, og með öllum þremur hittir hún ekkert lengur. Um leið [[gc.blitzspule.recycling|skilar]] Þrumusprengir hluta af smíðaefnunum, því meira sem keðjan er lengri, líka með fórnarafurðum EpicLoot.\n\nSpóla I þarf Drekatár frá Móður ([[valheim.biome.mountain]]), spóla II Drottnigarfeng ([[valheim.biome.mistlands]]) og spóla III Fórnarblóð frá Kall Fimbulbringer ([[valheim.biome.deepnorth]]). Modið er hluti af GC Server ([[gc.kern.stufe|stig]] 4 „GC létt“), og netþjónninn og allir spilarar þurfa það.",
+    "aliases": [
+      "Eldingarspóla",
+      "Eldingarspólur"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Eldingarspólur",
+    "short": "Netþjónaregla: hægt er að byggja eldingarspólur og þær virka. Slökkt: ekki hægt að byggja, byggðar spólur standa en gera ekkert.",
+    "body": "Þessi [[gc.serverrules|netþjónaregla]] er {gc_blitzspule_enabled}; hvað spólurnar gera er útskýrt undir [[gc.blitzspule]]. Netþjónninn stillir líka gildin hér fyrir neðan:\n\n- Drægni: {gc_blitzspule_range}, spóla verður að standa svona nálægt Þrumusprengi\n- Skil með spólu I, með I og II og með öllum þremur: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} og {gc_blitzspule_rate3} af smíðaefnunum\n- EpicLoot að minnsta og mesta lagi: {gc_blitzspule_epicmin} og {gc_blitzspule_epicmax} af fórnarafurðunum; þessar raðir birtast aðeins með EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Spólukeðja",
+    "short": "Aðeins órofin keðja frá spólu I virkar: I, I+II eða I+II+III; hæsta þrep hennar ræður áhrifunum.",
+    "body": "Spóla tilheyrir Þrumusprengi þegar hún stendur ekki meira en {gc_blitzspule_range} frá honum. Spólu II má aðeins byggja þar sem spóla I stendur nú þegar, spólu III aðeins með I og II, og aðra spólu af sama þrepi alls ekki. Ef þú rífur niður spólu hætta spólurnar fyrir ofan hana að virka þar til skarðið er fyllt aftur.\n\nHvert þrep keðjunnar tekur þriðjung af eldingarskaðanum, og hið hæsta ræður [[gc.blitzspule.recycling|skilunum]]. Spólurnar sjálfar verða ekki fyrir eldingar- eða eldskaða.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Skil hjá Þrumusprengi",
+    "short": "Með eldingarspólum skilar Þrumusprengir hluta af smíðaefnunum, líka fórnarafurðum EpicLoot.",
+    "body": "Þú færð til baka hráefni uppskriftanna, þar með talið uppfærslna upp í hæstu venjulegu gæði, í réttu hlutfalli fyrir stafla: {gc_blitzspule_rate1} með spólu I, {gc_blitzspule_rate2} með I og II, {gc_blitzspule_rate3} með öllum þremur, námundað niður fyrir hverja tegund yfir allan farminn. EpicLoot hlutir skila líka tilviljunarkenndum {gc_blitzspule_epicmin} til {gc_blitzspule_epicmax} af fórnarafurðum sínum; spóla II hækkar neðri mörkin að miðju, færni [[valheim.skill.crafting|Smíði]] spilarans við stöngina gerir það í réttu hlutfalli, og með öllum þremur spólum eða Smíði 100 gilda alltaf efri mörkin. Skilin lenda í Þrumusprengi, það sem passar ekki fellur fyrir framan hann, og spilarinn við stöngina fær skilaboð.\n\nEngin smíðaefni koma til baka fyrir uppskriftir sem taka eitt af nokkrum hráefnum (eins og Hrár fiskur), fyrir uppfærslur umfram venjuleg gæði, eða í heimum án smíðakostnaðar.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

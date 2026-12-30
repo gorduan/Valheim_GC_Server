@@ -1,0 +1,34 @@
+{
+  "$locale": "zh",
+  "gc.futterfolge": {
+    "title": "进食顺序（模组）",
+    "short": "GC模组：驯养的动物能在更远处发现食物，等级最高的动物先进食。",
+    "body": "该模组确保食物紧缺时，最好的动物能吃饱并交配（[[gc.futterfolge.enabled]]）。使用[[gc.tiere|GC_Tiere]]时，以[[gc.tiere.breedlevel|繁殖等级]]为准，否则以Valheim的星级为准；使用GC_Tiere时，繁殖时还会考虑[[gc.futterfolge.partner|最佳伴侣]]。\n\n除排名显示外，所有数值都是[[gc.serverrules|服务器规则]]。[[gc.kern.stufe|等级]]4“GC轻度”；开启期间，该模组会为[[gc.kern.bossscale|首领进度]]贡献每个首领1%的补偿。",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "进食顺序",
+    "short": "驯养的动物发现食物的距离是Valheim的{gc_futterfolge_range}（前提是有路可走）；等级最高的先进食。",
+    "body": "同种类的饿了的驯养动物会排队，先按等级，再按星级。幼崽是单独的一类；已吃饱的动物，以及处于战斗中或被骑乘的动物不参与排队。每只动物依次从它能到达的最近的食物中取一份。动物最多会让排名更高的动物先吃{gc_futterfolge_wait}，之后无论如何都会进食。\n\n- 怀孕的最后：{gc_futterfolge_pregnant}\n- 正在被驯养的野生动物发现食物的距离相同，但没有顺序：{gc_futterfolge_wild}\n- 被牵绳拴住或拴在柱子上的动物，只考虑它们在那里够得到的食物。\n\n当前为{gc_futterfolge_enabled}。关闭：与Valheim相同。",
+    "aliases": [
+      "进食顺序",
+      "进食排名"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "最佳伴侣",
+    "short": "使用GC_Tiere时，幼崽的等级取决于怀孕时吃饱的最佳伴侣。当前为{gc_futterfolge_partner}。",
+    "body": "动物怀孕时，会记住其繁殖范围内、已吃饱的同类伴侣中最高的[[gc.tiere.breedlevel|繁殖等级]]，而不是在分娩时取最近的动物。GC_Tiere会根据这个等级和它自己的等级，随机决定幼崽的等级。怀孕的动物身上的提示会显示“伴侣：等级X”。没有GC_Tiere就没有繁殖等级，此时也不会显示该设置。"
+  },
+  "gc.futterfolge.rank": {
+    "title": "显示进食排名",
+    "short": "在饿了的驯养动物上显示它在进食顺序中的位置；这是你自己的设置，当前为{gc_futterfolge_rank}。",
+    "body": "提示类似“进食排名：第2位，共5只”，动物在等待时还会显示“正在让排名更高的动物先吃”。此设置只对你自己生效，对服务器无效。顺序本身见：[[gc.futterfolge.enabled]]。"
+  }
+}

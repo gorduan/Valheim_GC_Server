@@ -1,0 +1,66 @@
+{
+  "$locale": "lv",
+  "gc.seelenstein": {
+    "title": "Dvēseles akmens",
+    "short": "Uzņem pieradinātu dzīvnieku un izsauc to turp, kur tu skaties; uz visiem laikiem pieder šim dzīvniekam.",
+    "body": "Dvēseles akmeni izgatavo pie [[valheim.station.magetable|Galdra galda]]: no melnā kodola un attīrīta Eitr no [[valheim.biome.mistlands|Miglainajām zemēm]] un pa vienam bosa priekšmetam no katra iepriekšējā biomā (ciets brieža rags, purva atslēga, vēlmju kauls, pūķa asara, saplosīts gars). Rokā turot, kreisais klikšķis uzņem [[valheim.tame.taming|pieradinātu]] dzīvnieku līdz {gc_seelenstein_capturerange} attālumā; no tā brīža [[gc.seelenstein.binding|akmens uz visiem laikiem pieder šim dzīvniekam]].\n\nKad dzīvnieks ir akmenī, kreisais klikšķis izsauc to turp, kur tu skaties, līdz {gc_seelenstein_summonrange} attālumā. Ja skaties uz ienaidnieku, dzīvnieks parādās viņam blakus un uzreiz uzbrūk, citādi tev seko. Kreisais klikšķis uz dzīvnieku vai peles labā poga (līdz {gc_seelenstein_recallrange}) to atsauc atpakaļ. Akmenī tā laiks apstājas: tas neizsalkst, neaug un paliek grūsns, kāds bijis. Ar dzīvnieku iekšā akmeni drīkst nest cauri portāliem.\n\nJa dzīvnieks iet bojā, [[gc.seelenstein.return|tā dvēsele atgriežas akmenī]]. Mods pieder pie GC Server, tas vajadzīgs serverim un visiem spēlētājiem.",
+    "aliases": [
+      "Dvēseles akmens",
+      "Dvēseles akmeņi"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Saistība ar vienu dzīvnieku",
+    "short": "Dvēseles akmens uzņem tikai to dzīvnieku, ko uzņēma pirmo, un dzīvnieks pieder tikai vienam akmenim.",
+    "body": "Pirmais dzīvnieks, ko uzņem tukšs [[gc.seelenstein|dvēseles akmens]], saista to uz visiem laikiem: turpmāk akmens uzņem tikai šo dzīvnieku, un dzīvnieku nevar noķert ar citu akmeni. Nevar noķert savvaļas dzīvniekus, dzīvniekus, uz kuriem kāds jāj, un dzīvniekus sveša sargakmens zonā. Akmenī saglabājas viss par dzīvnieku: pakāpe, zvaigznes, izmērs, vārds, segli un audzēšanas un pieredzes vērtības; pavada tobrīd atraisās.\n\nAkmenim un dzīvniekam ir viens liktenis: ja akmeni iznīcina vai upurē, dzīvnieks mirst, lai kur tas būtu. Ja nokauj dzīvnieku ar miesnieka nazi, akmens sabirst. Jebkura cita nāve nosūta [[gc.seelenstein.return|dvēseli atpakaļ akmenī]]."
+  },
+  "gc.seelenstein.return": {
+    "title": "Dvēseles atgriešanās",
+    "short": "Ja dvēseles akmens dzīvnieks mirst, tā dvēsele atgriežas un atkarībā no akmens pakāpes atpūšas 10, 8, 6 vai 5 minūtes.",
+    "body": "Ja izsaukts dzīvnieks mirst, tas nenomet ne laupījumu, ne seglus: tā dvēsele atgriežas [[gc.seelenstein|dvēseles akmenī]], pat ja akmens guļ kastē. Tur tā atpūšas: 1. [[valheim.item.quality|pakāpes]] akmenī {gc_seelenstein_rest1}, 2. pakāpes {gc_seelenstein_rest2}, 3. pakāpes {gc_seelenstein_rest3} un 4. pakāpes {gc_seelenstein_rest4} pasaules laika. Apbūrums īsākai dvēseles atpūtai saīsina šo laiku līdz pat 80 %, bet nekad ne mazāk par 60 sekundēm. Pēc tam akmens atkal izsauc dzīvnieku ar pilnām dzīvībām tādu, kāds tas bija pēdējā izsaukšanas reizē; ko tas kopš tā laika iemācījies, ir zudis. Akmeni var uzlabot pie Galdra galda ar rūnu galdu (2. pakāpe) un neizdziestošām svecēm (3. un 4. pakāpe)."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Dvēseles akmens",
+    "short": "Servera noteikums: dvēseles akmeņus var izgatavot un lietot.",
+    "body": "Šis [[gc.serverrules|servera noteikums]] ir iestatīts uz {gc_seelenstein_enabled}. Ja tas ir izslēgts, [[gc.seelenstein|dvēseles akmeņus]] nevar ne izgatavot, ne lietot; dzīvnieki paliek savos akmeņos, izsauktie dzīvnieki paliek, kur ir."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Atpūtas laiks, 1. pakāpe",
+    "short": "Servera noteikums: tik ilgi dvēsele atpūšas pēc nāves 1. pakāpes akmenī.",
+    "body": "Pašlaik {gc_seelenstein_rest1}. Tik ilgi miruša dzīvnieka [[gc.seelenstein.return|dvēsele atpūšas]] 1. pakāpes [[gc.seelenstein|dvēseles akmenī]], pirms to var izsaukt atkal. Šis iestatījums ir [[gc.serverrules|servera noteikums]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Atpūtas laiks, 2. pakāpe",
+    "short": "Servera noteikums: atpūtas laiks pēc nāves 2. pakāpes akmenī (runu galds).",
+    "body": "Pašlaik {gc_seelenstein_rest2}. Tik ilgi [[gc.seelenstein.return|dvēsele atpūšas]] 2. pakāpes [[gc.seelenstein|dvēseles akmenī]], kas uzlabots pie Galdra galda ar runu galdu. Šis iestatījums ir [[gc.serverrules|servera noteikums]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Atpūtas laiks, 3. pakāpe",
+    "short": "Servera noteikums: atpūtas laiks pēc nāves 3. pakāpes akmenī (neizdziestošās sveces).",
+    "body": "Pašlaik {gc_seelenstein_rest3}. Tik ilgi [[gc.seelenstein.return|dvēsele atpūšas]] 3. pakāpes [[gc.seelenstein|dvēseles akmenī]], kas uzlabots pie Galdra galda ar neizdziestošajām svecēm. Šis iestatījums ir [[gc.serverrules|servera noteikums]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Noķeršanas attālums",
+    "short": "Servera noteikums: tik tālu dzīvnieks drīkst atrasties, lai to noķertu vai atsauktu ar kreiso klikšķi.",
+    "body": "Pašlaik {gc_seelenstein_capturerange}. Līdz šim attālumam kreisais klikšķis ar [[gc.seelenstein|dvēseles akmeni]] noķer dzīvnieku, uz kuru skaties, vai atsauc savu dzīvnieku. Šis iestatījums ir [[gc.serverrules|servera noteikums]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Izsaukšanas attālums",
+    "short": "Servera noteikums: tik tālu dvēseles akmens izsauc dzīvnieku turp, kur tu skaties.",
+    "body": "Pašlaik {gc_seelenstein_summonrange}. Līdz šim attālumam dzīvnieks no [[gc.seelenstein|dvēseles akmens]] parādās turpat, kur tu skaties; izsaukts uz ienaidnieku, tas uzreiz uzbrūk. Šis iestatījums ir [[gc.serverrules|servera noteikums]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Atsaukšanas attālums",
+    "short": "Servera noteikums: tik tālu peles labā poga atsauc dvēseles akmens dzīvnieku.",
+    "body": "Pašlaik {gc_seelenstein_recallrange}. Līdz šim attālumam peles labā poga atsauc [[gc.seelenstein|dvēseles akmens]] dzīvnieku, pat ja uz to neskaties. Šis iestatījums ir [[gc.serverrules|servera noteikums]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "4. pakāpes atpūtas laiks",
+    "short": "Servera noteikums: atpūtas laiks pēc nāves 4. pakāpes akmenī.",
+    "body": "Pašlaik {gc_seelenstein_rest4}. Tik ilgi [[gc.seelenstein.return|dvēsele atpūšas]] 4. pakāpes [[gc.seelenstein|dvēseles akmenī]], ar apbūrumu nekad ne īsāk par 60 sekundēm. Šis iestatījums ir [[gc.serverrules|servera noteikums]]."
+  }
+}

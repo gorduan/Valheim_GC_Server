@@ -1,0 +1,22 @@
+{
+  "$locale": "fr",
+  "gc.felder": {
+    "title": "Champs pour le cultivateur",
+    "short": "Délimitez un champ avec le cultivateur : l'aperçu saute à la prochaine place libre, et maintenir E plante rangée par rangée.",
+    "body": "Choisissez « Marquer le champ » dans le menu de construction du cultivateur : un clic gauche pose des points d'angle, un clic sur le point de départ ferme le champ, un clic droit reprend le dernier point, et Échap annule le tracé. Quand vous choisissez ensuite une graine, l'aperçu à l'intérieur du champ saute à la prochaine place libre où la plante peut pousser, en rangées parallèles au premier bord et aussi serrées que Valheim le permet. Maintenir E plante une place après l'autre, même en marchant, avec le propre clic de Valheim : les coûts, l'[[valheim.stat.stamina|endurance]] et l'[[valheim.skill.farming|agriculture]] comptent comme d'habitude.\n\nTous ceux qui tiennent un cultivateur voient les champs ; avec « Marquer le champ » sélectionné, un clic droit sur un champ le supprime après confirmation, et les plantes restent. Le mod fait partie de GC Server ([[gc.kern.stufe|niveau]] 3 « Vanilla+ ») et ne fonctionne que si le serveur l'a aussi ; avec PlantEasily, il ne plante pas automatiquement.",
+    "aliases": [
+      "Marquer le champ"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Activer et désactiver les champs",
+    "short": "Deux interrupteurs : la règle du serveur autorise les champs, votre propre interrupteur les affiche et les utilise chez vous.",
+    "body": "« Champs pour le cultivateur » est la [[gc.serverrules|règle du serveur]] : lorsqu'elle est désactivée, « Marquer le champ » disparaît pour tout le monde, et les champs ne sont ni affichés ni plantés. « Afficher et planter les champs » sous « Champs : affichage » ne vous concerne que vous, de même que la couleur et l'opacité de la surface ({gc_felder_fields_fill}) et du bord ({gc_felder_fields_line}) ; la nuit, la couleur est atténuée.\n\nLe serveur impose les autres règles :\n- Qui peut supprimer des champs : tout le monde, le créateur et les admins, le créateur avec les chefs de sa guilde et les admins, ou les admins seulement ; sans mod de guildes, les chefs de guilde ne comptent pas\n- au plus {gc_felder_fields_points} points d'angle par champ et des bords jusqu'à {gc_felder_fields_edge} (0 = illimité)\n- la plantation porte jusqu'à {gc_felder_fields_reach} autour de vous, toutes les {gc_felder_fields_interval} tant que vous maintenez E\n- espacement pour les plantes sans règle de croissance propre : buissons {gc_felder_fields_bush}, champignons {gc_felder_fields_mushroom}, autres {gc_felder_fields_other}\n- toujours : les bords ne peuvent pas se croiser, les champs ne peuvent pas se chevaucher, et aucun angle ne se trouve à plus de 100 m du centre",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

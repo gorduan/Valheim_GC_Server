@@ -1,0 +1,327 @@
+{
+  "$locale": "it",
+  "gc.tiere": {
+    "title": "Animali: guinzagli, fischietti, cura degli animali, mangiatoie",
+    "short": "Mod GC per gli animali domati: guidali al guinzaglio, comandali con un clic o un fischio e potenziali con la Cura degli animali.",
+    "body": "Guidi gli animali domati al [[gc.tiere.leash|guinzaglio]], dai loro [[gc.tiere.commands|ordini]] con un clic o con un [[gc.tiere.whistle|fischietto per animali]] e li rendi più forti con l'abilità [[gc.tiere.care|Cura degli animali]]. Gli animali allevati ottengono un [[gc.tiere.breedlevel|livello di allevamento]] che continua a salire grazie all'[[gc.tiere.animalxp|esperienza degli animali]]. I conti alla rovescia sopra animali e uova (entro 20 m) mostrano quando un animale sarà domato, nascerà, crescerà o si schiuderà.\n\n- Guinzagli: {gc_tiere_leash}, Cura degli animali: {gc_tiere_care}\n- [[gc.futtertrog|Mangiatoie]] in tre misure da cui mangiano gli animali affamati\n- Con EpicLoot: [[gc.tiere.magic|incantamenti]] e [[gc.tiere.unique|pezzi unici]]\n- Costruiti su questa mod: [[gc.tierarten]], [[gc.walkuerentransport|Trasporto della Valchiria]], [[gc.futterfolge|Ordine di alimentazione]], [[gc.zuchtgrenze|Limite di allevamento]]\n\nTutti i valori sono [[gc.serverrules|regole del server]]. [[gc.kern.stufe|Livello]] 5 “GC”; finché guinzagli o Cura degli animali sono attivi, la mod aggiunge il 5 % per boss alla [[gc.kern.bossscale|progressione dei boss]].",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Costo del portale per gli animali",
+    "short": "Portare animali al guinzaglio nei portali costa risorse in base al loro bioma; attualmente {gc_tiere_leash_portal_cost}.",
+    "body": "Al portale una finestra mostra il costo totale per tutti gli animali ai tuoi [[gc.tiere.leash|guinzagli]]; solo scegliendo Si paghi e attraversi. Se manca qualcosa, il portale te lo dice e rimani dove sei. Gli oggetti bloccati in rosso non vengono mai usati per pagare.\n\nPer ogni animale, se il server non ha impostato altro:\n\n- Praterie (cinghiale, gallina, cervo, Nix): 1 Corna dure\n- Foresta Nera (orso): 1 Cuore di surtling\n- Montagna (lupo): 1 Ghiandola congelada\n- Pianure (lox, Orso nefasto): 1 Metallo nero\n- Lande Nebbiose (lepre): 1 Nucleo nero\n- Lande desolate (Cenerale): 1 Nucleo fuso\n- Alto nord (alce, foca): 1 Orosangue\n\nI piccoli, gli ingressi dei dungeon e gli animali dentro una Pietra dell'anima sono gratis.",
+    "aliases": [
+      "costo del portale"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Guinzagli",
+    "short": "Guinzaglio in mano, E su un animale addomesticato: ti segue al guinzaglio, diventa più forte e accetta ordini con il clic.",
+    "body": "Esiste un guinzaglio per ogni bioma, creato al [[valheim.station.workbench|banco di lavoro]]: Pelle di cervo, Pelle di troll, Pelliccia di lupo, Pelliccia di Lox, Pelle squamata, Pellame di cenerale e Pelle di alce, dalla Pelliccia di lupo in poi con l'aggiunta di lingotti di metallo. Mettilo nella barra rapida o nella [[gc.tiere.leashbar|barra dei guinzagli]] e prendilo in mano con il suo tasto: E su un animale addomesticato lo aggancia o lo toglie, il clic sinistro e destro danno [[gc.tiere.commands|ordini]]. Ogni guinzaglio tiene un animale e nella barra rapida solo un guinzaglio tiene un animale.\n\n- Gli animali al guinzaglio ottengono il [[gc.tiere.leashbonus|bonus del guinzaglio]].\n- Fin dove l'animale può andare e quando il guinzaglio si consuma: [[gc.tiere.length|lunghezza del guinzaglio]] e [[gc.tiere.leashload|carico del guinzaglio]].\n- [[gc.tiere.post|Lega]] gli animali a pali, recinzioni e muri; anche i [[gc.tiere.young|piccoli]] si possono mettere al guinzaglio.\n- L'animale ti segue attraverso i portali e nei dungeon: {gc_tiere_leash_portal}.\n- Se cavalchi il tuo animale al guinzaglio, il guinzaglio resta attaccato.\n\nAttualmente {gc_tiere_leash}. Disattivo: guinzagli e fischietti non si possono più creare e non fanno nulla; quelli esistenti vengono conservati.",
+    "aliases": [
+      "Guinzaglio",
+      "guinzagli"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Cura degli animali",
+    "short": "Nuova abilità: gli animali domati vicino a te diventano più forti, domare è più rapido e i piccoli ereditano di più. Ora {gc_tiere_care}.",
+    "body": "Ottieni esperienza nutrendo con cibo gettato o raccolto ({gc_tiere_care_feed}, ogni {gc_tiere_care_feed_cd} per animale), coccolando senza guinzaglio in mano ({gc_tiere_care_pet}, ogni {gc_tiere_care_pet_cd} per animale), domando ({gc_tiere_care_tame}), allevando ({gc_tiere_care_breed}) e quando un animale al tuo guinzaglio uccide qualcosa ({gc_tiere_care_kill} per livello della vittima).\n\nGli animali domati nel raggio di {gc_tiere_care_radius} ottengono più salute, danno, velocità e cura, e domare è più rapido. Dal livello 75 sono +20 % salute, +10 % danno, +5 % velocità, 5 salute + 0,4 % al secondo e il triplo della velocità di domesticazione. Conta il giocatore con la cura degli animali più alta; un animale al guinzaglio riceve quella del suo padrone. L'elenco delle abilità mostra i tuoi bonus, Alt+E su un animale domato mostra i suoi bonus.\n\n- La **cura** agisce solo fuori dal combattimento: quando l'animale non ha un bersaglio e da 10 secondi non è stato colpito né ha colpito nulla.\n- **Contro i boss** tutti i bonus di un animale contano solo per metà, per danno e difesa: livelli, guinzaglio, incantamenti, Pietra dell'anima e le stelle oltre la seconda.\n\nLa Cura degli animali apre inoltre dei posti della [[gc.tiere.leashbar|barra dei guinzagli]] e aumenta il [[gc.tiere.breedlevel|livello di allevamento]] dei piccoli. Disattivo: nessuna esperienza, nessun bonus e nessun livello di allevamento.",
+    "aliases": [
+      "Cura degli animali"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Lunghezza del guinzaglio",
+    "short": "Ogni guinzaglio ha una lunghezza minima e una massima; oltre si tende, si consuma e alla fine trascina l'animale.",
+    "body": "Mentre cammini, l'animale mantiene la lunghezza minima; mentre stai fermo, si muove liberamente fino al 90% della lunghezza massima. Fino alla lunghezza massima nulla costa [[valheim.item.durability|durabilità]], combattimento compreso. Fino al 15% oltre (il limite di trazione) il guinzaglio si tende e perde per ogni {gc_tiere_leash_interval} tanta durabilità quanto è il [[gc.tiere.leashload|carico del guinzaglio]] dell'animale. Oltre, trascini l'animale con te ma ti muovi a metà velocità; se il guinzaglio non riesce a tirarlo, per esempio oltre un dislivello profondo, ti scivola di mano {gc_tiere_leash_slip} dopo il limite di trazione.\n\n- Lunghezza minima e massima vanno da 2 e 5 m (Pelle di cervo) a 10 e 54,5 m (Pelle di alce, [[valheim.item.quality|qualità]] 4); il tooltip le mostra come lunghezza.\n- Shift + rotellina del mouse accorcia il guinzaglio in mano fino a 1 m e tutte le zone si riducono con esso. Accorciato, si consuma più in fretta quando l'animale tira e cede fino alla sua lunghezza normale per gli ordini.\n- Se il guinzaglio si spezza, l'animale è fuggito: non obbedisce a nessuno finché non lo riacchiappi con un altro guinzaglio o con uno riparato.",
+    "aliases": [
+      "lunghezza del guinzaglio",
+      "lunghezza minima",
+      "lunghezza massima",
+      "limite di trazione"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Carico del guinzaglio",
+    "short": "Quanto forte un animale tira il guinzaglio: un guinzaglio troppo teso perde questa durabilità a ogni controllo.",
+    "body": "Dipende da taglia, forza e peso dell'animale: gallina 0,5, cinghiale 1, lupo 1,5, cenerale 2,5, alce 3, lox 3,5, piccoli la metà. Con [[gc.tierarten|GC_Tierarten]]: nix e lepre 0,5, cervo 1,5, foca 2, orso 3, Orso nefasto 3,5. Costa solo finché il guinzaglio è teso oltre la sua lunghezza massima ([[gc.tiere.length|lunghezza del guinzaglio]]), poi una volta ogni {gc_tiere_leash_interval}.\n\nGli animali di altre mod vengono stimati dai loro dati di gioco; gli admin possono impostare valori propri nella config (`AnimalRules`). Con EpicLoot l'incantamento Carico del guinzaglio riduce il valore a passi di 0,5, al minimo fino a 0,5.",
+    "aliases": [
+      "carico del guinzaglio"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Bonus del guinzaglio",
+    "short": "Gli animali al guinzaglio hanno più salute e danno: da +10% (Pelle di cervo) a +120% (Pelle di alce, qualità 4).",
+    "body": "Ogni guinzaglio dà almeno 1,25 volte quello precedente e ogni livello di [[valheim.item.quality|qualità]] un po' di più; il tooltip del guinzaglio mostra il valore. Il bonus vale finché l'animale è appeso a un guinzaglio efficace o è [[gc.tiere.post|legato]] con esso e si somma ai bonus della [[gc.tiere.care|Cura degli animali]]. La salute aumenta come vera salute massima e la quota di salute attuale resta uguale: mettere il guinzaglio non cura.",
+    "aliases": [
+      "bonus del guinzaglio"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Ordini con il guinzaglio",
+    "short": "Con il guinzaglio in mano, il clic sinistro manda l'animale in un punto e il clic destro gli fa attaccare un nemico.",
+    "body": "Un animale accetta ordini solo dal livello {gc_tiere_leash_cmd_level} in poi ([[gc.tiere.leash_cmd_level|livello minimo]]); dopo ogni ordine c'è una [[gc.tiere.leash_cmd_cooldown|pausa tra gli ordini]] fino a {gc_tiere_leash_cmd_cooldown}. Finché tieni il suo guinzaglio, l'indicazione sull'animale mostra se è pronto.\n\n- Clic sinistro: l'animale va nel punto mirato, al massimo fin dove il guinzaglio lo lascia muovere liberamente, e lì aspetta. Lungo la strada non si lascia distrarre.\n- Clic destro: l'animale attacca il bersaglio che guardi se è un nemico (niente giocatori, niente animali addomesticati), al massimo a {gc_tiere_leash_chase} dall'animale e a portata del guinzaglio. Combatte finché il nemico è morto o troppo lontano.\n\nCon un [[gc.tiere.whistle|fischietto per animali]] gli ordini valgono per tutti i tuoi animali vicini. I piccoli attaccano solo se [[gc.tierarten.species_young_fight|I piccoli combattono]] è attivo (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Legare",
+    "short": "E su un palo, una recinzione o un muro lega lì il tuo animale al guinzaglio; il guinzaglio pende poi come un nodo.",
+    "body": "Con un guinzaglio in mano, E sull'elemento lega il suo animale; senza un guinzaglio in mano, tutti i tuoi animali al guinzaglio a portata. L'animale resta entro il raggio del suo guinzaglio e mantiene il [[gc.tiere.leashbonus|bonus del guinzaglio]]. Il nodo del guinzaglio perde durabilità solo per danno diretto, un quarto di esso, e si può riparare con il martello; se viene distrutto, l'animale è libero e il guinzaglio rotto giace a terra.\n\nRiprendi il guinzaglio con E sul nodo o, con un guinzaglio in mano, con E sull'animale legato; se all'elemento sono attaccati più animali, compare una selezione. Il guinzaglio va in uno slot libero della [[gc.tiere.leashbar|barra dei guinzagli]] o nella barra rapida se lì nessun guinzaglio tiene ancora un animale.",
+    "aliases": [
+      "nodo del guinzaglio"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Barra dei guinzagli",
+    "short": "Cinque slot extra a destra della barra rapida per guinzagli e fischietti; da Alt+1 a Alt+5 li prendi in mano.",
+    "body": "Gli slot si aprono con la [[gc.tiere.care|Cura degli animali]] ai livelli 1, 20, 40, 60 e 75; se la Cura degli animali è disattivata, sono tutti aperti. Guinzagli e fischietti entrano in ogni slot ma funzionano solo in quelli aperti: lì un guinzaglio tiene il suo animale e Alt+numero prende in mano guinzaglio o fischietto. Insieme all'unico guinzaglio della barra rapida puoi guidare fino a sei animali.\n\n- Un guinzaglio che tiene un animale non si può mettere in uno slot bloccato. Se la tua Cura degli animali cala, il guinzaglio resta nel suo slot, ma il suo animale è libero.\n- I guinzagli presi da un palo vanno solo negli slot aperti.\n- Quando muori, la barra finisce nella tua tomba. Quando saccheggi la tomba, ogni pezzo torna al suo vecchio slot; ciò che c'è ora lì passa nel tuo inventario.\n\nTrascina i guinzagli dentro e fuori nella schermata dell'inventario; il banco di lavoro li ripara anche lì. Nell'inventario puoi trascinare la barra dal bordo e la visualizzazione nel gioco si sposta con essa; un doppio clic sul bordo la rimette a posto.",
+    "aliases": [
+      "barra dei guinzagli",
+      "slot del guinzaglio"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Fischietto per animali",
+    "short": "Con un fischietto in mano, clic sinistro e destro valgono in una volta per tutti i tuoi animali vicini.",
+    "body": "Ci sono quattro fischietti: legna pregiata al [[valheim.station.workbench|banco di lavoro]], ferro, il [[gc.walkuerentransport.whistle|fischietto della Valchiria]] (solo con il trasporto della Valchiria) e Fiammetal alla [[valheim.station.forge|forgia]]. Il fischio raggiunge gli animali ai tuoi guinzagli e tutti [[gc.tiere.owner|i tuoi animali]] a portata: legna pregiata 20 m, ferro 30 m, fischietto della Valchiria 40 m, Fiammetal 50 m. Il clic sinistro li manda al bersaglio, disposti in cerchio intorno; gli animali senza guinzaglio restano lì. Il clic destro li fa attaccare tutti; poi riprendono come prima. Per ogni animale valgono le regole degli [[gc.tiere.commands|ordini]]; gli animali legati e quelli cavalcati non ascoltano.\n\n- La [[gc.tiere.leash_cmd_cooldown|pausa tra gli ordini]] si accorcia: legna pregiata −5%, ferro −20%, fischietto della Valchiria −35%, Fiammetal −50%.\n- Ogni animale che obbedisce è più veloce per 5 s (da +3% a +25%), e intanto il suo guinzaglio non subisce danni. Gli [[gc.tiere.magic|incantamenti]] del fischietto agiscono solo sugli animali al guinzaglio.\n- Dopo ogni fischio il fischietto resta bloccato per 5 s.\n\nI fischietti funzionano dalla barra rapida e dagli slot aperti della [[gc.tiere.leashbar|barra dei guinzagli]]. Fischietti per animali: {gc_tiere_leash_whistles}; richiedono i guinzagli attivi.",
+    "aliases": [
+      "fischietto per animali",
+      "fischietti per animali",
+      "fischietto",
+      "fischietti",
+      "fischio"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Piccoli al guinzaglio",
+    "short": "Piccoli di cinghiale e gallina, Cucciolo di lupo, di lox e di alce, Pulcino di cenerale: al guinzaglio, legati e accarezzabili.",
+    "body": "Valheim non lo consente per i piccoli; con questa mod seguono al guinzaglio come gli adulti, con metà del [[gc.tiere.leashload|carico del guinzaglio]]. Se un piccolo cresce al guinzaglio o a un palo, l'adulto vi resta attaccato, nome compreso. Attaccano solo con [[gc.tierarten.species_young_fight|I piccoli combattono]] di GC_Tierarten; altrimenti rifiutano gli ordini di attacco.",
+    "aliases": [
+      "piccolo",
+      "piccoli"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Livello di allevamento",
+    "short": "Il livello di un animale addomesticato (Liv. dopo il nome) da allevamento ed esperienza in combattimento; lo rende più forte per sempre.",
+    "body": "Un piccolo ottiene un livello casuale tra ¾ della media dei genitori e il livello del genitore più alto, più fino a 25 livelli dalla [[gc.tiere.care|Cura degli animali]] del suo allevatore (tutti e 25 da Cura degli animali 75). L'allevatore è chi ha dato il cibo che la madre ha mangiato per ultimo, gettato o raccolto; non deve essere presente alla nascita. Per le uova il livello è già salvato nell'uovo e le uova di livelli diversi non si impilano.\n\n- Ogni 10 livelli un animale ha in modo permanente +4 % salute, +2 % danno, +1 % velocità e un po' più di cura, anche senza giocatori nelle vicinanze.\n- Il livello continua a salire grazie all'[[gc.tiere.animalxp|esperienza degli animali]], fino al massimo di 150 oppure, con [[gc.tierarten.maxlevel|GC_Tierarten]], quello della sua specie.\n- Come partner conta l'animale addomesticato più vicino della specie, con [[gc.futterfolge.partner|GC_Futterfolge]] il miglior partner sazio.\n- Per i test, `gc_tierstufe` (console, con devcommands) imposta il livello dell'animale sotto il mirino.",
+    "aliases": [
+      "livello di allevamento",
+      "livello dell'animale"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Esperienza degli animali",
+    "short": "Gli animali addomesticati ottengono esperienza in combattimento e salgono di livello; è lo stesso livello dell'allevamento.",
+    "body": "Ogni attacco che colpisce un nemico dà 1 di esperienza, un'uccisione ne aggiunge {gc_tiere_care_xp_kill} volte il livello della vittima (senza stelle 1, una stella 2, due stelle 3). Contano solo mostri e animali selvatici, non i manichini d'allenamento. Un livello costa quanto le [[valheim.skill.overview|abilità]] con le armi di Valheim (1 al livello 1, 178 al 50, 501 al 100, 920 al 150) e gli animali imparano a una velocità pari a {gc_tiere_care_xp_factor} di quella; vale anche l'impostazione del mondo di Valheim per le abilità.\n\nA ogni salita di livello compare “Liv. X!” sopra l'animale e Alt+E mostra i progressi. Le illusioni di Loki passano la loro esperienza al loro animale vero, le evocazioni non ne ottengono. Attualmente {gc_tiere_care_xp}; l'esperienza degli animali richiede la [[gc.tiere.care|Cura degli animali]].",
+    "aliases": [
+      "esperienza degli animali"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Selle",
+    "short": "Cavalcare con il guinzaglio e, con EpicLoot, selle incantate i cui effetti valgono su cavalcatura e cavaliere.",
+    "body": "Se cavalchi il tuo animale al guinzaglio, il guinzaglio resta attaccato e il [[gc.tiere.leashbonus|bonus del guinzaglio]] continua a funzionare; finché sei in sella il guinzaglio non tira, non si consuma e non accetta ordini. Se lo cavalca qualcun altro, il guinzaglio viene tolto.\n\nCon EpicLoot le selle per Lox e cenerale e le [[gc.tierarten.bearsaddle|selle per orso]] ottengono a sorte gli effetti di combattimento dei fischietti (senza bagliore e velocità d'attacco) più effetti propri per la [[valheim.stat.stamina|resistenza]] della cavalcatura. Mentre [[valheim.skill.ride|cavalchi]], velocità, salute, protezione e resistenza valgono sulla cavalcatura, danno, elementi, furto di vita e stordimento sui tuoi colpi. Quando sali in sella, l'oggetto sella con il suo incantamento passa nell'animale e torna quando la sella cade. Le selle cadono anche come bottino (0,5% per creatura) e ci sono le [[gc.tiere.unique|selle uniche]].",
+    "aliases": [
+      "sella",
+      "selle"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Guinzagli, fischietti e selle incantati",
+    "short": "Con EpicLoot guinzagli, fischietti e selle si possono incantare; ottengono effetti propri per animali invece di effetti da arma.",
+    "body": "Valgono tutte le vie di EpicLoot: incantare, potenziare, disincantare, sacrificare, rune e castoni. Come bottino cade con l'1% per creatura un guinzaglio del bioma, nelle Praterie e nella Foresta Nera al massimo epico.\n\n- Guinzagli: effetti per il guinzaglio (portata, durabilità, [[gc.tiere.leashload|carico del guinzaglio]] …), per l'animale (danno, salute, velocità, morsi elementali, [[gc.tiere.obedience|Obbedienza]], [[gc.tiere.revive|Ritorno]] …) e per te. Funzionano finché il guinzaglio funziona e un animale vi è attaccato; a un nodo solo Indistruttibile e durabilità.\n- [[gc.tiere.whistle|Fischietti]]: solo effetti di combattimento per gli animali, al fischio per 5 s su ogni animale che obbedisce.\n- [[gc.tiere.saddle|Selle]]: funzionano solo mentre cavalchi.\n- Il danno e la velocità d'attacco da livello, guinzaglio, incantamenti e Pietra dell'anima si sommano. La cura si ferma in combattimento, solo il Furto di vita continua ad agire. La protezione elementale agisce al massimo al 75 %.\n\nGli effetti rari hanno ciascuno una propria scala di stelle fissa: ★ Morso di fuoco, Morso del gelo, Morso velenoso, Morso dello spirito, Rombo di tuono, Furto di vita, Velo d'inganno, Deterrenza, Ira di Fenrir e Setole d'oro; ★★ Saldo; ★★★ Ritorno e Indistruttibile. Senza EpicLoot gli incantamenti restano salvati ma non fanno nulla.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Pezzi unici",
+    "short": "Guinzagli, fischietti e selle leggendari, mitici e antichi con effetti speciali fissi, solo con EpicLoot.",
+    "body": "Ogni pezzo porta un nome della saga norrena, come Gleipnir, Miraggio di Loki o Gjallarhorn, ed effetti fissi, molti dei quali solo qui. EpicLoot lo sceglie come bottino o durante l'incantamento solo dopo che hai sconfitto il suo boss, e solo su un guinzaglio o un fischietto almeno all'altezza di quel boss, o sulla sella corrispondente. I guinzagli di specie funzionano solo sulla loro specie, quello dell'orso solo finché gli [[gc.tierarten.species_tame_bjorn|orsi sono addomesticabili]].\n\nPer i test, il comando console `gc_einzigartig` (con devcommands) mette un pezzo nel tuo inventario, per esempio `gc_einzigartig gleipnir 4` per qualità 4; senza argomenti elenca tutti i pezzi.",
+    "aliases": [
+      "guinzaglio di specie"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Obbedienza",
+    "short": "Effetto EpicLoot di un guinzaglio: finché ti muovi, l'animale cammina con te e si lascia distrarre meno spesso.",
+    "body": "Al 100% l'animale non attacca nessuno lungo il percorso. Sotto questo valore attacca più facilmente i nemici vicini che quelli lontani: la probabilità è (100% − Obbedienza) × {gc_tiere_leash_chase} ÷ distanza, ritirata ogni 2 s. Finché cammini, lascia anche il cibo dov'è con la probabilità della sua obbedienza. Quando ti fermi combatte normalmente e segue sempre un ordine di attacco.",
+    "aliases": [
+      "Obbedienza"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Ritorno",
+    "short": "Raro effetto EpicLoot di un guinzaglio: un colpo mortale non uccide l'animale, che sviene solo per un po'.",
+    "body": "Mentre è privo di sensi, l'animale è invisibile, immobile, invulnerabile e non è un bersaglio per i nemici; allora non si può cavalcare né mettere al guinzaglio. Poi si rialza con la salute al massimo, ma il guinzaglio viene tolto. Rimettilo al guinzaglio e il Ritorno funziona di nuovo. L'effetto compare solo dal leggendario in su e più alta è la rarità, più breve è lo svenimento.",
+    "aliases": [
+      "privo di sensi"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Illusioni di Loki",
+    "short": "Il guinzaglio mitico Miraggio di Loki evoca una o due illusioni dell'animale che combattono con lui (solo con EpicLoot).",
+    "body": "Quante siano lo tira EpicLoot una sola volta quando il guinzaglio viene creato. Un'illusione è una copia dell'animale con le stesse stelle e lo stesso nome; ti segue e combatte con i valori animali del guinzaglio, non lascia nulla, non mangia né si riproduce e non si può mettere al guinzaglio né comandare. La sua esperienza va all'animale vero.\n\nUn'illusione uccisa torna da sola dopo {gc_tiere_leash_loki} finché l'animale è al guinzaglio. Il tempo continua a scorrere nel guinzaglio anche se lo riagganci; Loki ti dice quanto manca quando metti il guinzaglio all'animale e quando un'illusione muore. Se il guinzaglio viene tolto, legato o riposto, le illusioni svaniscono.",
+    "aliases": [
+      "Illusioni di Loki",
+      "Illusione di Loki"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Ordini dal livello dell'animale",
+    "short": "Un animale accetta ordini con il clic da guinzagli e fischietti solo da questo livello; attualmente dal {gc_tiere_leash_cmd_level}.",
+    "body": "Si intende il [[gc.tiere.breedlevel|livello di allevamento]] mostrato come Liv. dopo il nome. Gli animali allevati lo ereditano, quelli appena addomesticati hanno 0 e salgono solo grazie all'[[gc.tiere.animalxp|esperienza degli animali]] in combattimento. Il limite vale solo finché la [[gc.tiere.care|Cura degli animali]] è attiva; gli ordini rifiutati non avviano alcuna pausa."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Pausa tra gli ordini",
+    "short": "Dopo un ordine, un animale aspetta fino a {gc_tiere_leash_cmd_cooldown} prima di accettare il successivo.",
+    "body": "La pausa è memorizzata nell'animale, quindi vale anche dopo averlo rimesso al guinzaglio e per altri giocatori. È più corta dell'1% ogni 2 livelli dell'animale, dal livello 200 non c'è più alcuna pausa. Un [[gc.tiere.whistle|fischietto per animali]] la accorcia ulteriormente, da −5% (legna pregiata) a −50% (Fiammetal).",
+    "aliases": [
+      "pausa tra gli ordini"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Durabilità dei guinzagli",
+    "short": "Durabilità base dei guinzagli: quello di Pelle di cervo ha {gc_tiere_leash_durability}, ogni guinzaglio migliore un multiplo.",
+    "body": "Pelle di troll ×2, Pelliccia di lupo ×3, Pelliccia di Lox ×4, Pelle squamata ×5, Pellame di cenerale ×6, Pelle di alce ×8. Ogni livello di [[valheim.item.quality|qualità]] aggiunge metà della durabilità base, quindi la qualità 4 ne ha 2,5 volte tanto. Perde durabilità solo un guinzaglio troppo teso ([[gc.tiere.length|lunghezza del guinzaglio]]) o un nodo colpito direttamente; il [[valheim.station.workbench|banco di lavoro]] ripara i guinzagli, il martello i nodi."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Esitazione alla partenza",
+    "short": "Quando inizi a camminare, un animale al guinzaglio esita prima di seguirti: fino a {gc_tiere_care_delay}, secondo il suo livello.",
+    "body": "Il tempo di riflessione viene tirato di nuovo ogni volta; nel frattempo l'animale continua a girovagare e il guinzaglio tira come sempre. Più è alto il [[gc.tiere.breedlevel|livello]] dell'animale, meno esita; dal livello {gc_tiere_care_delay_level} in poi ti segue subito. Un nuovo tempo di riflessione arriva solo dopo che sei rimasto fermo per un momento. Senza Cura degli animali nessun animale esita."
+  },
+  "gc.tiere.ride": {
+    "title": "Combattimento in sella",
+    "short": "Il clic sinistro, destro e centrale fanno attaccare la cavalcatura, A/D la gira sul posto. Ora {gc_tiere_ride}.",
+    "body": "Su lox, cenerale, orso e [[gc.tierarten.unbjorn|Orso nefasto]]: il **clic sinistro** è un attacco leggero, il **clic destro** uno pesante, il **tasto centrale del mouse** un terzo, contro il nemico che guardi, altrimenti nella direzione in cui guardi. Orso e Orso nefasto mordono, saltano con uno schianto e colpiscono con le zampe, il lox morde e calpesta (non ha un terzo attacco), il cenerale morde, balza e dà testate. Ogni attacco ha il tempo di ricarica dell'animale e costa resistenza della cavalcatura: leggero {gc_tiere_ride_stamina}, pesante {gc_tiere_ride_stamina_heavy} su 240. La sella Hildisvíni (cavalcatura da guerra) attacca senza resistenza ed è di nuovo pronta il doppio più in fretta.\n\n**A/D** gira la cavalcatura sul posto da ferma e la sterza in movimento; W, S e la corsa restano come in Valheim; si smonta solo con E, i tasti del mouse, il salto e la schivata non ti fanno più cadere. Da cavalcati, orso e Orso nefasto sono più veloci del {gc_tiere_ride_bear_speed} % e girano {gc_tiere_ride_bear_turn} volte più in fretta; il lox resta lento.\n\nDisattivo: come in Valheim, il clic sinistro, il tasto centrale del mouse, il salto e la schivata fanno smontare e il tasto destro del mouse gira l'animale.",
+    "aliases": [
+      "combattimento in sella",
+      "combattimento in groppa"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Mangiatoie",
+    "short": "Parte di GC_Tiere: mangiatoie in tre misure per il cibo degli animali, da cui mangiano gli animali affamati e che si riempiono dagli scrigni.",
+    "body": "Una [[gc.futtertrog.trough|mangiatoia]] è uno scrigno solo per il cibo degli animali. Gli animali affamati nelle vicinanze mangiano da essa come se il cibo fosse a terra, sia quelli domati sia quelli selvaggi che stanno per essere domati ([[valheim.tame.taming|domesticazione]]). Il cibo a terra ha la precedenza. Una mangiatoia si riempie con lo stesso cibo dagli [[gc.futtertrog.refill|scrigni vicini]].\n\nCon [[gc.tiere|GC_Tiere]] chi ha messo il cibo ottiene l'esperienza per aver nutrito ([[gc.tiere.care|Cura degli animali]]); con [[gc.futterfolge|GC_Futterfolge]] il suo ordine vale anche alla mangiatoia; con [[gc.tierarten|GC_Tierarten]] mangiano da essa anche orso, nix, cervo, lepre e foca.\n\nTutti i valori sono [[gc.serverrules|regole del server]]. Le mangiatoie fanno parte di [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|livello]] 5 “GC”) e lì si possono disattivare separatamente; il server e tutti i giocatori hanno bisogno della mod.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Mangiatoia",
+    "short": "Scrigno solo per il cibo degli animali da cui mangiano gli animali affamati: piccola e media 2 posti, grande 4.",
+    "body": "La costruisci con il martello sotto arredo al [[valheim.station.workbench|banco di lavoro]]. E la apre come uno scrigno. Ci entra solo ciò che mangia qualche animale: carne, pesce, bacche, funghi, verdure, semi, miele e così via; rifiuta tutto il resto, anche con depositare tutto in pila e con l'impilamento automatico di ValheimPlus.\n\n**Misure:** Gli animali piccoli raggiungono solo la mangiatoia piccola, quelli medi anche la media, quelli grandi tutte ([[gc.futtertrog.sizematch]]).\n- piccola, una rastrelliera di legno sopra una mangiatoia: per tutti gli animali; 10 legna, 2 posti\n- media, mezza botte con cerchi di rame su cunei: per animali medi e grandi; 10 legno pregiato, 3 rame, 2 posti\n- grande, due mezze botti con cerchi di ferro su cavalletti di legno: solo per animali grandi; 10 legno pregiato, 4 chiodi di bronzo, 4 posti\n\n**Mangiare:** Un animale affamato che non trova cibo a terra cerca la mangiatoia più vicina nel suo raggio ([[gc.futtertrog.search]]) che contenga qualcosa che mangia e a cui porti un percorso. Ci va, mangia un pezzo ed è sazio come dopo il cibo da terra: domesticazione, accoppiamento e [[valheim.tame.breeding|allevamento]] funzionano come al solito. Non mangia gli oggetti bloccati ([[gc.schloesser.itemlock|serrature]]) e, finché qualcuno ha aperto la mangiatoia, aspetta. Gli animali al [[gc.tiere.leash|guinzaglio]] o al [[gc.tiere.post|palo]] vanno solo alle mangiatoie che possono raggiungere da lì.\n\n**Multigiocatore:** Il pezzo viene sempre prelevato dal gioco a cui appartiene al momento la mangiatoia, e solo dopo l'animale mangia; così nulla si duplica e nulla va perso.",
+    "aliases": [
+      "mangiatoia",
+      "mangiatoie",
+      "Mangiatoia piccola",
+      "Mangiatoia media",
+      "Mangiatoia grande"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Mangiatoie",
+    "short": "Regola del server per le mangiatoie, ora {gc_futtertrog_enabled}. Disattivo: non si possono più costruire, quelle esistenti sono scrigni normali.",
+    "body": "Se questa [[gc.serverrules|regola del server]] è disattivata, tutte le [[gc.futtertrog.trough|mangiatoie]] spariscono dal martello. Quelle già costruite restano e mantengono il loro contenuto, ma sono scrigni normali: gli animali non mangiano da esse, nulla viene riempito e ci entra qualsiasi cosa.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "La taglia dell'animale si adatta alla mangiatoia",
+    "short": "Regola del server, ora {gc_futtertrog_sizematch}: un animale mangia alla mangiatoia della sua taglia e a tutte quelle più piccole.",
+    "body": "Finché questa [[gc.serverrules|regola del server]] è attiva, non ogni animale raggiunge ogni [[gc.futtertrog.trough|mangiatoia]]: mangia a quella della sua taglia e a tutte quelle più piccole.\\n- **animali piccoli** solo alla mangiatoia piccola: galline, lepri, nix e tutti i cuccioli finché non sono adulti (pulcini, porcellini, cuccioli, piccoli di lox, cuccioli d'orso)\\n- **animali medi** alla piccola e alla media: cinghiali, lupi, cervi, foche\\n- **animali grandi** a tutte e tre: lox, cenerali, orsi, immondi\\n\\nGli animali di altre mod sono classificati in base alla loro taglia. Con la regola disattivata, ogni animale mangia a ogni mangiatoia.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Raggio visivo degli animali",
+    "short": "Quanto lontano un animale affamato vede una mangiatoia: {gc_futtertrog_search} il raggio di Valheim per il cibo.",
+    "body": "In Valheim ogni animale cerca cibo entro il proprio raggio, ogni 10 secondi finché ha fame. Con 1 vede una [[gc.futtertrog.trough|mangiatoia]] quanto il cibo a terra; con di più trova mangiatoie più lontane. Con l'[[gc.futterfolge.enabled|ordine di alimentazione]] la sua portata si aggiunge per gli animali domati, e il suo ordine vale anche alla mangiatoia: gli animali della stessa specie di rango più alto che raggiungono la mangiatoia ottengono prima un pezzo ciascuno. Cervo, lepre e foca con [[gc.tierarten|GC_Tierarten]] cercano entro 10 m per questo valore. Deve sempre portarvi un percorso. Questa impostazione è una [[gc.serverrules|regola del server]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Riempi dagli scrigni",
+    "short": "Le mangiatoie si riempiono con lo stesso cibo ogni 10 secondi dagli scrigni entro {gc_futtertrog_refillrange}. Ora {gc_futtertrog_refill}.",
+    "body": "Ogni posto di una [[gc.futtertrog.trough|mangiatoia]] ricorda il suo cibo. Quando gli animali lo svuotano, si riempie di nuovo esattamente con quel cibo fino a riempire la pila, dagli scrigni nel raggio ([[gc.futtertrog.refillrange]]), prima il più vicino. Se togli tutto da un posto, dimentica il suo cibo; se ci metti qualcos'altro, ricorda quello.\n\nRestano intatti gli oggetti bloccati ([[gc.schloesser.itemlock|serrature]]), gli scrigni con la [[gc.schloesser.chestlock|serratura di automazione]], gli scrigni aperti da qualcuno, altre mangiatoie, carri e navi, gli scrigni privati di altri e gli scrigni in aree protette in cui il costruttore della mangiatoia non ha accesso. Il nutrimento conta per chi ha messo per ultimo quel tipo, altrimenti per il costruttore ([[gc.tiere.care|Cura degli animali]]). Questa impostazione è una [[gc.serverrules|regola del server]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Raggio degli scrigni",
+    "short": "Le mangiatoie si riempiono dagli scrigni fino a {gc_futtertrog_refillrange} intorno a esse.",
+    "body": "Questa [[gc.serverrules|regola del server]] vale per il [[gc.futtertrog.refill|riempimento]] di ogni mangiatoia, misurato dal suo centro allo scrigno, da 2 a 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Un pezzo resta nello scrigno",
+    "short": "Il riempimento lascia un pezzo di ogni tipo in ogni scrigno. Ora {gc_futtertrog_keepone}.",
+    "body": "Così lo scrigno sa ancora cosa vi appartiene, e depositare tutto in pila e ordinare rimettono il tipo lì, come [[gc.kisten.keepone|un pezzo resta nello scrigno]] di GC_Kisten. Un pezzo bloccato di quel tipo conta come questo. Questa impostazione è una [[gc.serverrules|regola del server]] per il [[gc.futtertrog.refill|riempimento]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Proprietari degli animali",
+    "short": "Ogni animale addomesticato ha un padrone; guinzaglio, fischietto e pietra dell'anima valgono solo per i tuoi e quelli della tua gilda.",
+    "body": "Un animale appartiene a chi l'ha addomesticato con il suo cibo, un piccolo al suo allevatore. Chiunque può dargli da mangiare e coccolarlo e guadagna così affetto, al massimo 100 per giocatore e animale.\n\n- Dare cibo dà 5, coccolare 10, con le pause della [[gc.tiere.care|Cura degli animali]].\n- A 100 l'animale appartiene al nuovo amico. Quando il proprietario se ne prende cura, l'affetto di tutti gli altri cala.\n- Finché il proprietario è offline, non cambia nulla. Chi è nella sua gilda può usare l'animale, ma non lo prende mai.\n- Un animale con una [[gc.seelenstein|pietra dell'anima]] non può essere sottratto; appartiene a chi lo evoca.\n- Alt+Maiusc+E su un tuo animale lo regala al giocatore accanto a te.\n\nIl proprietario è indicato sull'animale, Alt+E mostra l'affetto. /gc_tiere in chat elenca i tuoi animali. Proprietari degli animali: {gc_tiere_owner}.",
+    "aliases": [
+      "Proprietari degli animali"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

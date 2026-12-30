@@ -1,0 +1,66 @@
+{
+  "$locale": "is",
+  "gc.seelenstein": {
+    "title": "Sálarsteinn",
+    "short": "Tekur við tömdu dýri og kallar það fram þangað sem þú horfir; tilheyrir því dýri að eilífu.",
+    "body": "Þú smíðar sálarsteininn við [[valheim.station.magetable|galdraborðið]]: úr svartakjarna og hreinum seiði úr [[valheim.biome.mistlands|Dimmuborgum]] og einum yfirmannshlut frá hverju fyrri svæða (hart horn, mýrarlykill, óskabein, drekatár, slitinn andi). Í hendi fangar vinstri smellur [[valheim.tame.taming|tamið]] dýr í allt að {gc_seelenstein_capturerange} fjarlægð; upp frá því [[gc.seelenstein.binding|tilheyrir steinninn þessu dýri að eilífu]].\n\nMeð dýrið í steininum kallar vinstri smellur það fram þangað sem þú horfir, í allt að {gc_seelenstein_summonrange} fjarlægð. Ef þú horfir á óvin birtist það við hlið hans og ræðst strax á hann, annars eltir það þig. Vinstri smellur á dýrið eða hægri músarhnappur (í allt að {gc_seelenstein_recallrange}) kallar það til baka. Í steininum stendur tími þess í stað: Það verður ekki svangt, vex ekki og er áfram þungað eins og áður. Með dýr innanborðs má steinninn fara um gáttir.\n\nEf dýrið deyr, [[gc.seelenstein.return|snýr sál þess aftur í steininn]]. Viðbótin tilheyrir GC Server; netþjónninn og allir spilarar þurfa á henni að halda.",
+    "aliases": [
+      "Sálarsteinn",
+      "Sálarsteinar"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Binding við eitt dýr",
+    "short": "Sálarsteinn tekur aðeins við dýrinu sem hann tók fyrst við og dýr tilheyrir aðeins einum steini.",
+    "body": "Fyrsta dýrið sem tómur [[gc.seelenstein|sálarsteinn]] tekur við bindur hann að eilífu: þaðan í frá tekur hann aðeins við því dýri og ekki er hægt að fanga dýrið með neinum öðrum steini. Ekki er hægt að fanga villt dýr, dýr sem einhver situr á eða dýr innan varnarsteins annars spilara. Í steininum varðveitist allt um dýrið: stig, stjörnur, stærð, nafn, hnakkur og gildin úr ræktun og reynslu; taumur losnar af.\n\nSteinn og dýr deila örlögum: ef steinninn eyðileggst eða honum er fórnað deyr dýrið hvar sem það er. Ef þú slátrar dýrinu með þunga hnífnum molnar steinninn. Allur annar dauðdagi sendir [[gc.seelenstein.return|sálina aftur í steininn]]."
+  },
+  "gc.seelenstein.return": {
+    "title": "Endurkoma sálarinnar",
+    "short": "Deyi dýr sálarsteins snýr sálin aftur og hvílist í 10, 8, 6 eða 5 mínútur eftir stigi steinsins.",
+    "body": "Ef framkallað dýr deyr skilur það hvorki eftir sig herfang né hnakk: sálin snýr aftur í [[gc.seelenstein|sálarsteininn]], jafnvel þótt hann liggi í kistu. Þar hvílist hún, í steini á [[valheim.item.quality|stigi]] 1 í {gc_seelenstein_rest1}, stigi 2 í {gc_seelenstein_rest2}, stigi 3 í {gc_seelenstein_rest3} og stigi 4 í {gc_seelenstein_rest4} af heimstíma. Álögin fyrir styttri sálarhvíld stytta þetta um allt að 80 %, en aldrei niður fyrir 60 sekúndur. Eftir það kallar steinninn dýrið aftur fram með fullan lífskraft, eins og það var þegar það var síðast kallað fram; það sem það hefur lært síðan er glatað. Þú uppfærir steininn við galdraborðið með rúnaborði (stig 2) og óþreytandi kertum (stig 3 og 4)."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Sálarsteinn",
+    "short": "Netþjónsregla: hægt er að smíða og nota sálarsteina.",
+    "body": "Þessi [[gc.serverrules|netþjónsregla]] er stillt á {gc_seelenstein_enabled}. Sé slökkt á henni er hvorki hægt að smíða né nota [[gc.seelenstein|sálarsteina]]; dýr verða áfram í steinum sínum og kölluð dýr verða þar sem þau eru."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Hvíldartími stig 1",
+    "short": "Netþjónsregla: svona lengi hvílist sálin eftir dauða í steini á stigi 1.",
+    "body": "Núna {gc_seelenstein_rest1}. Svona lengi [[gc.seelenstein.return|hvílist sál]] dýrs sem dó í [[gc.seelenstein|sálarsteini]] á stigi 1 áður en hægt er að kalla það fram aftur. Stillingin er [[gc.serverrules|netþjónsregla]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Hvíldartími stig 2",
+    "short": "Netþjónsregla: hvíldartími eftir dauða í steini á stigi 2 (rúnaborð).",
+    "body": "Núna {gc_seelenstein_rest2}. Svona lengi [[gc.seelenstein.return|hvílist sálin]] í [[gc.seelenstein|sálarsteini]] á stigi 2, uppfærðum við galdraborðið með rúnaborði. Stillingin er [[gc.serverrules|netþjónsregla]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Hvíldartími stig 3",
+    "short": "Netþjónsregla: hvíldartími eftir dauða í steini á stigi 3 (óþreytandi kerti).",
+    "body": "Núna {gc_seelenstein_rest3}. Svona lengi [[gc.seelenstein.return|hvílist sálin]] í [[gc.seelenstein|sálarsteini]] á stigi 3, uppfærðum við galdraborðið með óþreytandi kertum. Stillingin er [[gc.serverrules|netþjónsregla]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Drægi við föngun",
+    "short": "Netþjónsregla: svona langt í burtu má dýr vera til að vinstri smellur fangi það eða kalli það til baka.",
+    "body": "Núna {gc_seelenstein_capturerange}. Upp að þessari fjarlægð fangar vinstri smellur með [[gc.seelenstein|sálarsteininum]] dýrið sem þú horfir á, eða kallar dýr hans til baka. Stillingin er [[gc.serverrules|netþjónsregla]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Drægi við köllun",
+    "short": "Netþjónsregla: svona langt kallar sálarsteinninn dýr fram þangað sem þú horfir.",
+    "body": "Núna {gc_seelenstein_summonrange}. Upp að þessari fjarlægð birtist dýrið úr [[gc.seelenstein|sálarsteininum]] þar sem þú horfir; sé það kallað fram á óvin ræðst það strax á hann. Stillingin er [[gc.serverrules|netþjónsregla]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Drægi við afturköllun",
+    "short": "Netþjónsregla: svona langt kallar hægri músarhnappur dýr sálarsteinsins til baka.",
+    "body": "Núna {gc_seelenstein_recallrange}. Upp að þessari fjarlægð kallar hægri músarhnappur dýr [[gc.seelenstein|sálarsteinsins]] til baka, jafnvel án þess að þú horfir á það. Stillingin er [[gc.serverrules|netþjónsregla]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "Hvíldartími stig 4",
+    "short": "Netþjónsregla: hvíldartími eftir dauða í steini á stigi 4.",
+    "body": "Núna {gc_seelenstein_rest4}. Svona lengi [[gc.seelenstein.return|hvílist sálin]] í [[gc.seelenstein|sálarsteini]] á stigi 4, með álögum aldrei skemur en 60 sekúndur. Stillingin er [[gc.serverrules|netþjónsregla]]."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "$locale": "pt-br",
+  "gc.outfit": {
+    "title": "Traje",
+    "short": "Vista a aparência de outros equipamentos: seu personagem mostra o traje, enquanto atributos e ataques continuam os das peças reais.",
+    "body": "No [[gc.outfit.wardrobe|guarda-roupa]] você coloca armaduras e armas no seu traje. Se você usa uma peça cujo [[gc.outfit.slots|espaço]] no traje está preenchido, seu personagem mostra a peça do traje; atributos, ataques e efeitos continuam os da peça real. Um espaço vazio mostra a peça real, um espaço sem peça equipada não mostra nada, e você pode [[gc.outfit.hide|ocultar]] a armadura por completo.\n\nOs itens no traje não estão no seu inventário: eles não adicionam [[valheim.stat.carryweight|peso]], ficam com você quando você morre e só podem ser trocados no guarda-roupa. Todos os outros jogadores veem seu traje, mesmo sem o mod, porque Valheim envia a aparência como um equipamento normal; o mod faz parte do GC Server ([[gc.kern.stufe|nível]] 1 “Muito vanilla”).",
+    "aliases": [
+      "Traje"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit.enabled"
+    ]
+  },
+  "gc.outfit.enabled": {
+    "title": "Trajes e guarda-roupa",
+    "short": "Regra do servidor para trajes. Desligado: todos veem o equipamento real, e o guarda-roupa não pode ser construído.",
+    "body": "Esta [[gc.serverrules|regra do servidor]] está {gc_outfit_enabled}. Quando está desligada, todos veem o equipamento real, o [[gc.outfit.wardrobe|guarda-roupa]] desaparece do martelo, e em um guarda-roupa existente você só pode retirar itens; a janela passa a se chamar “Traje (desligado neste servidor)”. Seu [[gc.outfit|traje]] continua salvo e volta a aparecer assim que a regra for ligada.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.wardrobe": {
+    "title": "Guarda-roupa",
+    "short": "Mobília onde você troca seu traje; construída com o martelo na bancada com 10 de madeira de qualidade e 10 pregos de bronze.",
+    "body": "Você a constrói com o martelo, em Mobília, na [[valheim.station.workbench|bancada]]. Pressionar E no guarda-roupa abre as portas dele e o seu inventário; onde normalmente haveria um baú, você vê os 18 [[gc.outfit.slots|espaços]] do seu traje em três tabelas: armadura, armas de uma mão, e armas de duas mãos e à distância. Arrastar e soltar funciona como em um baú, Shift+clique move uma peça para o seu espaço ou de volta ao inventário, e uma peça que já estava nesse espaço troca de lugar com ela. O olho ao lado de um espaço ou um clique direito nele [[gc.outfit.hide|o oculta]].\n\nO guarda-roupa em si não guarda nada, não abre dentro da área da proteção de outra pessoa, e se você se afastar mais de 4 m, a janela se fecha. Você pode arrastar o painel do guarda-roupa pela borda e ele fica ali; um clique duplo na borda o devolve para o lado do inventário.",
+    "aliases": [
+      "Guarda-roupa"
+    ],
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.slots": {
+    "title": "Espaços do traje",
+    "short": "18 espaços: seis para peças de armadura, do elmo ao cinto, doze para tipos de arma. Ferramentas não entram.",
+    "body": "Os seis espaços de armadura aceitam apenas peças do seu tipo. Os doze espaços de arma representam espada, machado, maça, faca, lança, arma de haste (atgeir), espada de duas mãos, machado de duas mãos, porrete de duas mãos, arco, besta e cajado; qualquer arma cabe neles, e ela aparece assim que você empunha uma arma desse tipo. Assim, uma espada na sua mão pode ter a aparência de um machado.\n\nFerramentas como a picareta, o cultivador ou a vara de pesca não têm espaço, e a tocha sempre continua real.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.hide": {
+    "title": "Ocultar peças",
+    "short": "O olho ao lado de um espaço no guarda-roupa oculta aquela peça: seu personagem não mostra nada ali.",
+    "body": "Isso vale para todos os espaços: com armadura, seu personagem não mostra nada ali; com armas, uma arma desse tipo fica invisível na sua mão e nas suas costas. Um clique direito no espaço faz o mesmo. Enquanto uma peça está oculta, o olho aparece riscado e a linha fica cinza; um segundo clique mostra a peça de novo. Os atributos da peça equipada permanecem, apenas a aparência dela desaparece.",
+    "see": [
+      "gc.outfit.wardrobe"
+    ]
+  },
+  "gc.outfit.sets": {
+    "title": "Conjuntos de equipamento",
+    "short": "Quatro conjuntos no guarda-roupa: armadura, barra rápida, suprimentos e guias, trocados com um clique. Atualmente {gc_outfit_sets}.",
+    "body": "No [[gc.outfit.wardrobe|guarda-roupa]], as abas no topo são **Estilo** (seu [[gc.outfit|traje]], apenas aparência) e quatro **conjuntos**. Você veste um deles: a aba dele (verde) mostra ao vivo o que você tem consigo, e o que você colocar ali vai direto para você, armaduras e armas são equipadas na hora. Os outros ficam no guarda-roupa. O primeiro se chama “Dia a dia” no início, os outros “Conjunto 2” a “Conjunto 4”. Cada conjunto mostra seu **equipamento** em duas tabelas (armadura: cabeça, peito, pernas, capa; mãos e acessórios: mão direita e esquerda, cinto, amuleto), abaixo delas a **barra rápida** para armas, ferramentas e suprimentos e os **suprimentos** (comida, poções e hidromeis, munição; tantos espaços quanto a sua barra de suprimentos, oito por fileira). A barra rápida é a primeira fileira do inventário de Valheim, os suprimentos são a sua [[gc.vorratsleiste|barra de suprimentos]]. Espaços vazios mostram uma imagem esmaecida do que pertence ali.\n\n**Equipar** troca: o que está na sua barra rápida e na sua barra de suprimentos e o que você veste vai para o seu conjunto anterior, e o escolhido vai para os mesmos espaços e é equipado. O que está mais abaixo fica com você, assim como tudo o que não pode entrar no conjunto naquele lugar. Com a [[gc.tiere.leashbar|barra de guias]], cada conjunto tem uma terceira tabela com os cinco espaços dela, só para guias e apitos; Equipar os troca com a barra. Uma guia que está segurando um animal nunca entra em um conjunto e fica com você. Se não houver espaço suficiente, nada acontece. **Renomear** dá um nome a um conjunto, como “Corpo a corpo” ou “Mago”.\n\nOs conjuntos pertencem ao seu personagem como o traje: todo guarda-roupa os mostra, eles não pesam nada e permanecem quando você morre. Materiais, minérios e troféus nunca entram, senão todo guarda-roupa seria um depósito sem peso disponível em qualquer outro guarda-roupa. Se a [[gc.serverrules|regra do servidor]] estiver desligada, você só pode esvaziar conjuntos.",
+    "aliases": [
+      "conjunto",
+      "conjuntos",
+      "conjunto de equipamento"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit"
+    ]
+  }
+}

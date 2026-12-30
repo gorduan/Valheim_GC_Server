@@ -1,0 +1,22 @@
+{
+  "$locale": "is",
+  "gc.portalnamen": {
+    "title": "Nöfn gátta",
+    "short": "Þegar þú endurnefnir gátt birtist listi yfir vistuð nöfn við hlið hennar; smellur endurnefnir gáttina.",
+    "body": "Þegar þú opnar gluggann til að endurnefna gátt birtist listi á hægri brún skjásins: þín eigin nöfn efst, fyrir neðan þau netþjónalistinn ef netþjónninn er með modið. Smellur á nafn endurnefnir gáttina strax, „+ Vista nafnið úr reitnum“ geymir nafnið sem þú skrifaðir og „×“ eyðir færslu. Þar sem gáttir með sama merki eru tengdar hver annarri hittirðu þannig alltaf á nafnið nákvæmlega.\n\nÞinn eigin listi er áfram í tölvunni þinni; netþjónalistinn er sá sami fyrir alla, og [[gc.serverrules|netþjónaregla]] ræður hver má breyta honum. Modið er hluti af GC Server ([[gc.kern.stufe|stig]] 1 „Mjög vanilla“).",
+    "aliases": [
+      "nöfn gátta"
+    ],
+    "see": [
+      "gc.portalnamen.portalnames"
+    ]
+  },
+  "gc.portalnamen.portalnames": {
+    "title": "Kveikja og slökkva á nöfnum gátta",
+    "short": "Tveir rofar: þinn eigin nafnalisti við endurnefningu og sameiginlegi netþjónalistinn.",
+    "body": "„Nafnalisti gátta“ gildir aðeins fyrir þig og sýnir listann við hlið gluggans. Þegar slökkt er á „Smellur endurnefnir strax“ (núna {gc_portalnamen_portalnames_click}) skrifar smellur aðeins nafnið í innsláttarreitinn; nöfnin þín eru geymd í `BepInEx/config/gorduan.gc_client.portalnames.txt`.\n\n„Netþjónalisti nafna gátta“ er [[gc.serverrules|netþjónaregla]]: hún gefur öllum spilurum sama lista með allt að 200 nöfnum, geymdan á netþjóninum fyrir hvern heim. Fyrir neðan hann sérðu hver má breyta honum, aðeins stjórnendur eða allir; allir geta alltaf séð hann og notað.",
+    "see": [
+      "gc.portalnamen"
+    ]
+  }
+}

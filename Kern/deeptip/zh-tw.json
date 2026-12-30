@@ -1,0 +1,108 @@
+{
+  "$locale": "zh-tw",
+  "gc.about": {
+    "title": "GC 模組",
+    "short": "Gorduan Community 的模組：共三個套件，每項功能都是獨立模組，全都可在 GC Option 選單中設定。",
+    "body": "GC 模組是 Gorduan Community 的 Valheim 模組，分為三個套件：**GC Server**、**GC Client** 與 **ValheimPlusPlus**。其中每項功能都是獨立的小型模組，並有一個從「極度原版」到「GC」的[[gc.kern.stufe|等級]]；每個模組都可以單獨[[gc.modswitch|停用]]，而且全都需要 [[gc.kern]]。\n\n所有設定都在 [[gc.option]] 選單中進行。這些模組免費並採用 MIT 授權：任何人都可以使用、修改與重新上傳。",
+    "aliases": [
+      "GC 模組",
+      "GC Mod",
+      "Gorduan Community"
+    ],
+    "see": [
+      "gc.option",
+      "gc.kern"
+    ]
+  },
+  "gc.option": {
+    "title": "GC Option",
+    "short": "所有 GC 模組共用的設定選單，暫停選單與主選單中都有按鈕。",
+    "body": "「GC Option」按鈕位於暫停選單與主選單中，就在「設定」的正下方；你也可以另外指定[[gc.kern.menukey|專屬按鍵]]來開啟選單。**設定**分頁會依[[gc.kern.stufe|等級]]排序列出 GC 模組，其後是所有其他模組的設定，搜尋欄可依名稱、說明與模組篩選。你可以在**模組**與**設定集**分頁中[[gc.modswitch|停用模組]]。\n\n未勾選「顯示伺服器規則」時，你只會看到自己的設定；勾選後也會看到[[gc.serverrules|伺服器規則]]。變更會立即生效，部分模組需重新啟動後才會套用；所有數值也都存放在 `BepInEx/config` 中。",
+    "aliases": [
+      "GC Option"
+    ],
+    "see": [
+      "gc.serverrules",
+      "gc.modswitch"
+    ]
+  },
+  "gc.serverrules": {
+    "title": "伺服器規則",
+    "short": "由伺服器為所有人設定的項目：永遠以伺服器的值為準，且只有管理員可以變更。",
+    "body": "伺服器規則對所有玩家都相同。伺服器會把它的數值傳送給每位連線的玩家，你在該伺服器遊玩期間，這個數值會取代你自己設定檔中的值。在 [[gc.option]] 選單中，必須勾選「顯示伺服器規則」才會出現伺服器規則；在世界中只有伺服器的管理員可以變更，而且伺服器必須安裝了該模組。\n\n在你自己開設的世界中，你可以變更這些規則。在主選單中，你編輯的是自己的設定檔，等你自己開設世界時就會生效。",
+    "aliases": [
+      "伺服器規則"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.modswitch": {
+    "title": "停用模組",
+    "short": "每個模組都可單獨停用：在 GC Option 的「模組」分頁中，伺服器則透過檔案 aus.txt。",
+    "body": "在 [[gc.option]] 選單的**模組**分頁中，每個已安裝的模組都有一個核取框；取消勾選後，下次透過 r2modman 重新啟動時就不會再載入。需要某個已停用模組的模組會一併停用，而選單本身所需的內容，例如 [[gc.kern]]，則永遠保持啟用。\n\n清單存放在 `BepInEx/config/GC_Kern/aus.txt`，每行一個 GUID；在伺服器上你需要手動把模組填入那裡。切換功能需要 `BepInEx/patchers` 中的預載器 GC_ModSchalter，沒有它的話，核取框會被鎖定。在**設定集**中，你可以記住哪些模組已停用，之後再載入這樣的組合。",
+    "aliases": [
+      "模組設定集",
+      "設定集"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.kern": {
+    "title": "GC 核心",
+    "short": "所有 GC 模組的共同基礎：GC Option 選單、文字、伺服器的等級與模組比對。",
+    "body": "GC 核心（GC_Kern）隨附於每個套件，每個 [[gc.about|GC 模組]]都需要它；它本身則需要 Jötunn 與 [[deeptip.about|DeepTip]]。它提供 [[gc.option]] 選單、所有 GC 模組的德文與英文文字，以及[[gc.modswitch|停用個別模組]]的功能，並向 DeepTip 登記每個模組的說明。\n\n它自己的設定包括[[gc.kern.stufe|玩家模組的等級]]、[[gc.kern.bossscale|Boss 進程]]、[[gc.kern.modcheck|模組比對]]與 [[gc.kern.menukey|GC Option 的按鍵]]。你可以在等級下方的「GC 核心」區段找到它們。",
+    "aliases": [
+      "GC 核心",
+      "GC_Kern"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.kern.stufe": {
+    "title": "等級",
+    "short": "每個 GC 模組都有一個等級，從 1 極度原版到 5 GC；由伺服器決定玩家模組在哪個等級以內生效。",
+    "body": "等級分別為 1 **極度原版**、2 **原版**、3 **原版+**、4 **GC 輕量** 與 5 **GC**；它們表示模組偏離一般遊戲的程度，並決定 [[gc.option]] 選單的排序。\n\n在玩家端運作的 GC 模組，若等級高於伺服器的上限，就會在該伺服器上關閉；它們的那一列會顯示「此伺服器上已關閉」。「玩家模組的等級」這個上限是一項[[gc.serverrules|伺服器規則]]，目前設為 {gc_kern_stufe}；0 代表自動，也就是伺服器上 GC 模組的最高等級。等級 1 永遠生效，伺服器本身擁有的、帶有伺服器端的模組也一樣；沒有 [[gc.kern|GC 核心]]的伺服器不會設定上限。選單中的那一列會顯示目前實際套用的等級。",
+    "aliases": [
+      "玩家模組的等級",
+      "極度原版",
+      "GC 輕量"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.bossscale": {
+    "title": "Boss 進程",
+    "short": "每擊敗一名主要 Boss，敵人就會變強；強化多少取決於執行中的模組或一個固定值。",
+    "body": "你每擊敗一名從艾克西爾巨鹿到寒冽之王芬布爾使者的八名主要 Boss 之一，敵人與 Boss 就會依百分比變強，並且累加：它們對你與你馴服的動物造成更高傷害，也承受更少傷害，彷彿擁有更多生命值。計算的是你自己的進度；若使用 World Advancement Progression 或 Guilds_Progress，則採用它們的狀態，否則採用世界的狀態；這在你自己的世界以及有 [[gc.kern|GC 核心]]的伺服器上都有效。\n\n自動模式為 {gc_kern_bossscale}：它會採用執行中的 GC 模組裡最高的補償值，使用 EpicLoot 時至少 10 %，沒有降低難度的模組時則為 0 %，與 Valheim 相同。關閉自動模式時，會套用一個固定值，目前為每名 Boss {gc_kern_bossscale_percent}；自動模式開啟期間，這個值會被鎖定。兩者都是[[gc.serverrules|伺服器規則]]，選單中的那一列會顯示目前實際套用的內容。",
+    "aliases": [
+      "Boss 進程"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.modcheck": {
+    "title": "模組比對",
+    "short": "連線時將你的模組與伺服器的模組比對，並顯示你缺少的或不一致的項目。",
+    "body": "有 [[gc.kern|GC 核心]]的伺服器會在你連線時傳送它的模組清單。若連線失敗，主選單會顯示一個視窗，列出你缺少的模組、版本不同的模組，以及只在你這端運作的模組（通常無害）；有個按鈕可以複製清單，例如貼到 Discord。若你在加入後缺少伺服器的部分模組，該視窗每個遊戲階段會出現一次，而在遊戲中，控制台指令 `modcheck` 可以開啟它。\n\n這兩種顯示可以分別關閉；此比對只對你自己有效，目前為 {gc_kern_modcheck}。若伺服器已將其關閉，就不會出現視窗。",
+    "aliases": [
+      "模組比對",
+      "模組比較"
+    ],
+    "see": [
+      "gc.modswitch"
+    ]
+  },
+  "gc.kern.menukey": {
+    "title": "GC Option 的按鍵",
+    "short": "你可以指定專屬按鍵來開啟與關閉 GC Option 選單；未設定時只能透過按鈕開啟。",
+    "body": "要設定時，請在 [[gc.option]] 選單中點擊該數值，然後按下想要的按鍵，也可以搭配 Shift、Ctrl 或 Alt，或使用滑鼠按鍵 3 至 7；按滑鼠右鍵會清除按鍵設定，按 Esc 則取消。此按鍵在主選單與遊戲中都有效，但在聊天、控制台或其他文字欄位中無效。在單人遊戲中，選單開啟期間遊戲會暫停。此按鍵設定只對你自己有效。",
+    "aliases": [
+      "GC Option 的按鍵"
+    ]
+  }
+}

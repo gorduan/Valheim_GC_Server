@@ -1,0 +1,34 @@
+{
+  "$locale": "is",
+  "gc.futterfolge": {
+    "title": "Fóðurröð (Mod)",
+    "short": "GC mod: tamin dýr sjá fæðu lengra í burtu, og dýrið með hæsta stigið borðar fyrst.",
+    "body": "Modið sér til þess að þegar fæða er af skornum skammti fái bestu dýrin að borða og para sig ([[gc.futterfolge.enabled]]). Með [[gc.tiere|GC_Tiere]] telur [[gc.tiere.breedlevel|ræktunarstigið]], annars stjörnur Valheim; með GC_Tiere telur [[gc.futterfolge.partner|besti maki]] líka við ræktun.\n\nÖll gildi nema birting raðarinnar eru [[gc.serverrules|netþjónareglur]]. [[gc.kern.stufe|Stig]] 4 „GC létt“; þegar kveikt er á því telur modið 1 % á hvern yfirmann til [[gc.kern.bossscale|framvindu yfirmanna]].",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Fóðurröð",
+    "short": "Tamin dýr sjá fæðu {gc_futterfolge_range} sinnum lengra en í Valheim ef leið liggur þangað; hæsta stigið borðar fyrst.",
+    "body": "Svöng tamin dýr af sömu tegund mynda röð, eftir stigi og svo eftir stjörnum. Ung dýr eru sérstök tegund; södd dýr og dýr í bardaga eða undir knapa fara ekki í röðina. Til skiptis tekur hvert dýr einn bita af næstu fæðu sem það nær til. Dýr lætur hærra sett dýr borða fyrst í mesta lagi {gc_futterfolge_wait}, svo borðar það samt.\n\n- Þungaðar síðast: {gc_futterfolge_pregnant}\n- Villt dýr sem verið er að temja sjá fæðu jafn langt, án raðar: {gc_futterfolge_wild}\n- Dýr í taumi eða við staur teljast aðeins fyrir fæðu sem þau ná til þar.\n\nNúna {gc_futterfolge_enabled}. Slökkt: eins og í Valheim.",
+    "aliases": [
+      "fóðurröð",
+      "fóðursæti"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Besti maki",
+    "short": "Með GC_Tiere ræðst stig unga af best fóðraða makanum við getnað. Núna {gc_futterfolge_partner}.",
+    "body": "Þegar dýr verður þungað man það hæsta [[gc.tiere.breedlevel|ræktunarstigið]] meðal fóðraðra maka af tegund þess innan paringarsviðs, í stað þess að taka næsta dýr við got. Út frá því og eigin stigi dregur GC_Tiere stig ungans. Ábendingin á þungaða dýrinu sýnir „Maki: Stig X“. Án GC_Tiere eru engin ræktunarstig, og stillingin er ekki sýnd."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Sýna fóðursæti",
+    "short": "Sýnir á svöngu tömdu dýri hvar það stendur í fóðurröðinni; þín eigin stilling, núna {gc_futterfolge_rank}.",
+    "body": "Ábendingin hljóðar eins og „Fóðursæti 2 af 5“, auk „Lætur hærra sett dýr borða fyrst“ meðan dýrið bíður. Þessi stilling gildir aðeins fyrir þig, ekki netþjóninn. Röðin sjálf: [[gc.futterfolge.enabled]]."
+  }
+}

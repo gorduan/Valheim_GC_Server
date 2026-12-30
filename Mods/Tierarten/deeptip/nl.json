@@ -1,0 +1,198 @@
+{
+  "$locale": "nl",
+  "gc.tierarten": {
+    "title": "Diersoorten en zadels",
+    "short": "GC-mod: hoogste level per soort, sterren bij de geboorte, meer buit, meer te temmen dieren, berenjongen, Vile en berenzadels.",
+    "body": "De mod breidt [[gc.tiere|GC_Tiere]] uit en heeft die nodig. Elke diersoort krijgt een eigen [[gc.tierarten.maxlevel|hoogste level]], jongen hebben een kleine kans op [[gc.tierarten.stars|één ster extra]], en dieren met een level laten [[gc.tierarten.loot|meer buit]] vallen. Optioneel kun je de [[gc.tierarten.species_tame_bjorn|beer]], de [[gc.tierarten.species_tame_neck|neck]], het [[gc.tierarten.species_tame_deer|hert]], de [[gc.tierarten.species_tame_hare|haas]] en de [[gc.tierarten.species_tame_seal|zeehond]] temmen, elk met eigen jongen ([[gc.tierarten.bearcub|berenjong]] en [[gc.tierarten.young|meer]]); bij de beer komen de [[gc.tierarten.unbjorn|Vile]] en [[gc.tierarten.bearsaddle|zadels]] erbij. Ook kunnen [[gc.tierarten.species_young_fight|jonge dieren vechten]], en getemde dieren houden [[gc.tierarten.peace|vrede met hun eigen soort]].\n\nAlle waarden zijn [[gc.serverrules|serverregels]]. [[gc.kern.stufe|Level]] 5 “GC”; zolang lijnen of Dierenverzorging aan staan, telt de mod met 5 % per baas mee voor de [[gc.kern.bossscale|baasvoortgang]].",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "Hoogste level per soort",
+    "short": "Tot dit level stijgt een dier door fokken en ervaring: hos en Vile 300, wolf en beer 200, overige 150.",
+    "body": "De grens geldt voor het [[gc.tiere.breedlevel|foklevel]] bij de geboorte en in eieren, voor het stijgen door [[gc.tiere.animalxp|dierenervaring]] en voor het testcommando `gc_tierstufe`; jonge dieren tellen als hun soort. Hogere levels maken een dier sterker, maar slechts langzaam, zie [[gc.tierarten.species_cap]]. Nu geldt:\n\n- Wolf {gc_tierarten_species_max_wolf}, hos {gc_tierarten_species_max_lox}, everzwijn {gc_tierarten_species_max_boar}, hen {gc_tierarten_species_max_hen}\n- Asksvin {gc_tierarten_species_max_asksvin}, eland {gc_tierarten_species_max_moose}, beer {gc_tierarten_species_max_bjorn}, Vile {gc_tierarten_species_max_unbjorn}\n- Neck {gc_tierarten_species_max_neck}, hert {gc_tierarten_species_max_deer}, haas {gc_tierarten_species_max_hare}, zeehond {gc_tierarten_species_max_seal}, andere dieren {gc_tierarten_species_max_other}",
+    "aliases": [
+      "Hoogste level"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "Grens eigen level + verzorger",
+    "short": "Voor de bonussen tellen het halve dierlevel en de Dierenverzorging van de verzorger samen tot hier; nu {gc_tierarten_species_cap}.",
+    "body": "De verzorger is de houder van een aangelijnd dier, anders de speler met de hoogste [[gc.tiere.care|Dierenverzorging]] in de buurt. Hoe hoger het eigen [[gc.tiere.breedlevel|foklevel]] van het dier, hoe minder de verzorger toevoegt: bij een grens van 150 en dierlevel 300 voegt hij niets toe. Alle levelbonussen worden met 5/12 gerekend, zodat hoge levels niet te sterk worden; de [[gc.tiere.leashbonus|lijnbonus]] komt daar ongeacht bovenop."
+  },
+  "gc.tierarten.species_star1": {
+    "title": "Sterkans 0 → 1",
+    "short": "Kans dat een jong of ei zonder ster er toch een krijgt; nu {gc_tierarten_species_star1}.",
+    "body": "Er wordt gedobbeld bij elke geboorte en bij het leggen van een ei. De fokker hoort het via een melding. Meer: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star2": {
+    "title": "Sterkans 1 → 2",
+    "short": "Kans dat een jong dier of ei met één ster er twee krijgt; nu {gc_tierarten_species_star2}.",
+    "body": "Geldt voor jongen van moeders met één ster, eieren inbegrepen wanneer ze worden gelegd. De fokker krijgt een melding. Meer: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.stars": {
+    "title": "Sterren bij de geboorte",
+    "short": "Jongen erven maximaal twee sterren van de moeder; drie tot vijf sterren vragen veel geluk en sterke ouders.",
+    "body": "Valheim geeft het jong de sterren van de moeder, maar zeker geërfd worden er hooguit twee. Heeft zij er geen, dan krijgt het jong er met {gc_tierarten_species_star1} kans een; heeft zij er één, dan krijgt het er met {gc_tierarten_species_star2} kans twee.\n\n**Drie tot vijf sterren** zijn heel zeldzaam, en daarvoor tellen beide ouders: de moeder en de partner met de meeste sterren die in de buurt was toen zij drachtig werd. Hebben beiden al zoveel sterren als het jong moet krijgen, dan is de kans {gc_tierarten_species_star3} voor drie, {gc_tierarten_species_star4} voor vier en {gc_tierarten_species_star5} voor vijf sterren; anders krijgt het er minder. Voor elke ouder die één ster mist, daalt de kans tot een vijfde; mist hij er twee, tot een vijftigste.\n\nAl deze kansen stijgen met de [[gc.tiere.care|dierenverzorging]] van de fokker (van wie het voer de moeder het laatst heeft gegeten): dubbel vanaf level 50, {gc_tierarten_species_star_skill} keer vanaf level 75. Ze verdubbelen ook voor elke 100 levels die het jong bij de geboorte heeft ([[gc.tiere.breedlevel|foklevel]]). Beide worden vermenigvuldigd, geen kans komt boven 100 %. Bij eieren wordt gedobbeld op het moment van leggen. Komt een jong met meer sterren dan verwacht, dan krijgt de fokker een melding, anders de dichtstbijzijnde speler binnen 30 m. Ook in de wereld zijn drie tot vijf sterren mogelijk: [[gc.tierarten.species_wild_stars]]. Wat sterren doen: [[valheim.tame.breeding]].\n\nSterren maken een dier van deze soorten groter, gemeten aan zijn eigen grootte, wild of getemd en ook als jong dier: één ster 5 %, twee 15 %, drie 30 %, vier 50 %, vijf 75 %; de kleur verandert mee. De kleur volgt met de sterren een vast pad: elke ster maakt de vacht rijker, vanaf twee sterren wordt ze steeds roder, met vijf is ze helemaal rood en dreigend. Bij alle andere wezens blijven één en twee sterren zoals in Valheim, vanaf drie geldt hetzelfde pad naar rood. Per commando zijn er tot 15 sterren: vanaf zes toont een grote balk bovenaan de gezondheid zoals bij een baas, de kleur loopt van geel via groen, turkoois en blauw tot roze, en met 15 is het dier twee keer zo groot als met vijf. Gezondheid en schade blijven met elk level stijgen. Boven de gezondheidsbalk staan alle sterren."
+  },
+  "gc.tierarten.loot": {
+    "title": "Meer buit naar level",
+    "short": "Een dier vanaf foklevel 50 laat bij zijn dood met 50 % kans dubbele buit vallen, vanaf level 300 drievoudige.",
+    "body": "Het [[gc.tiere.breedlevel|foklevel]] telt. De sterren van Valheim tellen zoals altijd mee; per buitvermelding vallen er hooguit 100 stuks."
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "Jonge dieren vechten",
+    "short": "Getemde jonge dieren vallen vijanden aan zoals volwassen dieren, ook op bevel van lijn en fluit. Nu {gc_tierarten_species_young_fight}.",
+    "body": "Geldt voor Varken, Wolvenjong, Hossenkalf, Asksvin-jong, elandkalf en [[gc.tierarten.bearcub|berenjong]], niet voor kuikens. Ze doen {gc_tierarten_species_young_damage} van de schade van een volwassen dier van hetzelfde level, maar behouden de gezondheid en snelheid van het jonge dier. Spelers en getemde dieren vallen ze nooit aan. Uit: ze zoeken geen vijanden en weigeren aanvalsbevelen.",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "Hoogste level wolf",
+    "short": "Tot dit level stijgen wolven en wolvenjongen door fokken en ervaring; nu {gc_tierarten_species_max_wolf}.",
+    "body": "Standaard 200, meer dan bij de meeste dieren. Wat een hoger level oplevert: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "Hoogste level hos",
+    "short": "Tot dit level stijgen hossen en hossenkalveren door fokken en ervaring; nu {gc_tierarten_species_max_lox}.",
+    "body": "Standaard 300, samen met de Vile de hoogste grens. Wat een hoger level oplevert: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "Hoogste level everzwijn",
+    "short": "Tot dit level stijgen everzwijnen en varkens door fokken en ervaring; nu {gc_tierarten_species_max_boar}.",
+    "body": "Standaard 150. Wat een hoger level oplevert: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "Hoogste level kip",
+    "short": "Tot dit level stijgen hennen en kuikens door fokken en ervaring; nu {gc_tierarten_species_max_hen}.",
+    "body": "Standaard 150. Het level van een ei wordt bij het leggen al tot deze waarde beperkt. Wat een hoger level oplevert: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "Hoogste level asksvin",
+    "short": "Tot dit level stijgen asksvin en hun jongen door fokken en ervaring; nu {gc_tierarten_species_max_asksvin}.",
+    "body": "Standaard 150. Wat een hoger level oplevert: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "Hoogste level eland",
+    "short": "Tot dit level stijgen elanden en elandkalveren door fokken en ervaring; nu {gc_tierarten_species_max_moose}.",
+    "body": "Standaard 150. Wat een hoger level oplevert: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "Hoogste level Vile",
+    "short": "Tot dit level stijgt een Vile door ervaring; nu {gc_tierarten_species_max_unbjorn}.",
+    "body": "Standaard 300. Een [[gc.tierarten.unbjorn|Vile]] ontstaat alleen uit een beer, behoudt diens level en stijgt daarna verder door gevechten; hij krijgt geen jongen. Wat een hoger level oplevert: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "Hoogste level andere dieren",
+    "short": "Tot dit level stijgen alle overige getemde dieren, ook die uit andere mods; nu {gc_tierarten_species_max_other}.",
+    "body": "Standaard 150. Wat een hoger level oplevert: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "Beren te temmen",
+    "short": "Beren kunnen worden getemd, aangelijnd en bereden, krijgen jongen en kunnen een Vile worden. Nu {gc_tierarten_species_tame_bjorn}.",
+    "body": "Beren eten Honing en alle soorten Rauw vlees, geen bessen. Net als bij het [[valheim.tame.taming|temmen]] in Valheim hebben ze 30 minuten nodig, verzadigd en zonder angst, met [[gc.tiere.care|Dierenverzorging]] minder. Ook het laatst gegeten voer telt mee: Honing temt twee keer zo snel (15 minuten), Hossenvlees anderhalf keer zo snel (20 minuten); Hossenvlees helpt zo bij alle vleeseters, ook bij de wolf. Met wilde beren houden getemde beren [[gc.tierarten.peace|vrede]] totdat die aanvallen of jij het beveelt. Hoogste level {gc_tierarten_species_max_bjorn}.\n\n- [[gc.tierarten.bearcub|Berenjongen]] uit het fokken\n- Bedorven vlees verandert een beer in een [[gc.tierarten.unbjorn|Vile]]\n- [[gc.tierarten.bearsaddle|Berenzadel en Vile-zadel]] bij de smidse\n\nUit (standaard): beren gedragen zich zoals in Valheim, en de zadels kunnen niet worden gemaakt."
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "Necks te temmen",
+    "short": "Necks eten Rauwe vis en kunnen in 30 minuten worden getemd, aangelijnd en gefokt. Nu {gc_tierarten_species_tame_neck}.",
+    "body": "Gooi Rauwe vis in de buurt van een neck (hooguit 10 m): zolang hij honger heeft en er vis ligt, vlucht hij niet voor je en is hij niet bang voor vuur, hij gaat eten. Daarna is hij weer schuw, maar het temmen gaat ook door terwijl hij vlucht. Kom hem niet dichter dan 6 m, anders valt hij aan en pauzeert het temmen. Verzadigd wordt hij in 30 minuten tam, sneller met [[gc.tiere.care|Dierenverzorging]]; eenmaal tam vlucht hij nooit meer. Getemde necks krijgen [[gc.tierarten.young|jongen]] (jonge necks) en kunnen zoals elk getemd dier worden aangelijnd. Hoogste level {gc_tierarten_species_max_neck}. Uit (standaard): zoals in Valheim."
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "Herten te temmen",
+    "short": "Herten eten bessen en paddenstoelen van de grond en kunnen worden getemd, aangelijnd en gefokt. Nu {gc_tierarten_species_tame_deer}.",
+    "body": "Voer: Frambozen, Bosbessen en Paddenstoel. Herten vluchten voor je: leg het voer neer en houd afstand, dan eten ze het binnen 10 m en worden ze in 30 minuten tam, sneller met [[gc.tiere.care|Dierenverzorging]]. Eenmaal getemd vluchten ze niet meer, zoeken ze bij honger zelf voer en krijgen ze [[gc.tierarten.young|hertenkalfjes]]. Aanvallen kunnen ze niet, aanvalsbevelen weigeren ze. Hoogste level {gc_tierarten_species_max_deer}. Uit (standaard): zoals in Valheim."
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "Hazen te temmen",
+    "short": "Hazen eten Jotun Puffs en wortels van de grond en kunnen worden getemd, aangelijnd en gefokt. Nu {gc_tierarten_species_tame_hare}.",
+    "body": "Voer: Jotun Puffs en wortels, zowel voor het temmen als voor het fokken. Hazen leven in de [[valheim.biome.mistlands|Mistlanden]] en vluchten voor je: leg het voer neer en houd afstand, dan eten ze het binnen 10 m en worden ze tam, met Jotun Puffs in 30 minuten, met wortels half zo snel in 60, sneller met [[gc.tiere.care|Dierenverzorging]]. Eenmaal getemd vluchten ze niet meer en krijgen ze [[gc.tierarten.young|jonge hazen]]; aanvallen kunnen ze niet. Hoogste level {gc_tierarten_species_max_hare}. Uit (standaard): zoals in Valheim."
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "Zeehonden te temmen",
+    "short": "Zeehonden uit het Diepe noorden eten Rauwe vis en kunnen worden getemd, aangelijnd en gefokt. Nu {gc_tierarten_species_tame_seal}.",
+    "body": "Zeehonden leven in het [[valheim.biome.deepnorth|Diepe noorden]] en vluchten voor je: leg de vis neer en houd afstand, dan eten ze die binnen 10 m en worden ze in 30 minuten tam, sneller met [[gc.tiere.care|Dierenverzorging]]. Eenmaal getemd vluchten ze niet meer en krijgen ze [[gc.tierarten.young|zeehondenpups]]; aanvallen kunnen ze niet. Hoogste level {gc_tierarten_species_max_seal}. Uit (standaard): zoals in Valheim."
+  },
+  "gc.tierarten.bearcub": {
+    "title": "Berenjong",
+    "short": "Het jong van getemde beren: een derde zo groot, met een derde van de gezondheid; na 100 minuten is het een beer.",
+    "body": "Getemde, verzadigde beren krijgen jongen zoals de hos, zolang [[gc.tierarten.species_tame_bjorn|beren te temmen]] zijn. Het jong erft zijn [[gc.tiere.breedlevel|foklevel]] zoals elk dier, kan worden aangelijnd en vecht, zolang [[gc.tierarten.species_young_fight|Jonge dieren vechten]] aan staat, met {gc_tierarten_species_young_damage} van de schade van een beer. Als het opgroeit, blijven level, naam en lijn behouden.",
+    "aliases": [
+      "Berenjong",
+      "Berenjongen"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "Vile (Unbjørn)",
+    "short": "Eet een beer Bedorven vlees, dan sterft hij daar 30 minuten later meestal aan; alleen anders wordt hij een Vile, getemd of wild.",
+    "body": "Dit gebeurt alleen zolang [[gc.tierarten.species_tame_bjorn|beren te temmen]] zijn. Met {gc_tierarten_species_unbjorn_death} kans overleeft de beer het vlees niet: hij sterft zoals in een gevecht en laat zijn buit vallen. Anders verandert hij: level, sterren, naam, lijn, paal en getemde status blijven behouden; een berenzadel valt daarbij af, en spelers binnen 40 m krijgen een melding. Is er niemand in de buurt, dan verandert de beer zodra zijn omgeving weer is geladen. Een getemde Vile valt alles wat wild is uit zichzelf aan, maar nooit spelers of getemde dieren. Viles eten net als beren Honing en vlees, kunnen niet worden getemd en krijgen geen jongen; hun hoogste level is {gc_tierarten_species_max_unbjorn}, en je berijdt ze met het [[gc.tierarten.bearsaddle|Vile-zadel]].",
+    "aliases": [
+      "Unbjørn",
+      "Unbjorn"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "Berenzadel",
+    "short": "Zadels voor getemde beren en Viles, gemaakt bij de smidse en alleen zolang beren te temmen zijn; je berijdt ze als een hos.",
+    "body": "- Berenzadel: 5 Berenhuid, 10 Brons\n- Vile-zadel: 5 Vile-ribbenkast, 5 Berenhuid, 20 Zwart metaal\n\nLeg het zadel op een getemde beer of Vile; daarna berijdt E het dier, ook als je naar het lichaam kijkt in plaats van naar het zadel. Met een lijn in je hand blijft E bij de lijn. Verandert een gezadelde beer in een Vile, dan valt het zadel af. Met EpicLoot kunnen beide worden betoverd zoals alle [[gc.tiere.saddle|zadels]].",
+    "aliases": [
+      "Berenzadel",
+      "Vile-zadel"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "Jongen van de nieuwe soorten",
+    "short": "Getemde herten, hazen, zeehonden en necks krijgen jongen: hertenkalf, jonge haas, zeehondenpup en jonge neck.",
+    "body": "De jongen zijn half zo groot, hebben de helft van de gezondheid en groeien in 50 minuten uit tot het dier, de jonge haas in 25; tam zijn ze net als hun ouders. Er wordt alleen gefokt zolang de soort te temmen is, en het [[gc.tiere.breedlevel|foklevel]] erven ze zoals elk dier. Aanlijnen kan zoals bij alle [[gc.tiere.young|jonge dieren]].",
+    "aliases": [
+      "Hertenkalf",
+      "Jonge haas",
+      "Zeehondenpup",
+      "Jonge neck"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "Drie sterren door fokken",
+    "short": "Kans op een jong met drie sterren als beide ouders er drie hebben; nu {gc_tierarten_species_star3}.",
+    "body": "Mist een ouder één ster, dan daalt de kans tot een vijfde; mist hij er twee, tot een vijftigste. Meer: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star4": {
+    "title": "Vier sterren door fokken",
+    "short": "Kans op een jong met vier sterren als beide ouders er vier hebben; nu {gc_tierarten_species_star4}.",
+    "body": "Twee ouders met drie sterren komen op een twintigste daarvan. Meer: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star5": {
+    "title": "Vijf sterren door fokken",
+    "short": "Kans op een jong met vijf sterren als beide ouders er vijf hebben; nu {gc_tierarten_species_star5}.",
+    "body": "Twee ouders met vier sterren komen op een twintigste daarvan. Meer: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "Drie tot vijf sterren in de wereld",
+    "short": "Wie in de wereld met twee sterren verschijnt, heeft met {gc_tierarten_species_wild_stars} kans er drie.",
+    "body": "Geldt voor alle dieren en vijanden behalve bazen, bij het verschijnen in de wereld (niet bij het fokken). Van degenen met drie sterren heeft een op de tien er vier, van die weer een op de tien er vijf. Valheim rekent met de sterren: gezondheid maal sterren plus één, schade plus 50 % per ster, buit maal sterren plus één; een vijand met vijf sterren heeft dus zesvoudige gezondheid, 3,5 keer zoveel schade en zesvoudige buit. Meer: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "Dierenverzorging en sterren",
+    "short": "Dierenverzorging 75 vermenigvuldigt alle sterkansen van het fokken met {gc_tierarten_species_star_skill}.",
+    "body": "Vanaf dierenverzorging 50 verdubbelen alle sterkansen van het fokken, vanaf 75 geldt deze factor; geen kans komt boven 100 %. De fokker telt, dus van wie het voer de moeder het laatst heeft gegeten. Meer: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.peace": {
+    "title": "Vrede met hun eigen soort",
+    "short": "Getemde dieren laten wilde dieren van hun soort met rust totdat die een speler of een getemd dier aanvallen, of jij het beveelt.",
+    "body": "Een getemd dier valt wilde dieren van zijn eigen soort niet uit zichzelf aan, en de wilde laten het net zo met rust. Dit geldt voor alle getemde dieren, wolf en beer inbegrepen; jongen tellen als hun soort.\n\nValt een wild dier een speler of een getemd dier aan, dan is het 30 seconden lang een vijand: getemde dieren van zijn soort die hooguit 20 m weg zijn, gaan erop af. Met het bevel “Aanvallen” via de [[gc.tiere.leash|lijn]] of de [[gc.tiere.whistle|fluit]] vallen ze op elk moment aan. Wilde dieren van andere soorten blijven vijanden zoals in Valheim.",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Skeletten en oefenpoppen",
+    "short": "Serverregel: opgeroepen skeletten vallen oefenpoppen aan als er geen vijand in de buurt is.",
+    "body": "Nu {gc_tierarten_species_skeleton_dummy}. Opgeroepen skeletten vallen oefenpoppen tot 15 m ver aan als er geen vijand in de buurt is; hun treffers trainen je [[valheim.skill.bloodmagic|bloedmagie]]. Daar staat tegenover dat de pop ze twee keer zo hard raakt, en na elke treffer van de pop genezen ze 10 seconden niet. De instelling is een [[gc.serverrules|serverregel]]."
+  }
+}

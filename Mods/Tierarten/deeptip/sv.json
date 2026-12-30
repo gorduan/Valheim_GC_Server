@@ -1,0 +1,198 @@
+{
+  "$locale": "sv",
+  "gc.tierarten": {
+    "title": "Djurarter och sadlar",
+    "short": "GC-mod: maxnivå per art, stjärnor vid födseln, mer byte, fler tämjbara djur, björnungar, Kadaver och björnsadlar.",
+    "body": "Modden utökar [[gc.tiere|GC_Tiere]] och kräver den. Varje art får sin egen [[gc.tierarten.maxlevel|maxnivå]], ungdjur har en liten chans till [[gc.tierarten.stars|ytterligare en stjärna]], och djur med en nivå släpper [[gc.tierarten.loot|mer byte]]. Valfritt kan du tämja [[gc.tierarten.species_tame_bjorn|björnen]], [[gc.tierarten.species_tame_neck|näcken]], [[gc.tierarten.species_tame_deer|rådjuret]], [[gc.tierarten.species_tame_hare|haren]] och [[gc.tierarten.species_tame_seal|sälen]], var och en med sina egna ungar ([[gc.tierarten.bearcub|björnunge]] och [[gc.tierarten.young|fler]]); björnar ger [[gc.tierarten.unbjorn|Kadaver]] och [[gc.tierarten.bearsaddle|sadlar]]. [[gc.tierarten.species_young_fight|Ungdjur]] kan också slåss, och tamdjur håller [[gc.tierarten.peace|fred med sin egen art]].\n\nAlla värden är [[gc.serverrules|serverregler]]. [[gc.kern.stufe|Nivå]] 5 ”GC”; så länge koppel eller Djurvård är på lägger modden till 5 % per boss i [[gc.kern.bossscale|bossprogressionen]].",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "Maxnivå per art",
+    "short": "Upp till den här nivån stiger ett djur genom avel och erfarenhet: oxödla och Kadaver 300, varg och björn 200, övriga 150.",
+    "body": "Gränsen gäller [[gc.tiere.breedlevel|avelsnivån]] vid födseln och i ägg, nivåhöjning genom [[gc.tiere.animalxp|djurerfarenhet]] och testkommandot `gc_tierstufe`; ungdjur räknas som sin art. Högre nivåer gör ett djur starkare, men bara långsamt, se [[gc.tierarten.species_cap]]. Nuvarande värden:\n\n- Varg {gc_tierarten_species_max_wolf}, oxödla {gc_tierarten_species_max_lox}, vildsvin {gc_tierarten_species_max_boar}, höna {gc_tierarten_species_max_hen}\n- Asksvin {gc_tierarten_species_max_asksvin}, älg {gc_tierarten_species_max_moose}, björn {gc_tierarten_species_max_bjorn}, Kadaver {gc_tierarten_species_max_unbjorn}\n- Näck {gc_tierarten_species_max_neck}, rådjur {gc_tierarten_species_max_deer}, hare {gc_tierarten_species_max_hare}, säl {gc_tierarten_species_max_seal}, övriga djur {gc_tierarten_species_max_other}",
+    "aliases": [
+      "maxnivå"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "Tak för egen nivå + skötare",
+    "short": "För bonusarna räknas hälften av djurets nivå och skötarens Djurvård tillsammans upp till detta; just nu {gc_tierarten_species_cap}.",
+    "body": "Skötaren är hållaren av ett kopplat djur, annars spelaren med högst [[gc.tiere.care|Djurvård]] i närheten. Ju högre djurets egen [[gc.tiere.breedlevel|avelsnivå]], desto mindre lägger skötaren till: med taket 150 och djurnivå 300 lägger de ingenting till. Alla nivåbonusar skalas med 5/12 så att höga nivåer inte blir överstarka; [[gc.tiere.leashbonus|koppelbonusen]] kommer ovanpå oavsett."
+  },
+  "gc.tierarten.species_star1": {
+    "title": "Stjärnchans 0 → 1",
+    "short": "Chans att ett ungdjur eller ett ägg utan stjärna ändå får en; just nu {gc_tierarten_species_star1}.",
+    "body": "Slumpas vid varje födsel och när ett ägg läggs. Uppfödaren får veta det via ett meddelande. Mer: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star2": {
+    "title": "Stjärnchans 1 → 2",
+    "short": "Chans att ett ungdjur eller ägg med en stjärna får två; just nu {gc_tierarten_species_star2}.",
+    "body": "Gäller ungar av mödrar med en stjärna, ägg inräknade när de läggs. Uppfödaren får ett meddelande. Mer: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.stars": {
+    "title": "Stjärnor vid födseln",
+    "short": "Ungar ärver upp till två av moderns stjärnor; tre till fem stjärnor kräver mycket tur och starka föräldrar.",
+    "body": "Valheim ger ungen moderns stjärnor, men högst två ärvs säkert. Har hon inga får ungen en med {gc_tierarten_species_star1} chans; har hon en får den två med {gc_tierarten_species_star2} chans.\n\n**Tre till fem stjärnor** är mycket sällsynta, och båda föräldrarna räknas: modern och partnern med flest stjärnor som var nära när hon blev dräktig. Har båda redan så många stjärnor som ungen ska få är chansen {gc_tierarten_species_star3} för tre, {gc_tierarten_species_star4} för fyra och {gc_tierarten_species_star5} för fem stjärnor; annars får den färre. För varje förälder som saknar en stjärna sjunker chansen till en femtedel; saknas två, till en femtiondel.\n\nAlla dessa chanser ökar med uppfödarens [[gc.tiere.care|djurvård]] (uppfödaren är den vars mat modern åt senast): dubbelt från nivå 50, {gc_tierarten_species_star_skill} gånger från nivå 75. De fördubblas också för varje 100 nivåer ungen har vid födseln ([[gc.tiere.breedlevel|avelsnivå]]). Båda multipliceras med varandra, ingen chans går över 100 %. För ägg sker slumpningen när de läggs. Har en unge fler stjärnor än väntat får uppfödaren ett meddelande, annars närmaste spelare inom 30 m. Tre till fem stjärnor kan också dyka upp i världen: [[gc.tierarten.species_wild_stars]]. Vad stjärnor gör: [[valheim.tame.breeding]].\n\nStjärnor gör ett djur av dessa arter större, mätt mot dess egen storlek, vilt eller tamt och som ungdjur också: en stjärna 5 %, två 15 %, tre 30 %, fyra 50 %, fem 75 %; dess färg ändras med. Färgen följer en fast väg med stjärnorna: varje stjärna gör pälsen rikare, från två stjärnor blir den allt rödare, med fem är den helt röd och hotfull. På alla andra varelser förblir en och två stjärnor som i Valheim, från tre gäller samma väg mot rött. Med kommando finns upp till 15 stjärnor: från sex visar ett stort fält högst upp hälsan som hos en boss, färgen går från gult via grönt, turkos och blått till rosa, och med 15 är djuret dubbelt så stort som med fem. Hälsa och skada fortsätter stiga med varje nivå. Alla stjärnor visas ovanför hälsofältet."
+  },
+  "gc.tierarten.loot": {
+    "title": "Mer byte efter nivå",
+    "short": "Ett djur från avelsnivå 50 har 50 % chans att släppa dubbelt byte när det dör, från nivå 300 tredubbelt.",
+    "body": "Det är [[gc.tiere.breedlevel|avelsnivån]] som räknas. Valheims stjärnor läggs till som vanligt; högst 100 föremål släpps per bytespost."
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "Ungdjur slåss",
+    "short": "Tama ungdjur attackerar fiender som tama vuxna, även vid koppel- och visslingsorder. Just nu {gc_tierarten_species_young_fight}.",
+    "body": "Gäller Kulting, Vargunge, Oxödlekalv, Nykläckt asksvin, Älgkalv och [[gc.tierarten.bearcub|björnunge]], inte kycklingar. De ger {gc_tierarten_species_young_damage} av skadan hos en vuxen av samma nivå men behåller ungdjurets hälsa och hastighet. De attackerar aldrig spelare eller tamdjur. Av: de söker inga fiender och vägrar attackorder.",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "Maxnivå varg",
+    "short": "Upp till den här nivån stiger vargar och vargungar genom avel och erfarenhet; just nu {gc_tierarten_species_max_wolf}.",
+    "body": "Standard 200, mer än de flesta djur. Vad en högre nivå ger: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "Maxnivå oxödla",
+    "short": "Upp till den här nivån stiger oxödlor och oxödlekalvar genom avel och erfarenhet; just nu {gc_tierarten_species_max_lox}.",
+    "body": "Standard 300, den högsta gränsen tillsammans med Kadaver. Vad en högre nivå ger: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "Maxnivå vildsvin",
+    "short": "Upp till den här nivån stiger vildsvin och kultingar genom avel och erfarenhet; just nu {gc_tierarten_species_max_boar}.",
+    "body": "Standard 150. Vad en högre nivå ger: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "Maxnivå höns",
+    "short": "Upp till den här nivån stiger hönor och kycklingar genom avel och erfarenhet; just nu {gc_tierarten_species_max_hen}.",
+    "body": "Standard 150. Nivån på ett ägg begränsas redan till det här värdet när det läggs. Vad en högre nivå ger: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "Maxnivå asksvin",
+    "short": "Upp till den här nivån stiger asksvin och deras ungar genom avel och erfarenhet; just nu {gc_tierarten_species_max_asksvin}.",
+    "body": "Standard 150. Vad en högre nivå ger: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "Maxnivå älg",
+    "short": "Upp till den här nivån stiger älgar och älgkalvar genom avel och erfarenhet; just nu {gc_tierarten_species_max_moose}.",
+    "body": "Standard 150. Vad en högre nivå ger: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "Maxnivå Kadaver",
+    "short": "Upp till den här nivån stiger en Kadaver genom erfarenhet; just nu {gc_tierarten_species_max_unbjorn}.",
+    "body": "Standard 300. En [[gc.tierarten.unbjorn|Kadaver]] kommer bara från en björn, behåller sin nivå och fortsätter stiga genom strider; den har inga ungar. Vad en högre nivå ger: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "Maxnivå övriga djur",
+    "short": "Upp till den här nivån stiger alla andra tama djur, även de från andra moddar; just nu {gc_tierarten_species_max_other}.",
+    "body": "Standard 150. Vad en högre nivå ger: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "Tämjbara björnar",
+    "short": "Björnar kan tämjas, kopplas och ridas, få ungar och bli en Kadaver. Just nu {gc_tierarten_species_tame_bjorn}.",
+    "body": "Björnar äter Honung och alla slags rått kött, inga bär. Som vid [[valheim.tame.taming|tämjning]] i Valheim behöver de 30 minuter matade och orädda, mindre med [[gc.tiere.care|Djurvård]]. Maten de åt senast räknas också: Honung tämjer dubbelt så fort (15 minuter), Oxödlekött en och en halv gång så fort (20 minuter); Oxödlekött hjälper alla köttätare på det sättet, vargen också. Tama björnar håller [[gc.tierarten.peace|fred]] med vilda björnar tills de attackerar eller du beordrar det. Maxnivå {gc_tierarten_species_max_bjorn}.\n\n- [[gc.tierarten.bearcub|Björnungar]] från avel\n- Ruttet kött förvandlar en björn till en [[gc.tierarten.unbjorn|Kadaver]]\n- [[gc.tierarten.bearsaddle|Björn- och Kadaversadlar]] i smedjan\n\nAv (standard): björnar beter sig som i Valheim, och sadlarna kan inte tillverkas."
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "Tämjbara näckar",
+    "short": "Näckar äter Rå fisk och kan tämjas på 30 minuter, kopplas och födas upp. Just nu {gc_tierarten_species_tame_neck}.",
+    "body": "Kasta Rå fisk nära en näck (inom 10 m): medan den är hungrig och fisk ligger där flyr den inte från dig och är inte rädd för eld, den går och äter. Efteråt är den skygg igen, men tämjningen fortsätter medan den flyr. Kom inte närmare än 6 m, annars attackerar den och tämjningen pausas. Matad blir den tam på 30 minuter, snabbare med [[gc.tiere.care|Djurvård]]; när den väl är tam flyr den aldrig mer. Tama näckar får [[gc.tierarten.young|ungar]] (unga näckar) och kan kopplas som vilket tamdjur som helst. Maxnivå {gc_tierarten_species_max_neck}. Av (standard): som i Valheim."
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "Tämjbara rådjur",
+    "short": "Rådjur äter bär och svampar från marken och kan tämjas, kopplas och födas upp. Just nu {gc_tierarten_species_tame_deer}.",
+    "body": "Mat: Hallon, Blåbär och Svamp. Rådjur flyr från dig: lägg ner maten och håll avstånd, då äter de den inom 10 m och blir tama på 30 minuter, snabbare med [[gc.tiere.care|Djurvård]]. Tama flyr de inte längre, söker själva mat när de är hungriga och får [[gc.tierarten.young|rådjurskid]]. De kan inte attackera och vägrar attackorder. Maxnivå {gc_tierarten_species_max_deer}. Av (standard): som i Valheim."
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "Tämjbara harar",
+    "short": "Harar äter Jättepuffar och morötter från marken och kan tämjas, kopplas och födas upp. Just nu {gc_tierarten_species_tame_hare}.",
+    "body": "Mat: Jättepuffar och morötter, både för tämjning och avel. Harar lever i [[valheim.biome.mistlands|Dimmornas Dal]] och flyr från dig: lägg ner maten och håll avstånd, då äter de den inom 10 m och blir tama, på 30 minuter med Jättepuffar, hälften så fort på 60 med morötter, snabbare med [[gc.tiere.care|Djurvård]]. Tama flyr de inte längre och får [[gc.tierarten.young|harungar]]; de kan inte attackera. Maxnivå {gc_tierarten_species_max_hare}. Av (standard): som i Valheim."
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "Tämjbara sälar",
+    "short": "Sälar i Djupaste Norden äter Rå fisk från marken och kan tämjas, kopplas och födas upp. Just nu {gc_tierarten_species_tame_seal}.",
+    "body": "Sälar lever i [[valheim.biome.deepnorth|Djupaste Norden]] och flyr från dig: lägg ner fisken och håll avstånd, då äter de den inom 10 m och blir tama på 30 minuter, snabbare med [[gc.tiere.care|Djurvård]]. Tama flyr de inte längre och får [[gc.tierarten.young|sälungar]]; de kan inte attackera. Maxnivå {gc_tierarten_species_max_seal}. Av (standard): som i Valheim."
+  },
+  "gc.tierarten.bearcub": {
+    "title": "Björnunge",
+    "short": "Tama björnars ungar: en tredjedel av storleken, med en tredjedel av hälsan; efter 100 minuter är den en björn.",
+    "body": "Tama, matade björnar får ungar som oxödlan medan [[gc.tierarten.species_tame_bjorn|björnar är tämjbara]]. Ungen ärver sin [[gc.tiere.breedlevel|avelsnivå]] som vilket djur som helst, kan kopplas och slåss, medan [[gc.tierarten.species_young_fight|Ungdjur slåss]] är på, med {gc_tierarten_species_young_damage} av en björns skada. När den växer upp stannar nivå, namn och koppel.",
+    "aliases": [
+      "björnunge",
+      "björnungar"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "Kadaver (Unbjørn)",
+    "short": "Om en björn äter Ruttet kött dör den oftast av det 30 minuter senare; bara annars förvandlas den till en Kadaver, tam eller vild.",
+    "body": "Det här sker bara medan [[gc.tierarten.species_tame_bjorn|björnar är tämjbara]]. Med {gc_tierarten_species_unbjorn_death} chans överlever björnen inte köttet: den dör som i en strid och släpper sitt byte. Annars förvandlas den: nivå, stjärnor, namn, koppel, påle och tamt tillstånd stannar; en björnsadel faller av, och spelare inom 40 m får ett meddelande. Om ingen är i närheten förvandlas björnen så fort dess område laddas igen. En tam Kadaver attackerar allt vilt på egen hand, men aldrig spelare eller tamdjur. Kadaver äter Honung och kött som björnar, kan inte tämjas och har inga ungar; deras maxnivå är {gc_tierarten_species_max_unbjorn}, och du rider dem med [[gc.tierarten.bearsaddle|Kadaversadeln]].",
+    "aliases": [
+      "Unbjørn",
+      "Unbjorn"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "Björnsadel",
+    "short": "Sadlar för tama björnar och Kadaver, tillverkade i smedjan bara medan björnar är tämjbara; du rider dem som en oxödla.",
+    "body": "- Björnsadel: 5 Björnhud, 10 Brons\n- Kadaversadel: 5 Kadaver bröstkorg, 5 Björnhud, 20 Svartmetall\n\nLägg sadeln på en tam björn eller Kadaver; då rider E djuret även om du tittar på dess kropp i stället för sadeln. Med ett koppel i handen stannar E med kopplet. Om en sadlad björn förvandlas till en Kadaver faller sadeln av. Med EpicLoot kan båda förtrollas som alla [[gc.tiere.saddle|sadlar]].",
+    "aliases": [
+      "Björnsadel",
+      "Kadaversadel"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "Ungar av de nya arterna",
+    "short": "Tama rådjur, harar, sälar och näckar får ungar: rådjurskid, harunge, sälunge och ung näck.",
+    "body": "Ungarna är hälften så stora med hälften av hälsan och växer upp till djuret på 50 minuter, harungen på 25; de är tama som sina föräldrar. De avlas bara medan arten är tämjbar, och de ärver [[gc.tiere.breedlevel|avelsnivån]] som vilket djur som helst. De kan kopplas som alla [[gc.tiere.young|ungdjur]].",
+    "aliases": [
+      "Rådjurskid",
+      "Harunge",
+      "Sälunge",
+      "Ung näck"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "Tre stjärnor från avel",
+    "short": "Chans för en unge med tre stjärnor när båda föräldrarna har tre; just nu {gc_tierarten_species_star3}.",
+    "body": "Saknar en förälder en stjärna sjunker chansen till en femtedel; saknas två, till en femtiondel. Mer: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star4": {
+    "title": "Fyra stjärnor från avel",
+    "short": "Chans för en unge med fyra stjärnor när båda föräldrarna har fyra; just nu {gc_tierarten_species_star4}.",
+    "body": "Två föräldrar med tre stjärnor får en tjugondel av det. Mer: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star5": {
+    "title": "Fem stjärnor från avel",
+    "short": "Chans för en unge med fem stjärnor när båda föräldrarna har fem; just nu {gc_tierarten_species_star5}.",
+    "body": "Två föräldrar med fyra stjärnor får en tjugondel av det. Mer: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "Tre till fem stjärnor i världen",
+    "short": "Den som dyker upp i världen med två stjärnor har tre med {gc_tierarten_species_wild_stars} chans.",
+    "body": "Gäller alla djur och fiender utom bossar, när de dyker upp i världen (inte när de avlas). Var tionde av dem med tre stjärnor har fyra, var tionde av dem fem. Valheim skalar med stjärnorna: hälsa gånger stjärnor plus ett, skada plus 50 % per stjärna, byte gånger stjärnor plus ett; en fiende med fem stjärnor har sex gånger hälsan, tre och en halv gånger skadan och sex gånger bytet. Mer: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "Djurvård och stjärnor",
+    "short": "Djurvård 75 multiplicerar alla stjärnchanser från avel med {gc_tierarten_species_star_skill}.",
+    "body": "Från djurvård 50 fördubblas alla stjärnchanser från avel, från 75 gäller den här faktorn; ingen chans går över 100 %. Uppfödaren räknas, alltså den vars mat modern åt senast. Mer: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.peace": {
+    "title": "Fred med den egna arten",
+    "short": "Tamdjur lämnar vilda av sin art ifred tills de attackerar en spelare eller ett tamdjur, eller du beordrar en attack.",
+    "body": "Ett tamdjur attackerar inte vilda djur av sin egen art på egen hand, och de vilda lämnar det ifred också. Det gäller varje tamdjur, vargar och björnar inräknade; ungar räknas som sin art.\n\nOm ett vilt djur attackerar en spelare eller ett tamdjur är det en fiende i 30 sekunder: tamdjur av dess art inom 20 m går på det. Med ordern ”attackera” via [[gc.tiere.leash|kopplet]] eller [[gc.tiere.whistle|visslan]] attackerar de när som helst. Vilda djur av andra arter förblir fiender som i Valheim.",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Skelett och träningsdockor",
+    "short": "Serverregel: frammanade skelett anfaller träningsdockor när ingen fiende är i närheten.",
+    "body": "För tillfället {gc_tierarten_species_skeleton_dummy}. Frammanade skelett anfaller träningsdockor upp till 15 m bort när ingen fiende är i närheten; deras träffar tränar din [[valheim.skill.bloodmagic|blodsmagi]]. I gengäld träffar dockan dem dubbelt så hårt, och efter varje träff från dockan läker de inte på 10 sekunder. Inställningen är en [[gc.serverrules|serverregel]]."
+  }
+}

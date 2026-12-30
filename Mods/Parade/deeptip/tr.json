@@ -1,0 +1,16 @@
+{
+  "$locale": "tr",
+  "gc.parade": {
+    "title": "Saptıran savuşturma",
+    "short": "Mükemmel bir savuşturma, okları, arbalet oklarını ve kaya gibi katı mermileri atana geri fırlatır.",
+    "body": "Bir mermiyi [[valheim.combat.parry|savuşturur]] ve [[valheim.combat.block|blok]] tutarsa, senden atanın o anda durduğu yere yeni bir mermi uçar. Hedef takip etmez: kaçan kişiye isabet etmez. Oklar ve arbalet okları geri uçar; ateş, zehir ve buz okları da (ayarlanabilir), kaya ve iri kayalar gibi yalnızca fiziksel hasar veren katı mermiler de; ateş topları ve diğer büyüler ise asla.\n\nMod, GC Server'ın bir parçasıdır ([[gc.kern.stufe|seviye]] 4 “GC hafif”) ve sunucunun ve tüm oyuncuların buna ihtiyacı vardır. Çalışırken [[gc.kern.bossscale|boss ilerlemesinin]] otomatik modu için boss başına %2 ile sayılır.",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "Savuşturma mermileri geri atar",
+    "short": "Sunucu kuralı: mükemmel savuşturmalar mermileri geri atar. Kapalı: savuşturmalar Valheim'deki gibi çalışır.",
+    "body": "Bu [[gc.serverrules|sunucu kuralı]] {gc_parade_deflect}; saptırmanın nasıl çalıştığı [[gc.parade]] altında açıklanır. Sunucu aşağıdaki değerleri de belirler:\n\n- Oklar ve arbalet okları da: {gc_parade_deflect_arrows}. Açıkken ateş, zehir ve buz okları dahil her zaman geri uçar; kapalıyken diğer mermiler gibi sayılır.\n- Merminin orijinal hasarına çarpan: {gc_parade_deflect_damage}"
+  }
+}

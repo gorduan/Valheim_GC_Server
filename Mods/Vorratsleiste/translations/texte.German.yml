@@ -26,3 +26,5 @@ gcvl_reach_store_off: "in keine weitere (Kisten ringsum nur mit ValheimPlus und 
 gcvl_refused: "$1 Kiste(n) belegt oder ohne Antwort."
 gcvl_t_keepone_name: "Auffüllen lässt eins in der Kiste"
 gcvl_t_keepone_desc: "Auffüllen nimmt von jeder Sorte höchstens alles bis auf ein Stück aus jeder Kiste, auch aus der offenen, damit die Kiste weiter weiß, was in sie gehört."
+gcvl_t_visiblerows_name: "Sichtbare Reihen"
+gcvl_t_visiblerows_desc: "So viele Reihen der Vorratsleiste zeigt das Inventar auf einmal, die übrigen per Scrollbalken oder Mausrad. Passt eine offene Kiste sonst nicht auf den Bildschirm, werden es weniger. Nur für dich."

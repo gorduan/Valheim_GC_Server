@@ -1,0 +1,22 @@
+{
+  "$locale": "ja",
+  "gc.zuchtgrenze": {
+    "title": "繁殖上限（Mod）",
+    "short": "GC Mod：繁殖が止まるまでの、範囲内の動物の数が増えます。リードにつながれた動物は数に含まれにくくなります。",
+    "body": "Valheimは、同じ種類の動物が近くに集まりすぎると[[valheim.tame.breeding|繁殖]]を止めます。このModはその上限を引き上げます（[[gc.zuchtgrenze.breed]]）。[[gc.tiere|GC_Tiere]]がある場合、リードにつながれた動物や杭につながれた動物は、一部しか数えられません。\n\nすべての値は[[gc.serverrules|サーバールール]]です。[[gc.kern.stufe|レベル]]は4「GCライト」で、オンの間、このModは[[gc.kern.bossscale|ボス進行]]にボス1体につき1%を加算します。",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "繁殖上限",
+    "short": "同じ種類の動物が近くに何頭まで立っていられるか。その数を超えると、どの動物も妊娠しなくなります。現在は{gc_zuchtgrenze_breed}です。",
+    "body": "Valheimは、近くにいる同じ種類の成獣と幼獣（野生のものも含む）を数え、種類ごとの上限（たとえば10m以内に狼4頭など）を下回る場合にのみ子が生まれます。このModでは：\n\n- 上限：Valheimの値の{gc_zuchtgrenze_breed_factor}、範囲：Valheimの値の{gc_zuchtgrenze_breed_radius}\n- リードにつながれた動物や杭につながれた動物は{gc_zuchtgrenze_breed_leashed}として数えられます（GC_Tiereがある場合）。\n- 鶏では雌鶏と産まれた卵を数え、ひよこは数えません。専用の値があり、上限はValheimの値の{gc_zuchtgrenze_breed_chicken_factor}、範囲は{gc_zuchtgrenze_breed_chicken_radius}で、リードにつながれた雌鶏は{gc_zuchtgrenze_breed_chicken_leashed}として数えられます。\n\nオフの場合：Valheimとまったく同じです。種類ごとの上限は、起動時にサーバーログに書き出されます。",
+    "aliases": [
+      "繁殖上限"
+    ]
+  }
+}

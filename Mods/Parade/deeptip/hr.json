@@ -1,0 +1,16 @@
+{
+  "$locale": "hr",
+  "gc.parade": {
+    "title": "Obrana s odbijanjem",
+    "short": "Savršena obrana vraća strijele, vijke i čvrste projektile poput kamenja natrag na bacača.",
+    "body": "Ako [[valheim.combat.parry|odbiješ]] projektil i [[valheim.combat.block|blok]] drži, novi projektil leti od tebe tamo gdje je bacač stajao u tom trenutku. Ne traži cilj: tko izbjegne, nije pogođen. Natrag lete strijele i vijci, i vatrene, otrovne i ledene strijele (podesivo), te čvrsti projektili s isključivo fizičkom štetom poput kamenja i gromada; vatrene kugle i druga magija nikada.\n\nMod pripada paketu GC Server ([[gc.kern.stufe|nivo]] 4 „GC lagano“), poslužitelj i svi igrači trebaju ga imati. Dok radi, za automatiku [[gc.kern.bossscale|napretka bossova]] računa se s 2 % po bossu.",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "Obrana vraća projektile",
+    "short": "Pravilo poslužitelja: savršene obrane vraćaju projektile. Isključeno: obrane rade kao u Valheimu.",
+    "body": "Ovo [[gc.serverrules|pravilo poslužitelja]] trenutno je {gc_parade_deflect}; kako odbijanje funkcionira objašnjeno je pod [[gc.parade]]. Vrijednosti ispod također zadaje poslužitelj:\n\n- I strijele i vijci: {gc_parade_deflect_arrows}. Uključeno, uvijek lete natrag, uključujući vatrene, otrovne i ledene strijele; isključeno, računaju se kao svaki drugi projektil.\n- Faktor na izvornu štetu projektila: {gc_parade_deflect_damage}"
+  }
+}

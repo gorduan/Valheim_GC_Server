@@ -1,0 +1,22 @@
+{
+  "$locale": "is",
+  "gc.felder": {
+    "title": "Akrar fyrir plógherfið",
+    "short": "Merktu akur með plógherfinu: inni í honum hoppar forskoðunin á næsta lausa stað, og E haldið inni gróðursetur röð eftir röð.",
+    "body": "Veldu „Merkja akur“ í byggingarvalmynd plógherfisins: vinstri smellur setur hornpunkta, smellur á upphafspunktinn lokar akrinum, hægri smellur tekur síðasta punkt til baka og Esc hendir teikningunni. Þegar þú velur svo fræ hoppar forskoðunin inni í akrinum á næsta lausa stað þar sem plantan getur vaxið, í röðum samsíða fyrstu brún og eins þétt og Valheim leyfir. E haldið inni gróðursetur einn stað á eftir öðrum, jafnvel á göngu, með eigin smelli Valheim: kostnaður, [[valheim.stat.stamina|þol]] og [[valheim.skill.farming|Búskapur]] telja eins og venjulega.\n\nAllir sem halda á plógherfi sjá akrana; með „Merkja akur“ valið fjarlægir hægri smellur á akur hann eftir staðfestingu, og plönturnar haldast. Modið er hluti af GC Server ([[gc.kern.stufe|stig]] 3 „Vanilla+“) og virkar aðeins ef netþjónninn hefur það líka; með PlantEasily gróðursetur það ekki sjálfkrafa.",
+    "aliases": [
+      "Merkja akur"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Kveikja og slökkva á ökrum",
+    "short": "Tveir rofar: netþjónareglan leyfir akra á netþjóninum, og þinn eigin rofi sýnir þá og notar fyrir þig.",
+    "body": "„Akrar fyrir plógherfið“ er [[gc.serverrules|netþjónareglan]]: þegar slökkt er á henni hverfur „Merkja akur“ fyrir alla, og akrar eru hvorki sýndir né gróðursettir. „Sýna og gróðursetja akra“ undir „Akrar: birting“ gildir aðeins fyrir þig, og eins litur og ógagnsæi flatarins ({gc_felder_fields_fill}) og brúnarinnar ({gc_felder_fields_line}); á nóttunni er liturinn dempaður.\n\nNetþjónninn stillir hinar reglurnar:\n- Hver má fjarlægja akra: allir, höfundur og stjórnendur, höfundur með leiðtogum félags síns og stjórnendur, eða aðeins stjórnendur; án félagsmods teljast leiðtogar félaga ekki með\n- í mesta lagi {gc_felder_fields_points} hornpunktar á hvern akur og brúnir allt að {gc_felder_fields_edge} (0 = endalaust)\n- gróðursetning nær {gc_felder_fields_reach} í kringum þig, á {gc_felder_fields_interval} fresti meðan þú heldur E inni\n- bil fyrir plöntur án eigin vaxtarreglu: runnar {gc_felder_fields_bush}, sveppir {gc_felder_fields_mushroom}, annað {gc_felder_fields_other}\n- alltaf: brúnir mega ekki skerast, akrar mega ekki skarast, og enginn hornpunktur liggur meira en 100 m frá miðjunni",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

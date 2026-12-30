@@ -1,0 +1,12 @@
+# texte.Czech.yml - Czech. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+gck_mod_palisaden: "Velké palisády"
+gcpa_wall: "Velká palisáda z jádrového dřeva"
+gcpa_wall_desc: "Dvakrát tak vysoká a široká jako palisáda a čtyřikrát odolnější."
+gcpa_gate: "Velká brána z jádrového dřeva"
+gcpa_gate_desc: "Dvakrát tak vysoká a široká jako dřevěná brána a čtyřikrát odolnější. Samostatně nebo jako pár."
+gcpa_t_enabled_name: "Palisády a brány z jádrového dřeva"
+gcpa_t_enabled_desc: "Velkou palisádu z jádrového dřeva (12 jádrového dřeva, výdrž 4000, 4 m široká, téměř 7 m vysoká), velkou bránu z jádrového dřeva (36 jádrového dřeva, 1600), poloviční palisádu z jádrového dřeva (6 jádrového dřeva, 2000) a bránu z jádrového dřeva (18 jádrového dřeva, 800) lze stavět kladivem u pracovního stolu. Vypnuto: už nelze stavět, postavené kusy zůstanou."
+gcpa_wall_half: "Poloviční palisáda z jádrového dřeva"
+gcpa_wall_half_desc: "Poloviční výška i šířka oproti velké palisádě, stejně tmavá. Hodí se nad bránu z jádrového dřeva."
+gcpa_gate_dark: "Brána z jádrového dřeva"
+gcpa_gate_dark_desc: "Stejně široká jako dřevěná brána, stejně vysoká jako poloviční palisáda. S polovinou palisády nahoře je stejně vysoká jako velká stěna."

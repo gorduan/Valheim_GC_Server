@@ -1,0 +1,198 @@
+{
+  "$locale": "it",
+  "gc.tierarten": {
+    "title": "Specie animali e selle",
+    "short": "Mod GC: livello massimo per specie, stelle alla nascita, più bottino, nuovi animali da addomesticare, piccoli d'orso, Orso nefasto e selle.",
+    "body": "La mod estende [[gc.tiere|GC_Tiere]] e lo richiede. Ogni specie animale ottiene un proprio [[gc.tierarten.maxlevel|livello massimo]], i piccoli hanno una piccola probabilità di [[gc.tierarten.stars|una stella in più]] e gli animali con un livello lasciano [[gc.tierarten.loot|più bottino]]. Su richiesta si possono addomesticare l'[[gc.tierarten.species_tame_bjorn|orso]], il [[gc.tierarten.species_tame_neck|nix]], il [[gc.tierarten.species_tame_deer|cervo]], la [[gc.tierarten.species_tame_hare|lepre]] e la [[gc.tierarten.species_tame_seal|foca]], ciascuno con i propri piccoli ([[gc.tierarten.bearcub|cucciolo d'orso]] e [[gc.tierarten.young|altri]]); per l'orso si aggiungono l'[[gc.tierarten.unbjorn|Orso nefasto]] e le [[gc.tierarten.bearsaddle|selle]]. Inoltre i [[gc.tierarten.species_young_fight|piccoli possono combattere]] e gli animali addomesticati mantengono la [[gc.tierarten.peace|pace con la propria specie]].\n\nTutti i valori sono [[gc.serverrules|regole del server]]. [[gc.kern.stufe|Livello]] 5 “GC”; finché guinzagli o Cura degli animali sono attivi, la mod aggiunge il 5% per boss alla [[gc.kern.bossscale|progressione dei boss]].",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "Livello massimo per specie",
+    "short": "Fino a questo livello un animale sale con l'allevamento e l'esperienza: lox e Orso nefasto 300, lupo e orso 200, gli altri 150.",
+    "body": "Il limite vale per il [[gc.tiere.breedlevel|livello di allevamento]] alla nascita e nelle uova, per la salita di livello tramite [[gc.tiere.animalxp|esperienza degli animali]] e per il comando di prova `gc_tierstufe`; i piccoli contano come la loro specie. Livelli più alti rendono un animale più forte, ma solo lentamente, vedi [[gc.tierarten.species_cap]]. Valori attuali:\n\n- Lupo {gc_tierarten_species_max_wolf}, lox {gc_tierarten_species_max_lox}, cinghiale {gc_tierarten_species_max_boar}, gallina {gc_tierarten_species_max_hen}\n- Cenerale {gc_tierarten_species_max_asksvin}, alce {gc_tierarten_species_max_moose}, orso {gc_tierarten_species_max_bjorn}, Orso nefasto {gc_tierarten_species_max_unbjorn}\n- Nix {gc_tierarten_species_max_neck}, cervo {gc_tierarten_species_max_deer}, lepre {gc_tierarten_species_max_hare}, foca {gc_tierarten_species_max_seal}, altri animali {gc_tierarten_species_max_other}",
+    "aliases": [
+      "livello massimo"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "Limite livello proprio + curatore",
+    "short": "Per i bonus contano insieme metà livello dell'animale e Cura degli animali del curatore, fino a qui; ora {gc_tierarten_species_cap}.",
+    "body": "Il curatore è chi tiene un animale al guinzaglio, altrimenti il giocatore con la più alta [[gc.tiere.care|Cura degli animali]] nelle vicinanze. Più alto è il [[gc.tiere.breedlevel|livello di allevamento]] dell'animale, meno aggiunge il curatore: con un limite di 150 e un livello dell'animale di 300 non aggiunge nulla. Tutti i bonus di livello sono calcolati con 5/12, perché i livelli alti non diventino strapotenti; il [[gc.tiere.leashbonus|bonus del guinzaglio]] si aggiunge in ogni caso."
+  },
+  "gc.tierarten.species_star1": {
+    "title": "Probabilità di stella 0 → 1",
+    "short": "Probabilità che un piccolo o un uovo senza stella ne ottenga comunque una; attualmente {gc_tierarten_species_star1}.",
+    "body": "Si tira a ogni nascita e quando viene deposto un uovo. L'allevatore lo viene a sapere tramite un messaggio. Di più: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star2": {
+    "title": "Probabilità di stella 1 → 2",
+    "short": "Probabilità che un piccolo o un uovo con una stella ne ottenga due; attualmente {gc_tierarten_species_star2}.",
+    "body": "Vale per i piccoli di madri con una stella, comprese le uova quando vengono deposte. L'allevatore riceve un messaggio. Di più: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.stars": {
+    "title": "Stelle alla nascita",
+    "short": "I piccoli ereditano fino a due stelle della madre; da tre a cinque stelle richiedono molta fortuna e genitori forti.",
+    "body": "Valheim assegna al piccolo le stelle della madre, ma al massimo due vengono ereditate con certezza. Se lei non ne ha, il piccolo ne ottiene una con una probabilità di {gc_tierarten_species_star1}; se ne ha una, ne ottiene due con una probabilità di {gc_tierarten_species_star2}.\n\n**Da tre a cinque stelle** sono molto rare e per questo contano entrambi i genitori: la madre e il partner con più stelle che era vicino quando lei è diventata gravida. Se entrambi hanno già tante stelle quante il piccolo deve ottenere, la probabilità è di {gc_tierarten_species_star3} per tre, {gc_tierarten_species_star4} per quattro e {gc_tierarten_species_star5} per cinque stelle; altrimenti ne ottiene di meno. Per ogni genitore a cui manca una stella la probabilità scende a un quinto; se gliene mancano due, a un cinquantesimo.\n\nTutte queste probabilità aumentano con la [[gc.tiere.care|Cura degli animali]] dell'allevatore (l'allevatore è chi ha dato il cibo che la madre ha mangiato per ultimo): il doppio dal livello 50, {gc_tierarten_species_star_skill} volte dal livello 75. Inoltre raddoppiano ogni 100 livelli che il piccolo ha alla nascita ([[gc.tiere.breedlevel|livello di allevamento]]). Entrambi si moltiplicano, nessuna probabilità supera il 100%. Per le uova il tiro avviene quando vengono deposte. Se un piccolo nasce con più stelle del previsto, l'allevatore riceve un messaggio, altrimenti il giocatore più vicino entro 30 m. Da tre a cinque stelle possono comparire anche nel mondo: [[gc.tierarten.species_wild_stars]]. Cosa fanno le stelle: [[valheim.tame.breeding]].\n\nLe stelle rendono più grande un animale di queste specie, rispetto alle sue dimensioni, selvatico o addomesticato e anche da piccolo: una stella 5%, due 15%, tre 30%, quattro 50%, cinque 75%; cambia anche il colore. Il colore segue un percorso fisso con le stelle: ogni stella rende il manto più ricco, da due stelle in poi diventa sempre più rosso, con cinque è completamente rosso e minaccioso. Su tutte le altre creature una e due stelle restano come in Valheim, da tre in poi vale lo stesso percorso verso il rosso. Tramite comando esistono fino a 15 stelle: da sei in su una grande barra in alto mostra la salute come per un boss, il colore passa dal giallo al verde, turchese e blu fino al rosa, e con 15 l'animale è grande il doppio rispetto a cinque. Salute e danno continuano a crescere a ogni livello. Tutte le stelle compaiono sopra la barra della salute."
+  },
+  "gc.tierarten.loot": {
+    "title": "Più bottino in base al livello",
+    "short": "Un animale dal livello di allevamento 50 ha il 50% di probabilità di lasciare il doppio del bottino alla morte, dal livello 300 il triplo.",
+    "body": "Conta il [[gc.tiere.breedlevel|livello di allevamento]]. Le stelle di Valheim si sommano come sempre; per ogni voce di bottino cadono al massimo 100 pezzi."
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "I piccoli combattono",
+    "short": "I piccoli addomesticati attaccano come gli adulti, anche su ordine di guinzaglio e fischietto. Ora {gc_tierarten_species_young_fight}.",
+    "body": "Vale per Cucciolo di cinghiale, Cucciolo di lupo, Cucciolo di lox, Pulcino di cenerale, Cucciolo di alce e [[gc.tierarten.bearcub|cucciolo d'orso]], non per i pulcini. Infliggono il {gc_tierarten_species_young_damage} del danno di un adulto dello stesso livello ma mantengono salute e velocità del piccolo. Non attaccano mai giocatori o animali addomesticati. Disattivo: non cercano nemici e rifiutano gli ordini di attacco.",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "Livello massimo lupo",
+    "short": "Fino a questo livello lupi e cuccioli salgono con allevamento ed esperienza; attualmente {gc_tierarten_species_max_wolf}.",
+    "body": "Predefinito 200, più della maggior parte degli animali. Cosa porta un livello più alto: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "Livello massimo lox",
+    "short": "Fino a questo livello lox e cuccioli salgono con allevamento ed esperienza; attualmente {gc_tierarten_species_max_lox}.",
+    "body": "Predefinito 300, il limite più alto insieme all'Orso nefasto. Cosa porta un livello più alto: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "Livello massimo cinghiale",
+    "short": "Fino a questo livello cinghiali e piccoli salgono con allevamento ed esperienza; attualmente {gc_tierarten_species_max_boar}.",
+    "body": "Predefinito 150. Cosa porta un livello più alto: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "Livello massimo pollo",
+    "short": "Fino a questo livello galline e pulcini salgono con allevamento ed esperienza; attualmente {gc_tierarten_species_max_hen}.",
+    "body": "Predefinito 150. Il livello di un uovo è già limitato a questo valore quando viene deposto. Cosa porta un livello più alto: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "Livello massimo cenerale",
+    "short": "Fino a questo livello cenerali e piccoli salgono con allevamento ed esperienza; attualmente {gc_tierarten_species_max_asksvin}.",
+    "body": "Predefinito 150. Cosa porta un livello più alto: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "Livello massimo alce",
+    "short": "Fino a questo livello alci e cuccioli salgono con allevamento ed esperienza; attualmente {gc_tierarten_species_max_moose}.",
+    "body": "Predefinito 150. Cosa porta un livello più alto: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "Livello massimo Orso nefasto",
+    "short": "Fino a questo livello un Orso nefasto sale con l'esperienza; attualmente {gc_tierarten_species_max_unbjorn}.",
+    "body": "Predefinito 300. Un [[gc.tierarten.unbjorn|Orso nefasto]] deriva solo da un orso, mantiene il suo livello e continua a salire combattendo; non ha piccoli. Cosa porta un livello più alto: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "Livello massimo altri animali",
+    "short": "Fino a questo livello salgono tutti gli altri animali addomesticati, anche di altre mod; attualmente {gc_tierarten_species_max_other}.",
+    "body": "Predefinito 150. Cosa porta un livello più alto: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "Orsi addomesticabili",
+    "short": "Orsi: addomesticabili, al guinzaglio e cavalcabili, con cuccioli e Orso nefasto. Ora {gc_tierarten_species_tame_bjorn}.",
+    "body": "Gli orsi mangiano miele e ogni tipo di carne cruda, niente bacche. Come per l'[[valheim.tame.taming|addomesticamento]] in Valheim, servono 30 minuti da sazi e senza paura, meno con la [[gc.tiere.care|Cura degli animali]]. Conta anche l'ultimo cibo mangiato: il miele addomestica il doppio più in fretta (15 minuti), la Carne di Lox una volta e mezza più in fretta (20 minuti); la Carne di Lox aiuta così ogni carnivoro, anche il lupo. Gli orsi addomesticati mantengono la [[gc.tierarten.peace|pace]] con gli orsi selvatici finché questi non attaccano o tu lo ordini. Livello massimo {gc_tierarten_species_max_bjorn}.\n\n- [[gc.tierarten.bearcub|Cuccioli d'orso]] dall'allevamento\n- La Carne marcia trasforma un orso in un [[gc.tierarten.unbjorn|Orso nefasto]]\n- [[gc.tierarten.bearsaddle|Selle per orso e Orso nefasto]] alla forgia\n\nDisattivo (predefinito): gli orsi si comportano come in Valheim e le selle non si possono creare."
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "Nix addomesticabili",
+    "short": "I nix mangiano Pesce crudo, si addomesticano in 30 minuti, si legano al guinzaglio e si allevano. Ora {gc_tierarten_species_tame_neck}.",
+    "body": "Lancia Pesce crudo vicino a un nix (entro 10 m): finché ha fame e lì c'è del pesce, non fugge da te e non teme il fuoco, va a mangiare. Poi torna timido, ma l'addomesticamento prosegue anche mentre fugge. Non avvicinarti a meno di 6 m, altrimenti attacca e l'addomesticamento si ferma. Sazio, diventa docile in 30 minuti, più in fretta con la [[gc.tiere.care|Cura degli animali]]; una volta addomesticato non fugge mai più. I nix addomesticati hanno [[gc.tierarten.young|piccoli]] (giovani nix) e si possono mettere al guinzaglio come qualsiasi animale addomesticato. Livello massimo {gc_tierarten_species_max_neck}. Disattivo (predefinito): come in Valheim."
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "Cervi addomesticabili",
+    "short": "I cervi mangiano bacche e funghi da terra, si addomesticano, si legano al guinzaglio e si allevano. Ora {gc_tierarten_species_tame_deer}.",
+    "body": "Cibo: Lamponi, Mirtilli e Fungo. I cervi fuggono da te: appoggia il cibo e mantieni le distanze, poi lo mangiano entro 10 m e diventano docili in 30 minuti, più in fretta con la [[gc.tiere.care|Cura degli animali]]. Una volta addomesticati non fuggono più, cercano da soli il cibo quando hanno fame e hanno [[gc.tierarten.young|cerbiatti]]. Non possono attaccare e rifiutano gli ordini di attacco. Livello massimo {gc_tierarten_species_max_deer}. Disattivo (predefinito): come in Valheim."
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "Lepri addomesticabili",
+    "short": "Le lepri mangiano Nuvola degli Jotunn e carote da terra, si addomesticano, si legano e si allevano. Ora {gc_tierarten_species_tame_hare}.",
+    "body": "Cibo: Nuvola degli Jotunn e carote, sia per addomesticare sia per allevare. Le lepri vivono nelle [[valheim.biome.mistlands|Lande Nebbiose]] e fuggono da te: appoggia il cibo e mantieni le distanze, poi lo mangiano entro 10 m e diventano docili, in 30 minuti con la Nuvola degli Jotunn, a metà velocità, in 60, con le carote, più in fretta con la [[gc.tiere.care|Cura degli animali]]. Una volta addomesticate non fuggono più e hanno [[gc.tierarten.young|leprotti]]; non possono attaccare. Livello massimo {gc_tierarten_species_max_hare}. Disattivo (predefinito): come in Valheim."
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "Foche addomesticabili",
+    "short": "Le foche dell'Alto nord mangiano Pesce crudo da terra, si addomesticano, si legano e si allevano. Ora {gc_tierarten_species_tame_seal}.",
+    "body": "Le foche vivono nell'[[valheim.biome.deepnorth|Alto nord]] e fuggono da te: appoggia il pesce e mantieni le distanze, poi lo mangiano entro 10 m e diventano docili in 30 minuti, più in fretta con la [[gc.tiere.care|Cura degli animali]]. Una volta addomesticate non fuggono più e hanno [[gc.tierarten.young|cuccioli di foca]]; non possono attaccare. Livello massimo {gc_tierarten_species_max_seal}. Disattivo (predefinito): come in Valheim."
+  },
+  "gc.tierarten.bearcub": {
+    "title": "Cucciolo d'orso",
+    "short": "Il piccolo degli orsi addomesticati: un terzo della taglia, con un terzo della salute; dopo 100 minuti è un orso.",
+    "body": "Gli orsi addomesticati e sazi hanno piccoli come il lox finché gli [[gc.tierarten.species_tame_bjorn|orsi sono addomesticabili]]. Il cucciolo eredita il suo [[gc.tiere.breedlevel|livello di allevamento]] come qualsiasi animale, si può mettere al guinzaglio e, finché è attivo [[gc.tierarten.species_young_fight|I piccoli combattono]], combatte con il {gc_tierarten_species_young_damage} del danno di un orso. Quando cresce, livello, nome e guinzaglio restano.",
+    "aliases": [
+      "cucciolo d'orso",
+      "cuccioli d'orso"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "Orso nefasto (Unbjørn)",
+    "short": "Se un orso mangia Carne marcia, di solito muore 30 minuti dopo; solo altrimenti diventa un Orso nefasto, addomesticato o selvatico.",
+    "body": "Succede solo finché gli [[gc.tierarten.species_tame_bjorn|orsi sono addomesticabili]]. Con una probabilità di {gc_tierarten_species_unbjorn_death} l'orso non sopravvive alla carne: muore come in combattimento e lascia il suo bottino. Altrimenti si trasforma: livello, stelle, nome, guinzaglio, palo e stato di addomesticamento restano; una sella per orso cade e i giocatori entro 40 m ricevono un messaggio. Se nessuno è nelle vicinanze, l'orso si trasforma non appena la sua zona viene caricata di nuovo. Un Orso nefasto addomesticato attacca da solo tutto ciò che è selvatico, ma mai giocatori o animali addomesticati. Gli Orsi nefasti mangiano miele e carne come gli orsi, non si possono addomesticare e non hanno piccoli; il loro livello massimo è {gc_tierarten_species_max_unbjorn} e si cavalcano con la [[gc.tierarten.bearsaddle|sella per Orso nefasto]].",
+    "aliases": [
+      "Unbjørn",
+      "Unbjorn"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "Sella per orso",
+    "short": "Selle per orsi e Orsi nefasti addomesticati, create alla forgia solo finché gli orsi sono addomesticabili; si cavalcano come un lox.",
+    "body": "- Sella per orso: 5 Pelle di orso, 10 Bronzo\n- Sella per Orso nefasto: 5 Gabbia toracica di orso nefasto, 5 Pelle di orso, 20 Metallo nero\n\nMetti la sella a un orso o a un Orso nefasto addomesticato; poi E cavalca l'animale anche se guardi il suo corpo invece della sella. Con un guinzaglio in mano, E resta al guinzaglio. Se un orso sellato si trasforma in un Orso nefasto, la sella cade. Con EpicLoot entrambe si possono incantare come tutte le [[gc.tiere.saddle|selle]].",
+    "aliases": [
+      "Sella per orso",
+      "Sella per Orso nefasto"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "Piccoli delle nuove specie",
+    "short": "Cervi, lepri, foche e nix addomesticati hanno piccoli: cerbiatto, leprotto, cucciolo di foca e giovane nix.",
+    "body": "I piccoli sono grandi la metà, con metà salute, e crescono fino a diventare l'animale in 50 minuti, il leprotto in 25; sono docili come i loro genitori. Si allevano solo finché la specie è addomesticabile ed ereditano il [[gc.tiere.breedlevel|livello di allevamento]] come qualsiasi animale. Si possono mettere al guinzaglio come tutti i [[gc.tiere.young|piccoli]].",
+    "aliases": [
+      "Cerbiatto",
+      "Leprotto",
+      "Cucciolo di foca",
+      "Giovane nix"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "Tre stelle dall'allevamento",
+    "short": "Probabilità di un piccolo con tre stelle quando entrambi i genitori ne hanno tre; attualmente {gc_tierarten_species_star3}.",
+    "body": "Se a un genitore manca una stella, la probabilità scende a un quinto; se gliene mancano due, a un cinquantesimo. Di più: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star4": {
+    "title": "Quattro stelle dall'allevamento",
+    "short": "Probabilità di un piccolo con quattro stelle quando entrambi i genitori ne hanno quattro; attualmente {gc_tierarten_species_star4}.",
+    "body": "Due genitori con tre stelle ottengono un ventesimo di questo valore. Di più: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star5": {
+    "title": "Cinque stelle dall'allevamento",
+    "short": "Probabilità di un piccolo con cinque stelle quando entrambi i genitori ne hanno cinque; attualmente {gc_tierarten_species_star5}.",
+    "body": "Due genitori con quattro stelle ottengono un ventesimo di questo valore. Di più: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "Da tre a cinque stelle nel mondo",
+    "short": "Chi compare nel mondo con due stelle ne ha tre con una probabilità di {gc_tierarten_species_wild_stars}.",
+    "body": "Vale per tutti gli animali e i nemici tranne i boss, quando compaiono nel mondo (non nell'allevamento). Uno su dieci di quelli con tre stelle ne ha quattro, uno su dieci di questi cinque. Valheim calcola in base alle stelle: salute per stelle più uno, danno più 50% per stella, bottino per stelle più uno; un nemico con cinque stelle ha quindi sei volte la salute, tre volte e mezza il danno e sei volte il bottino. Di più: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "Cura degli animali e stelle",
+    "short": "Cura degli animali 75 moltiplica per {gc_tierarten_species_star_skill} tutte le probabilità di stelle dell'allevamento.",
+    "body": "Da Cura degli animali 50 tutte le probabilità di stelle dell'allevamento raddoppiano, da 75 vale questo fattore; nessuna probabilità supera il 100%. Conta l'allevatore, cioè chi ha dato il cibo che la madre ha mangiato per ultimo. Di più: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.peace": {
+    "title": "Pace con la propria specie",
+    "short": "Gli animali addomesticati lasciano in pace i selvatici della loro specie, finché questi non attaccano o tu non ordini l'attacco.",
+    "body": "Un animale addomesticato non attacca da solo gli animali selvatici della sua stessa specie e i selvatici lo lasciano altrettanto in pace. Vale per ogni animale addomesticato, compresi lupi e orsi; i piccoli contano come la loro specie.\n\nSe un animale selvatico attacca un giocatore o un animale addomesticato, per 30 secondi è un nemico: gli animali addomesticati della sua specie entro 20 m gli danno la caccia. Con l'ordine “Attacca” tramite il [[gc.tiere.leash|guinzaglio]] o il [[gc.tiere.whistle|fischietto]] attaccano in qualsiasi momento. Gli animali selvatici di altre specie restano nemici come in Valheim.",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Scheletri e manichini da allenamento",
+    "short": "Regola del server: gli scheletri evocati attaccano i manichini da allenamento se non ci sono nemici vicini.",
+    "body": "Attualmente {gc_tierarten_species_skeleton_dummy}. Gli scheletri evocati attaccano i manichini da allenamento fino a 15 m di distanza quando non ci sono nemici vicini; i loro colpi allenano la tua [[valheim.skill.bloodmagic|magia del sangue]]. In cambio il manichino li colpisce con forza doppia, e dopo ogni colpo del manichino non si curano per 10 secondi. L'impostazione è una [[gc.serverrules|regola del server]]."
+  }
+}

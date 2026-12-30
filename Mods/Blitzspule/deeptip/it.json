@@ -1,0 +1,41 @@
+{
+  "$locale": "it",
+  "gc.blitzspule": {
+    "title": "Bobine dei fulmini",
+    "short": "Fino a tre bobine accanto all'Obliteratore deviano il suo fulmine e fanno restituire i materiali di creazione degli oggetti obliterati.",
+    "body": "L'Obliteratore distrugge con un fulmine tutto ciò che si trova al suo interno. Se con il martello, alla voce Lavorazione presso la [[valheim.station.forge|forgia]], costruisci delle bobine dei fulmini accanto a esso, ogni gradino della [[gc.blitzspule.chain|catena di bobine]] assorbe un terzo del danno da fulmine e con tutte e tre non colpisce più nulla. Allo stesso tempo l'Obliteratore [[gc.blitzspule.recycling|restituisce]] una parte dei materiali di creazione, tanto più quanto più lunga è la catena, con EpicLoot anche i prodotti di sacrificio.\n\nLa bobina I richiede una Lacrima del drago di Moder ([[valheim.biome.mountain]]), la bobina II un Rilascio Regina ([[valheim.biome.mistlands]]) e la bobina III Sangue sacrificale di Kall Fimbulbringer ([[valheim.biome.deepnorth]]). La mod fa parte di GC Server ([[gc.kern.stufe|livello]] 4 “GC leggero”) e servono al server e a tutti i giocatori.",
+    "aliases": [
+      "Bobina dei fulmini",
+      "Bobine dei fulmini"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Bobine dei fulmini",
+    "short": "Regola del server: bobine costruibili e attive. Disattivo: non più costruibili, quelle esistenti restano ma non funzionano.",
+    "body": "Questa [[gc.serverrules|regola del server]] è {gc_blitzspule_enabled}; cosa fanno le bobine è spiegato in [[gc.blitzspule]]. Anche i valori qui sotto sono stabiliti dal server:\n\n- Raggio: {gc_blitzspule_range}, una bobina deve trovarsi così vicina all'Obliteratore\n- Restituzione con la bobina I, con I e II e con tutte e tre: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} e {gc_blitzspule_rate3} dei materiali di creazione\n- EpicLoot minimo e massimo: {gc_blitzspule_epicmin} e {gc_blitzspule_epicmax} dei prodotti di sacrificio; queste righe compaiono solo con EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Catena di bobine",
+    "short": "Funziona solo la catena ininterrotta dalla bobina I: I, I+II o I+II+III; il gradino più alto determina l'effetto.",
+    "body": "Una bobina appartiene a un Obliteratore se si trova a non più di {gc_blitzspule_range} da esso. La bobina II può essere costruita solo dove c'è già la bobina I, la bobina III solo con I e II, e una seconda bobina dello stesso gradino non si può costruire affatto. Se demolisci una bobina, quelle sopra di essa smettono di funzionare finché il vuoto non viene colmato.\n\nOgni gradino della catena assorbe un terzo del danno da fulmine e il più alto determina la [[gc.blitzspule.recycling|restituzione]]. Le bobine stesse non subiscono danno da fulmine né da fuoco.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Restituzione all'Obliteratore",
+    "short": "Con le bobine dei fulmini l'Obliteratore restituisce parte dei materiali di creazione, con EpicLoot anche prodotti di sacrificio.",
+    "body": "Recuperi gli ingredienti delle ricette, compresi quelli dei potenziamenti fino alla massima qualità normale, in proporzione per le pile: {gc_blitzspule_rate1} con la bobina I, {gc_blitzspule_rate2} con I e II, {gc_blitzspule_rate3} con tutte e tre, arrotondato per difetto per ogni tipo sull'intero carico. Gli oggetti EpicLoot restituiscono inoltre a caso dal {gc_blitzspule_epicmin} al {gc_blitzspule_epicmax} dei loro prodotti di sacrificio; la bobina II porta il limite inferiore a metà, l'abilità [[valheim.skill.crafting|Lavorazione]] del giocatore alla leva lo fa in proporzione, e con tutte e tre le bobine o Lavorazione 100 vale sempre il massimo. La restituzione finisce nell'Obliteratore, ciò che non ci sta cade davanti a esso e il giocatore alla leva riceve un messaggio.\n\nNon vengono restituiti materiali di creazione per le ricette che usano uno tra più ingredienti (come il Pesce crudo), per i potenziamenti oltre la qualità normale e nei mondi senza costi di creazione.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

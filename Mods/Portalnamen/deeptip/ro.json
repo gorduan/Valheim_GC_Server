@@ -1,0 +1,22 @@
+{
+  "$locale": "ro",
+  "gc.portalnamen": {
+    "title": "Nume de portaluri",
+    "short": "Când redenumești un portal, lângă el apare o listă cu nume salvate; un clic redenumește portalul.",
+    "body": "Când deschizi dialogul pentru redenumirea unui portal, apare o listă la marginea din dreapta a ecranului: numele tale în partea de sus, sub ele lista serverului, dacă serverul are modul. Un clic pe un nume redenumește imediat portalul, „+ Salvează numele din câmp” păstrează numele pe care l-ai scris, iar „×” șterge o intrare. Fiindcă portalurile cu aceeași etichetă sunt conectate între ele, așa nimerești mereu exact numele dorit.\n\nLista ta rămâne pe PC-ul tău; lista serverului este aceeași pentru toți, iar o [[gc.serverrules|regulă de server]] decide cine o poate edita. Modul face parte din GC Server ([[gc.kern.stufe|nivel]] 1 „Foarte vanilla”).",
+    "aliases": [
+      "nume de portaluri"
+    ],
+    "see": [
+      "gc.portalnamen.portalnames"
+    ]
+  },
+  "gc.portalnamen.portalnames": {
+    "title": "Pornirea și oprirea numelor de portaluri",
+    "short": "Două comutatoare: lista ta de nume la redenumire și lista comună a serverului.",
+    "body": "„Listă de nume de portaluri” se aplică doar ție și arată lista lângă dialog. Când „Un clic redenumește imediat” este oprit (acum {gc_portalnamen_portalnames_click}), un clic doar scrie numele în câmpul de introducere; numele tale se păstrează în `BepInEx/config/gorduan.gc_client.portalnames.txt`.\n\n„Lista serverului cu nume de portaluri” este o [[gc.serverrules|regulă de server]]: oferă fiecărui jucător aceeași listă de până la 200 de nume, stocată pe server pentru fiecare lume. Sub ea găsești cine o poate edita, doar adminii sau toți; toți o pot vedea și folosi oricând.",
+    "see": [
+      "gc.portalnamen"
+    ]
+  }
+}

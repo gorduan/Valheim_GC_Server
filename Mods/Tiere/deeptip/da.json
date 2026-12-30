@@ -1,0 +1,327 @@
+{
+  "$locale": "da",
+  "gc.tiere": {
+    "title": "Dyr: snore, fløjter, dyrepleje, foderkrybber",
+    "short": "GC-mod til tamme dyr: før dem i snor, giv dem ordrer med et klik eller en fløjte og gør dem stærkere med Dyrepleje.",
+    "body": "Du fører tamme dyr i en [[gc.tiere.leash|snor]], giver dem [[gc.tiere.commands|ordrer]] med et klik eller en [[gc.tiere.whistle|dyrefløjte]] og gør dem stærkere med færdigheden [[gc.tiere.care|Dyrepleje]]. Opdrættede dyr får et [[gc.tiere.breedlevel|avlsniveau]], som bliver ved med at stige gennem [[gc.tiere.animalxp|dyreerfaring]]. Nedtællinger over dyr og æg (inden for 20 m) viser, hvornår et dyr bliver tamt, bliver født, vokser op eller klækkes.\n\n- Snore: {gc_tiere_leash}, Dyrepleje: {gc_tiere_care}\n- [[gc.futtertrog|Foderkrybber]] i tre størrelser, som sultne dyr æder af\n- Med EpicLoot: [[gc.tiere.magic|fortryllelser]] og [[gc.tiere.unique|unikke stykker]]\n- Bygget oven på: [[gc.tierarten]], [[gc.walkuerentransport|Valkyrie-transport]], [[gc.futterfolge|Fodringsrækkefølge]], [[gc.zuchtgrenze|Avlsgrænse]]\n\nAlle værdier er [[gc.serverrules|serverregler]]. [[gc.kern.stufe|Niveau]] 5 “GC”; så længe snore eller Dyrepleje er slået til, lægger modden 5 % pr. boss til [[gc.kern.bossscale|Boss-fremskridt]].",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Portalpris for dyr",
+    "short": "Dyr i snor gennem en portal koster ressourcer efter deres hjembiom; lige nu {gc_tiere_leash_portal_cost}.",
+    "body": "Ved portalen viser et vindue den samlede pris for alle dyr i dine [[gc.tiere.leash|snore]]; kun med Ja betaler du og går igennem. Mangler der noget, siger portalen hvad, og du bliver, hvor du er. Rødlåste genstande bruges aldrig til betaling.\n\nPr. dyr, medmindre serveren har sat noget andet:\n\n- Eng (vildsvin, høne, hjort, nøkke): 1 Hårdt gevir\n- Sort skov (bjørn): 1 Surtling kerne\n- Bjerg (ulv): 1 Frostkirtel\n- Sletteland (lox, Fæl): 1 Sortmetal\n- Tågelandene (hare): 1 Sort kerne\n- Askeland (Askesvin): 1 Smeltet kerne\n- Dybe Nord (elg, sæl): 1 Blodguld\n\nUnge dyr, indgange til dungeons og dyr i en Sjælesten er gratis.",
+    "aliases": [
+      "portalpris"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Snore",
+    "short": "Snor i hånden, E på et tamt dyr: Det følger dig i snoren, bliver stærkere og tager klik-ordrer.",
+    "body": "Der er én snor pr. biom, fremstillet ved [[valheim.station.workbench|arbejdsbordet]]: Hjorteskind, Troldeskind, Ulvepels, Loxpels, Skællethud, Askesvin skind og Elgskind, fra Ulvepels og opefter med metalbarrer. Læg den i din hurtiglinje eller [[gc.tiere.leashbar|snorelinjen]] og tag den i hånden med dens tast: E på et tamt dyr sætter den på eller fjerner den, venstre- og højreklik giver [[gc.tiere.commands|ordrer]]. Hver snor holder ét dyr, og i hurtiglinjen holder kun én snor et dyr.\n\n- Dyr i snor får [[gc.tiere.leashbonus|snorebonussen]].\n- Hvor langt dyret må gå, og hvornår snoren slides: [[gc.tiere.length|snorelængde]] og [[gc.tiere.leashload|snorebelastning]].\n- [[gc.tiere.post|Bind]] dyr til pæle, hegn og mure; også [[gc.tiere.young|unge dyr]] kan sættes i snor.\n- Dyret følger med gennem portaler og ind i dungeons: {gc_tiere_leash_portal}.\n- Rider du på dit dyr i snor, bliver snoren på.\n\nLige nu {gc_tiere_leash}. Fra: Snore og fløjter kan ikke længere fremstilles og gør intet; eksisterende beholdes.",
+    "aliases": [
+      "snor",
+      "snore"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Dyrepleje",
+    "short": "Ny færdighed: Tamme dyr i nærheden af dig bliver stærkere, tæmning går hurtigere, og unger arver mere. Nu {gc_tiere_care}.",
+    "body": "Du får erfaring for at made med mad, du har smidt eller plukket ({gc_tiere_care_feed}, pr. dyr hver {gc_tiere_care_feed_cd}), for at klappe uden snor i hånden ({gc_tiere_care_pet}, pr. dyr hver {gc_tiere_care_pet_cd}), for tæmning ({gc_tiere_care_tame}), for avl ({gc_tiere_care_breed}) og når et dyr i din snor dræber noget ({gc_tiere_care_kill} pr. niveau af offeret).\n\nTamme dyr inden for {gc_tiere_care_radius} får mere helbred, skade, fart og helbredsgendannelse, og tæmning går hurtigere. Fra niveau 75 er det +20 % helbred, +10 % skade, +5 % fart, 5 helbred + 0,4 % pr. sekund og tredobbelt tæmningsfart. Den spiller med den højeste dyrepleje tæller; et dyr i snor får sin holders. Listen over færdigheder viser dine bonusser, Alt+E på et tamt dyr viser dets bonusser.\n\n- **Helbredelse** virker kun uden for kamp: når dyret ikke har noget mål og i 10 sekunder hverken er blevet ramt eller har ramt noget.\n- **Mod bosser** tæller alle et dyrs bonusser kun halvt, for skade og forsvar: niveauer, snor, fortryllelser, sjælestenen og stjernerne over to.\n\nDyrepleje åbner også pladser i [[gc.tiere.leashbar|snorelinjen]] og hæver ungers [[gc.tiere.breedlevel|avlsniveau]]. Fra: ingen erfaring, ingen bonusser og ingen avlsniveauer.",
+    "aliases": [
+      "Dyrepleje"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Snorelængde",
+    "short": "Hver snor har en mindste og en største længde; ud over det strækkes den, slides og slæber til sidst dyret med.",
+    "body": "Mens du går, holder dyret sig til minimumslængden; mens du står, strejfer det frit op til 90 % af maksimumslængden. Op til maksimumslængden koster intet [[valheim.item.durability|holdbarhed]], kamp inkluderet. Op til 15 % ud over den (trækgrænsen) strækkes snoren og mister lige så meget holdbarhed pr. {gc_tiere_leash_interval}, som dyret har [[gc.tiere.leashload|snorebelastning]]. Ud over det slæber du dyret med, men bevæger dig med halv hastighed; kan snoren ikke trække det, f.eks. over en dyb afsats, glider den ud af din hånd {gc_tiere_leash_slip} efter trækgrænsen.\n\n- Mindste og største længde ligger fra 2 og 5 m (Hjorteskind) til 10 og 54,5 m (Elgskind, [[valheim.item.quality|kvalitet]] 4); tooltippen viser dem som længde.\n- Shift + musehjul forkorter snoren i din hånd ned til 1 m, og alle zoner skrumper med. Forkortet slides den hurtigere, når dyret trækker, og giver efter op til sin normale længde ved ordrer.\n- Hvis snoren knækker, er dyret undsluppet: Det adlyder ingen, før du fanger det igen med en anden eller en repareret snor.",
+    "aliases": [
+      "snorelængde",
+      "minimumslængde",
+      "maksimumslængde",
+      "trækgrænse"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Snorebelastning",
+    "short": "Hvor hårdt et dyr trækker i snoren: en overstrakt snor mister så meget holdbarhed pr. kontrol.",
+    "body": "Den afhænger af dyrets størrelse, styrke og vægt: høne 0,5, vildsvin 1, ulv 1,5, askesvin 2,5, elg 3, lox 3,5, unger det halve. Med [[gc.tierarten|GC_Tierarten]]: nøkke og hare 0,5, hjort 1,5, sæl 2, bjørn 3, Fæl 3,5. Den koster kun holdbarhed, mens snoren er strakt ud over sin maksimale længde ([[gc.tiere.length|snorelængde]]), så én gang pr. {gc_tiere_leash_interval}.\n\nDyr fra andre mods vurderes ud fra deres spildata; admins kan indstille egne værdier i config (`AnimalRules`). Med EpicLoot sænker fortryllelsen Snorebelastning værdien i trin på 0,5, højst ned til 0,5.",
+    "aliases": [
+      "snorebelastning"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Snorebonus",
+    "short": "Dyr i snor har mere helbred og skade: fra +10 % (Hjorteskind) til +120 % (Elgskind, kvalitet 4).",
+    "body": "Hver snor giver mindst 1,25 gange den forrige, og for hvert niveau af [[valheim.item.quality|kvalitet]] lidt mere; snorens tooltip viser værdien. Bonussen gælder, mens dyret hænger i en fungerende snor eller er [[gc.tiere.post|bundet]] med den, og den lægges oven i bonusserne fra [[gc.tiere.care|Dyrepleje]]. Helbredet stiger som reelt maksimalt helbred, og andelen af nuværende helbred forbliver den samme, så snor ikke heler.",
+    "aliases": [
+      "snorebonus"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Snoreordrer",
+    "short": "Med snoren i hånden sender venstreklik dyret hen til et sted, og højreklik får det til at angribe en fjende.",
+    "body": "Et dyr tager først imod ordrer fra niveau {gc_tiere_leash_cmd_level} ([[gc.tiere.leash_cmd_level|mindste niveau]]); efter hver ordre er der en [[gc.tiere.leash_cmd_cooldown|kommandopause]] på op til {gc_tiere_leash_cmd_cooldown}. Mens du holder dets snor, viser teksten på dyret, om det er klar.\n\n- Venstreklik: dyret går hen til det sted, du sigter på, højst så langt, som snoren lader det bevæge sig frit, og venter der. Det lader sig ikke distrahere undervejs.\n- Højreklik: dyret angriber det mål, du ser på, hvis målet er en fjende (ingen spillere, ingen tamme dyr), højst {gc_tiere_leash_chase} fra dyret og inden for snorens rækkevidde. Det kæmper, indtil fjenden er død eller længere væk.\n\nMed en [[gc.tiere.whistle|dyrefløjte]] gælder ordrerne for alle dine dyr i nærheden. Unge dyr angriber kun, når [[gc.tierarten.species_young_fight|Unge dyr kæmper]] er slået til (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Binde fast",
+    "short": "E på en pæl, et hegn eller en mur binder dit dyr i snor dér; snoren hænger så på byggestykket som en knude.",
+    "body": "Med en snor i hånden binder E på stykket dets dyr fast; uden en snor i hånden alle dine dyr i snor inden for rækkevidde. Dyret bliver inden for sin snors rækkevidde og beholder [[gc.tiere.leashbonus|snorebonussen]]. Snoreknuden mister kun holdbarhed ved direkte skade, en fjerdedel af den, og kan repareres med hammeren; ødelægges den, er dyret frit, og den brudte snor ligger på jorden.\n\nTag snoren tilbage med E på knuden eller, med en snor i hånden, med E på det bundne dyr; hænger flere dyr på stykket, vises et valg. Snoren går ind i en åben plads i [[gc.tiere.leashbar|snorelinjen]] eller i hurtiglinjen, hvis ingen snor dér holder et dyr endnu.",
+    "aliases": [
+      "snoreknude"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Snorelinje",
+    "short": "Fem ekstra pladser til højre for hurtiglinjen til snore og fløjter; Alt+1 til Alt+5 tager dem i hånden.",
+    "body": "Pladserne åbnes med [[gc.tiere.care|Dyrepleje]] ved niveau 1, 20, 40, 60 og 75; er Dyrepleje slået fra, er alle åbne. Snore og fløjter passer i hver plads, men virker kun i åbne: Dér holder en snor sit dyr, og Alt+tal tager snoren eller fløjten i hånden. Sammen med den ene snor i hurtiglinjen kan du lede op til seks dyr.\n\n- En snor, der holder et dyr, kan ikke lægges i en låst plads. Falder din Dyrepleje, bliver snoren i sin plads, men dens dyr er frit.\n- Snore taget fra en pæl går kun i åbne pladser.\n- Når du dør, går linjen i din gravsten. Når du tømmer gravstenen, vender hvert stykke tilbage til sin gamle plads; det, der ligger dér nu, flyttes til din oppakning.\n\nTræk snore ind og ud i oppakningsskærmen; arbejdsbordet reparerer dem også dér. I oppakningen kan du trække linjen i kanten, og visningen i spillet flytter med; et dobbeltklik på kanten sætter den tilbage.",
+    "aliases": [
+      "snorelinje",
+      "snoreplads"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Dyrefløjte",
+    "short": "Med en fløjte i hånden gælder venstre- og højreklik for alle dine dyr i nærheden på én gang.",
+    "body": "Der er fire fløjter: splintvedstræ ved [[valheim.station.workbench|arbejdsbordet]], jern, [[gc.walkuerentransport.whistle|valkyriefløjten]] (kun med valkyrie-transporten) og flammetal ved [[valheim.station.forge|smedjen]]. Fløjten når dyrene i dine snore og alle [[gc.tiere.owner|dine egne dyr]] inden for rækkevidde: splintvedstræ 20 m, jern 30 m, valkyriefløjte 40 m, flammetal 50 m. Venstreklik sender dem hen til målet, fordelt i en cirkel omkring det; dyr uden snor bliver der. Højreklik får dem alle til at angribe; bagefter fortsætter de som før. Reglerne for [[gc.tiere.commands|ordrer]] gælder for hvert dyr; bundne dyr og dyr med rytter lytter ikke.\n\n- [[gc.tiere.leash_cmd_cooldown|Kommandopausen]] bliver kortere: splintvedstræ −5 %, jern −20 %, valkyriefløjte −35 %, flammetal −50 %.\n- Hvert dyr, der adlyder, er hurtigere i 5 s (+3 % til +25 %), og dets snor tager ikke skade imens. Fløjtens [[gc.tiere.magic|fortryllelser]] virker kun på dyr i snor.\n- Efter hvert fløjt er fløjten spærret i 5 s.\n\nFløjter virker fra genvejslinjen og fra åbne pladser på [[gc.tiere.leashbar|snorelinjen]]. Dyrefløjter: {gc_tiere_leash_whistles}; de kræver, at snore er slået til.",
+    "aliases": [
+      "dyrefløjte",
+      "dyrefløjter",
+      "fløjte",
+      "fløjter",
+      "fløjt"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Unge dyr i snor",
+    "short": "Grisling, Ulvehvalp, Loxkalv, kylling, Askesvin unge og Elgkalv kan sættes i snor, bindes og klappes.",
+    "body": "Valheim tillader det ikke for unge dyr; med denne mod følger de med i snoren som de voksne, med halv [[gc.tiere.leashload|snorebelastning]]. Vokser et ungt dyr op i snoren eller ved en pæl, bliver det voksne dyr i den, navn inklusive. De angriber kun med [[gc.tierarten.species_young_fight|Unge dyr kæmper]] fra GC_Tierarten; ellers afviser de angrebsordrer.",
+    "aliases": [
+      "ungt dyr",
+      "unge dyr"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Avlsniveau",
+    "short": "Et tamt dyrs niveau (Niv. efter navnet) fra avls- og kamperfaring; det gør dyret varigt stærkere.",
+    "body": "Et ungt dyr får et tilfældigt niveau mellem ¾ af forældrenes gennemsnit og den højere forælders niveau, plus op til 25 niveauer fra opdrætterens [[gc.tiere.care|Dyrepleje]] (alle 25 fra Dyrepleje 75). Opdrætteren er den, hvis mad moderen sidst spiste, smidt eller samlet op; vedkommende behøver ikke være til stede ved fødslen. For æg er niveauet allerede gemt i ægget, og æg med forskellige niveauer stakkes ikke.\n\n- For hver 10 niveauer har et dyr varigt +4 % helbred, +2 % skade, +1 % hastighed og lidt mere helbredsgendannelse, selv uden spillere i nærheden.\n- Niveauet bliver ved med at stige gennem [[gc.tiere.animalxp|dyreerfaring]], op til maksimum på 150 eller, med [[gc.tierarten.maxlevel|GC_Tierarten]], artens eget.\n- Partneren er det nærmeste tamme dyr af arten, med [[gc.futterfolge.partner|GC_Futterfolge]] den bedst fodrede partner.\n- Til test sætter `gc_tierstufe` (konsol, med devcommands) niveauet på dyret under trådkorset.",
+    "aliases": [
+      "avlsniveau",
+      "dyreniveau"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Dyreerfaring",
+    "short": "Tamme dyr får erfaring i kamp og stiger i niveau; det er det samme niveau som fra avl.",
+    "body": "Hvert angreb, der rammer en fjende, giver 1 erfaring, et drab lægger {gc_tiere_care_xp_kill} gange offerets niveau til (ingen stjerne 1, én stjerne 2, to stjerner 3). Kun monstre og vilde dyr tæller, ingen træningsdukker. Et niveau koster lige så meget som Valheims [[valheim.skill.overview|våbenfærdigheder]] (1 ved niveau 1, 178 ved 50, 501 ved 100, 920 ved 150), og dyr lærer {gc_tiere_care_xp_factor} så hurtigt; Valheims verdensindstilling for færdigheder gælder også.\n\nVed et niveaustig vises “Niv. X!” over dyret, og Alt+E viser fremskridtet. Lokis illusioner giver deres erfaring videre til deres rigtige dyr, tilkaldte væsener får ingen. Lige nu {gc_tiere_care_xp}; dyreerfaring kræver [[gc.tiere.care|Dyrepleje]].",
+    "aliases": [
+      "dyreerfaring"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Sadler",
+    "short": "Ridning med snor og, med EpicLoot, fortryllede sadler, hvis effekter virker på ridedyr og rytter under ridning.",
+    "body": "Rider du på dit dyr i snor, bliver snoren på, og [[gc.tiere.leashbonus|snorebonussen]] virker stadig; mens du sidder i sadlen, trækker, slides og tager snoren ikke imod ordrer. Rider en anden på det, fjernes snoren.\n\nMed EpicLoot slår Lox- og Askesvin-sadlerne og [[gc.tierarten.bearsaddle|bjørnesadlerne]] fløjternes kampeffekter (uden glød og angrebshastighed) plus egne effekter for ridedyrets [[valheim.stat.stamina|energi]]. Under [[valheim.skill.ride|ridning]] virker hastighed, helbred, beskyttelse og energi på ridedyret, skade, elementer, livstyveri og overvældelse på dine slag. Når du sadler op, flytter sadelgenstanden med sin fortryllelse ind i dyret og kommer tilbage, når sadlen falder. Sadler falder også som bytte (0,5 % pr. skabning), og der er [[gc.tiere.unique|unikke sadler]].",
+    "aliases": [
+      "sadel",
+      "sadler"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Fortryllede snore, fløjter og sadler",
+    "short": "Med EpicLoot kan snore, dyrefløjter og sadler fortrylles; de slår egne dyreeffekter i stedet for våbeneffekter.",
+    "body": "Alle EpicLoot-veje gælder: fortryllelse, forbedring, fjernelse af fortryllelse, ofring, runer og sokler. Som bytte falder en snor fra biomet med 1 % pr. skabning, i Engen og Sort skov højst episk.\n\n- Snore: effekter for snoren (rækkevidde, holdbarhed, [[gc.tiere.leashload|snorebelastning]] …), for dyret (skade, helbred, hastighed, elementære bid, [[gc.tiere.obedience|Lydighed]], [[gc.tiere.revive|Tilbagevenden]] …) og for dig. De virker, mens snoren virker, og et dyr hænger i den; ved en knude kun Uforgængelig og holdbarhed.\n- [[gc.tiere.whistle|Fløjter]]: kun kampeffekter for dyr, i 5 s på hvert dyr, der adlyder fløjten.\n- [[gc.tiere.saddle|Sadler]]: kun under ridning.\n- Skade og angrebshastighed fra niveau, snor, fortryllelser og sjælestenen lægges sammen. Helbredelsen hviler i kamp, kun Livstyveri virker videre. Elementbeskyttelse virker højst med 75 %.\n\nSjældne effekter har en fast stjerneskala af egen art: ★ Ildbid, Frostbid, Giftbid, Åndebid, Tordenskrald, Livstyveri, Bedragets slør, Afskrækkelse, Fenrirs vrede og Gyldne børster; ★★ Standhaftig; ★★★ Tilbagevenden og Uforgængelig. Uden EpicLoot forbliver fortryllelser gemt, men gør intet.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Unikke stykker",
+    "short": "Legendariske, mytiske og ældgamle snore, fløjter og sadler med faste særeffekter, kun med EpicLoot.",
+    "body": "Hvert stykke bærer et navn fra nordisk myte, f.eks. Gleipnir, Lokis Luftspejling eller Gjallarhorn, og faste effekter, mange af dem findes ingen andre steder. EpicLoot vælger det først som bytte eller ved fortryllelse, når du har besejret dets boss, og kun på en snor eller fløjte, der mindst er så god, som bossen kræver, eller på den tilsvarende sadel. Artssnore virker kun på deres art, bjørnesnoren kun mens [[gc.tierarten.species_tame_bjorn|bjørne kan tæmmes]].\n\nTil test lægger konsolkommandoen `gc_einzigartig` (med devcommands) et stykke i din oppakning, f.eks. `gc_einzigartig gleipnir 4` for kvalitet 4; uden argumenter lister den alle stykker.",
+    "aliases": [
+      "artssnor"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Lydighed",
+    "short": "EpicLoot-effekt på en snor: Mens du bevæger dig, går dyret med dig og lader sig sværere distrahere.",
+    "body": "Ved 100 % angriber dyret ingen på vejen. Under det angriber det hellere fjender tæt på end langt væk: Chancen er (100 % − Lydighed) × {gc_tiere_leash_chase} ÷ afstand, slået igen hvert 2. sekund. Mens du går, lader det også mad ligge med sandsynligheden for sin lydighed. Når du står stille, kæmper det normalt, og det følger altid en angrebsordre.",
+    "aliases": [
+      "Lydighed"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Tilbagevenden",
+    "short": "Sjælden EpicLoot-effekt på en snor: Et dødeligt slag dræber ikke dyret, det falder kun bevidstløst om i et stykke tid.",
+    "body": "Mens det er bevidstløst, er dyret usynligt, ubevægeligt, usårligt og intet mål for fjender; det kan hverken rides eller sættes i snor da. Bagefter rejser det sig med fuldt helbred, men snoren fjernes. Sæt det i snor igen, og Tilbagevenden virker igen. Effekten slås først fra legendarisk og opefter, og jo bedre sjældenhed, jo kortere bevidstløshed.",
+    "aliases": [
+      "bevidstløs"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Lokis illusioner",
+    "short": "Den mytiske snor Lokis Luftspejling tilkalder én eller to illusioner af dyret, der kæmper med (kun med EpicLoot).",
+    "body": "Hvor mange der er, slår EpicLoot én gang, når snoren oprettes. En illusion er en kopi af dyret med de samme stjerner og det samme navn; den følger dig og kæmper med snorens dyreværdier, taber intet, spiser og avler ikke og kan ikke sættes i snor eller kommanderes. Dens erfaring går til det rigtige dyr.\n\nEn dræbt illusion vender af sig selv tilbage efter {gc_tiere_leash_loki}, mens dyret er i snor. Tiden bliver ved med at løbe i snoren, selv om du sætter det i snor igen; Loki fortæller dig, hvor længe det varer, når du sætter dyret i snor, og når en illusion dør. Fjernes snoren, bindes dyret fast, eller lægges snoren væk, forsvinder illusionerne.",
+    "aliases": [
+      "Lokis illusioner",
+      "Lokis illusion"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Ordrer fra dyrets niveau",
+    "short": "Et dyr tager først imod klik-ordrer fra snore og fløjter fra dette niveau; lige nu fra {gc_tiere_leash_cmd_level}.",
+    "body": "Det er [[gc.tiere.breedlevel|avlsniveauet]], vist som Niv. efter navnet. Avlede dyr arver det; nytæmmede har 0 og stiger kun gennem [[gc.tiere.animalxp|dyreerfaring]] i kamp. Grænsen gælder kun, mens [[gc.tiere.care|Dyrepleje]] er slået til; afviste ordrer starter ingen pause."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Kommandopause",
+    "short": "Efter en ordre venter et dyr op til {gc_tiere_leash_cmd_cooldown}, før det tager den næste.",
+    "body": "Pausen gemmes i dyret, så den også gælder, efter at du har sat det i snor igen, og for andre spillere. Den er 1 % kortere for hver 2 niveauer, dyret har, fra niveau 200 er der ingen pause. En [[gc.tiere.whistle|dyrefløjte]] forkorter den yderligere, fra −5 % (Splintvedstræ) til −50 % (Flammetal).",
+    "aliases": [
+      "kommandopause"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Snorens holdbarhed",
+    "short": "Grundholdbarhed for snorene: Hjorteskind-snoren har {gc_tiere_leash_durability}, hver bedre et multiplum deraf.",
+    "body": "Troldeskind ×2, Ulvepels ×3, Loxpels ×4, Skællethud ×5, Askesvin skind ×6, Elgskind ×8. Hvert niveau af [[valheim.item.quality|kvalitet]] lægger halvdelen af grundholdbarheden til, så kvalitet 4 har 2,5 gange så meget. Kun en overstrakt snor ([[gc.tiere.length|snorelængde]]) eller en knude, der rammes direkte, mister holdbarhed; [[valheim.station.workbench|arbejdsbordet]] reparerer snore, hammeren reparerer knuder."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Tøven ved afgang",
+    "short": "Når du begynder at gå, tøver et dyr i snor kort, før det følger: op til {gc_tiere_care_delay}, afhængigt af dets niveau.",
+    "body": "Forsinkelsen slås på ny hver gang; imens strejfer dyret videre, og snoren trækker som sædvanlig. Jo højere dyrets [[gc.tiere.breedlevel|niveau]] er, desto kortere tøver det; fra niveau {gc_tiere_care_delay_level} følger det straks. En ny forsinkelse kommer først, efter at du har stået stille et øjeblik. Uden Dyrepleje tøver intet dyr."
+  },
+  "gc.tiere.ride": {
+    "title": "Kamp under ridning",
+    "short": "Venstre-, højre- og midterklik får dit ridedyr til at angribe, A/D drejer det på stedet. Lige nu {gc_tiere_ride}.",
+    "body": "På lox, askesvin, bjørn og [[gc.tierarten.unbjorn|Fæl]]: **venstreklik** er et let angreb, **højreklik** et tungt, den **midterste museknap** et tredje, mod den fjende, du ser på, ellers derhen, hvor du ser. Bjørn og Fæl bider, springer med et smæk og slår med kløerne, loxen bider og trampler (den har intet tredje angreb), askesvinet bider, springer til og stanger. Hvert angreb har dyrets genopladningstid og koster ridedyrets energi: let {gc_tiere_ride_stamina}, tungt {gc_tiere_ride_stamina_heavy} af 240. Sadlen Hildisvíni (krigsridedyr) angriber uden energi og er klar igen dobbelt så hurtigt.\n\n**A/D** drejer ridedyret på stedet, når det står, og styrer det, mens det bevæger sig; W, S og løb forbliver som i Valheim; afstig kun med E, museknapper, hop og undvigelse kaster dig ikke længere af. Når de rides, er bjørn og Fæl {gc_tiere_ride_bear_speed} % hurtigere og drejer {gc_tiere_ride_bear_turn} gange så hurtigt; loxen forbliver sløv.\n\nFra: som i Valheim afstiger venstreklik, den midterste museknap, hop og undvigelse, og den højre museknap drejer dyret.",
+    "aliases": [
+      "kamp under ridning",
+      "ridekamp"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Foderkrybber",
+    "short": "Del af GC_Tiere: foderkrybber i tre størrelser til dyrefoder, som sultne dyr æder af, og som genopfyldes fra kister.",
+    "body": "En [[gc.futtertrog.trough|foderkrybbe]] er en kiste kun til dyrefoder. Sultne dyr i nærheden æder af den, som lå maden på jorden, både tamme dyr og vilde, der er ved at blive tæmmet ([[valheim.tame.taming|tæmning]]). Mad på jorden går først. En krybbe genopfyldes med samme foder fra [[gc.futtertrog.refill|kister i nærheden]].\n\nMed [[gc.tiere|GC_Tiere]] får den, der lagde foderet i, erfaringen for at made ([[gc.tiere.care|Dyrepleje]]); med [[gc.futterfolge|GC_Futterfolge]] gælder dens rækkefølge også ved krybben; med [[gc.tierarten|GC_Tierarten]] æder bjørn, nøkke, hjort, hare og sæl også af den.\n\nAlle værdier er [[gc.serverrules|serverregler]]. Foderkrybberne hører til [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|niveau]] 5 “GC”) og kan slås fra dér for sig; serveren og alle spillere skal have modden.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Foderkrybbe",
+    "short": "Kiste kun til dyrefoder, som sultne dyr æder af: lille og mellemstor 2 pladser hver, stor 4 pladser.",
+    "body": "Du bygger den med hammeren under møbler ved [[valheim.station.workbench|arbejdsbordet]]. E åbner den som en kiste. Der kan kun ligge det i, som et dyr æder: kød, fisk, bær, svampe, grøntsager, frø, honning og så videre; alt andet afviser den, også ved indlæggelse af alle stakke og med ValheimPlus' auto-stak.\n\n**Størrelser:** Små dyr når kun den lille krybbe, mellemstore også den mellemstore, store alle ([[gc.futtertrog.sizematch]]).\n- lille, et hø-stativ af træ over en krybbe: til alle dyr; 10 træ, 2 pladser\n- mellemstor, en halv tønde med kobberbånd på kiler: til mellemstore og store dyr; 10 fint træ, 3 kobber, 2 pladser\n- stor, to halve tønder med jernbånd på træbukke: kun til store dyr; 10 fint træ, 4 bronzesøm, 4 pladser\n\n**Æden:** Et sultent dyr, der ikke finder mad på jorden, leder efter den nærmeste krybbe inden for sin rækkevidde ([[gc.futtertrog.search]]), som indeholder noget, det æder, og som der fører en vej til. Det går derhen, æder ét stykke og er mæt som efter mad fra jorden: tæmning, parring og [[valheim.tame.breeding|avl]] fungerer som sædvanligt. Det æder ikke låste ting ([[gc.schloesser.itemlock|låse]]), og mens nogen har krybben åben, venter det. Dyr i en [[gc.tiere.leash|snor]] eller ved en [[gc.tiere.post|pæl]] går kun til krybber, de kan nå dér.\n\n**Flerspiller:** Stykket tages altid af det spil, der lige nu ejer krybben, og først derefter æder dyret; så bliver intet fordoblet, og intet går tabt.",
+    "aliases": [
+      "foderkrybbe",
+      "foderkrybber",
+      "Lille foderkrybbe",
+      "Mellemstor foderkrybbe",
+      "Stor foderkrybbe"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Foderkrybber",
+    "short": "Serverregel for foderkrybberne, nu {gc_futtertrog_enabled}. Fra: kan ikke længere bygges, eksisterende krybber er almindelige kister.",
+    "body": "Hvis denne [[gc.serverrules|serverregel]] er slået fra, forsvinder alle [[gc.futtertrog.trough|foderkrybber]] fra hammeren. Krybber, der allerede er bygget, bliver stående og beholder deres indhold, men de er almindelige kister: dyr æder ikke af dem, intet genopfyldes, og alt kan ligge i dem.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "Dyrets størrelse passer til krybben",
+    "short": "Serverregel, nu {gc_futtertrog_sizematch}: Et dyr æder ved foderkrybben i sin størrelse og ved alle mindre.",
+    "body": "Så længe denne [[gc.serverrules|serverregel]] er slået til, når ikke alle dyr alle [[gc.futtertrog.trough|foderkrybber]]: Det æder ved krybben i sin størrelse og ved alle mindre.\\n- **små dyr** kun ved den lille krybbe: høns, harer, nøkker og alle unger, indtil de er voksne (kyllinger, grisebørn, hvalpe, lox-kalve, bjørneunger)\\n- **mellemstore dyr** ved den lille og den mellemstore: orne, ulve, hjorte, sæler\\n- **store dyr** ved alle tre: lox, askesvin, bjørne, viler\\n\\nDyr fra andre mods sorteres efter deres kropsstørrelse. Så længe reglen er slået fra, æder alle dyr ved alle krybber.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Dyrenes synsvidde",
+    "short": "Så langt ser et sultent dyr en foderkrybbe: {gc_futtertrog_search} Valheims radius for mad.",
+    "body": "I Valheim leder hvert dyr efter mad inden for sin egen radius, hvert 10. sekund, mens det er sultent. Ved 1 ser det en [[gc.futtertrog.trough|foderkrybbe]] lige så langt som mad på jorden; mere lader det finde krybber længere væk. Med [[gc.futterfolge.enabled|fodringsrækkefølgen]] kommer dens rækkevidde oveni for tamme dyr, og dens rækkefølge gælder også ved krybben: Dyr af samme slags med højere rang, som kan nå krybben, får ét stykke hver først. Hjort, hare og sæl med [[gc.tierarten|GC_Tierarten]] leder inden for 10 m gange denne værdi. En vej skal altid føre derhen. Indstillingen er en [[gc.serverrules|serverregel]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Genopfyld fra kister",
+    "short": "Krybber genopfyldes hvert 10. sekund med samme foder fra kister inden for {gc_futtertrog_refillrange}. Nu {gc_futtertrog_refill}.",
+    "body": "Hver plads i en [[gc.futtertrog.trough|foderkrybbe]] husker sit foder. Når dyr æder den tom, fyldes den op igen med præcis det foder, til stakken er fuld, fra kister inden for rækkevidde ([[gc.futtertrog.refillrange]]), den nærmeste først. Tager du selv alt ud af en plads, glemmer den sit foder; lægger du noget andet i, husker den det.\n\nLåste ting ([[gc.schloesser.itemlock|låse]]), kister med [[gc.schloesser.chestlock|automatiklås]], kister, som nogen har åbne, andre krybber, vogne og skibe, andres private kister og kister i beskyttede områder, hvor krybbens bygger ikke har adgang, bliver ikke rørt. Fodringen tæller for den, der sidst lagde den slags i, ellers for byggeren ([[gc.tiere.care|Dyrepleje]]). Indstillingen er en [[gc.serverrules|serverregel]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Kisternes radius",
+    "short": "Krybber genopfyldes fra kister op til {gc_futtertrog_refillrange} omkring dem.",
+    "body": "Denne [[gc.serverrules|serverregel]] gælder for [[gc.futtertrog.refill|genopfyldningen]] af hver foderkrybbe, målt fra dens midte til kisten, fra 2 til 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Ét bliver i kisten",
+    "short": "Genopfyldning efterlader ét stykke af hver slags i hver kiste. Nu {gc_futtertrog_keepone}.",
+    "body": "På den måde ved kisten stadig, hvad der hører hjemme i den, og indlæggelse af alle stakke og sortering lægger sorten tilbage dér, som med [[gc.kisten.keepone|ét stykke bliver i kisten]] i GC_Kisten. Et låst stykke af den slags tæller som det ene. Indstillingen er en [[gc.serverrules|serverregel]] for [[gc.futtertrog.refill|genopfyldning]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Dyreejere",
+    "short": "Hvert tæmmet dyr tilhører én spiller; snor, fløjte og sjælesten virker kun på dine egne og dit gildes dyr.",
+    "body": "Et dyr tilhører den, hvis mad tæmmede det, og et ungt dyr tilhører opdrætteren. Alle må fodre og klappe det og får på den måde hengivenhed, højst 100 pr. spiller og dyr.\n\n- Fodring giver 5, klap 10, med pauserne fra [[gc.tiere.care|Dyrepleje]].\n- Ved 100 tilhører dyret sin nye ven. Når ejeren tager sig af det, falder alle andres hengivenhed.\n- Mens ejeren er offline, ændres intet. Medlemmer af ejerens gilde må bruge dyret, men overtager det aldrig.\n- Et dyr med en [[gc.seelenstein|sjælesten]] kan ikke vindes over; det tilhører den, der tilkalder det.\n- Alt+Shift+E på dit eget dyr giver det til spilleren ved siden af dig.\n\nEjeren vises på dyret, Alt+E viser hengivenheden. /gc_tiere i chatten viser en liste over dine dyr. Dyreejere: {gc_tiere_owner}.",
+    "aliases": [
+      "Dyreejere"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

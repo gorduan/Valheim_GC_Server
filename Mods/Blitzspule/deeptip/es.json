@@ -1,0 +1,41 @@
+{
+  "$locale": "es",
+  "gc.blitzspule": {
+    "title": "Bobinas de rayo",
+    "short": "Hasta tres bobinas junto al Obliterador desvían su rayo y hacen que los objetos obliterados devuelvan materiales de elaboración.",
+    "body": "El Obliterador destruye con un golpe de relámpago lo que hay dentro de él. Si construyes con el martillo bobinas de rayo a su lado (están en Elaboración, en la [[valheim.station.forge|forja]]), cada paso de la [[gc.blitzspule.chain|cadena de bobinas]] absorbe un tercio del daño del rayo, y con las tres ya no golpea nada. Al mismo tiempo, el Obliterador [[gc.blitzspule.recycling|devuelve]] parte de los materiales de elaboración; cuanto más larga es la cadena, más, y con EpicLoot también productos de sacrificio.\n\nLa bobina I necesita una Lágrima dracónica de Moder ([[valheim.biome.mountain]]), la bobina II un Botín de la Reina ([[valheim.biome.mistlands]]) y la bobina III Sangre de sacrificio de Kall Fimbulbringer ([[valheim.biome.deepnorth]]). El mod forma parte de GC Server ([[gc.kern.stufe|nivel]] 4 “GC ligero”), y el servidor y todos los jugadores lo necesitan.",
+    "aliases": [
+      "Bobina de rayo",
+      "Bobinas de rayo"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Bobinas de rayo",
+    "short": "Regla del servidor: las bobinas se pueden construir y funcionan. Desactivado: no se construyen y las ya hechas no actúan.",
+    "body": "Esta [[gc.serverrules|regla del servidor]] está en {gc_blitzspule_enabled}; lo que hacen las bobinas se explica en [[gc.blitzspule]]. El servidor también fija los valores siguientes:\n\n- Alcance: {gc_blitzspule_range}; una bobina debe estar así de cerca del Obliterador\n- Devolución con la bobina I, con I y II y con las tres: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} y {gc_blitzspule_rate3} de los materiales de elaboración\n- EpicLoot como mínimo y como máximo: {gc_blitzspule_epicmin} y {gc_blitzspule_epicmax} de los productos de sacrificio; estas filas solo aparecen con EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Cadena de bobinas",
+    "short": "Solo funciona la cadena ininterrumpida desde la bobina I: I, I+II o I+II+III; su paso más alto determina el efecto.",
+    "body": "Una bobina pertenece a un Obliterador cuando está a no más de {gc_blitzspule_range} de él. La bobina II solo se puede construir donde ya está la bobina I, la bobina III solo con I y II, y una segunda bobina del mismo paso, no. Si derribas una bobina, las bobinas superiores dejan de funcionar hasta que se cierre de nuevo el hueco.\n\nCada paso de la cadena absorbe un tercio del daño del rayo, y el más alto determina la [[gc.blitzspule.recycling|devolución]]. Las propias bobinas no reciben daño de rayo ni de fuego.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Devolución en el Obliterador",
+    "short": "Con bobinas de rayo, el Obliterador devuelve parte de los materiales de elaboración, y con EpicLoot también productos de sacrificio.",
+    "body": "Recuperas los ingredientes de las recetas, incluidos los de las mejoras hasta la calidad normal más alta, de forma proporcional en las pilas: {gc_blitzspule_rate1} con la bobina I, {gc_blitzspule_rate2} con I y II, {gc_blitzspule_rate3} con las tres, redondeado hacia abajo por tipo sobre toda la carga. Los objetos de EpicLoot también devuelven al azar entre {gc_blitzspule_epicmin} y {gc_blitzspule_epicmax} de sus productos de sacrificio; la bobina II sube el límite inferior hasta la mitad, la habilidad [[valheim.skill.crafting|Elaboración]] del jugador que está en la palanca lo hace de forma proporcional, y con las tres bobinas o con Elaboración 100 se aplica siempre el máximo. La devolución va a parar al Obliterador, lo que no cabe cae delante de él, y el jugador de la palanca recibe un mensaje.\n\nNo se devuelven materiales de elaboración en las recetas que admiten uno de varios ingredientes (como Pescado crudo), en las mejoras por encima de la calidad normal ni en mundos sin costes de elaboración.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

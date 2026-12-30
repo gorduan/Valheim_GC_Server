@@ -1,0 +1,41 @@
+{
+  "$locale": "lv",
+  "gc.blitzspule": {
+    "title": "Zibens spoles",
+    "short": "Līdz trim spolēm blakus Iznīcinātājam novirza tā zibeni un liek iznīcinātajām mantām atdot amatniecības materiālus.",
+    "body": "Iznīcinātājs ar zibens sitienu iznīcina visu, kas atrodas tajā. Ja blakus ar āmuru sadaļā Amatniecība pie [[valheim.station.forge|kalves]] uzbūvē zibens spoles, katrs [[gc.blitzspule.chain|spoļu ķēdes]] solis uzņem trešdaļu zibens bojājuma, un ar visām trim tas vairs neko netrāpa. Vienlaikus Iznīcinātājs [[gc.blitzspule.recycling|atdod]] daļu amatniecības materiālu, jo garāka ķēde, jo vairāk, ar EpicLoot arī upurēšanas produktus.\n\nSpolei I vajag Pūķa asaru no Modera ([[valheim.biome.mountain]]), spolei II Karalienes pilienu ([[valheim.biome.mistlands]]) un spolei III Upura asinis no Kall Fimbulbringer ([[valheim.biome.deepnorth]]). Modifikācija pieder pie GC Server ([[gc.kern.stufe|pakāpe]] 4 “GC light”), un tā vajadzīga serverim un visiem spēlētājiem.",
+    "aliases": [
+      "Zibens spole",
+      "Zibens spoles"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Zibens spoles",
+    "short": "Servera noteikums: zibens spoles var būvēt, un tās darbojas. Atslēgts: nevar būvēt, uzbūvētās paliek, bet nedarbojas.",
+    "body": "Šis [[gc.serverrules|servera noteikums]] ir {gc_blitzspule_enabled}; ko spoles dara, ir izskaidrots sadaļā [[gc.blitzspule]]. Zemāk esošās vērtības arī nosaka serveris:\n\n- Darbības rādiuss: {gc_blitzspule_range}, tik tuvu Iznīcinātājam jāstāv spolei\n- Atdošana ar spoli I, ar I un II un ar visām trim: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} un {gc_blitzspule_rate3} no amatniecības materiāliem\n- EpicLoot vismaz un ne vairāk kā: {gc_blitzspule_epicmin} un {gc_blitzspule_epicmax} no upurēšanas produktiem; šīs rindas parādās tikai ar EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Spoļu ķēde",
+    "short": "Darbojas tikai nepārtrauktā ķēde no spoles I: I, I+II vai I+II+III; efektu nosaka tās augstākais solis.",
+    "body": "Spole pieder Iznīcinātājam, ja tā stāv ne tālāk kā {gc_blitzspule_range} no tā. Spoli II var uzbūvēt tikai tur, kur jau stāv spole I, spoli III tikai ar I un II, un otru viena soļa spoli nevar uzbūvēt nemaz. Ja tu nojauc spoli, virs tās esošās spoles nedarbojas, kamēr sprauga atkal nav aizpildīta.\n\nKatrs ķēdes solis uzņem trešdaļu zibens bojājuma, un augstākais nosaka [[gc.blitzspule.recycling|atdošanu]]. Pašas spoles nesaņem ne zibens, ne uguns bojājumu.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Atdošana pie Iznīcinātāja",
+    "short": "Ar zibens spolēm Iznīcinātājs atdod daļu amatniecības materiālu, ar EpicLoot arī upurēšanas produktus.",
+    "body": "Atpakaļ nāk recepšu sastāvdaļas, arī uzlabojumu sastāvdaļas līdz augstākajai parastajai kvalitātei, kaudzēm proporcionāli: {gc_blitzspule_rate1} ar spoli I, {gc_blitzspule_rate2} ar I un II, {gc_blitzspule_rate3} ar visām trim, katram veidam noapaļojot uz leju pa visu kravu. EpicLoot mantas papildus atdod nejaušus {gc_blitzspule_epicmin} līdz {gc_blitzspule_epicmax} no savām upurēšanas produktiem; spole II paaugstina apakšējo robežu līdz vidum, to proporcionāli dara pie sviras stāvošā spēlētāja [[valheim.skill.crafting|Amatniecība]], un ar visām trim spolēm vai Amatniecību 100 vienmēr tiek ņemts maksimums. Atdotais nonāk Iznīcinātājā, kas neietilpst, nokrīt tā priekšā, un spēlētājs pie sviras saņem ziņojumu.\n\nAmatniecības materiāli netiek atdoti receptēm, kas ņem vienu no vairākām sastāvdaļām (piemēram, Jēla zivs), uzlabojumiem virs parastās kvalitātes un pasaulēs bez amatniecības izmaksām.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

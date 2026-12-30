@@ -1,0 +1,19 @@
+{
+  "$locale": "nl",
+  "gc.leiter": {
+    "title": "Ladder",
+    "short": "Een verticale ladder om te bouwen: E brengt je naar het boven- of onderuiteinde, en meerdere stukken kun je stapelen.",
+    "body": "Je bouwt hem met de hamer onder Diversen bij de [[valheim.station.workbench|werkbank]]; elk stuk is 1 m hoog, en op elkaar geplaatste stukken tellen als één lange ladder. Er is geen klimanimatie: E op de onderste sporten brengt je helemaal omhoog, op de bovenste sporten helemaal omlaag, Shift+E altijd omlaag. Boven kom je op het platform achter de ladder terecht, onder ervoor aan de vrije kant, zonder valschade en nooit binnen het gebied van de verzegeling van een ander.\n\nDe mod maakt deel uit van GC Server ([[gc.kern.stufe|level]] 4 “GC licht”), en de server en alle spelers hebben hem nodig. Houtkosten en afstand stel je in met de [[gc.leiter.ladder|instellingen]] ervan.",
+    "aliases": [
+      "Verticale ladder"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Ladder",
+    "short": "Serverregel: de ladder kan worden gebouwd en gebruikt. Uit: niet meer te bouwen, gebouwde ladders blijven staan.",
+    "body": "Deze [[gc.serverrules|serverregel]] staat op {gc_leiter_ladder}. Staat hij uit, dan verdwijnt de [[gc.leiter|ladder]] uit de hamer; gebouwde ladders blijven staan, maar brengen je nergens heen.\n\n- Hout per 2 m ladder: {gc_leiter_ladder_cost}; een stuk van 1 m kost de helft, naar boven afgerond (serverregel)\n- Afstand bij het afstappen: {gc_leiter_ladder_exit}, zo ver voor of achter de ladder kom je terecht (geldt alleen voor jou)"
+  }
+}

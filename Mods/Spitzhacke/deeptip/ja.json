@@ -1,0 +1,19 @@
+{
+  "$locale": "ja",
+  "gc.spitzhacke": {
+    "title": "武器としてのつるはし",
+    "short": "マウスの中ボタンで、どのつるはしもメイスのように振れます。左クリックは引き続き採掘です。",
+    "body": "マウスの中ボタンを押すと、どのつるはしでも青銅のメイスのメイン攻撃を行います。モーション、3連コンボ、リーチ、[[valheim.stat.stamina|スタミナ]]消費は同じです。ダメージはつるはしのもので、敵には{gc_spitzhacke_pickaxe_enemy}、鉱石と岩には{gc_spitzhacke_pickaxe_ore}です。戦闘用の一振りで採掘が速くなってしまわないよう、鉱石に対する値は通常100%を下回ります。左クリックは通常の採掘の一振りのままです。\n\nこのModはGC Serverの一部（[[gc.kern.stufe|レベル]]4「GCライト」）で、サーバーと全プレイヤーに必要です。動作中は、[[gc.kern.bossscale|ボス進行]]の自動モードに対して、ボス1体につき1%として計算されます。",
+    "aliases": [
+      "メイスの一振り"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "つるはし：メイスの一振り",
+    "short": "サーバールール：つるはしのマウス中ボタンによる戦闘用の一振り。オフの場合、つるはしは再び副次攻撃を持ちません。",
+    "body": "この[[gc.serverrules|サーバールール]]は{gc_spitzhacke_pickaxe}です。一振りの仕組みは[[gc.spitzhacke]]で説明しています。全員が同じ数値でプレイできるよう、値もサーバーが決めます。\n\n- 敵へのダメージ：つるはしのダメージの{gc_spitzhacke_pickaxe_enemy}。メイスと同様に、コンボの最後の一撃は2倍として計算されます\n- 鉱石と岩へのダメージ：{gc_spitzhacke_pickaxe_ore}。コンボのどの一撃でも同じです"
+  }
+}

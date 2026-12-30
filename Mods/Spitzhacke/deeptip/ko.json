@@ -1,0 +1,19 @@
+{
+  "$locale": "ko",
+  "gc.spitzhacke": {
+    "title": "무기로 쓰는 곡괭이",
+    "short": "마우스 가운데 버튼으로 모든 곡괭이를 철퇴처럼 휘두릅니다. 왼쪽 클릭은 여전히 채굴입니다.",
+    "body": "마우스 가운데 버튼을 누르면 모든 곡괭이가 청동 철퇴의 주 공격을 수행합니다. 동작, 3연타 콤보, 공격 범위, [[valheim.stat.stamina|스태미나]]가 같습니다. 피해량은 곡괭이의 피해량이며, 적에게는 {gc_spitzhacke_pickaxe_enemy}, 광석과 암석에는 {gc_spitzhacke_pickaxe_ore}입니다. 광석에 대한 값은 보통 100 % 미만이어서, 전투용 휘두르기가 더 빠른 채굴 방법이 되지는 않습니다. 왼쪽 클릭은 평소의 채굴 휘두르기 그대로입니다.\n\n이 모드는 GC Server([[gc.kern.stufe|레벨]] 4 “GC 라이트”)에 속하며, 서버와 모든 플레이어에게 필요합니다. 켜져 있는 동안 [[gc.kern.bossscale|보스 진행도]] 자동 모드에서 보스당 1 %로 계산됩니다.",
+    "aliases": [
+      "철퇴 휘두르기"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "곡괭이: 철퇴 휘두르기",
+    "short": "서버 규칙: 마우스 가운데 버튼으로 하는 곡괭이 전투 공격. 꺼짐: 곡괭이에 다시 보조 공격이 없습니다.",
+    "body": "이 [[gc.serverrules|서버 규칙]]은 현재 {gc_spitzhacke_pickaxe} 상태입니다. 휘두르기가 어떻게 작동하는지는 [[gc.spitzhacke]]에서 설명합니다. 모두가 같은 수치로 플레이하도록 값도 서버가 정합니다.\n\n- 적에 대한 피해: 곡괭이 피해량의 {gc_spitzhacke_pickaxe_enemy}. 철퇴처럼 콤보의 마지막 타격은 두 배로 계산됩니다\n- 광석과 암석에 대한 피해: {gc_spitzhacke_pickaxe_ore}, 콤보의 모든 타격에 똑같이 적용"
+  }
+}

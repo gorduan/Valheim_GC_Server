@@ -1,0 +1,16 @@
+{
+  "$locale": "fi",
+  "gc.parade": {
+    "title": "Heijastava torjunta",
+    "short": "Täydellinen torjunta heittää nuolet, vasamat ja kiinteät ammukset, kuten kivet, takaisin heittäjälle.",
+    "body": "Jos [[valheim.combat.parry|torjut tarkasti]] ammuksen ja [[valheim.combat.block|torjunta]] pitää, uusi ammus lentää sinusta sinne, missä heittäjä sillä hetkellä seisoi. Se ei hakeudu kohteeseen: joka väistää, ei saa osumaa. Takaisin lentävät nuolet ja vasamat, myös tuli-, myrkky- ja jäänuolet (säädettävissä), sekä kiinteät ammukset, jotka tekevät vain fyysistä vahinkoa, kuten kivet ja lohkareet; tulipallot ja muu taikuus eivät koskaan.\n\nModi kuuluu GC Serveriin ([[gc.kern.stufe|taso]] 4 ”GC-kevyt”), ja palvelin sekä kaikki pelaajat tarvitsevat sen. Niin kauan kuin se on käynnissä, se lasketaan [[gc.kern.bossscale|pomojen etenemisen]] automatiikkaan 2 %:lla pomoa kohti.",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "Torjunta heittää ammukset takaisin",
+    "short": "Palvelimen sääntö: täydelliset torjunnat heittävät ammukset takaisin. Pois: torjunnat toimivat kuten Valheimissa.",
+    "body": "Tämä [[gc.serverrules|palvelimen sääntö]] on {gc_parade_deflect}; miten heijastus toimii, kerrotaan kohdassa [[gc.parade]]. Myös alla olevat arvot määrää palvelin:\n\n- Myös nuolet ja vasamat: {gc_parade_deflect_arrows}. Päällä ne lentävät aina takaisin, tuli-, myrkky- ja jäänuolet mukaan lukien; pois päältä ne lasketaan kuten kaikki muut ammukset.\n- Kerroin ammuksen alkuperäiselle vahingolle: {gc_parade_deflect_damage}"
+  }
+}

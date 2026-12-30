@@ -1,0 +1,22 @@
+{
+  "$locale": "fi",
+  "gc.felder": {
+    "title": "Pellot haralle",
+    "short": "Merkitse pelto haralla: sen sisällä esikatselu hyppää seuraavaan vapaaseen paikkaan, ja E pohjassa istuttaa rivi riviltä.",
+    "body": "Valitse haran rakennusvalikosta ”Merkitse pelto”: vasen napsautus asettaa kulmapisteitä, napsautus aloituspisteeseen sulkee pellon, oikea napsautus perääntyy yhden pisteen, ja Esc hylkää piirroksen. Kun sen jälkeen valitset siemenen, esikatselu hyppää pellon sisällä seuraavaan vapaaseen paikkaan, johon kasvi voi kasvaa, riveihin ensimmäisen reunan suuntaisesti ja niin tiheästi kuin Valheim sallii. E pohjassa istuttaa paikan toisensa jälkeen, kävellessäkin, Valheimin oman napsautuksen tavoin: kustannukset, [[valheim.stat.stamina|energia]] ja [[valheim.skill.farming|Maanviljely]] lasketaan kuten aina.\n\nPellot näkee jokainen, jolla on hara kädessä; kun ”Merkitse pelto” on valittuna, oikea napsautus peltoon poistaa sen vahvistuksen jälkeen, kasvit jäävät paikoilleen. Modi kuuluu GC Serveriin ([[gc.kern.stufe|taso]] 3 ”Vanilja+”) ja toimii vain, jos myös palvelimella on se; PlantEasilyn kanssa se ei istuta automaattisesti.",
+    "aliases": [
+      "Merkitse pelto"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Peltojen kytkeminen päälle ja pois",
+    "short": "Kaksi kytkintä: palvelimen sääntö sallii pellot palvelimella, ja oma kytkimesi näyttää ja käyttää niitä sinulla.",
+    "body": "”Pellot haralle” on [[gc.serverrules|palvelimen sääntö]]: kun se on pois päältä, ”Merkitse pelto” katoaa kaikilta, eikä peltoja näytetä eikä istuteta. ”Näytä ja istuta pellot” kohdassa ”Pellot: näyttö” koskee vain sinua, samoin alueen ({gc_felder_fields_fill}) ja reunan ({gc_felder_fields_line}) väri ja peittävyys; yöllä väri himmenee.\n\nMuut säännöt määrää palvelin:\n- Kuka saa poistaa pellot: kaikki, tekijä ja ylläpitäjät, tekijä kiltansa johtajineen ja ylläpitäjät tai vain ylläpitäjät; ilman kiltamodia killan johtajia ei lasketa\n- enintään {gc_felder_fields_points} kulmapistettä peltoa kohti ja reunat enintään {gc_felder_fields_edge} (0 = rajaton)\n- istutus yltää {gc_felder_fields_reach} ympärillesi, E pohjassa {gc_felder_fields_interval} välein\n- etäisyys kasveille, joilla ei ole omaa kasvusääntöä: pensaat {gc_felder_fields_bush}, sienet {gc_felder_fields_mushroom}, muut {gc_felder_fields_other}\n- aina: reunat eivät saa leikata toisiaan, pellot eivät saa mennä päällekkäin, eikä mikään kulma ole yli 100 m päässä keskipisteestä",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

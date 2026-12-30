@@ -1,0 +1,34 @@
+{
+  "$locale": "fr",
+  "gc.futterfolge": {
+    "title": "Ordre de nourrissage (mod)",
+    "short": "Mod GC : les animaux apprivoisés repèrent la nourriture de plus loin, et celui de plus haut niveau mange en premier.",
+    "body": "Le mod fait en sorte que, lorsque la nourriture est rare, les meilleurs animaux soient nourris et s'accouplent ([[gc.futterfolge.enabled]]). Avec [[gc.tiere|GC_Tiere]], c'est le [[gc.tiere.breedlevel|niveau de reproduction]] qui compte, sinon les étoiles de Valheim ; avec GC_Tiere, le [[gc.futterfolge.partner|meilleur partenaire]] compte aussi pour la reproduction.\n\nToutes les valeurs, sauf l'affichage du rang, sont des [[gc.serverrules|règles du serveur]]. [[gc.kern.stufe|Niveau]] 4 « GC léger » ; lorsqu'il est activé, le mod ajoute 1 % par boss à la [[gc.kern.bossscale|progression des boss]].",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Ordre de nourrissage",
+    "short": "Nourriture repérée {gc_futterfolge_range} aussi loin que dans Valheim si un chemin y mène ; le plus haut niveau mange d'abord.",
+    "body": "Les animaux apprivoisés qui ont faim, d'une même espèce, font la queue, par niveau puis par étoiles. Les petits forment une espèce à part ; les animaux rassasiés, ceux en combat ou sous un cavalier ne font pas la queue. À tour de rôle, chaque animal prend un morceau de la nourriture la plus proche qu'il peut atteindre. Un animal laisse manger les mieux classés en premier pendant {gc_futterfolge_wait} au plus, puis il mange quand même.\n\n- Les gestantes en dernier : {gc_futterfolge_pregnant}\n- Les animaux sauvages en cours d'apprivoisement repèrent la nourriture tout aussi loin, sans ordre : {gc_futterfolge_wild}\n- Les animaux en laisse ou attachés à un poteau ne comptent que pour la nourriture qu'ils peuvent y atteindre.\n\nActuellement {gc_futterfolge_enabled}. Désactivé : comme dans Valheim.",
+    "aliases": [
+      "ordre de nourrissage",
+      "rang de nourrissage"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Meilleur partenaire",
+    "short": "Avec GC_Tiere, le niveau du petit repose sur le meilleur partenaire rassasié à la conception. Actuellement {gc_futterfolge_partner}.",
+    "body": "Lorsqu'un animal devient gestant, il retient le plus haut [[gc.tiere.breedlevel|niveau de reproduction]] parmi les partenaires rassasiés de son espèce à portée d'accouplement, au lieu de prendre l'animal le plus proche à la naissance. À partir de ce niveau et du sien, GC_Tiere tire au hasard le niveau du petit. L'indication sur l'animal gestant affiche « Partenaire : Niv. X ». Sans GC_Tiere, il n'y a pas de niveaux de reproduction, et le réglage n'apparaît pas."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Afficher le rang de nourrissage",
+    "short": "Affiche sur un animal apprivoisé affamé sa place dans l'ordre de nourrissage ; réglage personnel, actuellement {gc_futterfolge_rank}.",
+    "body": "L'indication ressemble à « Rang de nourrissage 2 sur 5 », plus « Laisse manger les mieux classés en premier » tant que l'animal attend. Ce réglage ne vous concerne que vous, pas le serveur. L'ordre lui-même : [[gc.futterfolge.enabled]]."
+  }
+}

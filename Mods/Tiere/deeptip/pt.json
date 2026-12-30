@@ -1,0 +1,329 @@
+{
+  "$locale": "pt",
+  "gc.tiere": {
+    "title": "Animais: trelas, apitos, cuidado de animais, comedouros",
+    "short": "Mod GC para animais domesticados: leva-os à trela, dá-lhes ordens com um clique ou um apito e fortalece-os com o Cuidado de animais.",
+    "body": "Levas os animais domesticados à [[gc.tiere.leash|trela]], dás-lhes [[gc.tiere.commands|ordens]] com um clique ou um [[gc.tiere.whistle|apito de animais]] e fortaleces-os com a perícia [[gc.tiere.care|Cuidado de animais]]. Os animais criados recebem um [[gc.tiere.breedlevel|nível de criação]] que continua a subir através da [[gc.tiere.animalxp|experiência animal]]. Contagens decrescentes por cima dos animais e dos ovos (até 20 m) mostram quando um animal fica domesticado, nasce, cresce ou sai do ovo.\n\n- Trelas: {gc_tiere_leash}, Cuidado de animais: {gc_tiere_care}\n- [[gc.futtertrog|Comedouros]] em três tamanhos, de onde os animais com fome comem\n- Com EpicLoot: [[gc.tiere.magic|encantamentos]] e [[gc.tiere.unique|peças únicas]]\n- Construído sobre isto: [[gc.tierarten]], [[gc.walkuerentransport|Transporte da valquíria]], [[gc.futterfolge|Ordem de alimentação]], [[gc.zuchtgrenze|Limite de criação]]\n\nTodos os valores são [[gc.serverrules|regras do servidor]]. [[gc.kern.stufe|Nível]] 5 “GC”; enquanto as trelas ou o Cuidado de animais estiverem ligados, a mod conta com 5 % por chefe para o [[gc.kern.bossscale|progresso dos chefes]].",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Custo de portal para animais",
+    "short": "Levar animais presos por um portal custa recursos conforme o bioma; atualmente {gc_tiere_leash_portal_cost}.",
+    "body": "No portal, uma janela mostra o custo total de todos os animais nas tuas [[gc.tiere.leash|trelas]]; só com Sim é que pagas e atravessas. Se faltar alguma coisa, o portal indica o quê e ficas onde estás. Os itens com cadeado vermelho nunca são usados para pagar.\n\nPor animal, salvo se o servidor definir outra coisa:\n\n- Prado (javali, galinha, veado, lagarto): 1 Chifres duros\n- Floresta negra (urso): 1 Núcleo de Surtling\n- Montanha (lobo): 1 Glândula de gelo\n- Planície (lox, Vile): 1 Metal preto\n- Terras nubladas (lebre): 1 Núcleo negro\n- Terras cinzentas (Asksvin): 1 Núcleo derretido\n- Norte profundo (alce, foca): 1 Bloodgold\n\nAs crias, as entradas de masmorras e os animais dentro de uma pedra da alma são gratuitos.",
+    "aliases": [
+      "custo do portal"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Trelas",
+    "short": "Trela na mão, E num animal domesticado: ele segue-te na trela, fica mais forte e aceita ordens por clique.",
+    "body": "Há uma trela por bioma, feita na [[valheim.station.workbench|bancada de trabalho]]: pele de veado, pele de troll, pele de lobo, pele de Lox, pele de escamas, pele de Asksvin e pele de alce, a partir da pele de lobo com barras de metal. Coloca-a na barra rápida ou na [[gc.tiere.leashbar|barra de trelas]] e pega nela com a respetiva tecla: E num animal domesticado prende-o ou solta-o, os cliques esquerdo e direito dão [[gc.tiere.commands|ordens]]. Cada trela prende um animal, e na barra rápida só uma trela prende um animal.\n\n- Os animais presos recebem o [[gc.tiere.leashbonus|bónus da trela]].\n- Até onde o animal pode ir e quando a trela se desgasta: [[gc.tiere.length|comprimento da trela]] e [[gc.tiere.leashload|carga da trela]].\n- [[gc.tiere.post|Atar]] animais a postes, vedações e muros; também as [[gc.tiere.young|crias]] podem ser presas.\n- O animal acompanha-te através de portais e para dentro de masmorras: {gc_tiere_leash_portal}.\n- Se montares o teu animal preso, a trela mantém-se.\n\nAtualmente {gc_tiere_leash}. Desligado: as trelas e os apitos já não podem ser fabricados e não fazem nada; os existentes são mantidos.",
+    "aliases": [
+      "trela",
+      "trelas",
+      "trela de animal",
+      "trelas de animais"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Cuidado de animais",
+    "short": "Nova perícia: os animais domesticados perto de ti ficam mais fortes, domesticar é mais rápido e as crias herdam mais. Agora {gc_tiere_care}.",
+    "body": "Ganhas experiência ao alimentar com comida que largaste ou apanhaste ({gc_tiere_care_feed}, a cada {gc_tiere_care_feed_cd} por animal), ao fazer festas sem trela na mão ({gc_tiere_care_pet}, a cada {gc_tiere_care_pet_cd} por animal), ao domesticar ({gc_tiere_care_tame}), ao criar ({gc_tiere_care_breed}) e quando um animal na tua trela mata alguma coisa ({gc_tiere_care_kill} por nível da vítima).\n\nOs animais domesticados num raio de {gc_tiere_care_radius} recebem mais saúde, danos, velocidade e regeneração, e domesticar é mais rápido. A partir do nível 75, isso dá +20 % de saúde, +10 % de danos, +5 % de velocidade, 5 de saúde + 0,4 % por segundo e o triplo da velocidade de domesticação. Conta o jogador com o Cuidado de animais mais alto; um animal à trela recebe o do seu dono. A lista de perícias mostra os teus bónus, Alt+E num animal domesticado mostra os bónus dele.\n\n- **A regeneração** só funciona fora de combate: quando o animal não tem alvo e não foi atingido nem atingiu nada durante 10 segundos.\n- **Contra chefes**, todos os bónus de um animal só contam metade, tanto nos danos como na defesa: níveis, trela, encantamentos, Pedra da alma e as estrelas acima de duas.\n\nO Cuidado de animais também abre lugares da [[gc.tiere.leashbar|barra de trelas]] e aumenta o [[gc.tiere.breedlevel|nível de criação]] das crias. Desligado: sem experiência, sem bónus e sem níveis de criação.",
+    "aliases": [
+      "Cuidado de animais"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Comprimento da trela",
+    "short": "Cada trela tem um comprimento mínimo e um máximo; para além disso estica, desgasta-se e por fim arrasta o animal.",
+    "body": "Enquanto andas, o animal mantém o comprimento mínimo; enquanto estás parado, vagueia livremente até 90 % do comprimento máximo à tua volta. Até ao comprimento máximo nada custa [[valheim.item.durability|durabilidade]], nem sequer combater. Até 15 % para além disso (o limite de tração) a trela estica e perde, a cada {gc_tiere_leash_interval}, tanta durabilidade quanta a [[gc.tiere.leashload|carga da trela]] do animal. Para lá disso arrastas o animal, mas só andas a metade da velocidade; se a trela não o conseguir arrastar, por exemplo por cima de um desnível fundo, escorrega-te da mão {gc_tiere_leash_slip} depois do limite de tração.\n\n- O comprimento mínimo e máximo vão de 2 e 5 m (pele de veado) a 10 e 54,5 m (pele de alce, [[valheim.item.quality|qualidade]] 4); a dica mostra-os como comprimento.\n- Shift + roda do rato encurta a trela na mão até 1 m, e todas as zonas encolhem com ela. Encurtada, desgasta-se mais ao ser puxada e cede até ao comprimento normal nas ordens.\n- Se a trela rebentar, o animal escapou: não obedece a ninguém até o apanhares de novo com outra trela ou uma reparada.",
+    "aliases": [
+      "comprimento da trela",
+      "comprimento mínimo",
+      "comprimento máximo",
+      "limite de tração"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Carga da trela",
+    "short": "Com que força um animal puxa a trela: uma trela esticada demais perde esta durabilidade por verificação.",
+    "body": "Depende do tamanho, da força e do peso do animal: galinha 0,5, javali 1, lobo 1,5, Asksvin 2,5, alce 3, Lox 3,5, crias metade. Com [[gc.tierarten|GC_Tierarten]]: lagarto e lebre 0,5, veado 1,5, foca 2, urso 3, Vile 3,5. Só custa enquanto a trela estiver esticada para além do seu comprimento máximo ([[gc.tiere.length|comprimento da trela]]), e então a cada {gc_tiere_leash_interval}.\n\nOs animais de outras mods são estimados a partir dos seus dados de jogo; os administradores podem definir valores próprios na configuração (`AnimalRules`). Com o EpicLoot, o encantamento Carga da trela reduz o valor em passos de 0,5, no máximo até 0,5.",
+    "aliases": [
+      "carga da trela"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Bónus da trela",
+    "short": "Os animais numa trela têm mais saúde e danos: de +10 % (pele de veado) a +120 % (pele de alce, qualidade 4).",
+    "body": "Cada trela dá pelo menos 1,25 vezes a anterior, e cada nível de [[valheim.item.quality|qualidade]] um pouco mais; a dica da trela mostra o valor. O bónus aplica-se enquanto o animal estiver preso a uma trela eficaz ou [[gc.tiere.post|atado]] com ela, e soma-se aos bónus do [[gc.tiere.care|Cuidado de animais]]. A saúde sobe como saúde máxima real e a proporção da saúde atual mantém-se: prender, portanto, não cura.",
+    "aliases": [
+      "bónus da trela"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Ordens com a trela",
+    "short": "Com a trela na mão, o clique esquerdo envia o animal a um ponto e o clique direito fá-lo atacar um inimigo.",
+    "body": "Um animal só aceita ordens a partir do nível {gc_tiere_leash_cmd_level} ([[gc.tiere.leash_cmd_level|nível mínimo]]); depois de cada ordem há uma [[gc.tiere.leash_cmd_cooldown|pausa entre comandos]] de até {gc_tiere_leash_cmd_cooldown}. Enquanto seguras a trela dele, o aviso no animal mostra se está pronto.\n\n- Clique esquerdo: o animal vai até ao ponto apontado, no máximo até onde a trela o deixa andar à vontade, e espera aí. Pelo caminho não se distrai.\n- Clique direito: o animal ataca o alvo para onde olhas se for um inimigo (nem jogadores nem animais domados), no máximo a {gc_tiere_leash_chase} do animal e ao alcance da trela. Luta até o inimigo morrer ou ficar demasiado longe.\n\nCom um [[gc.tiere.whistle|apito de animais]], as ordens aplicam-se a todos os teus animais por perto. As crias só atacam enquanto [[gc.tierarten.species_young_fight|As crias lutam]] estiver ligado (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Atar",
+    "short": "E num poste, vedação ou muro ata lá o teu animal preso; a trela fica então no elemento como um nó.",
+    "body": "Com uma trela na mão, E no elemento ata o animal dela; sem trela na mão, ata todos os teus animais presos ao alcance. O animal fica no raio da sua trela e mantém o [[gc.tiere.leashbonus|bónus da trela]]. O nó da trela só perde durabilidade por danos diretos, um quarto deles, e pode ser reparado com o martelo; se for destruído, o animal fica livre e a trela partida fica no chão.\n\nRecuperas a trela com E no nó ou, com uma trela na mão, com E no animal atado; se vários animais estiverem no elemento, aparece uma seleção. Ela vai para um espaço livre da [[gc.tiere.leashbar|barra de trelas]], ou para a barra rápida se lá nenhuma trela prender ainda um animal.",
+    "aliases": [
+      "nó da trela"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Barra de trelas",
+    "short": "Cinco espaços extra à direita da barra rápida para trelas e apitos; Alt+1 a Alt+5 pega neles.",
+    "body": "Os espaços abrem-se com o [[gc.tiere.care|Cuidado de animais]] nos níveis 1, 20, 40, 60 e 75; se o Cuidado de animais estiver desligado, estão todos abertos. As trelas e os apitos cabem em qualquer espaço, mas só funcionam nos abertos: aí uma trela prende o seu animal, e Alt+número pega na trela ou no apito. Com a única trela da barra rápida, podes conduzir até seis animais.\n\n- Uma trela com animal não pode ser posta num espaço bloqueado. Se o teu Cuidado de animais descer, a trela fica onde está, mas o seu animal fica livre.\n- As trelas retiradas de um poste só vão para espaços abertos.\n- Quando morres, a barra vai para a sepultura. Ao recolheres a sepultura, cada peça volta ao seu antigo espaço; o que lá estiver entretanto vai para o teu inventário.\n\nArrasta trelas para dentro e para fora no ecrã do inventário; a bancada de trabalho também as repara aí. No inventário podes arrastar a barra pela margem, e a indicação no jogo acompanha-a; um duplo clique na margem volta a pô-la.",
+    "aliases": [
+      "barra de trelas",
+      "espaço de trela"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Apito de animais",
+    "short": "Com um apito na mão, o clique esquerdo e o direito aplicam-se de uma vez a todos os teus animais por perto.",
+    "body": "Há quatro apitos: boa madeira na [[valheim.station.workbench|bancada de trabalho]], ferro, o [[gc.walkuerentransport.whistle|apito da valquíria]] (só com o transporte da valquíria) e Flametal na [[valheim.station.forge|forja]]. O apito chega aos animais nas tuas trelas e a todos os [[gc.tiere.owner|teus próprios animais]] ao alcance: boa madeira 20 m, ferro 30 m, apito da valquíria 40 m, Flametal 50 m. O clique esquerdo envia-os para o alvo, distribuídos em círculo à volta dele; os animais sem trela ficam aí. O clique direito fá-los atacar todos; depois continuam como antes. A cada animal aplicam-se as regras das [[gc.tiere.commands|ordens]]; os animais presos e montados não ligam.\n\n- A [[gc.tiere.leash_cmd_cooldown|pausa entre comandos]] fica mais curta: boa madeira −5%, ferro −20%, apito da valquíria −35%, Flametal −50%.\n- Cada animal que obedece fica mais rápido durante 5 s (+3% a +25%), e entretanto a sua trela não sofre danos. Os [[gc.tiere.magic|encantamentos]] do apito só afetam animais à trela.\n- Depois de cada apito, o apito fica bloqueado durante 5 s.\n\nOs apitos funcionam a partir da barra rápida e dos espaços abertos da [[gc.tiere.leashbar|barra de trelas]]. Apitos de animais: {gc_tiere_leash_whistles}; precisam das trelas ligadas.",
+    "aliases": [
+      "apito de animais",
+      "apitos de animais",
+      "apito",
+      "apitos"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Crias na trela",
+    "short": "Porquinho, cria de lobo, cria de Lox, pinto, cria de Asksvin e cria de alce podem ser presos, atados e acariciados.",
+    "body": "Valheim não permite isso com crias; com esta mod elas seguem na trela como os adultos, com metade da [[gc.tiere.leashload|carga da trela]]. Se uma cria crescer na trela ou num poste, o adulto fica nela, incluindo o nome. Só atacam com [[gc.tierarten.species_young_fight|As crias lutam]] de GC_Tierarten; caso contrário recusam ordens de ataque.",
+    "aliases": [
+      "cria",
+      "crias"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Nível de criação",
+    "short": "O nível de um animal domesticado (Lvl a seguir ao nome) da criação e da experiência de combate; torna o animal mais forte para sempre.",
+    "body": "Uma cria recebe um nível aleatório entre ¾ da média dos pais e o nível do pai de nível superior, mais até 25 níveis do [[gc.tiere.care|Cuidado de animais]] do seu criador (os 25 completos a partir de Cuidado de animais 75). O criador é quem tiver dado à mãe a última comida que ela comeu, largada ou colhida; não precisa de estar presente no nascimento. Nos ovos, o nível já está guardado no ovo, e ovos de níveis diferentes não se empilham.\n\n- Por cada 10 níveis, um animal tem de forma permanente +4 % de saúde, +2 % de danos, +1 % de velocidade e um pouco mais de regeneração, mesmo sem jogadores por perto.\n- O nível continua a subir com a [[gc.tiere.animalxp|experiência animal]], até ao máximo de 150 ou, com [[gc.tierarten.maxlevel|GC_Tierarten]], ao da sua espécie.\n- Como parceiro conta o animal domesticado mais próximo da espécie, com [[gc.futterfolge.partner|GC_Futterfolge]] o melhor parceiro saciado.\n- Para testes, `gc_tierstufe` (consola, com devcommands) define o nível do animal sob a mira.",
+    "aliases": [
+      "nível de criação",
+      "nível do animal"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Experiência animal",
+    "short": "Os animais domesticados ganham experiência em combate e sobem de nível; é o mesmo nível que o da criação.",
+    "body": "Cada ataque que acerta num inimigo dá 1 de experiência, uma morte acrescenta {gc_tiere_care_xp_kill} vezes o nível da vítima (sem estrela 1, uma estrela 2, duas estrelas 3). Só contam monstros e animais selvagens, não bonecos de treino. Um nível custa tanto como nas [[valheim.skill.overview|habilidades]] de armas de Valheim (1 no nível 1, 178 no 50, 501 no 100, 920 no 150), e os animais aprendem {gc_tiere_care_xp_factor} tão depressa como lá; a definição de mundo de Valheim para habilidades também se aplica.\n\nAo subir de nível, aparece “Lvl X!” sobre o animal, e Alt+E mostra o progresso. As ilusões de Loki passam a sua experiência ao animal verdadeiro, as invocações não recebem nenhuma. Atualmente {gc_tiere_care_xp}; a experiência animal precisa do [[gc.tiere.care|Cuidado de animais]].",
+    "aliases": [
+      "experiência animal"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Selas",
+    "short": "Montar com trela e, com EpicLoot, selas encantadas cujos efeitos atuam na montada e no cavaleiro ao montar.",
+    "body": "Se montares o teu animal preso, a trela mantém-se e o [[gc.tiere.leashbonus|bónus da trela]] continua a funcionar; enquanto estás na sela, a trela não puxa, não se desgasta nem aceita ordens. Se outra pessoa montar, a trela é solta.\n\nCom o EpicLoot, as selas de Lox e de Asksvin e as [[gc.tierarten.bearsaddle|selas de urso]] sorteiam os efeitos de combate dos apitos (sem brilho nem velocidade de ataque) e efeitos próprios para a [[valheim.stat.stamina|energia]] da montada. Ao [[valheim.skill.ride|montar]], velocidade, saúde, proteção e energia atuam na montada, danos, elementos, roubo de vida e atordoamento nos teus golpes. Ao selar, o objeto da sela com o seu encantamento passa para o animal e volta quando a sela cai. As selas também caem como saque (0,5 % por criatura), e existem [[gc.tiere.unique|selas únicas]].",
+    "aliases": [
+      "sela",
+      "selas"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Trelas, apitos e selas encantados",
+    "short": "Com EpicLoot, trelas, apitos de animais e selas podem ser encantados; sorteiam efeitos próprios de animais em vez de efeitos de armas.",
+    "body": "Aplicam-se todos os caminhos do EpicLoot: encantar, aperfeiçoar, desencantar, sacrificar, runas e encaixes. Como saque, cai uma trela do bioma com 1 % por criatura, no Prado e na Floresta negra no máximo épica.\n\n- Trelas: efeitos para a trela (alcance, durabilidade, [[gc.tiere.leashload|carga da trela]] …), para o animal (danos, saúde, velocidade, mordidelas elementares, [[gc.tiere.obedience|Obediência]], [[gc.tiere.revive|Regresso]] …) e para ti. Funcionam enquanto a trela funciona e um animal está preso a ela; num nó, apenas Indestrutível e durabilidade.\n- [[gc.tiere.whistle|Apitos]]: apenas efeitos de combate para o animal, durante 5 s em cada animal que obedece ao apito.\n- [[gc.tiere.saddle|Selas]]: só funcionam ao montar.\n- Os danos e a velocidade de ataque do nível, da trela, dos encantamentos e da Pedra da alma são somados. A regeneração pára em combate, só o roubo de vida continua a funcionar. A proteção elementar funciona no máximo com 75 %.\n\nOs efeitos raros têm uma escala de estrelas própria e fixa: ★ mordida de fogo, de gelo, de veneno e de espírito, Trovoada, roubo de vida, Véu de engano, Dissuasão, Fúria de Fenrir e Cerdas douradas; ★★ Firme; ★★★ Regresso e Indestrutível. Sem EpicLoot, os encantamentos ficam guardados mas não fazem nada.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Peças únicas",
+    "short": "Trelas, apitos e selas lendários, míticos e ancestrais com efeitos especiais fixos, só com EpicLoot.",
+    "body": "Cada peça tem um nome da mitologia nórdica, como Gleipnir, Miragem de Loki ou Gjallarhorn, e efeitos fixos, muitos deles encontrados só aqui. O EpicLoot só a escolhe como saque ou ao encantar depois de teres derrotado o respetivo chefe, e apenas numa trela ou apito pelo menos tão bom como esse chefe exige, ou na sela correspondente. As trelas de espécie só funcionam na sua espécie, a de urso só enquanto [[gc.tierarten.species_tame_bjorn|os ursos forem domesticáveis]].\n\nPara testes, o comando de consola `gc_einzigartig` (com devcommands) coloca uma peça no inventário, por exemplo `gc_einzigartig gleipnir 4` para qualidade 4; sem argumentos lista todas as peças.",
+    "aliases": [
+      "trela de espécie"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Obediência",
+    "short": "Efeito EpicLoot de uma trela: enquanto te moves, o animal anda contigo e distrai-se menos facilmente.",
+    "body": "Com 100 %, o animal não ataca ninguém pelo caminho. Abaixo disso, ataca inimigos próximos com mais probabilidade do que distantes: a hipótese é (100 % − Obediência) × {gc_tiere_leash_chase} ÷ distância, sorteada de novo a cada 2 s. Enquanto andas, também deixa comida largada com a probabilidade da sua obediência. Quando paras, luta normalmente, e segue sempre uma ordem de ataque.",
+    "aliases": [
+      "Obediência"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Regresso",
+    "short": "Efeito EpicLoot raro de uma trela: um golpe fatal não mata o animal, apenas o faz cair inconsciente durante algum tempo.",
+    "body": "Enquanto está inconsciente, o animal fica invisível, imóvel, invulnerável e não é alvo para inimigos; não pode então ser montado nem preso. Depois levanta-se com a saúde cheia, mas a trela é solta. Prende-o de novo e o Regresso volta a funcionar. O efeito só é sorteado a partir de lendário, e quanto melhor a raridade, mais curta a inconsciência.",
+    "aliases": [
+      "Ressurgir",
+      "inconsciência"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Ilusões de Loki",
+    "short": "A trela mítica Miragem de Loki invoca uma ou duas ilusões do animal que lutam ao lado dele (só com EpicLoot).",
+    "body": "Quantas são é sorteado pelo EpicLoot uma única vez, quando a trela é criada. Uma ilusão é uma cópia do animal com as mesmas estrelas e o mesmo nome; segue-te e luta com os valores de animal da trela, não larga nada, não come nem se reproduz e não pode ser presa nem comandada. A sua experiência vai para o animal verdadeiro.\n\nUma ilusão morta regressa sozinha passados {gc_tiere_leash_loki} enquanto o animal estiver na trela. O tempo continua a correr na trela, mesmo que voltes a prender; Loki diz-te quanto demora quando prendes o animal e quando uma ilusão morre. Se a trela for solta, atada ou guardada, as ilusões desaparecem.",
+    "aliases": [
+      "Ilusões de Loki",
+      "Ilusão de Loki"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Ordens a partir do nível do animal",
+    "short": "Um animal só aceita ordens por clique de trelas e apitos a partir deste nível; atualmente a partir de {gc_tiere_leash_cmd_level}.",
+    "body": "Trata-se do [[gc.tiere.breedlevel|nível de criação]] mostrado como Lvl a seguir ao nome. Os animais criados herdam-no; os acabados de domesticar têm 0 e só sobem com a [[gc.tiere.animalxp|experiência animal]] em combate. O limite só se aplica enquanto o [[gc.tiere.care|Cuidado de animais]] estiver ligado; as ordens recusadas não iniciam pausa."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Pausa entre comandos",
+    "short": "Depois de uma ordem, um animal espera até {gc_tiere_leash_cmd_cooldown} antes de aceitar a seguinte.",
+    "body": "A pausa fica guardada no animal, pelo que também vale depois de voltares a prendê-lo e para outros jogadores. É 1 % mais curta por cada 2 níveis do animal, a partir do nível 200 não há pausa. Um [[gc.tiere.whistle|apito de animais]] encurta-a ainda mais, de −5 % (boa madeira) a −50 % (Metal Flamejante).",
+    "aliases": [
+      "pausa entre comandos"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Durabilidade das trelas",
+    "short": "Durabilidade base das trelas: a trela de pele de veado tem {gc_tiere_leash_durability}, cada melhor um múltiplo dessa.",
+    "body": "Pele de troll ×2, pele de lobo ×3, pele de Lox ×4, pele de escamas ×5, pele de Asksvin ×6, pele de alce ×8. Cada nível de [[valheim.item.quality|qualidade]] acrescenta metade da durabilidade base, pelo que a qualidade 4 tem 2,5 vezes mais. Só perde durabilidade uma trela esticada demais ([[gc.tiere.length|comprimento da trela]]) ou um nó que é atingido diretamente; a [[valheim.station.workbench|bancada de trabalho]] repara trelas, o martelo repara nós."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Hesitação ao arrancar",
+    "short": "Quando começas a andar, um animal numa trela hesita um pouco antes de seguir: até {gc_tiere_care_delay}, consoante o seu nível.",
+    "body": "O tempo de hesitação é sorteado de novo de cada vez; entretanto o animal continua a vaguear, e a trela puxa como sempre. Quanto mais alto o [[gc.tiere.breedlevel|nível]] do animal, menos tempo hesita; a partir do nível {gc_tiere_care_delay_level}, segue de imediato. Um novo tempo de hesitação só surge depois de ficares parado um instante. Sem Cuidado de animais, nenhum animal hesita."
+  },
+  "gc.tiere.ride": {
+    "title": "Combate a cavalo",
+    "short": "O clique esquerdo, o direito e o do meio fazem a tua montada atacar, A/D vira-a no sítio. Atualmente {gc_tiere_ride}.",
+    "body": "Em Lox, Asksvin, urso e [[gc.tierarten.unbjorn|Vile]]: o **clique esquerdo** é um ataque leve, o **clique direito** um ataque pesado, o **botão do meio do rato** um terceiro, contra o inimigo para que olhas, caso contrário na direção do teu olhar. O urso e o Vile mordem, saltam com um impacto e golpeiam com as garras, o Lox morde e pisa (não tem um terceiro ataque), o Asksvin morde, salta sobre o alvo e dá cabeçadas. Cada ataque tem o tempo de recarga do animal e custa energia da montada: leve {gc_tiere_ride_stamina}, pesado {gc_tiere_ride_stamina_heavy} de 240. A sela Hildisvíni (montada de guerra) ataca sem energia e fica pronta de novo duas vezes mais depressa.\n\n**A/D** vira a montada no sítio quando parada e dirige-a em movimento; W, S e correr ficam como em Valheim; só se desmonta com E, os botões do rato, saltar e desviar já não te derrubam. Montados, o urso e o Vile são {gc_tiere_ride_bear_speed} % mais rápidos e viram {gc_tiere_ride_bear_turn} vezes mais depressa; o Lox continua pesado.\n\nDesligado: como em Valheim, o clique esquerdo, o botão do meio do rato, saltar e desviar fazem desmontar e o botão direito do rato vira o animal.",
+    "aliases": [
+      "combate a cavalo",
+      "combate montado"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Comedouros",
+    "short": "Parte do GC_Tiere: comedouros em três tamanhos para comida de animais, de onde os animais com fome comem e que se reabastecem a partir de baús.",
+    "body": "Um [[gc.futtertrog.trough|comedouro]] é um baú só para comida de animais. Os animais com fome por perto comem dele como se a comida estivesse no chão, tanto os domesticados como os selvagens que estão a ser domesticados ([[valheim.tame.taming|domesticação]]). A comida no chão tem prioridade. Um comedouro reabastece-se com a mesma comida a partir de [[gc.futtertrog.refill|baús próximos]].\n\nCom [[gc.tiere|GC_Tiere]], quem pôs lá a comida recebe a experiência por alimentar ([[gc.tiere.care|Cuidado de animais]]); com [[gc.futterfolge|GC_Futterfolge]], a sua ordem também vale no comedouro; com [[gc.tierarten|GC_Tierarten]], também o urso, o lagarto, o veado, a lebre e a foca comem dele.\n\nTodos os valores são [[gc.serverrules|regras do servidor]]. Os comedouros pertencem ao [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|nível]] 5 “GC”) e podem ser desligados aí em separado; o servidor e todos os jogadores precisam da mod.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Comedouro",
+    "short": "Baú só para comida de animais, de onde os animais com fome comem: pequeno e médio 2 lugares cada, grande 4.",
+    "body": "Constróis com o martelo em mobília, na [[valheim.station.workbench|bancada de trabalho]]. E abre-o como um baú. Só cabe o que algum animal come: carne, peixe, bagas, cogumelos, legumes, sementes, mel e assim por diante; recusa tudo o resto, também ao empilhar tudo e com o empilhamento automático do ValheimPlus.\n\n**Tamanhos:** Os animais pequenos só chegam ao comedouro pequeno, os médios também ao médio, os grandes a todos ([[gc.futtertrog.sizematch]]).\n- pequeno, uma manjedoura de madeira sobre um tabuleiro: para todos os animais; 10 madeira, 2 lugares\n- médio, meio barril com aros de cobre sobre cunhas: para animais médios e grandes; 10 madeira fina, 3 cobre, 2 lugares\n- grande, dois meios barris com aros de ferro sobre cavaletes de madeira: só para animais grandes; 10 madeira fina, 4 pregos de bronze, 4 lugares\n\n**Comer:** Um animal com fome que não encontra comida no chão procura o comedouro mais próximo dentro do seu alcance ([[gc.futtertrog.search]]) que tenha algo que ele coma e a que um caminho conduza. Vai até lá, come uma peça e fica saciado como com comida do chão: domesticação, acasalamento e [[valheim.tame.breeding|criação]] funcionam como de costume. Não come objetos fixados ([[gc.schloesser.itemlock|cadeados]]) e, enquanto alguém tiver o comedouro aberto, espera. Os animais numa [[gc.tiere.leash|trela]] ou num [[gc.tiere.post|poste]] só vão a comedouros que consigam alcançar aí.\n\n**Multijogador:** A peça é sempre retirada pelo jogo a quem o comedouro pertence nesse momento, e só depois o animal come; assim nada se duplica e nada se perde.",
+    "aliases": [
+      "comedouro",
+      "comedouros",
+      "Comedouro pequeno",
+      "Comedouro médio",
+      "Comedouro grande"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Comedouros",
+    "short": "Regra do servidor para os comedouros, agora {gc_futtertrog_enabled}. Desligado: já não se podem construir, os existentes são baús normais.",
+    "body": "Se esta [[gc.serverrules|regra do servidor]] estiver desligada, todos os [[gc.futtertrog.trough|comedouros]] desaparecem do martelo. Os que já estão construídos ficam e mantêm o conteúdo, mas são baús normais: os animais não comem deles, nada é reabastecido e cabe lá tudo.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "O tamanho do animal corresponde ao comedouro",
+    "short": "Regra do servidor, agora {gc_futtertrog_sizematch}: um animal come no comedouro do seu tamanho e em todos os mais pequenos.",
+    "body": "Enquanto esta [[gc.serverrules|regra do servidor]] estiver ligada, nem todos os animais chegam a todos os [[gc.futtertrog.trough|comedouros]]: cada um come no comedouro do seu tamanho e em todos os mais pequenos.\\n- **animais pequenos** só no comedouro pequeno: galinhas, lebres, lagartos e todas as crias até crescerem (pintainhos, leitões, cachorros, crias de Lox, crias de urso)\\n- **animais médios** no pequeno e no médio: javalis, lobos, veados, focas\\n- **animais grandes** nos três: Lox, Asksvin, ursos, Viles\\n\\nOs animais de outras mods são classificados pelo seu tamanho corporal. Com a regra desligada, todos os animais comem em todos os comedouros.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Alcance de visão dos animais",
+    "short": "A que distância um animal com fome vê um comedouro: {gc_futtertrog_search} vezes o raio do Valheim para comida.",
+    "body": "No Valheim, cada animal procura comida dentro do seu próprio raio, de 10 em 10 segundos enquanto tem fome. Com 1 vê um [[gc.futtertrog.trough|comedouro]] tão longe como a comida no chão; mais permite-lhe encontrar comedouros mais afastados. Com a [[gc.futterfolge.enabled|ordem de alimentação]], o alcance desta soma-se para os animais domesticados, e a sua ordem também vale no comedouro: os animais de classe superior da mesma espécie que chegam ao comedouro recebem primeiro uma peça cada. O veado, a lebre e a foca com [[gc.tierarten|GC_Tierarten]] procuram em 10 m vezes este valor. Tem de haver sempre um caminho até lá. Esta definição é uma [[gc.serverrules|regra do servidor]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Reabastecer a partir de baús",
+    "short": "Os comedouros reabastecem-se com a mesma comida de 10 em 10 segundos a partir de baús até {gc_futtertrog_refillrange}. Agora {gc_futtertrog_refill}.",
+    "body": "Cada lugar de um [[gc.futtertrog.trough|comedouro]] memoriza a sua comida. Quando os animais o esvaziam, volta a encher-se exatamente com essa comida até a pilha estar cheia, a partir de baús ao alcance ([[gc.futtertrog.refillrange]]), o mais próximo primeiro. Se tirares tudo de um lugar tu mesmo, ele esquece a sua comida; se puseres lá outra coisa, memoriza essa.\n\nFicam intocados os objetos fixados ([[gc.schloesser.itemlock|cadeados]]), os baús com o [[gc.schloesser.chestlock|cadeado de automatização]], os baús que alguém tenha abertos, outros comedouros, carroças e navios, os baús privados de outros e os baús em zonas protegidas onde o construtor do comedouro não tem acesso. A alimentação conta para quem pôs por último esse tipo, caso contrário para o construtor ([[gc.tiere.care|Cuidado de animais]]). Esta definição é uma [[gc.serverrules|regra do servidor]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Raio dos baús",
+    "short": "Os comedouros reabastecem-se a partir de baús até {gc_futtertrog_refillrange} à sua volta.",
+    "body": "Esta [[gc.serverrules|regra do servidor]] aplica-se ao [[gc.futtertrog.refill|reabastecimento]] de todos os comedouros, medido do centro do comedouro até ao baú, de 2 a 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Uma unidade fica no baú",
+    "short": "Ao reabastecer, fica uma peça de cada tipo em cada baú. Agora {gc_futtertrog_keepone}.",
+    "body": "Assim o baú continua a saber o que lhe pertence, e empilhar tudo e ordenar voltam a pôr lá o tipo, como em [[gc.kisten.keepone|uma peça fica no baú]] do GC_Kisten. Uma peça fixada desse tipo conta como essa. Esta definição é uma [[gc.serverrules|regra do servidor]] para o [[gc.futtertrog.refill|reabastecimento]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Donos de animais",
+    "short": "Cada animal domado tem um dono; trela, apito e pedra da alma só funcionam nos teus animais e nos da tua guilda.",
+    "body": "Um animal pertence a quem o domou com a sua comida; uma cria, ao criador. Qualquer pessoa pode alimentá-lo e fazer-lhe festas e assim ganha afeto, no máximo 100 por jogador e animal.\n\n- Alimentar dá 5, fazer festas 10, com as pausas do [[gc.tiere.care|Cuidado de animais]].\n- Aos 100, o animal passa a pertencer ao novo amigo. Quando o dono cuida dele, o afeto de todos os outros desce.\n- Enquanto o dono está offline, nada muda. Os membros da guilda dele podem usar o animal, mas nunca ficam com ele.\n- Um animal com [[gc.seelenstein|pedra da alma]] não pode ser conquistado; pertence a quem o invoca.\n- Alt+Shift+E num animal teu oferece-o ao jogador ao teu lado.\n\nO dono aparece no animal, Alt+E mostra o afeto. /gc_tiere no chat lista os teus animais. Donos de animais: {gc_tiere_owner}.",
+    "aliases": [
+      "Donos de animais"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

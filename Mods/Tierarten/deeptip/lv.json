@@ -1,0 +1,198 @@
+{
+  "$locale": "lv",
+  "gc.tierarten": {
+    "title": "Dzīvnieku sugas un segli",
+    "short": "Maksimālā pakāpe katrai sugai, zvaigznes dzimstot, vairāk laupījuma, vairāk pieradināmu dzīvnieku, lāčuki, Vile un lāču segli.",
+    "body": "Modifikācija paplašina [[gc.tiere|GC_Tiere]] un tai ir vajadzīga. Katra suga saņem savu [[gc.tierarten.maxlevel|maksimālo pakāpi]], mazuļiem ir neliela iespēja saņemt [[gc.tierarten.stars|vienu zvaigzni vairāk]], un dzīvnieki ar pakāpi atstāj [[gc.tierarten.loot|vairāk laupījuma]]. Pēc izvēles var pieradināt [[gc.tierarten.species_tame_bjorn|lāci]], [[gc.tierarten.species_tame_neck|neku]], [[gc.tierarten.species_tame_deer|stirnu]], [[gc.tierarten.species_tame_hare|zaķi]] un [[gc.tierarten.species_tame_seal|roni]], katram ar saviem mazuļiem ([[gc.tierarten.bearcub|lāčuks]] un [[gc.tierarten.young|citi]]); lācim pievienojas [[gc.tierarten.unbjorn|Vile]] un [[gc.tierarten.bearsaddle|segli]]. Turklāt [[gc.tierarten.species_young_fight|mazuļi var cīnīties]], un pieradināti dzīvnieki ievēro [[gc.tierarten.peace|mieru pret savu sugu]].\n\nVisas vērtības ir [[gc.serverrules|servera noteikumi]]. [[gc.kern.stufe|Pakāpe]] 5 “GC”; kamēr pavadas vai Dzīvnieku kopšana ir ieslēgtas, modifikācija [[gc.kern.bossscale|priekšnieku progresijai]] pieskaita 5 % par katru priekšnieku.",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "Maksimālā pakāpe katrai sugai",
+    "short": "Līdz šai pakāpei dzīvnieks paaugstinās ar audzēšanu un pieredzi: loks un Vile 300, vilks un lācis 200, pārējie 150.",
+    "body": "Robeža attiecas uz [[gc.tiere.breedlevel|vaislas pakāpi]] dzimstot un olās, uz paaugstināšanos ar [[gc.tiere.animalxp|dzīvnieku pieredzi]] un uz testa komandu `gc_tierstufe`; mazuļi skaitās savai sugai. Augstākas pakāpes padara dzīvnieku stiprāku, bet tikai lēni, skat. [[gc.tierarten.species_cap]]. Pašlaik spēkā:\n\n- Vilks {gc_tierarten_species_max_wolf}, loks {gc_tierarten_species_max_lox}, mežacūka {gc_tierarten_species_max_boar}, vista {gc_tierarten_species_max_hen}\n- Asksvin {gc_tierarten_species_max_asksvin}, alnis {gc_tierarten_species_max_moose}, lācis {gc_tierarten_species_max_bjorn}, Vile {gc_tierarten_species_max_unbjorn}\n- Neks {gc_tierarten_species_max_neck}, stirna {gc_tierarten_species_max_deer}, zaķis {gc_tierarten_species_max_hare}, ronis {gc_tierarten_species_max_seal}, citi dzīvnieki {gc_tierarten_species_max_other}",
+    "aliases": [
+      "maksimālā pakāpe"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "Robeža savai pakāpei + kopējam",
+    "short": "Bonusiem pusi no dzīvnieka pakāpes un kopēja Dzīvnieku kopšanu kopā ņem ne vairāk kā līdz šeit; pašlaik {gc_tierarten_species_cap}.",
+    "body": "Kopējs ir pavadā vesta dzīvnieka turētājs, citādi spēlētājs ar augstāko [[gc.tiere.care|Dzīvnieku kopšanu]] tuvumā. Jo augstāka paša dzīvnieka [[gc.tiere.breedlevel|vaislas pakāpe]], jo mazāk pievieno kopējs: ar robežu 150 un dzīvnieka pakāpi 300 viņš nepievieno neko. Visi pakāpju bonusi ir rēķināti ar 5/12, lai augstas pakāpes nekļūtu pārāk spēcīgas; [[gc.tiere.leashbonus|pavadas bonuss]] tiek pieskaitīts neatkarīgi no tā."
+  },
+  "gc.tierarten.species_star1": {
+    "title": "Zvaigznes iespēja 0 → 1",
+    "short": "Iespēja, ka mazulis vai ola bez zvaigznes tomēr saņem vienu; pašlaik {gc_tierarten_species_star1}.",
+    "body": "Tiek izmesta katrā dzimšanā un olu dējot. Audzētājs par to uzzina ar ziņojumu. Vairāk: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star2": {
+    "title": "Zvaigznes iespēja 1 → 2",
+    "short": "Iespēja, ka mazulis vai ola ar vienu zvaigzni saņem divas; pašlaik {gc_tierarten_species_star2}.",
+    "body": "Attiecas uz mazuļiem mātēm ar vienu zvaigzni, arī uz olām dējot. Audzētājs saņem ziņojumu. Vairāk: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.stars": {
+    "title": "Zvaigznes dzimstot",
+    "short": "Mazuļi manto līdz divām mātes zvaigznēm; trīs līdz piecas zvaigznes ir tikai ar lielu veiksmi un spēcīgiem vecākiem.",
+    "body": "Valheim mazulim dod mātes zvaigznes, bet droši tiek mantotas ne vairāk kā divas. Ja mātei to nav, mazulis ar iespēju {gc_tierarten_species_star1} saņem vienu; ja viņai ir viena, ar iespēju {gc_tierarten_species_star2} saņem divas.\n\n**Trīs līdz piecas zvaigznes** ir ļoti retas, un tām tiek ņemti vērā abi vecāki: māte un partneris ar visvairāk zvaigznēm, kas bija tuvumā, kad viņa kļuva grūta. Ja abiem jau ir tik daudz zvaigžņu, cik jāsaņem mazulim, iespēja ir {gc_tierarten_species_star3} uz trim, {gc_tierarten_species_star4} uz četrām un {gc_tierarten_species_star5} uz piecām zvaigznēm; citādi tas saņem mazāk. Par katru vecāku, kuram trūkst vienas zvaigznes, iespēja samazinās līdz piektdaļai; ja trūkst divu, līdz piecdesmitdaļai.\n\nVisas šīs iespējas pieaug ar audzētāja [[gc.tiere.care|Dzīvnieku kopšanu]] (audzētājs ir tas, kura barību māte ēda pēdējo): divkāršas no pakāpes 50, {gc_tierarten_species_star_skill} reizes no pakāpes 75. Tās arī divkāršojas par katrām 100 pakāpēm, kas mazulim ir dzimstot ([[gc.tiere.breedlevel|vaislas pakāpe]]). Abi tiek reizināti, neviena iespēja nepārsniedz 100 %. Olām izmet dējot. Ja mazulis piedzimst ar vairāk zvaigznēm, nekā gaidīts, audzētājs saņem ziņojumu, citādi tuvākais spēlētājs līdz 30 m. Trīs līdz piecas zvaigznes iespējamas arī pasaulē: [[gc.tierarten.species_wild_stars]]. Ko zvaigznes dod: [[valheim.tame.breeding]].\n\nZvaigznes padara šo sugu dzīvnieku lielāku, mērot pret tā paša izmēru, savvaļas un pieradinātu un arī kā mazuli: viena zvaigzne 5 %, divas 15 %, trīs 30 %, četras 50 %, piecas 75 %; krāsa mainās līdzi. Krāsa ar zvaigznēm iet pa noteiktu ceļu: katra zvaigzne padara kažoku bagātāku, no divām zvaigznēm tas kļūst arvien sarkanāks, ar piecām tas ir pilnīgi sarkans un draudīgs. Visām pārējām būtnēm viena un divas zvaigznes paliek kā Valheim, no trim spēkā tas pats ceļš uz sarkano. Ar komandu ir līdz 15 zvaigznēm: no sešām liela josla augšā rāda dzīvības kā priekšniekam, krāsa iet no dzeltenas caur zaļu, tirkīza un zilu līdz rozā, un ar 15 dzīvnieks ir divreiz lielāks nekā ar piecām. Dzīvības un bojājums turpina augt ar katru pakāpi. Virs dzīvību joslas redzamas visas zvaigznes."
+  },
+  "gc.tierarten.loot": {
+    "title": "Vairāk laupījuma pēc pakāpes",
+    "short": "Dzīvnieks no vaislas pakāpes 50 mirstot ar 50 % iespēju atstāj divkāršu laupījumu, no pakāpes 300 trīskāršu.",
+    "body": "Tiek ņemta vērā [[gc.tiere.breedlevel|vaislas pakāpe]]. Valheim zvaigznes tiek pieskaitītas kā parasti; katram laupījuma ierakstam krīt ne vairāk kā 100 gabalu."
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "Mazuļi cīnās",
+    "short": "Pieradināti mazuļi uzbrūk ienaidniekiem kā pieaugušie, arī pēc pavadas un svilpes pavēles. Pašlaik {gc_tierarten_species_young_fight}.",
+    "body": "Attiecas uz Sivēnu, Vilcēnu, Loksa teļu, Asksvin mazuli, Aļņa teļu un [[gc.tierarten.bearcub|lāčuku]], nevis uz cāļiem. Tie nodara {gc_tierarten_species_young_damage} no tādas pašas pakāpes pieauguša dzīvnieka bojājuma, bet patur mazuļa dzīvības un ātrumu. Tie nekad neuzbrūk spēlētājiem vai pieradinātiem dzīvniekiem. Atslēgts: tie nemeklē ienaidniekus un noraida uzbrukuma pavēles.",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "Maksimālā pakāpe vilkam",
+    "short": "Līdz šai pakāpei vilki un vilcēni paaugstinās ar audzēšanu un pieredzi; pašlaik {gc_tierarten_species_max_wolf}.",
+    "body": "Noklusējums 200, vairāk nekā lielākajai daļai dzīvnieku. Ko augstāka pakāpe dod: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "Maksimālā pakāpe loksam",
+    "short": "Līdz šai pakāpei loki un loksa teļi paaugstinās ar audzēšanu un pieredzi; pašlaik {gc_tierarten_species_max_lox}.",
+    "body": "Noklusējums 300, kopā ar Vile augstākā robeža. Ko augstāka pakāpe dod: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "Maksimālā pakāpe mežacūkai",
+    "short": "Līdz šai pakāpei mežacūkas un sivēni paaugstinās ar audzēšanu un pieredzi; pašlaik {gc_tierarten_species_max_boar}.",
+    "body": "Noklusējums 150. Ko augstāka pakāpe dod: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "Maksimālā pakāpe vistai",
+    "short": "Līdz šai pakāpei vistas un cāļi paaugstinās ar audzēšanu un pieredzi; pašlaik {gc_tierarten_species_max_hen}.",
+    "body": "Noklusējums 150. Olas pakāpe jau dējot tiek ierobežota ar šo vērtību. Ko augstāka pakāpe dod: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "Maksimālā pakāpe asksvin",
+    "short": "Līdz šai pakāpei asksvin un to mazuļi paaugstinās ar audzēšanu un pieredzi; pašlaik {gc_tierarten_species_max_asksvin}.",
+    "body": "Noklusējums 150. Ko augstāka pakāpe dod: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "Maksimālā pakāpe alnim",
+    "short": "Līdz šai pakāpei alņi un aļņu teļi paaugstinās ar audzēšanu un pieredzi; pašlaik {gc_tierarten_species_max_moose}.",
+    "body": "Noklusējums 150. Ko augstāka pakāpe dod: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "Maksimālā pakāpe Vile",
+    "short": "Līdz šai pakāpei Vile paaugstinās ar pieredzi; pašlaik {gc_tierarten_species_max_unbjorn}.",
+    "body": "Noklusējums 300. [[gc.tierarten.unbjorn|Vile]] rodas tikai no lāča, patur tā pakāpi un pēc tam turpina augt ar cīņām; mazuļu tam nav. Ko augstāka pakāpe dod: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "Maksimālā pakāpe citiem dzīvniekiem",
+    "short": "Līdz šai pakāpei paaugstinās visi pārējie pieradinātie dzīvnieki, arī no citām modifikācijām; pašlaik {gc_tierarten_species_max_other}.",
+    "body": "Noklusējums 150. Ko augstāka pakāpe dod: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "Lāči pieradināmi",
+    "short": "Lāčus var pieradināt, vest pavadā un jāt, tiem ir mazuļi, un tie var pārvērsties par Vile. Pašlaik {gc_tierarten_species_tame_bjorn}.",
+    "body": "Lāči ēd Medu un jebkāda veida jēlu gaļu, ne ogas. Tāpat kā [[valheim.tame.taming|pieradināšanā]] Valheim tiem vajag 30 minūtes būt paēdušiem un bez bailēm, ar [[gc.tiere.care|Dzīvnieku kopšanu]] mazāk. Tiek ņemta vērā arī pēdējā apēstā barība: Medus pieradina divreiz ātrāk (15 minūtes), Loksu gaļa pusotru reizi ātrāk (20 minūtes); Loksu gaļa tā palīdz visiem gaļēdājiem, arī vilkam. Pieradināti lāči ievēro [[gc.tierarten.peace|mieru]] ar savvaļas lāčiem, līdz tie uzbrūk vai tu to pavēli. Maksimālā pakāpe {gc_tierarten_species_max_bjorn}.\n\n- [[gc.tierarten.bearcub|Lāčuki]] no audzēšanas\n- Puvusi gaļa pārvērš lāci par [[gc.tierarten.unbjorn|Vile]]\n- [[gc.tierarten.bearsaddle|Lāča un Vile segli]] pie kalves\n\nAtslēgts (noklusējums): lāči uzvedas kā Valheim, un seglus nevar izgatavot."
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "Neki pieradināmi",
+    "short": "Neki ēd Jēlu zivi, un tos var pieradināt 30 minūtēs, vest pavadā un audzēt. Pašlaik {gc_tierarten_species_tame_neck}.",
+    "body": "Iemet Jēlu zivi viņu tuvumā (ne tālāk kā 10 m): kamēr neks ir izsalcis un tur guļ zivs, tas no tevis nebēg un nebīstas uguns, bet iet ēst. Pēc tam tas atkal ir bikls, bet pieradināšana turpinās arī tam bēgot. Nepieej tuvāk par 6 m, citādi tas uzbrūk un pieradināšana apstājas. Paēdis tas kļūst pieradināts 30 minūtēs, ar [[gc.tiere.care|Dzīvnieku kopšanu]] ātrāk; pieradināts tas vairs nekad nebēg. Pieradinātiem nekiem ir [[gc.tierarten.young|mazuļi]] (jaunie neki), un tos var vest pavadā kā jebkuru pieradinātu dzīvnieku. Maksimālā pakāpe {gc_tierarten_species_max_neck}. Atslēgts (noklusējums): kā Valheim."
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "Stirnas pieradināmas",
+    "short": "Stirnas ēd ogas un sēnes no zemes, un tās var pieradināt, vest pavadā un audzēt. Pašlaik {gc_tierarten_species_tame_deer}.",
+    "body": "Barība: Avenes, Mellenes un Sēne. Stirnas bēg no tevis: noliec barību un turi distanci, tad tās to apēd 10 m rādiusā un kļūst pieradinātas 30 minūtēs, ar [[gc.tiere.care|Dzīvnieku kopšanu]] ātrāk. Pieradinātas tās vairs nebēg, izsalkušas pašas meklē barību un tām ir [[gc.tierarten.young|stirnēni]]. Uzbrukt tās nevar, uzbrukuma pavēles tās noraida. Maksimālā pakāpe {gc_tierarten_species_max_deer}. Atslēgts (noklusējums): kā Valheim."
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "Zaķi pieradināmi",
+    "short": "Zaķi ēd Jotuna pūkas un burkānus no zemes, un tos var pieradināt, vest pavadā un audzēt. Pašlaik {gc_tierarten_species_tame_hare}.",
+    "body": "Barība: Jotuna pūkas un burkāni, gan pieradināšanai, gan audzēšanai. Zaķi dzīvo [[valheim.biome.mistlands|Miglainajās zemēs]] un bēg no tevis: noliec barību un turi distanci, tad tie to apēd 10 m rādiusā un kļūst pieradināti, ar Jotuna pūkām 30 minūtēs, ar burkāniem uz pusi lēnāk 60 minūtēs, ar [[gc.tiere.care|Dzīvnieku kopšanu]] ātrāk. Pieradināti tie vairs nebēg un tiem ir [[gc.tierarten.young|zaķēni]]; uzbrukt tie nevar. Maksimālā pakāpe {gc_tierarten_species_max_hare}. Atslēgts (noklusējums): kā Valheim."
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "Roņi pieradināmi",
+    "short": "Dziļo Ziemeļu roņi ēd Jēlu zivi no zemes, un tos var pieradināt, vest pavadā un audzēt. Pašlaik {gc_tierarten_species_tame_seal}.",
+    "body": "Roņi dzīvo [[valheim.biome.deepnorth|Dziļajos Ziemeļos]] un bēg no tevis: noliec zivi un turi distanci, tad tie to apēd 10 m rādiusā un kļūst pieradināti 30 minūtēs, ar [[gc.tiere.care|Dzīvnieku kopšanu]] ātrāk. Pieradināti tie vairs nebēg un tiem ir [[gc.tierarten.young|roņu mazuļi]]; uzbrukt tie nevar. Maksimālā pakāpe {gc_tierarten_species_max_seal}. Atslēgts (noklusējums): kā Valheim."
+  },
+  "gc.tierarten.bearcub": {
+    "title": "Lāčuks",
+    "short": "Pieradinātu lāču mazulis: trešdaļa lieluma, trešdaļa dzīvību; pēc 100 minūtēm tas ir lācis.",
+    "body": "Pieradinātiem, paēdušiem lāčiem ir mazuļi kā loksam, kamēr [[gc.tierarten.species_tame_bjorn|lāči ir pieradināmi]]. Lāčuks manto savu [[gc.tiere.breedlevel|vaislas pakāpi]] kā jebkurš dzīvnieks, to var vest pavadā un, kamēr ir ieslēgts [[gc.tierarten.species_young_fight|Mazuļi cīnās]], tas cīnās ar {gc_tierarten_species_young_damage} no lāča bojājuma. Kad tas izaug, pakāpe, vārds un pavada paliek.",
+    "aliases": [
+      "lāčuks",
+      "lāčuki"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "Vile (Unbjørn)",
+    "short": "Ja lācis apēd Puvušu gaļu, tas pēc 30 minūtēm parasti no tās nomirst; tikai citādi tas pārvēršas par Vile, pieradinātu vai savvaļas.",
+    "body": "Tas notiek tikai, kamēr [[gc.tierarten.species_tame_bjorn|lāči ir pieradināmi]]. Ar iespēju {gc_tierarten_species_unbjorn_death} lācis gaļu nepārdzīvo: tas mirst kā cīņā un atstāj savu laupījumu. Citādi tas pārvēršas: pakāpe, zvaigznes, vārds, pavada, stabs un pieradināšanas statuss paliek; lāča segli nokrīt, un spēlētāji līdz 40 m saņem ziņojumu. Ja neviena nav tuvumā, lācis pārvēršas, tiklīdz tā apkārtne atkal tiek ielādēta. Pieradināts Vile pats uzbrūk visam savvaļas, bet nekad spēlētājiem vai pieradinātiem dzīvniekiem. Vile ēd Medu un gaļu kā lāči, tos nevar pieradināt, un tiem nav mazuļu; to maksimālā pakāpe ir {gc_tierarten_species_max_unbjorn}, un uz tiem jāj ar [[gc.tierarten.bearsaddle|Vile segliem]].",
+    "aliases": [
+      "Unbjørn",
+      "Unbjorn"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "Lāča segli",
+    "short": "Segli pieradinātiem lāčiem un Vile, izgatavo pie kalves un tikai, kamēr lāči ir pieradināmi; jāj kā uz loksa.",
+    "body": "- Lāča segli: 5 Lāča āda, 10 Bronza\n- Vile segli: 5 Vile krūškurvis, 5 Lāča āda, 20 Melnmetāls\n\nUzliec seglus pieradinātam lācim vai Vile; tad E ar to jāj, pat ja tu skaties uz ķermeni, nevis seglus. Ar pavadu rokā E paliek pie pavadas. Ja apseglots lācis pārvēršas par Vile, segli nokrīt. Ar EpicLoot abus var apburt kā visus [[gc.tiere.saddle|seglus]].",
+    "aliases": [
+      "Lāča segli",
+      "Vile segli"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "Jauno sugu mazuļi",
+    "short": "Pieradinātām stirnām, zaķiem, roņiem un nekiem ir mazuļi: stirnēns, zaķēns, roņa mazulis un jaunais neks.",
+    "body": "Mazuļi ir uz pusi mazāki ar pusi dzīvību un izaug par dzīvnieku 50 minūtēs, zaķēns 25; tie ir pieradināti kā to vecāki. Audzē tikai, kamēr suga ir pieradināma, un [[gc.tiere.breedlevel|vaislas pakāpi]] tie manto kā jebkurš dzīvnieks. Vest pavadā tos var kā visus [[gc.tiere.young|mazuļus]].",
+    "aliases": [
+      "stirnēns",
+      "zaķēns",
+      "roņa mazulis",
+      "jaunais neks"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "Trīs zvaigznes no audzēšanas",
+    "short": "Iespēja uz mazuli ar trim zvaigznēm, ja abiem vecākiem ir trīs; pašlaik {gc_tierarten_species_star3}.",
+    "body": "Ja vecākam trūkst vienas zvaigznes, iespēja samazinās līdz piektdaļai; ja trūkst divu, līdz piecdesmitdaļai. Vairāk: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star4": {
+    "title": "Četras zvaigznes no audzēšanas",
+    "short": "Iespēja uz mazuli ar četrām zvaigznēm, ja abiem vecākiem ir četras; pašlaik {gc_tierarten_species_star4}.",
+    "body": "Diviem vecākiem ar trim zvaigznēm ir viena divdesmitā daļa no tās. Vairāk: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star5": {
+    "title": "Piecas zvaigznes no audzēšanas",
+    "short": "Iespēja uz mazuli ar piecām zvaigznēm, ja abiem vecākiem ir piecas; pašlaik {gc_tierarten_species_star5}.",
+    "body": "Diviem vecākiem ar četrām zvaigznēm ir viena divdesmitā daļa no tās. Vairāk: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "Trīs līdz piecas zvaigznes pasaulē",
+    "short": "Kas pasaulē parādās ar divām zvaigznēm, tam ar iespēju {gc_tierarten_species_wild_stars} ir trīs.",
+    "body": "Attiecas uz visiem dzīvniekiem un ienaidniekiem, izņemot priekšniekus, kad tie parādās pasaulē (nevis audzējot). Katram desmitajam no tiem ar trim zvaigznēm ir četras, katram desmitajam no tiem piecas. Valheim rēķina ar zvaigznēm: dzīvības reiz zvaigznes plus viens, bojājums plus 50 % par zvaigzni, laupījums reiz zvaigznes plus viens; ienaidniekam ar piecām zvaigznēm tātad ir seškārtīgas dzīvības, trīsarpus kārtīgs bojājums un seškārtīgs laupījums. Vairāk: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "Dzīvnieku kopšana un zvaigznes",
+    "short": "Dzīvnieku kopšana 75 pavairo visas zvaigžņu iespējas no audzēšanas {gc_tierarten_species_star_skill} reizes.",
+    "body": "No Dzīvnieku kopšanas 50 visas zvaigžņu iespējas no audzēšanas divkāršojas, no 75 spēkā šis koeficients; neviena iespēja nepārsniedz 100 %. Tiek ņemts vērā audzētājs, proti, tas, kura barību māte ēda pēdējo. Vairāk: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.peace": {
+    "title": "Miers ar savu sugu",
+    "short": "Pieradināti dzīvnieki neaiztiek savas sugas savvaļas dzīvniekus, līdz tie uzbrūk spēlētājam vai pieradinātam dzīvniekam vai tu to pavēli.",
+    "body": "Pieradināts dzīvnieks pats neuzbrūk savas sugas savvaļas dzīvniekiem, un savvaļas to tāpat neaiztiek. Tas attiecas uz visiem pieradinātiem dzīvniekiem, arī vilku un lāci; mazuļi skaitās savai sugai.\n\nJa savvaļas dzīvnieks uzbrūk spēlētājam vai pieradinātam dzīvniekam, tas 30 sekundes ir ienaidnieks: tā sugas pieradināti dzīvnieki ne tālāk kā 20 m no tā dodas tam virsū. Ar pavēli “Uzbrukt” caur [[gc.tiere.leash|pavadu]] vai [[gc.tiere.whistle|svilpi]] tie uzbrūk jebkurā laikā. Citu sugu savvaļas dzīvnieki paliek ienaidnieki kā Valheim.",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Skeletoni un treniņu lelles",
+    "short": "Servera noteikums: izsauktie skeletoni uzbrūk treniņu lellēm, kad tuvumā nav ienaidnieku.",
+    "body": "Pašlaik {gc_tierarten_species_skeleton_dummy}. Izsauktie skeletoni uzbrūk treniņu lellēm līdz 15 m attālumā, kad tuvumā nav ienaidnieku; to trāpījumi trenē tavas [[valheim.skill.bloodmagic|asins burvestības]]. Toties lelle tiem iesit divreiz stiprāk, un pēc katra lelles trāpījuma tie 10 sekundes nedziedējas. Šis iestatījums ir [[gc.serverrules|servera noteikums]]."
+  }
+}

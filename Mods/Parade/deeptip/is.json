@@ -1,0 +1,16 @@
+{
+  "$locale": "is",
+  "gc.parade": {
+    "title": "Fráslag með skilum",
+    "short": "Fullkomin vörn kastar örvum, lásbogaörvum og föstum skotum eins og grjóti aftur á þann sem kastaði.",
+    "body": "Ef þú [[valheim.combat.parry|ver]] skot og [[valheim.combat.block|vörnin]] heldur, flýgur nýtt skot frá þér þangað sem sá sem kastaði stóð á þeirri stundu. Það eltir ekki: sá sem forðar sér verður ekki fyrir því. Örvar og lásbogaörvar fljúga til baka, líka eldörvar, eitraðar örvar og frostörvar (stillanlegt), og einnig föst skot sem valda aðeins líkamlegum skaða, eins og steinar og björg; eldkúlur og önnur galdrabrögð aldrei.\n\nModið er hluti af GC Server ([[gc.kern.stufe|stig]] 4 „GC létt“), og netþjónninn og allir spilarar þurfa það. Meðan það er í gangi telur það með 2 % á hvern yfirmann í sjálfvirka hamnum fyrir [[gc.kern.bossscale|framvindu yfirmanna]].",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "Vörn kastar skotum til baka",
+    "short": "Netþjónaregla: fullkomin vörn kastar skotum til baka. Slökkt: vörn virkar eins og í Valheim.",
+    "body": "Þessi [[gc.serverrules|netþjónaregla]] er {gc_parade_deflect}; hvernig fráslagið virkar er útskýrt undir [[gc.parade]]. Netþjónninn stillir líka gildin hér fyrir neðan:\n\n- Örvar og lásbogaörvar líka: {gc_parade_deflect_arrows}. Þegar kveikt er fljúga þær alltaf til baka, líka eldörvar, eitraðar örvar og frostörvar; þegar slökkt er telja þær eins og hvert annað skot.\n- Stuðull á upprunalegan skaða skotsins: {gc_parade_deflect_damage}"
+  }
+}

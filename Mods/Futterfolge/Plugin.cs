@@ -21,6 +21,8 @@ public partial class Plugin : BaseUnityPlugin
 		Module.IsOn = () => FeedOrder.Enabled.Value; // Boss-Fortschritt: nur, wenn eingeschaltet
 		GcMod.PatchAll(new Harmony(GcMod.Guid)); // nur die Patches dieser Mod (alle Mods des Pakets in einer DLL)
 		GcHooks.MateLevel = FeedOrder.MateLevelForBirth;
+		GcHooks.FeedRangeFactor = FeedOrder.TroughRangeFactor; // GC_Tiere (Futtertröge): Tröge so weit sehen wie Futter
+		GcHooks.FeedTurn = FeedOrder.TroughTurn; // GC_Tiere (Futtertröge): Reihenfolge auch am Trog
 		Module.MenuGroup(key => GcLoc.Get("gcff_" + key))
 			.Main("enabled", FeedOrder.Enabled)
 			.Sub("range", FeedOrder.RangeFactor, 0.25, " ×")

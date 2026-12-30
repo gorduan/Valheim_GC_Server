@@ -1,0 +1,41 @@
+{
+  "$locale": "zh",
+  "gc.blitzspule": {
+    "title": "闪电线圈",
+    "short": "湮灭者旁最多三个线圈可以导走它的闪电，并让被湮灭的物品返还制作材料。",
+    "body": "湮灭者会用一道雷击摧毁放在它里面的东西。如果你用工具锤在“工艺合成”类别下，于[[valheim.station.forge|熔炉]]处在它旁边建造闪电线圈，[[gc.blitzspule.chain|线圈链]]的每一级都会承担三分之一的闪电伤害，三个全部建好后，它就不会再伤到任何东西。同时，湮灭者会[[gc.blitzspule.recycling|返还]]一部分制作材料，链越长返还越多，装有EpicLoot时还会返还献祭产物。\n\n线圈I需要冰霜龙母（[[valheim.biome.mountain]]）的龙之泪，线圈II需要蛊虫之后物品（[[valheim.biome.mistlands]]），线圈III需要凌冽·芬布尔使者（[[valheim.biome.deepnorth]]）的献祭之血。该模组属于GC Server（[[gc.kern.stufe|等级]]4“GC轻度”），服务器和所有玩家都需要它。",
+    "aliases": [
+      "闪电线圈",
+      "雷电线圈"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "闪电线圈",
+    "short": "服务器规则：闪电线圈可以建造并生效。关闭：无法再建造，已建的线圈会保留但不起作用。",
+    "body": "这条[[gc.serverrules|服务器规则]]当前为{gc_blitzspule_enabled}；线圈的作用见[[gc.blitzspule]]。下面的数值同样由服务器设定：\n\n- 范围：{gc_blitzspule_range}，线圈必须离湮灭者这么近\n- 返还（仅线圈I、线圈I和II、三个线圈齐全）：制作材料的{gc_blitzspule_rate1}、{gc_blitzspule_rate2}和{gc_blitzspule_rate3}\n- EpicLoot最少和最多：献祭产物的{gc_blitzspule_epicmin}和{gc_blitzspule_epicmax}；这些行只在装有EpicLoot时出现",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "线圈链",
+    "short": "只有从线圈I开始、没有缺口的链才会生效：I、I+II或I+II+III；其最高一级决定效果。",
+    "body": "线圈离湮灭者不超过{gc_blitzspule_range}时，就属于这个湮灭者。线圈II只能建在线圈I已经存在的地方，线圈III只能在I和II都存在时建造，同一级的第二个线圈则无法建造。如果你拆掉一个线圈，它之上的线圈就会失效，直到缺口重新补上。\n\n链的每一级会承担三分之一的闪电伤害，最高的一级决定[[gc.blitzspule.recycling|返还]]。线圈本身不会受到闪电伤害和火焰伤害。",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "湮灭者处的返还",
+    "short": "有了闪电线圈，湮灭者会返还一部分制作材料，装有EpicLoot时还会返还献祭产物。",
+    "body": "你会拿回配方的材料，包括升级到最高普通品质所需的材料；对于堆叠的物品按比例计算：线圈I时为{gc_blitzspule_rate1}，I和II时为{gc_blitzspule_rate2}，三个齐全时为{gc_blitzspule_rate3}，每种材料按整批装入的总量向下取整。EpicLoot物品还会随机返还其献祭产物的{gc_blitzspule_epicmin}到{gc_blitzspule_epicmax}；线圈II会把下限提高到中间值，拉杆旁玩家的[[valheim.skill.crafting|工艺合成]]技能则按比例提高，而三个线圈齐全或工艺合成达到100时，始终取最大值。返还的东西会进入湮灭者，放不下的会掉在它前面，拉杆旁的玩家会收到提示消息。\n\n对于只需要多种材料中任意一种的配方（例如生鱼肉）、超出普通品质的升级，以及在没有制作消耗的世界中，不会返还制作材料。",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

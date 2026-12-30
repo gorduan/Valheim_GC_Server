@@ -1,0 +1,330 @@
+{
+  "$locale": "hr",
+  "gc.tiere": {
+    "title": "Životinje: uzice, zviždaljke, njega životinja, korita za hranu",
+    "short": "GC mod za pripitomljene životinje: vodi ih na uzici, zapovijedaj im klikom ili zviždaljkom i jačaj ih Njegom životinja.",
+    "body": "Pripitomljene životinje vodiš na [[gc.tiere.leash|uzici]], daješ im [[gc.tiere.commands|zapovijedi]] klikom ili [[gc.tiere.whistle|zviždaljkom za životinje]] i jačaš ih vještinom [[gc.tiere.care|Njega životinja]]. Uzgojene životinje dobivaju [[gc.tiere.breedlevel|nivo uzgoja]] koji dalje raste kroz [[gc.tiere.animalxp|iskustvo životinja]]. Odbrojavanja iznad životinja i jaja (do 20 m) pokazuju kada će životinja biti pripitomljena, doći na svijet, odrasti ili se izleći.\n\n- Uzice: {gc_tiere_leash}, Njega životinja: {gc_tiere_care}\n- [[gc.futtertrog|Korita za hranu]] u tri veličine iz kojih jedu gladne životinje\n- S EpicLootom: [[gc.tiere.magic|magija]] i [[gc.tiere.unique|jedinstveni komadi]]\n- Nadograđuju se na njega: [[gc.tierarten]], [[gc.walkuerentransport|Transport valkirije]], [[gc.futterfolge|Redoslijed hranjenja]], [[gc.zuchtgrenze|Granica uzgoja]]\n\nSve vrijednosti su [[gc.serverrules|pravila poslužitelja]]. [[gc.kern.stufe|Nivo]] 5 “GC”; dok su uzice ili Njega životinja uključene, mod dodaje 5 % po bossu na [[gc.kern.bossscale|napredak bossova]].",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Cijena portala za životinje",
+    "short": "Vođenje životinja na uzici kroz portal košta resurse prema njihovu matičnom biomu; trenutno {gc_tiere_leash_portal_cost}.",
+    "body": "Kod portala prozor prikazuje ukupnu cijenu za sve životinje na tvojim [[gc.tiere.leash|uzicama]]; samo s Da plaćaš i prolaziš. Ako nešto nedostaje, portal to navede i ostaješ gdje jesi. Predmetima s crvenim lokotom nikad se ne plaća.\n\nPo životinji, ako server ne odredi drukčije:\n\n- Livade (divlja svinja, kokoš, jelen, Neck): 1 Tvrdi rog\n- Crna šuma (medvjed): 1 Surtling Core\n- Planine (vuk): 1 Freeze Gland\n- Ravnice (lox, Vile): 1 Crni metal\n- Mistlands (zec): 1 Black Core\n- Ashlands (Asksvin): 1 Molten Core\n- Daleki Sjever (los, tuljan): 1 Bloodgold\n\nMladunci, ulazi u tamnice i životinje u kamenu duše su besplatni.",
+    "aliases": [
+      "cijena portala",
+      "naknada za portal"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Uzice za životinje",
+    "short": "Uzica u ruci, E na pripitomljenoj životinji: prati te na uzici, jača i prima zapovijedi klikom.",
+    "body": "Postoji jedna uzica po biomu, izrađena kod [[valheim.station.workbench|radnog stola]]: Koža jelena, Trolova koža, Vučje krzno, Loxovo krzno, Ljuskava koža, Asksvinova koža i Koža losa, od Vučjeg krzna nadalje s polugama. Stavi je u brzu traku ili [[gc.tiere.leashbar|traku uzica]] i uzmi u ruku njezinom tipkom: E na pripitomljenoj životinji veže je ili skida, lijevi i desni klik daju [[gc.tiere.commands|zapovijedi]]. Svaka uzica drži jednu životinju, a u brzoj traci samo jedna uzica drži životinju.\n\n- Životinje na uzici dobivaju [[gc.tiere.leashbonus|bonus uzice]].\n- Koliko daleko životinja smije ići i kada se uzica troši: [[gc.tiere.length|duljina uzice]] i [[gc.tiere.leashload|opterećenje uzice]].\n- Životinje [[gc.tiere.post|privezuj]] uz stupove, ograde i zidove; i [[gc.tiere.young|mladunci]] mogu na uzicu.\n- Životinja ide s tobom kroz portale i u tamnice: {gc_tiere_leash_portal}.\n- Ako jašeš svoju životinju na uzici, uzica ostaje.\n\nTrenutno {gc_tiere_leash}. Isključeno: uzice i zviždaljke više se ne mogu izraditi i ne rade ništa; postojeće se zadržavaju.",
+    "aliases": [
+      "uzica",
+      "uzice",
+      "uzica za životinje",
+      "uzice za životinje"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Njega životinja",
+    "short": "Nova vještina: pripitomljene životinje u tvojoj blizini jačaju, pripitomljavanje je brže, a mladunci nasljeđuju više. Sada {gc_tiere_care}.",
+    "body": "Iskustvo dobivaš za hranjenje hranom koju si bacio ili ubrao ({gc_tiere_care_feed}, po životinji svakih {gc_tiere_care_feed_cd}), za maženje bez uzice u ruci ({gc_tiere_care_pet}, po životinji svakih {gc_tiere_care_pet_cd}), za pripitomljavanje ({gc_tiere_care_tame}), uzgoj ({gc_tiere_care_breed}) i kada životinja na tvojoj uzici nešto ubije ({gc_tiere_care_kill} po nivou žrtve).\n\nPripitomljene životinje unutar {gc_tiere_care_radius} dobivaju više zdravlja, štete, brzine i liječenja, a pripitomljavanje je brže. Od nivoa 75 to je +20 % zdravlja, +10 % štete, +5 % brzine, 5 zdravlja + 0,4 % po sekundi i trostruka brzina pripitomljavanja. Računa se igrač s najvišom Njegom životinja; životinja na uzici dobiva njegu svog držatelja. Popis vještina pokazuje tvoje bonuse, a Alt+E na pripitomljenoj životinji pokazuje njezine bonuse.\n\n- **Liječenje** djeluje samo izvan borbe: kad životinja nema metu i 10 sekundi nije ni pogođena ni sama nešto pogodila.\n- **Protiv gazda** svi bonusi životinje računaju se samo upola, za štetu i obranu: nivoi, uzica, začaravanja, kamen duše i zvjezdice iznad dvije.\n\nNjega životinja otvara i mjesta na [[gc.tiere.leashbar|traci uzica]] te podiže [[gc.tiere.breedlevel|nivo uzgoja]] mladunaca. Isključeno: nema iskustva, bonusa ni nivoa uzgoja.",
+    "aliases": [
+      "Njega životinja"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Duljina uzice",
+    "short": "Svaka uzica ima najmanju i najveću duljinu; iznad toga se rasteže, troši i na kraju vuče životinju za sobom.",
+    "body": "Dok hodaš, životinja drži najmanju duljinu; dok stojiš, slobodno luta do 90 % najveće duljine oko tebe. Do najveće duljine ništa ne troši [[valheim.item.durability|izdržljivost]], ni borba. Do 15 % iznad (granica vuče) uzica se rasteže i gubi svakih {gc_tiere_leash_interval} toliko izdržljivosti koliko životinja ima [[gc.tiere.leashload|opterećenja uzice]]. Iza toga životinju vučeš za sobom, ali si samo upola brz; ako je uzica ne može povući, npr. preko duboke litice, izmiče ti iz ruke {gc_tiere_leash_slip} iza granice vuče.\n\n- Najmanja i najveća duljina kreću se od 2 i 5 m (Koža jelena) do 10 i 54,5 m (Koža losa, [[valheim.item.quality|kvaliteta]] 4); opis ih prikazuje kao duljinu.\n- Shift + kotačić miša skraćuje uzicu u ruci do 1 m, a sva područja se smanjuju s njom. Skraćena se više troši pri trzanju i popušta do normalne duljine pri zapovijedima.\n- Ako uzica pukne, životinja je pobjegla: ne sluša nikoga dok je ne uhvatiš drugom ili popravljenom uzicom.",
+    "aliases": [
+      "duljina uzice",
+      "najmanja duljina",
+      "najveća duljina",
+      "granica vuče"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Opterećenje uzice",
+    "short": "Koliko jako životinja vuče uzicu: prenategnuta uzica po provjeri gubi toliko izdržljivosti.",
+    "body": "Ovisi o veličini, snazi i težini životinje: kokoš 0,5, divlja svinja 1, vuk 1,5, asksvin 2,5, los 3, lox 3,5, mladunci pola. Uz [[gc.tierarten|GC_Tierarten]]: Neck i zec 0,5, jelen 1,5, tuljan 2, medvjed 3, Vile 3,5. Troši samo dok je uzica razvučena preko najveće duljine ([[gc.tiere.length|duljina uzice]]), tada svakih {gc_tiere_leash_interval}.\n\nŽivotinje iz drugih modova mod procjenjuje iz njihovih podataka igre; admini mogu u konfiguraciji postaviti vlastite vrijednosti (`AnimalRules`). Uz EpicLoot začaravanje Opterećenje uzice snižava vrijednost u koracima od 0,5, najviše do 0,5.",
+    "aliases": [
+      "opterećenje uzice"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Bonus uzice",
+    "short": "Životinje na uzici imaju više zdravlja i štete: od +10 % (Koža jelena) do +120 % (Koža losa, kvaliteta 4).",
+    "body": "Svaka uzica daje najmanje 1,25 puta više od prethodne, a svaki stupanj [[valheim.item.quality|kvalitete]] još malo; opis uzice prikazuje vrijednost. Bonus vrijedi dok životinja visi na djelotvornoj uzici ili je njome [[gc.tiere.post|privezana]], i dodaje se bonusima [[gc.tiere.care|Njege životinja]]. Zdravlje raste kao stvarno najveće zdravlje, a udio trenutnog zdravlja ostaje isti: vezanje uzice dakle ne liječi.",
+    "aliases": [
+      "bonus uzice"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Zapovijedi na uzici",
+    "short": "S uzicom u ruci lijevi klik šalje životinju na neko mjesto, a desni klik tjera je da napadne neprijatelja.",
+    "body": "Životinja prima zapovijedi tek od nivoa {gc_tiere_leash_cmd_level} ([[gc.tiere.leash_cmd_level|najmanji nivo]]); nakon svake zapovijedi slijedi [[gc.tiere.leash_cmd_cooldown|stanka zapovijedi]] do {gc_tiere_leash_cmd_cooldown}. Dok držiš njezinu uzicu, natpis kod životinje pokazuje je li spremna.\n\n- Lijevi klik: životinja ide do mjesta u koje ciljaš, najviše dokle joj uzica dopušta slobodno kretanje, i ondje čeka. Putem se ne da omesti.\n- Desni klik: životinja napada metu koju gledaš ako je to neprijatelj (ne igrači i ne pripitomljene životinje), najviše {gc_tiere_leash_chase} od životinje i u dosegu uzice. Bori se dok neprijatelj ne umre ili se ne udalji.\n\nUz [[gc.tiere.whistle|zviždaljku za životinje]] zapovijedi vrijede za sve tvoje životinje u blizini. Mladunci napadaju samo kad je uključeno [[gc.tierarten.species_young_fight|Mladunci se bore]] (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Privezivanje",
+    "short": "E na stupu, ogradi ili zidu veže tvoju životinju na uzici tamo; uzica tada visi na dijelu građevine kao čvor.",
+    "body": "S uzicom u ruci E na dijelu građevine veže njezinu životinju, bez uzice u ruci sve tvoje životinje na uzici u dometu. Životinja ostaje u krugu svoje uzice i zadržava [[gc.tiere.leashbonus|bonus uzice]]. Čvor uzice gubi izdržljivost samo od izravne štete, četvrtinu nje, i može se popraviti čekićem; ako se uništi, životinja je slobodna, a pokvarena uzica leži na tlu.\n\nUzicu vraćaš s E na čvoru ili, s uzicom u ruci, s E na privezanoj životinji; ako na dijelu visi više životinja, pojavljuje se odabir. Uzica ide na otvoreno mjesto [[gc.tiere.leashbar|trake uzica]] ili u brzu traku ako tamo još nijedna uzica ne drži životinju.",
+    "aliases": [
+      "čvor uzice"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Traka uzica",
+    "short": "Pet zasebnih mjesta desno od brze trake za uzice i zviždaljke; Alt+1 do Alt+5 uzima ih u ruku.",
+    "body": "Mjesta se otvaraju uz [[gc.tiere.care|Njegu životinja]] od nivoa 1, 20, 40, 60 i 75; ako je Njega životinja isključena, sva su otvorena. Uzice i zviždaljke stanu u svako mjesto, ali rade samo u otvorenima: tamo uzica drži svoju životinju, a Alt+broj uzima uzicu ili zviždaljku u ruku. Zajedno s jednom uzicom u brzoj traci tako voditi možeš do šest životinja.\n\n- Uzica sa životinjom ne može se staviti u zaključano mjesto. Ako ti Njega životinja padne, uzica ostaje na mjestu, ali je njezina životinja slobodna.\n- Uzice sa stupa idu samo u otvorena mjesta.\n- Pri smrti traka ide u grob. Pri skupljanju svaki se komad vraća na staro mjesto; što je tamo u međuvremenu leglo, seli u ruksak.\n\nUzice povlačiš unutra i van na ekranu ruksaka; radni stol ih tamo također popravlja. U ruksaku traku možeš povući za rub, a i prikaz u igri ide s njom; dvoklik na rub vraća je.",
+    "aliases": [
+      "traka uzica",
+      "mjesto za uzicu"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Zviždaljka za životinje",
+    "short": "Sa zviždaljkom u ruci lijevi i desni klik vrijede odjednom za sve tvoje životinje u blizini.",
+    "body": "Postoje četiri zviždaljke: od finog drva na [[valheim.station.workbench|radnom stolu]], željezna, [[gc.walkuerentransport.whistle|zviždaljka valkirije]] (samo uz transport valkirije) i od plamenog metala u [[valheim.station.forge|kovačnici]]. Na zvižduk se odazivaju životinje na tvojim uzicama i sve [[gc.tiere.owner|tvoje životinje]] u dometu: fino drvo 20 m, željezna 30 m, zviždaljka valkirije 40 m, plameni metal 50 m. Lijevi klik šalje ih prema meti, raspoređene u krug oko nje; životinje bez uzice ostaju ondje. Desni klik tjera sve da napadnu; nakon toga nastavljaju kao prije. Za svaku životinju vrijede pravila [[gc.tiere.commands|zapovijedi]]; privezane i jahane životinje ne slušaju.\n\n- [[gc.tiere.leash_cmd_cooldown|Stanka zapovijedi]] se skraćuje: fino drvo −5%, željezna −20%, zviždaljka valkirije −35%, plameni metal −50%.\n- Svaka životinja koja posluša brža je 5 s (od +3% do +25%), a njezina uzica za to vrijeme ne trpi štetu. [[gc.tiere.magic|Čarolije]] zviždaljke djeluju samo na životinje na uzici.\n- Nakon svakog zvižduka zviždaljka je zaključana 5 s.\n\nZviždaljke djeluju s trake za brzi pristup i s otvorenih mjesta na [[gc.tiere.leashbar|traci uzica]]. Zviždaljke za životinje: {gc_tiere_leash_whistles}; za njih uzice moraju biti uključene.",
+    "aliases": [
+      "zviždaljka za životinje",
+      "zviždaljke za životinje",
+      "zviždaljka",
+      "zviždaljke"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Mladunci na uzici",
+    "short": "Svinjica, Vučić, Lox tele, pile, Asksvin mladunče i tele losa mogu se staviti na uzicu, privezati i maziti.",
+    "body": "Valheim to kod mladunaca ne dopušta; s ovim modom prate te na uzici kao odrasli, s upola manjim [[gc.tiere.leashload|opterećenjem uzice]]. Ako mladunče odraste na uzici ili uz stup, odrasla životinja ostaje na njoj, zajedno s imenom. Napadaju samo uz [[gc.tierarten.species_young_fight|Mladunci se bore]] iz GC_Tierarten; inače odbijaju zapovijed napada.",
+    "aliases": [
+      "mladunče",
+      "mladunci"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Nivo uzgoja",
+    "short": "Nivo pripitomljene životinje (Lvl iza imena) iz uzgoja i iskustva u borbi; trajno je jača.",
+    "body": "Mladunče dobiva nasumičan nivo između ¾ prosjeka svojih roditelja i nivoa višeg roditelja, uz do 25 nivoa od [[gc.tiere.care|Njege životinja]] svog uzgajivača (svih 25 od Njege životinja 75). Uzgajivač je onaj čiju je hranu majka zadnju pojela, bačenu ili ubranu; ne mora biti prisutan pri porodu. Kod jaja je nivo već u jajetu, a jaja različitog nivoa ne slažu se u hrpu.\n\n- Za svakih 10 nivoa životinja trajno ima +4 % zdravlja, +2 % štete, +1 % brzine i nešto više liječenja, i bez igrača u blizini.\n- Nivo dalje raste kroz [[gc.tiere.animalxp|iskustvo životinja]], do najvišeg nivoa 150 ili s [[gc.tierarten.maxlevel|GC_Tierarten]] najvišeg nivoa njezine vrste.\n- Kao partner računa se najbliža pripitomljena životinja vrste, a s [[gc.futterfolge.partner|GC_Futterfolge]] najbolji siti partner.\n- Za testiranje `gc_tierstufe` (konzola, s devcommands) postavlja nivo životinje pod nišanom.",
+    "aliases": [
+      "nivo uzgoja",
+      "nivo životinje"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Iskustvo životinja",
+    "short": "Pripitomljene životinje u borbi skupljaju iskustvo i napreduju; raste isti nivo kao iz uzgoja.",
+    "body": "Svaki napad koji pogodi neprijatelja daje 1 iskustvo, ubojstvo dodaje {gc_tiere_care_xp_kill} puta nivo žrtve (bez zvjezdice 1, jedna zvjezdica 2, dvije zvjezdice 3). Računaju se samo čudovišta i divlje životinje, ne lutke za vježbu. Nivo košta koliko i Valheimove [[valheim.skill.overview|vještine]] oružja (1 na nivou 1, 178 na 50, 501 na 100, 920 na 150), a životinje uče {gc_tiere_care_xp_factor} te brzine; djeluje i Valheimova postavka svijeta za vještine.\n\nPri napredovanju iznad životinje piše „Lvl X!“, a Alt+E pokazuje napredak. Lokijeve iluzije prosljeđuju svoje iskustvo svojoj pravoj životinji, prizvane ga ne dobivaju. Trenutno {gc_tiere_care_xp}; iskustvo životinja treba [[gc.tiere.care|Njegu životinja]].",
+    "aliases": [
+      "iskustvo životinja"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Sedla",
+    "short": "Jahanje s uzicom i, uz EpicLoot, začarana sedla čiji učinci pri jahanju djeluju na jahaću životinju i jahača.",
+    "body": "Ako jašeš svoju životinju na uzici, uzica ostaje, a [[gc.tiere.leashbonus|bonus uzice]] i dalje djeluje; dok sjediš u sedlu, uzica ne vuče, ne troši se i ne prima zapovijedi. Ako jaše netko drugi, uzica se skida.\n\nUz EpicLoot sedla za Loxa i Asksvina te [[gc.tierarten.bearsaddle|medvjeđa sedla]] izvlače borbene učinke zviždaljki (bez sjaja i brzine napada) te vlastite učinke za [[valheim.stat.stamina|izdržljivost]] jahaće životinje. Pri [[valheim.skill.ride|jahanju]] brzina, zdravlje, zaštita i izdržljivost djeluju na jahaću životinju, a šteta, elementi, krađa života i snaga udarca na tvoje pogotke. Pri sedlanju predmet sedla zajedno sa začaravanjem seli u životinju i vraća se kad padne. Sedla padaju i kao plijen (0,5 % po stvorenju), a postoje i [[gc.tiere.unique|jedinstvena sedla]].",
+    "aliases": [
+      "sedlo",
+      "sedla"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Začarane uzice, zviždaljke i sedla",
+    "short": "Uz EpicLoot uzice, zviždaljke za životinje i sedla mogu se začarati; izvlače vlastite učinke za životinje umjesto učinaka oružja.",
+    "body": "Vrijede svi EpicLoot putevi: začaravanje, pojačavanje, raščaravanje, žrtvovanje, rune i utori. Kao plijen s 1 % po stvorenju pada uzica bioma, na Livadama i u Crnoj šumi najviše epska.\n\n- Uzice: učinci za uzicu (domet, izdržljivost, [[gc.tiere.leashload|opterećenje uzice]] …), za životinju (šteta, zdravlje, brzina, ugrizi s elementima, [[gc.tiere.obedience|Poslušnost]], [[gc.tiere.revive|Povratak]] …) i za tebe. Djeluju dok uzica djeluje i životinja visi na njoj; na čvoru samo Neuništivo i izdržljivost.\n- [[gc.tiere.whistle|Zviždaljke]]: samo borbeni učinci za životinju, pri zvižduku 5 s za svaku životinju koja posluša.\n- [[gc.tiere.saddle|Sedla]]: djeluju samo pri jahanju.\n- Šteta i brzina napada od nivoa, uzice, začaravanja i kamena duše zbrajaju se. Liječenje miruje u borbi, samo Krađa života djeluje dalje. Zaštita od elemenata djeluje s najviše 75 %.\n\nRijetki učinci nose vlastitu fiksnu ljestvicu zvjezdica: ★ Ugriz vatre, hladnoće, otrova i duha, Udar groma, Krađa života, Veo prijevare, Odvraćanje, Fenrirov bijes i Zlatne čekinje; ★★ Postojan; ★★★ Povratak i Neuništivo. Bez EpicLoota začaravanja ostaju spremljena, ali ne djeluju.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Jedinstveni komadi",
+    "short": "Legendarne, mitske i drevne uzice, zviždaljke i sedla s fiksnim posebnim učincima, samo uz EpicLoot.",
+    "body": "Svaki komad nosi ime iz nordijske sage, npr. Gleipnir, Lokijevo priviđenje ili Gjallarhorn, i fiksne učinke, mnoge samo ovdje. EpicLoot ga kao plijen ili pri začaravanju bira tek kad pobijediš njegova bossa, i to samo na uzici ili zviždaljki koja je barem onakva kakvu taj boss traži, ili na odgovarajućem sedlu. Uzice vrste djeluju samo na svojoj vrsti životinje, medvjeđa samo dok su [[gc.tierarten.species_tame_bjorn|medvjedi pripitomljivi]].\n\nZa testiranje konzolna naredba `gc_einzigartig` (s devcommands) stavlja komad u ruksak, npr. `gc_einzigartig gleipnir 4` za kvalitetu 4; bez navoda ispisuje sve komade.",
+    "aliases": [
+      "uzica vrste"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Poslušnost",
+    "short": "EpicLoot učinak uzice: dok se kreteš, životinja ide s tobom i teže je omesti.",
+    "body": "Pri 100 % životinja putem ne napada nikoga. Ispod toga bliske neprijatelje napada prije nego daleke: šansa je (100 % − Poslušnost) × {gc_tiere_leash_chase} ÷ udaljenost, nova se izvlači svake 2 s. Dok hodaš, hranu ostavlja ležati s vjerojatnošću svoje poslušnosti. Kad staneš, bori se normalno, a zapovijedi napada uvijek slijedi.",
+    "aliases": [
+      "Poslušnost"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Povratak",
+    "short": "Rijedak EpicLoot učinak uzice: smrtonosni pogodak ne ubija životinju, ona samo nakratko padne u nesvijest.",
+    "body": "U nesvijesti je životinja nevidljiva, nepomična, neranjiva i nije meta neprijateljima; tada se ne može jahati niti staviti na uzicu. Zatim ustaje s punim zdravljem, ali je uzica skinuta. Ponovno je vežeš i Povratak opet djeluje. Učinak se izvlači tek od legendarnog, a što je rijetkost bolja, nesvijest je kraća.",
+    "aliases": [
+      "Oživljavanje",
+      "nesvijest"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Lokijeve iluzije",
+    "short": "Mitska uzica Lokijevo priviđenje priziva jednu ili dvije iluzije životinje koje se bore zajedno (samo uz EpicLoot).",
+    "body": "Koliko ih je, EpicLoot izvlači jednom pri stvaranju uzice. Iluzija je kopija životinje s istim zvjezdicama i istim imenom; prati te i bori se s vrijednostima životinje te uzice, ne ispušta ništa, ne jede i ne razmnožava se te se ne može staviti na uzicu niti joj zapovijedati. Njezino iskustvo dobiva prava životinja.\n\nUbijena iluzija se sama vraća nakon {gc_tiere_leash_loki} dok je životinja na uzici. Vrijeme teče dalje u uzici, čak i ako ponovno vežeš; Loki javlja koliko još traje pri vezanju i kad iluzija pogine. Ako se uzica skine, priveže ili odloži, iluzije nestaju.",
+    "aliases": [
+      "Lokijeve iluzije",
+      "Lokijeva iluzija"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Zapovijedi od nivoa životinje",
+    "short": "Životinja prima zapovijedi klikom s uzice i zviždaljke tek od ovog nivoa; trenutno od {gc_tiere_leash_cmd_level}.",
+    "body": "Misli se na [[gc.tiere.breedlevel|nivo uzgoja]] koji stoji kao Lvl iza imena. Uzgojene životinje ga nasljeđuju, tek pripitomljene imaju 0 i rastu tek kroz [[gc.tiere.animalxp|iskustvo životinja]] u borbi. Granica vrijedi samo dok je [[gc.tiere.care|Njega životinja]] uključena; odbijene zapovijedi ne pokreću stanku."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Stanka zapovijedi",
+    "short": "Nakon zapovijedi životinja čeka do {gc_tiere_leash_cmd_cooldown} prije nego primi sljedeću.",
+    "body": "Stanka je spremljena u životinji, pa vrijedi i nakon ponovnog vezanja uzice i za druge igrače. Kraća je za 1 % za svaka 2 nivoa životinje, od nivoa 200 stanke nema. [[gc.tiere.whistle|Zviždaljka za životinje]] skraćuje je dodatno, od −5 % (Fino drvo) do −50 % (Plamenmetal).",
+    "aliases": [
+      "stanka zapovijedi"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Izdržljivost uzica",
+    "short": "Osnovna izdržljivost uzica: uzica od kože jelena ima {gc_tiere_leash_durability}, svaka bolja njezin višekratnik.",
+    "body": "Trolova koža ×2, Vučje krzno ×3, Loxovo krzno ×4, Ljuskava koža ×5, Asksvinova koža ×6, Koža losa ×8. Svaki stupanj [[valheim.item.quality|kvalitete]] dodaje polovicu osnovne izdržljivosti, pa kvaliteta 4 ima 2,5 puta više. Izdržljivost gubi samo prenategnuta uzica ([[gc.tiere.length|duljina uzice]]) ili čvor koji je izravno pogođen; uzice popravlja [[valheim.station.workbench|radni stol]], čvorove čekić."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Oklijevanje pri polasku",
+    "short": "Kad kreneš, životinja na uzici kratko oklijeva prije nego te slijedi: do {gc_tiere_care_delay}, ovisno o njezinu nivou.",
+    "body": "Vrijeme razmišljanja svaki se put iznova izvlači; do tada životinja i dalje luta, a uzica vuče kao i uvijek. Što je viši [[gc.tiere.breedlevel|nivo]] životinje, to kraće oklijeva; od nivoa {gc_tiere_care_delay_level} slijedi te odmah. Novo vrijeme razmišljanja dolazi tek nakon što si malo stajao. Bez Njege životinja nijedna životinja ne oklijeva."
+  },
+  "gc.tiere.ride": {
+    "title": "Borba pri jahanju",
+    "short": "Lijevi, desni i srednji klik tjeraju jahaću životinju u napad, A/D je okreće na mjestu. Trenutno {gc_tiere_ride}.",
+    "body": "Na loxu, asksvinu, medvjedu i [[gc.tierarten.unbjorn|Vileu]]: **lijevi klik** je laki napad, **desni klik** težak, **srednja tipka miša** treći, na neprijatelja kojeg gledaš, inače u smjeru pogleda. Medvjed i Vile grizu, skaču s udarcem o tlo i udaraju šapama, lox grize i gazi (trećeg napada nema), asksvin grize, skače na žrtvu i udara glavom. Svaki napad ima stanku životinje i troši izdržljivost jahaće životinje: laki {gc_tiere_ride_stamina}, teški {gc_tiere_ride_stamina_heavy} od 240. Sedlo Hildisvíni (ratna jahaća životinja) napada bez izdržljivosti i dvostruko je brže ponovno spremno.\n\n**A/D** okreće jahaću životinju na mjestu kad stoji i upravlja njome u kretanju; W, S i trčanje ostaju kao u Valheimu; sjahati se može samo s E, tipke miša, skok i izmak više te ne zbacuju. Jahani medvjed i Vile su {gc_tiere_ride_bear_speed} % brži i okreću se {gc_tiere_ride_bear_turn} puta brže; lox ostaje trom.\n\nIsključeno: kao u Valheimu, lijevi klik, srednja tipka miša, skok i izmak skidaju te, a desna tipka miša okreće životinju.",
+    "aliases": [
+      "borba pri jahanju",
+      "borba na jahaćoj životinji"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Korita za hranu",
+    "short": "Dio GC_Tiere: korita za hranu u tri veličine iz kojih jedu gladne životinje i koja se dopunjavaju iz škrinja.",
+    "body": "[[gc.futtertrog.trough|Korito za hranu]] je škrinja samo za hranu za životinje. Gladne životinje u blizini jedu iz njega kao da hrana leži na tlu, i pripitomljene i divlje koje se tek pripitomljavaju ([[valheim.tame.taming|pripitomljavanje]]). Hrana na tlu ima prednost. Korito se istom hranom dopunjava iz [[gc.futtertrog.refill|obližnjih škrinja]].\n\nSa [[gc.tiere|GC_Tiere]] iskustvo za hranjenje ([[gc.tiere.care|Njega životinja]]) dobiva onaj tko je stavio hranu; sa [[gc.futterfolge|GC_Futterfolge]] njegov redoslijed vrijedi i na koritu; sa [[gc.tierarten|GC_Tierarten]] iz njega jedu i medvjed, Neck, jelen, zec i tuljan.\n\nSve vrijednosti su [[gc.serverrules|pravila poslužitelja]]. Korita za hranu pripadaju modu [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|nivo]] 5 “GC”) i tamo se mogu zasebno isključiti; poslužitelj i svi igrači trebaju mod.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Korito za hranu",
+    "short": "Škrinja samo za hranu za životinje iz koje jedu gladne životinje: malo i srednje po 2, veliko 4 mjesta.",
+    "body": "Gradiš ga Čekićem pod namještajem uz [[valheim.station.workbench|Radni stol]]. E ga otvara kao škrinju. Unutra stane samo ono što neka životinja jede: meso, riba, bobice, gljive, povrće, sjemenke, med i tako dalje; sve ostalo odbija, i pri odlaganju svega u hrpe i pri automatskom slaganju ValheimPlusa.\n\n**Veličine:** Male životinje dolaze samo do malog korita, srednje i do srednjeg, velike do svih ([[gc.futtertrog.sizematch]]).\n- malo, drvene jasle nad koritom: za sve životinje; 10 drva, 2 mjesta\n- srednje, pola bureta s bakrenim obručima na klinovima: za srednje velike i velike životinje; 10 finog drva, 3 bakra, 2 mjesta\n- veliko, dva pola bureta sa željeznim obručima na drvenim kozlićima: samo za velike životinje; 10 finog drva, 4 brončana čavla, 4 mjesta\n\n**Jedenje:** Gladna životinja koja na tlu ne nađe hranu traži najbliže korito u svom dometu ([[gc.futtertrog.search]]) koje sadrži nešto što jede i do kojeg vodi put. Otrči do njega, pojede jedan komad i sita je kao nakon hrane s tla: pripitomljavanje, parenje i [[valheim.tame.breeding|uzgoj]] teku kao i inače. Ne jede zaključane predmete ([[gc.schloesser.itemlock|brave]]), a dok netko ima korito otvoreno, čeka. Životinje na [[gc.tiere.leash|uzici]] ili uz [[gc.tiere.post|stup]] idu samo do korita do kojih tamo mogu doći.\n\n**Više igrača:** Komad uvijek uzima igra kojoj korito trenutno pripada, i tek tada životinja jede; tako se ništa ne udvostručuje i ništa se ne gubi.",
+    "aliases": [
+      "korito za hranu",
+      "korita za hranu",
+      "Malo korito za hranu",
+      "Srednje korito za hranu",
+      "Veliko korito za hranu"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Korita za hranu",
+    "short": "Pravilo poslužitelja za korita za hranu, sada {gc_futtertrog_enabled}. Isključeno: ne mogu se graditi, postojeća korita su obične škrinje.",
+    "body": "Ako je ovo [[gc.serverrules|pravilo poslužitelja]] isključeno, sva [[gc.futtertrog.trough|korita za hranu]] nestaju iz Čekića. Ono što je već izgrađeno ostaje i zadržava sadržaj, ali je obična škrinja: životinje ne jedu iz nje, ništa se ne dopunjava i unutra stane sve.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "Veličina životinje odgovara koritu",
+    "short": "Pravilo poslužitelja, sada {gc_futtertrog_sizematch}: životinja jede na koritu svoje veličine i na svim manjim.",
+    "body": "Dok je ovo [[gc.serverrules|pravilo poslužitelja]] uključeno, ne dolazi svaka životinja do svakog [[gc.futtertrog.trough|korita za hranu]]: jede na koritu svoje veličine i na svim manjim.\\n- **male životinje** samo na malom koritu: kokoš, zec, Neck i sve mlade životinje dok ne odrastu (pilići, prasad, mladunci, lox telad, medvjedići)\\n- **srednje životinje** na malom i srednjem: veprovi, vukovi, jeleni, tuljani\\n- **velike životinje** na sva tri: lox, asksvin, medvjedi, Vile\\n\\nŽivotinje iz drugih modova mod razvrstava prema veličini tijela. Dok je pravilo isključeno, svaka životinja jede na svakom koritu.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Domet vida životinja",
+    "short": "Koliko daleko gladna životinja vidi korito za hranu: {gc_futtertrog_search} Valheimovog polumjera za hranu.",
+    "body": "U Valheimu svaka životinja traži hranu unutar vlastitog polumjera, svakih 10 sekundi dok je gladna. Na 1 vidi [[gc.futtertrog.trough|korito za hranu]] koliko i hranu na tlu; više joj omogućuje da nađe udaljenija korita. S [[gc.futterfolge.enabled|redoslijedom hranjenja]] za pripitomljene životinje dodaje se njegov domet, a njegov redoslijed vrijedi i na koritu: životinje višeg ranga iste vrste koje mogu doći do korita prve dobivaju po jedan komad. Jelen, zec i tuljan s [[gc.tierarten|GC_Tierarten]] traže unutar 10 m puta ova vrijednost. Do korita uvijek mora voditi put. Ova postavka je [[gc.serverrules|pravilo poslužitelja]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Dopuni iz škrinja",
+    "short": "Korita se svakih 10 sekundi dopunjavaju istom hranom iz škrinja unutar {gc_futtertrog_refillrange}. Sada {gc_futtertrog_refill}.",
+    "body": "Svako mjesto [[gc.futtertrog.trough|korita za hranu]] pamti svoju hranu. Kada ga životinje isprazne, ponovno se puni upravo tom hranom dok hrpa ne bude puna, iz škrinja u dometu ([[gc.futtertrog.refillrange]]), najbliža prva. Ako sam izvadiš sve s nekog mjesta, ono zaboravlja svoju hranu; ako staviš nešto drugo, zapamti to.\n\nNetaknuti ostaju zaključani predmeti ([[gc.schloesser.itemlock|brave]]), škrinje s [[gc.schloesser.chestlock|automatskom bravom]], škrinje koje netko ima otvorene, druga korita, kola i brodovi, privatne škrinje drugih igrača i škrinje u zaštićenim područjima u kojima graditelj korita nema pristup. Hranjenje se računa onome tko je tu vrstu zadnji stavio, inače graditelju ([[gc.tiere.care|Njega životinja]]). Ova postavka je [[gc.serverrules|pravilo poslužitelja]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Polumjer škrinja",
+    "short": "Korita se dopunjavaju iz škrinja do {gc_futtertrog_refillrange} oko njih.",
+    "body": "Ovo [[gc.serverrules|pravilo poslužitelja]] vrijedi za [[gc.futtertrog.refill|dopunjavanje]] svakog korita za hranu, mjereno od njegova središta do škrinje, od 2 do 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Jedan komad ostaje u škrinji",
+    "short": "Dopunjavanje ostavlja po jedan komad svake vrste u svakoj škrinji. Sada {gc_futtertrog_keepone}.",
+    "body": "Tako škrinja i dalje zna što u nju spada, a odlaganje u hrpe i sortiranje vraćaju vrstu tamo, kao kod [[gc.kisten.keepone|Jedan komad ostaje u škrinji]] iz GC_Kisten. Zaključani komad te vrste računa se kao taj jedan. Ova postavka je [[gc.serverrules|pravilo poslužitelja]] za [[gc.futtertrog.refill|dopunjavanje]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Vlasnici životinja",
+    "short": "Svaka pripitomljena životinja ima jednog vlasnika; uzica, zviždaljka i kamen duše djeluju samo na svoje i cehovske životinje.",
+    "body": "Životinja pripada onome čija ju je hrana pripitomila, a mladunče uzgajivaču. Svatko je smije hraniti i maziti i tako stječe naklonost, najviše 100 po igraču i životinji.\n\n- Hranjenje daje 5, maženje 10, sa stankama iz [[gc.tiere.care|Njege životinja]].\n- Na 100 životinja pripada novom prijatelju. Kad se vlasnik sam brine za nju, naklonost svih ostalih pada.\n- Dok je vlasnik izvan mreže, ništa se ne mijenja. Članovi vlasnikova ceha smiju koristiti životinju, ali je nikad ne preuzimaju.\n- Životinja s [[gc.seelenstein|kamenom duše]] ne može se pridobiti; pripada onome tko je priziva.\n- Alt+Shift+E na vlastitoj životinji poklanja je igraču pokraj tebe.\n\nVlasnik je ispisan kod životinje, Alt+E pokazuje naklonost. /gc_tiere u chatu ispisuje tvoje životinje. Vlasnici životinja: {gc_tiere_owner}.",
+    "aliases": [
+      "Vlasnici životinja"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

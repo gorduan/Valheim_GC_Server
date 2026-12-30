@@ -1,0 +1,34 @@
+{
+  "$locale": "hu",
+  "gc.vorratsleiste": {
+    "title": "Készletsáv",
+    "short": "A leltár alatt {gc_vorratsleiste_slots} hely kizárólag ételnek, italnak, mézsörnek és lőszernek.",
+    "body": "A leltárképernyőn, a hátizsákhelyeid alatt van a **Készletek:** sor {gc_vorratsleiste_slots} hellyel (a szerver 1 és 64 közötti értéket állít, soronként nyolcat, a hátizsáknak és a szekrénynek egyaránt). Csak étel, italok és mézsörök, nyílvesszők, vesszők és csali kerülhet bele; anyagok, páncél vagy fegyverek nem. A jobb kattintás eszik vagy iszik, mint a leltárban, és az íjak és számszeríjak innen is vesznek lőszert, ha a leltárban nincs megfelelő. A sávnak nincsenek saját billentyűi: amit gyorsan kell használni egy harcban, az a gyorssávba való.\n\nA sáv beleszámít a teherbírásodba, és halálkor a sírba kerül; amikor összeszeded, minden visszakerül a régi helyére. A receptek nem vesznek el semmit a sávból, a barkácsoláshoz a hozzávalókat tedd a leltárba. A [[gc.outfit.wardrobe|szekrénynél]] a [[gc.outfit.sets|felszerelés-szettek]] ezzel a sávval cserélik a készleteiket. A mod a GC Server része ([[gc.kern.stufe|szint]] 1), a szervernek és minden játékosnak szüksége van rá.\n\nA helyek alatt két gomb van. A **Feltölt** feltölti a sáv halmait, először a nyitott ládából, aztán az elérhető távolságon belüli ládákból, a legközelebbivel kezdve; az üres helyeket csak a nyitott ládából tölti. A **Betárol** a készleteket a nyitott láda megfelelő halmaira teszi, aztán az elérhető távolságon belüli ládákba, amelyekben már van az adott tárgy, a maradékot a nyitott ládába. Az elérhető távolságot és a védőkő-ellenőrzést a ValheimPlus adja (a Feltölt mint a *Craft from Chest*, a Betárol mint az *Auto Stack*, lásd [[gc.stackfix|automatikus halmozás javítás]]); ValheimPlus nélkül csak a nyitott láda számít. Az a láda, amelyet valaki más tart nyitva, kimarad. A [[gc.schloesser.itemlock|zárolt tárgyak]] a helyükön maradnak, a pirosan zárolt halmok már nem vesznek fel semmit, a [[gc.schloesser.chestlock|zárolt ládákhoz]] pedig soha nem nyúl.",
+    "aliases": [
+      "készletek",
+      "készletsáv"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Készletsáv",
+    "short": "Szerverszabály: a készletsáv fogad készleteket. Ki: csak kiüríthető.",
+    "body": "Ez a [[gc.serverrules|szerverszabály]] erre van állítva: {gc_vorratsleiste_enabled}. Ha ki van kapcsolva, a [[gc.vorratsleiste|készletsáv]] már nem fogad semmit, és lőszert sem ad; ami benne van, kivehető.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "A feltöltés egyet a ládában hagy",
+    "short": "Szerverszabály: a Feltölt fajtánként minden ládából legfeljebb egy kivételével mindet elveszi.",
+    "body": "Jelenleg {gc_vorratsleiste_keepone}. A [[gc.vorratsleiste|készletsáv]] feltöltésekor fajtánként egy marad minden ládában, a nyitottban is. Így a láda továbbra is tudja, mi tartozik bele, és a Betárol és a rendezés visszateszi oda a fajtát. A zárolt tárgyak ennek az egynek számítanak. A beállítás [[gc.serverrules|szerverszabály]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Látható készletsorok",
+    "short": "Hány sort mutat a leltár a készletsávból egyszerre; a többit a görgetősávval éred el.",
+    "body": "Jelenleg {gc_vorratsleiste_visiblerows}. A leltár ennyi sort mutat a [[gc.vorratsleiste|készletsávból]] egyszerre; a többit a mellette lévő görgetősávval vagy az egérgörgővel éred el. Ha egy nyitott láda máskülönben nem férne el a képernyőn, kevesebb jelenik meg, legalább egy sor. A beállítás csak rád vonatkozik."
+  }
+}

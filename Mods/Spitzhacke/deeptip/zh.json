@@ -1,0 +1,19 @@
+{
+  "$locale": "zh",
+  "gc.spitzhacke": {
+    "title": "镐作为武器",
+    "short": "鼠标中键可以像挥锤一样挥动任何镐；鼠标左键仍然用来采矿。",
+    "body": "按下鼠标中键，每一把镐都会使出青铜锤的主要攻击：相同的动作、三连击、攻击距离和[[valheim.stat.stamina|耐力]]消耗。伤害是你那把镐自身的伤害，对敌人为{gc_spitzhacke_pickaxe_enemy}，对矿石和岩石为{gc_spitzhacke_pickaxe_ore}；对矿石的数值通常低于100%，因此战斗挥击并不是更快的采矿方式。鼠标左键仍然是普通的采矿挥击。\n\n该模组属于GC Server（[[gc.kern.stufe|等级]]4“GC轻度”），服务器和所有玩家都需要它。它运行期间，会在[[gc.kern.bossscale|首领进度]]的自动模式中按每个首领1%计入。",
+    "aliases": [
+      "挥锤攻击"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "镐：挥锤攻击",
+    "short": "服务器规则：镐在鼠标中键上的战斗挥击。关闭：镐不再有备用攻击。",
+    "body": "这条[[gc.serverrules|服务器规则]]当前为{gc_spitzhacke_pickaxe}；挥击的原理见[[gc.spitzhacke]]。数值同样由服务器设定，这样所有人使用的数字都相同：\n\n- 对敌人的伤害：镐伤害的{gc_spitzhacke_pickaxe_enemy}；连击的最后一击像使用锤时一样算作双倍\n- 对矿石和岩石的伤害：{gc_spitzhacke_pickaxe_ore}，连击中的每一击都相同"
+  }
+}

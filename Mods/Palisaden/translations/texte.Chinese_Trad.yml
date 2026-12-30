@@ -1,0 +1,12 @@
+# texte.Chinese_Trad.yml - Chinese_Trad. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+gck_mod_palisaden: "大型尖木牆"
+gcpa_wall: "大型圓木尖木牆"
+gcpa_wall_desc: "高度和寬度都是尖木牆的兩倍，耐久性是四倍。"
+gcpa_gate: "大型圓木大門"
+gcpa_gate_desc: "高度和寬度都是木大門的兩倍，耐久性是四倍。可單獨使用或成對使用。"
+gcpa_t_enabled_name: "圓木尖木牆與大門"
+gcpa_t_enabled_desc: "大型圓木尖木牆（12 圓木，耐久性 4000，寬 4 m，高近 7 m）、大型圓木大門（36 圓木，1600）、半尺寸圓木尖木牆（6 圓木，2000）和圓木大門（18 圓木，800）可用錘子在工作台建造。關閉：不能再建造，已建好的保留。"
+gcpa_wall_half: "半尺寸圓木尖木牆"
+gcpa_wall_half_desc: "高度和寬度為大型尖木牆的一半，顏色同樣深。可疊放在圓木大門上方。"
+gcpa_gate_dark: "圓木大門"
+gcpa_gate_dark_desc: "寬度與木大門相同，高度與半尺寸尖木牆相同。上方加一道半尺寸尖木牆後，高度與大型牆相同。"

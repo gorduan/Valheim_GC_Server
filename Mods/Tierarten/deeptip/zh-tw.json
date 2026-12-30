@@ -1,0 +1,197 @@
+{
+  "$locale": "zh-tw",
+  "gc.tierarten": {
+    "title": "動物物種與馬鞍",
+    "short": "GC 模組：各物種的最高等級、出生時的星數、更多戰利品、更多可馴服動物、幼熊、邪目與熊馬鞍。",
+    "body": "此模組擴充 [[gc.tiere|GC_Tiere]]，並需要它。每個物種都有自己的[[gc.tierarten.maxlevel|最高等級]]，幼年動物有小機率獲得[[gc.tierarten.stars|多一顆星]]，有等級的動物會掉落[[gc.tierarten.loot|更多戰利品]]。你可以選擇性地馴服[[gc.tierarten.species_tame_bjorn|熊]]、[[gc.tierarten.species_tame_neck|蜥蛙]]、[[gc.tierarten.species_tame_deer|鹿]]、[[gc.tierarten.species_tame_hare|野兔]]與[[gc.tierarten.species_tame_seal|海豹]]，各自都有自己的幼年動物（[[gc.tierarten.bearcub|幼熊]]與[[gc.tierarten.young|其他]]）；熊還會帶來[[gc.tierarten.unbjorn|邪目]]與[[gc.tierarten.bearsaddle|馬鞍]]。此外，[[gc.tierarten.species_young_fight|幼年動物也能戰鬥]]，而馴服的動物會[[gc.tierarten.peace|與同類和平相處]]。\n\n所有數值都是[[gc.serverrules|伺服器規則]]。[[gc.kern.stufe|等級]] 5「GC」；牽繩或動物照護啟用期間，此模組會為每名 Boss 在 [[gc.kern.bossscale|Boss 進程]]上加計 5 %。",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "各物種的最高等級",
+    "short": "動物透過繁殖與經驗最高可升到這個等級：蜥牛與邪目 300，狼與熊 200，其他 150。",
+    "body": "此上限適用於出生時與蛋中的[[gc.tiere.breedlevel|繁殖等級]]、透過[[gc.tiere.animalxp|動物經驗]]的升級，以及測試指令 `gc_tierstufe`；幼年動物視為其所屬物種。等級越高，動物越強，但只會緩慢增強，請見[[gc.tierarten.species_cap]]。目前的設定：\n\n- 狼 {gc_tierarten_species_max_wolf}、蜥牛 {gc_tierarten_species_max_lox}、野豬 {gc_tierarten_species_max_boar}、母雞 {gc_tierarten_species_max_hen}\n- 燼豬 {gc_tierarten_species_max_asksvin}、駝鹿 {gc_tierarten_species_max_moose}、熊 {gc_tierarten_species_max_bjorn}、邪目 {gc_tierarten_species_max_unbjorn}\n- 蜥蛙 {gc_tierarten_species_max_neck}、鹿 {gc_tierarten_species_max_deer}、野兔 {gc_tierarten_species_max_hare}、海豹 {gc_tierarten_species_max_seal}、其他動物 {gc_tierarten_species_max_other}",
+    "aliases": [
+      "最高等級"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "自身等級 + 照顧者的上限",
+    "short": "計算加成時，動物等級的一半加上照顧者的動物照護，合計最高算到這個值；目前為 {gc_tierarten_species_cap}。",
+    "body": "照顧者是被牽繩拴住動物的持有者，否則是附近[[gc.tiere.care|動物照護]]最高的玩家。動物自身的[[gc.tiere.breedlevel|繁殖等級]]越高，照顧者能增加的就越少：上限為 150 且動物等級 300 時，照顧者完全沒有加成。所有等級加成都以 5/12 計算，避免高等級變得過於強大；[[gc.tiere.leashbonus|牽繩加成]]則另外疊加，不受影響。"
+  },
+  "gc.tierarten.species_star1": {
+    "title": "星數機率 0 → 1",
+    "short": "沒有星的幼年動物或蛋最終獲得一顆星的機率；目前為 {gc_tierarten_species_star1}。",
+    "body": "每次出生與下蛋時都會擲骰。繁殖者會收到訊息通知。更多資訊：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.species_star2": {
+    "title": "星數機率 1 → 2",
+    "short": "有一顆星的幼年動物或蛋獲得兩顆星的機率；目前為 {gc_tierarten_species_star2}。",
+    "body": "適用於一星母體的幼年動物，蛋在下蛋時同樣適用。繁殖者會收到訊息通知。更多資訊：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.stars": {
+    "title": "出生時的星數",
+    "short": "幼年動物最多繼承母體的兩顆星；三到五顆星需要大量運氣與強大的雙親。",
+    "body": "Valheim 會讓幼年動物獲得母體的星數，但確定會遺傳的最多只有兩顆。如果母體沒有星，幼年動物有 {gc_tierarten_species_star1} 的機率獲得一顆；如果母體有一顆，則有 {gc_tierarten_species_star2} 的機率獲得兩顆。\n\n**三到五顆星**非常罕見，雙親雙方都會計入：母體，以及母體懷孕時在附近、星數最多的伴侶。如果雙方的星數都已達到幼年動物應獲得的數量，三顆星的機率為 {gc_tierarten_species_star3}，四顆星為 {gc_tierarten_species_star4}，五顆星為 {gc_tierarten_species_star5}；否則星數會較少。雙親中每有一方少一顆星，機率就降為五分之一；少兩顆，則降為五十分之一。\n\n上述所有機率都會隨繁殖者的[[gc.tiere.care|動物照護]]提升（繁殖者是母體最後吃下其食物的玩家）：從等級 50 起為兩倍，從等級 75 起為 {gc_tierarten_species_star_skill} 倍。幼年動物出生時每有 100 級（[[gc.tiere.breedlevel|繁殖等級]]），機率也會再加倍。兩者會相乘，任何機率都不會超過 100 %。蛋則在下蛋時擲骰。如果幼年動物的星數比預期更多，繁殖者會收到訊息，否則由 30 公尺內最近的玩家收到。三到五顆星也可能出現在野外：[[gc.tierarten.species_wild_stars]]。星數的作用：[[valheim.tame.breeding]]。\n\n星數會讓這些物種的動物變得更大，以其自身的體型為基準，野生或馴服皆然，幼年動物也一樣：一顆星 5 %，兩顆 15 %，三顆 30 %，四顆 50 %，五顆 75 %；顏色也會隨之改變。顏色隨星數沿著固定的路徑變化：每多一顆星，毛皮就更濃郁，從兩顆星起會越來越紅，五顆星時完全轉紅並帶有威脅感。對於所有其他生物，一顆與兩顆星維持和 Valheim 相同，從三顆起則適用同樣通往紅色的路徑。透過指令最高可達 15 顆星：從六顆起，頂部會出現一條大型生命條，像 Boss 一樣顯示生命值，顏色從黃色經綠色、青綠色與藍色一路變到粉紅色，15 顆星時動物的體型是五顆星時的兩倍。生命值與傷害會隨每一級持續增加。所有星數都會顯示在生命條上方。"
+  },
+  "gc.tierarten.loot": {
+    "title": "依等級提高戰利品",
+    "short": "繁殖等級 50 以上的動物死亡時，有 50 % 的機率掉落兩倍戰利品，等級 300 以上則為三倍。",
+    "body": "計算的是[[gc.tiere.breedlevel|繁殖等級]]。Valheim 的星數加成照常計入；每個戰利品項目最多掉落 100 個。"
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "幼年動物會戰鬥",
+    "short": "馴服的幼年動物會像馴服的成年動物一樣攻擊敵人，包括聽從牽繩與哨子的指令。目前為 {gc_tierarten_species_young_fight}。",
+    "body": "適用於小豬、幼狼、小蜥牛、燼豬幼崽、駝鹿幼獸與[[gc.tierarten.bearcub|幼熊]]，不包括小雞。牠們造成的傷害是同等級成年動物的 {gc_tierarten_species_young_damage}，但保有幼年動物的生命值與速度。牠們絕不會攻擊玩家或馴服的動物。關閉：牠們不會尋找敵人，也會拒絕攻擊指令。",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "狼的最高等級",
+    "short": "狼與幼狼透過繁殖與經驗最高可升到這個等級；目前為 {gc_tierarten_species_max_wolf}。",
+    "body": "預設為 200，高於大多數動物。更高等級帶來的好處：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "蜥牛的最高等級",
+    "short": "蜥牛與小蜥牛透過繁殖與經驗最高可升到這個等級；目前為 {gc_tierarten_species_max_lox}。",
+    "body": "預設為 300，與邪目並列最高上限。更高等級帶來的好處：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "野豬的最高等級",
+    "short": "野豬與小豬透過繁殖與經驗最高可升到這個等級；目前為 {gc_tierarten_species_max_boar}。",
+    "body": "預設為 150。更高等級帶來的好處：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "雞的最高等級",
+    "short": "母雞與小雞透過繁殖與經驗最高可升到這個等級；目前為 {gc_tierarten_species_max_hen}。",
+    "body": "預設為 150。蛋的等級在下蛋時就已被限制在這個值。更高等級帶來的好處：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "燼豬的最高等級",
+    "short": "燼豬與燼豬幼崽透過繁殖與經驗最高可升到這個等級；目前為 {gc_tierarten_species_max_asksvin}。",
+    "body": "預設為 150。更高等級帶來的好處：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "駝鹿的最高等級",
+    "short": "駝鹿與駝鹿幼獸透過繁殖與經驗最高可升到這個等級；目前為 {gc_tierarten_species_max_moose}。",
+    "body": "預設為 150。更高等級帶來的好處：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "邪目的最高等級",
+    "short": "邪目透過經驗最高可升到這個等級；目前為 {gc_tierarten_species_max_unbjorn}。",
+    "body": "預設為 300。[[gc.tierarten.unbjorn|邪目]]只會由熊轉變而來，保留熊的等級，之後透過戰鬥持續升級；牠沒有幼年動物。更高等級帶來的好處：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "其他動物的最高等級",
+    "short": "所有其他馴服的動物，包括來自其他模組的動物，最高可升到這個等級；目前為 {gc_tierarten_species_max_other}。",
+    "body": "預設為 150。更高等級帶來的好處：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "熊可被馴服",
+    "short": "熊可以被馴服、繫上牽繩與騎乘，會有幼熊，也可能變成邪目。目前為 {gc_tierarten_species_tame_bjorn}。",
+    "body": "熊會吃蜂蜜和各種生肉，不吃漿果。和 Valheim 的[[valheim.tame.taming|馴服]]一樣，牠們需要在吃飽且不害怕的狀態下持續 30 分鐘，搭配[[gc.tiere.care|動物照護]]則更短。最後吃下的食物也會計入：蜂蜜讓馴服速度變成兩倍（15 分鐘），蜥牛肉變成一點五倍（20 分鐘）；蜥牛肉對所有肉食動物都有這樣的效果，包括狼。馴服的熊會與野生的熊維持[[gc.tierarten.peace|和平]]，直到對方攻擊或你下令攻擊。最高等級 {gc_tierarten_species_max_bjorn}。\n\n- 繁殖可得到[[gc.tierarten.bearcub|幼熊]]\n- 腐肉會把熊變成[[gc.tierarten.unbjorn|邪目]]\n- 在鍛造爐製作[[gc.tierarten.bearsaddle|熊與邪目馬鞍]]\n\n關閉（預設）：熊的行為與 Valheim 相同，也無法製作這些馬鞍。"
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "蜥蛙可被馴服",
+    "short": "蜥蛙會吃生魚肉，30 分鐘即可馴服，也能繫上牽繩與繁殖。目前為 {gc_tierarten_species_tame_neck}。",
+    "body": "把生魚肉丟在蜥蛙附近（10 公尺內）：只要牠餓了而且那裡有魚，牠就不會逃離你，也不怕火，會跑去吃。之後牠又會變得怕生，不過牠逃跑時馴服仍會繼續進行。不要靠近到 6 公尺以內，否則牠會攻擊，馴服也會暫停。吃飽後 30 分鐘就會被馴服，搭配[[gc.tiere.care|動物照護]]則更快；馴服之後牠再也不會逃跑。馴服的蜥蛙會有[[gc.tierarten.young|幼年動物]]（小蜥蛙），也能像任何馴服的動物一樣繫上牽繩。最高等級 {gc_tierarten_species_max_neck}。關閉（預設）：與 Valheim 相同。"
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "鹿可被馴服",
+    "short": "鹿會吃地上的漿果與蘑菇，可以被馴服、繫上牽繩與繁殖。目前為 {gc_tierarten_species_tame_deer}。",
+    "body": "食物：樹莓、藍莓與蘑菇。鹿會逃離你：把食物放下並保持距離，牠們就會在 10 公尺範圍內吃掉，並在 30 分鐘內被馴服，搭配[[gc.tiere.care|動物照護]]則更快。被馴服後，牠們不再逃跑，餓了會自己找食物，並會生下[[gc.tierarten.young|小鹿]]。牠們無法攻擊，也會拒絕攻擊指令。最高等級 {gc_tierarten_species_max_deer}。關閉（預設）：與 Valheim 相同。"
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "野兔可被馴服",
+    "short": "野兔會吃地上的巨人泡芙與胡蘿蔔，可以被馴服、繫上牽繩與繁殖。目前為 {gc_tierarten_species_tame_hare}。",
+    "body": "食物：巨人泡芙與胡蘿蔔，馴服與繁殖都適用。野兔生活在[[valheim.biome.mistlands|迷霧之地]]並會逃離你：把食物放下並保持距離，牠們就會在 10 公尺範圍內吃掉並被馴服，吃巨人泡芙需要 30 分鐘，吃胡蘿蔔速度減半，需要 60 分鐘，搭配[[gc.tiere.care|動物照護]]則更快。被馴服後，牠們不再逃跑，並會生下[[gc.tierarten.young|小野兔]]；牠們無法攻擊。最高等級 {gc_tierarten_species_max_hare}。關閉（預設）：與 Valheim 相同。"
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "海豹可被馴服",
+    "short": "北境的海豹會吃地上的生魚肉，可以被馴服、繫上牽繩與繁殖。目前為 {gc_tierarten_species_tame_seal}。",
+    "body": "海豹生活在[[valheim.biome.deepnorth|北境]]並會逃離你：把魚放下並保持距離，牠們就會在 10 公尺範圍內吃掉，並在 30 分鐘內被馴服，搭配[[gc.tiere.care|動物照護]]則更快。被馴服後，牠們不再逃跑，並會生下[[gc.tierarten.young|小海豹]]；牠們無法攻擊。最高等級 {gc_tierarten_species_max_seal}。關閉（預設）：與 Valheim 相同。"
+  },
+  "gc.tierarten.bearcub": {
+    "title": "幼熊",
+    "short": "馴服熊的幼年動物：體型只有三分之一，生命值也只有三分之一；100 分鐘後會長成熊。",
+    "body": "只要[[gc.tierarten.species_tame_bjorn|熊可被馴服]]，已馴服且吃飽的熊就會像蜥牛一樣生下幼年動物。幼熊和任何動物一樣繼承[[gc.tiere.breedlevel|繁殖等級]]，可以繫上牽繩，而在開啟[[gc.tierarten.species_young_fight|幼年動物會戰鬥]]時，會以熊 {gc_tierarten_species_young_damage} 的傷害戰鬥。長大後，等級、名字與牽繩都會保留。",
+    "aliases": [
+      "幼熊"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "邪目（Unbjørn）",
+    "short": "熊吃下腐肉後，30 分鐘後通常會因此死亡；只有在其他情況下，牠才會變成邪目，無論是馴服還是野生。",
+    "body": "這只會在[[gc.tierarten.species_tame_bjorn|熊可被馴服]]時發生。熊有 {gc_tierarten_species_unbjorn_death} 的機率撐不過這塊肉：牠會像在戰鬥中一樣死亡並掉落戰利品。否則牠會變身：等級、星數、名字、牽繩、柱子與馴服狀態都會保留；熊馬鞍會掉落，40 公尺內的玩家會收到訊息。如果附近沒有人，熊會在其所在區域重新載入時立即變身。馴服的邪目會自行攻擊所有野生生物，但絕不會攻擊玩家或馴服的動物。邪目和熊一樣會吃蜂蜜與肉，無法被馴服，也沒有幼年動物；牠們的最高等級為 {gc_tierarten_species_max_unbjorn}，騎乘時需使用[[gc.tierarten.bearsaddle|邪目馬鞍]]。",
+    "aliases": [
+      "邪目",
+      "Unbjørn"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "熊馬鞍",
+    "short": "馴服的熊與邪目專用的馬鞍，僅在熊可被馴服時才能在鍛造爐製作；騎乘方式與蜥牛相同。",
+    "body": "- 熊馬鞍：5 熊皮、10 青銅\n- 邪目馬鞍：5 邪目胸腔、5 熊皮、20 黑金屬\n\n把馬鞍裝在馴服的熊或邪目身上；之後按 E 就能騎乘該動物，即使你看的是牠的身體而不是馬鞍也一樣。手持牽繩時，按 E 則是操作牽繩。若裝著馬鞍的熊變成邪目，馬鞍會掉落。搭配 EpicLoot 時，兩種馬鞍都能像所有[[gc.tiere.saddle|馬鞍]]一樣附魔。",
+    "aliases": [
+      "熊馬鞍",
+      "邪目馬鞍"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "新物種的幼年動物",
+    "short": "馴服的鹿、野兔、海豹與蜥蛙會有幼年動物：小鹿、小野兔、小海豹與小蜥蛙。",
+    "body": "幼年動物體型只有一半、生命值也只有一半，會在 50 分鐘內長成成年動物，小野兔則為 25 分鐘；牠們和父母一樣是馴服的。只有在該物種可被馴服時才會繁殖，並且和任何動物一樣繼承[[gc.tiere.breedlevel|繁殖等級]]。牠們可以像所有[[gc.tiere.young|幼年動物]]一樣繫上牽繩。",
+    "aliases": [
+      "小鹿",
+      "小野兔",
+      "小海豹",
+      "小蜥蛙"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "繁殖出三顆星",
+    "short": "雙親都有三顆星時，幼年動物獲得三顆星的機率；目前為 {gc_tierarten_species_star3}。",
+    "body": "如果雙親中有一方少一顆星，機率降為五分之一；少兩顆，則降為五十分之一。更多資訊：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.species_star4": {
+    "title": "繁殖出四顆星",
+    "short": "雙親都有四顆星時，幼年動物獲得四顆星的機率；目前為 {gc_tierarten_species_star4}。",
+    "body": "兩個三星的雙親只有它的二十分之一。更多資訊：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.species_star5": {
+    "title": "繁殖出五顆星",
+    "short": "雙親都有五顆星時，幼年動物獲得五顆星的機率；目前為 {gc_tierarten_species_star5}。",
+    "body": "兩個四星的雙親只有它的二十分之一。更多資訊：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "世界中的三到五顆星",
+    "short": "在世界中以兩顆星出現的生物，有 {gc_tierarten_species_wild_stars} 的機率擁有三顆星。",
+    "body": "適用於所有動物與敵人（Boss 除外），在牠們出現於世界時生效（繁殖時不適用）。三顆星的生物中每十隻有一隻是四顆星，四顆星的生物中又每十隻有一隻是五顆星。Valheim 會依星數縮放：生命值乘以（星數 + 1），傷害每顆星增加 50 %，戰利品乘以（星數 + 1）；因此五顆星的敵人有六倍生命值、三點五倍傷害與六倍戰利品。更多資訊：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "動物照護與星數",
+    "short": "動物照護 75 會讓繁殖時所有的星數機率提升 {gc_tierarten_species_star_skill} 倍。",
+    "body": "從動物照護 50 起，繁殖的所有星數機率加倍，從 75 起適用這個倍率；任何機率都不會超過 100 %。計算的是繁殖者，也就是母體最後吃下其食物的玩家。更多資訊：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.peace": {
+    "title": "與同類和平相處",
+    "short": "馴服的動物不會理會同類的野生動物，直到對方攻擊玩家或馴服的動物，或你下令攻擊。",
+    "body": "馴服的動物不會主動攻擊自己同類的野生動物，野生動物也同樣不會理會牠。這適用於所有馴服的動物，包括狼與熊；幼年動物視為其同類。\n\n如果野生動物攻擊玩家或馴服的動物，牠會有 30 秒成為敵人：20 公尺內同類的馴服動物會朝牠攻去。透過[[gc.tiere.leash|牽繩]]或[[gc.tiere.whistle|哨子]]下達「攻擊」指令時，牠們隨時都會攻擊。其他物種的野生動物則和 Valheim 一樣仍是敵人。",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "骷髏與訓練假人",
+    "short": "伺服器規則：附近沒有敵人時，召喚出的骷髏會攻擊訓練假人。",
+    "body": "目前為 {gc_tierarten_species_skeleton_dummy}。附近沒有敵人時，召喚出的骷髏會攻擊 15 公尺內的訓練假人；牠們的命中會鍛鍊你的[[valheim.skill.bloodmagic|鮮血魔法]]。相對地，假人對牠們造成雙倍傷害，且每次被假人擊中後 10 秒內不會恢復生命值。此設定是一項[[gc.serverrules|伺服器規則]]。"
+  }
+}

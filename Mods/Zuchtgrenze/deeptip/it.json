@@ -1,0 +1,22 @@
+{
+  "$locale": "it",
+  "gc.zuchtgrenze": {
+    "title": "Limite di allevamento (mod)",
+    "short": "Mod GC: più animali per area prima che l'allevamento si fermi; gli animali al guinzaglio contano meno.",
+    "body": "Valheim ferma l'[[valheim.tame.breeding|allevamento]] non appena troppi animali di una specie stanno insieme. Questa mod alza il limite ([[gc.zuchtgrenze.breed]]); con [[gc.tiere|GC_Tiere]] gli animali al guinzaglio o legati a un palo contano solo in parte.\n\nTutti i valori sono [[gc.serverrules|regole del server]]. [[gc.kern.stufe|Livello]] 4 “GC leggero”; finché è attiva, la mod aggiunge l'1% per boss alla [[gc.kern.bossscale|progressione dei boss]].",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Limite di allevamento",
+    "short": "Quanti animali di una specie possono trovarsi nei dintorni prima che nessuno resti gravido. Ora {gc_zuchtgrenze_breed}.",
+    "body": "Valheim conta nei dintorni adulti e piccoli della stessa specie, anche selvatici, e consente prole solo sotto un limite per specie, per esempio 4 lupi entro 10 m. Qui:\n\n- Limite: {gc_zuchtgrenze_breed_factor} il valore di Valheim, raggio: {gc_zuchtgrenze_breed_radius} il valore di Valheim\n- Un animale al guinzaglio o legato a un palo conta {gc_zuchtgrenze_breed_leashed} (con GC_Tiere).\n- Per i polli contano galline e uova deposte, non i pulcini, con valori propri: limite {gc_zuchtgrenze_breed_chicken_factor} e raggio {gc_zuchtgrenze_breed_chicken_radius} il valore di Valheim, una gallina al guinzaglio conta {gc_zuchtgrenze_breed_chicken_leashed}.\n\nDisattivo: esattamente come in Valheim. I limiti per specie vengono scritti nel log del server all'avvio.",
+    "aliases": [
+      "limite di allevamento"
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$locale": "pt-br",
+  "gc.spitzhacke": {
+    "title": "Picareta como arma",
+    "short": "O botão do meio do mouse balança qualquer picareta como uma maça; o clique esquerdo continua minerando.",
+    "body": "Com o botão do meio do mouse, toda picareta executa o ataque principal de uma maça de bronze: o mesmo movimento, combo de três golpes, alcance e [[valheim.stat.stamina|vigor]]. O dano é o da sua picareta, {gc_spitzhacke_pickaxe_enemy} contra inimigos e {gc_spitzhacke_pickaxe_ore} contra minério e rocha; o valor contra minério normalmente fica abaixo de 100%, para que o golpe de combate não seja um jeito mais rápido de minerar. O clique esquerdo continua sendo o golpe normal de mineração.\n\nO mod faz parte do GC Server ([[gc.kern.stufe|nível]] 4 “GC leve”), e o servidor e todos os jogadores precisam dele. Enquanto está ativo, ele conta com 1% por chefe para o modo automático da [[gc.kern.bossscale|progressão dos chefes]].",
+    "aliases": [
+      "golpe de maça"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Picareta: golpe de maça",
+    "short": "Regra do servidor: golpe de combate da picareta no botão do meio do mouse. Desligado: picaretas voltam a não ter ataque secundário.",
+    "body": "Esta [[gc.serverrules|regra do servidor]] está {gc_spitzhacke_pickaxe}; como o golpe funciona é explicado em [[gc.spitzhacke]]. O servidor também define os valores, para que todos joguem com os mesmos números:\n\n- Dano contra inimigos: {gc_spitzhacke_pickaxe_enemy} do dano da picareta; o último golpe do combo conta em dobro, como com uma maça\n- Dano contra minério e rocha: {gc_spitzhacke_pickaxe_ore}, o mesmo em cada golpe do combo"
+  }
+}

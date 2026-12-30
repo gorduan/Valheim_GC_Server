@@ -1,0 +1,34 @@
+{
+  "$locale": "tr",
+  "gc.futterfolge": {
+    "title": "Beslenme sırası (Mod)",
+    "short": "GC modu: evcil hayvanlar yiyeceği daha uzaktan fark eder ve en yüksek seviyedeki hayvan önce yer.",
+    "body": "Mod, yiyecek azken en iyi hayvanların beslenip çiftleşmesini sağlar ([[gc.futterfolge.enabled]]). [[gc.tiere|GC_Tiere]] ile [[gc.tiere.breedlevel|üreme seviyesi]] sayılır, onsuz Valheim'in yıldızları; GC_Tiere ile üreme için [[gc.futterfolge.partner|en iyi eş]] de sayılır.\n\nSıra gösterimi dışındaki tüm değerler [[gc.serverrules|sunucu kurallarıdır]]. [[gc.kern.stufe|Seviye]] 4 “GC hafif”; açıkken mod, [[gc.kern.bossscale|boss ilerlemesine]] her boss için %1 katkı yapar.",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Beslenme sırası",
+    "short": "Evcil hayvanlar yiyeceği, yol varsa Valheim'dekinin {gc_futterfolge_range} uzaklığından fark eder; en yüksek seviye önce yer.",
+    "body": "Aynı türden aç evcil hayvanlar önce seviyeye, sonra yıldızlara göre sıraya girer. Yavrular ayrı bir türdür; tok hayvanlar ve savaştaki ya da binicili hayvanlar sıraya girmez. Sırayla her hayvan, ulaşabildiği en yakın yiyeceğin bir parçasını alır. Bir hayvan, daha üst sıradakilerin önce yemesine en çok {gc_futterfolge_wait} kadar izin verir, sonra yine de yer.\n\n- Gebeler en sonda: {gc_futterfolge_pregnant}\n- Evcilleştirilmekte olan vahşi hayvanlar yiyeceği aynı uzaklıktan fark eder, sıra olmadan: {gc_futterfolge_wild}\n- Tasmadaki veya direğe bağlı hayvanlar yalnızca orada ulaşabildikleri yiyeceği sayar.\n\nŞu an {gc_futterfolge_enabled}. Kapalı: Valheim'deki gibi.",
+    "aliases": [
+      "beslenme sırası",
+      "beslenme önceliği"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "En iyi eş",
+    "short": "GC_Tiere ile yavrunun seviyesi, gebelik anındaki en iyi beslenmiş eşi kullanır. Şu an {gc_futterfolge_partner}.",
+    "body": "Bir hayvan gebe kaldığında, doğumda en yakın hayvanı almak yerine, çiftleşme menzilindeki kendi türünün beslenmiş eşleri arasındaki en yüksek [[gc.tiere.breedlevel|üreme seviyesini]] hatırlar. GC_Tiere bundan ve kendi seviyesinden yavrunun seviyesini belirler. Gebe hayvandaki ipucu “Eş: seviye X” gösterir. GC_Tiere olmadan üreme seviyesi yoktur ve ayar gösterilmez."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Beslenme sırasını göster",
+    "short": "Aç bir evcil hayvanın beslenme sırasında nerede durduğunu gösterir; kendi ayarın, şu an {gc_futterfolge_rank}.",
+    "body": "İpucu “Beslenme sırası 2/5” gibi okunur; hayvan beklerken ayrıca “Üst sıradakilerin önce yemesine izin veriyor” yazar. Bu ayar yalnızca senin için geçerlidir, sunucu için değil. Sıranın kendisi: [[gc.futterfolge.enabled]]."
+  }
+}

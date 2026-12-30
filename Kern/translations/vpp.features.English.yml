@@ -8,7 +8,7 @@ gcl_item_locked_red: "$1 locked (red): stays in its slot, never used for craftin
 gcl_item_unlocked: "$1 unlocked"
 gcl_tooltip_white: "<color=#ffffff>White lock</color>: not stored or sorted, keeps its slot after death."
 gcl_tooltip_red: "<color=#ff6a5a>Red lock</color>: like white, and never used for crafting or building."
-gcl_grave_moved: "$1 locked items are back in their slots, $2 other items were moved."
+gcl_grave_moved: "$1 items are back in their slots, $2 other items were moved."
 gcl_grave_dropped: "$1 items did not fit into your inventory and lie in front of you."
 gcl_chest_locked: "Chest locked for automation"
 gcl_chest_unlocked: "Chest released for automation"

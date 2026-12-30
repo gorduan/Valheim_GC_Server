@@ -485,6 +485,45 @@ internal static class FeedOrder
 		return view != null && view.IsValid() ? view.GetZDO().GetFloat(CareLevelHash, 0f) : 0f;
 	}
 
+	// ------------------------------------------------------------------ Futtertrog (GC_Tiere (Futtertröge), über den Kern)
+
+	/// <summary>GcHooks.FeedRangeFactor: So viel weiter sieht ein Tier auch einen Futtertrog, wenn diese Mod es führt.</summary>
+	internal static float TroughRangeFactor(MonsterAI ai) => Handles(ai) ? RangeFactor.Value : 1f;
+
+	/// <summary>
+	/// GcHooks.FeedTurn: die Reihenfolge auch am Futtertrog (Gorduan, 10.11.2026). Ranghöhere hungrige zahme Tiere derselben Sorte, die
+	/// den Trog in ihrem Umkreis und an ihrer Leine erreichen, bekommen je ein Stück zuerst. Bleibt für dieses Tier keins übrig,
+	/// wartet es wie beim Futter am Boden höchstens WaitSeconds und frisst dann trotzdem. Wilde Tiere: keine Reihenfolge.
+	/// </summary>
+	internal static bool TroughTurn(MonsterAI ai, Vector3 place, int pieces)
+	{
+		Character? self = ai.m_character;
+		if (!Handles(ai) || self == null || !self.IsTamed() || pieces <= 0)
+		{
+			return true;
+		}
+		float range = ai.m_consumeSearchRange * RangeFactor.Value;
+		List<Rival> rivals = Rivals(self, 2f * range);
+		if (rivals.Count <= 1)
+		{
+			return true;
+		}
+		rivals.Sort(Higher);
+		int ahead = 0;
+		foreach (Rival rival in rivals)
+		{
+			if (rival.Animal == self)
+			{
+				break;
+			}
+			if ((place - rival.Animal.transform.position).sqrMagnitude <= range * range && ReachOf(rival.Animal, rival.AI.m_consumeRange).Covers(place))
+			{
+				ahead++;
+			}
+		}
+		return ahead < pieces || !KeepWaiting(self);
+	}
+
 	// ------------------------------------------------------------------ Warten
 
 	/// <summary>Ranghöhere sind dran: weiter warten? Nach WaitSeconds nicht mehr.</summary>

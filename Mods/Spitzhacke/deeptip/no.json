@@ -1,0 +1,19 @@
+{
+  "$locale": "no",
+  "gc.spitzhacke": {
+    "title": "Hakk som våpen",
+    "short": "Midtre museknapp svinger en hvilken som helst hakke som en klubbe; venstreklikk hakker fortsatt.",
+    "body": "Med midtre museknapp utfører hver hakke hovedangrepet til en bronseklubbe: samme bevegelse, kombo med tre treff, rekkevidde og [[valheim.stat.stamina|utholdenhet]]. Skaden er hakkens egen, {gc_spitzhacke_pickaxe_enemy} mot fiender og {gc_spitzhacke_pickaxe_ore} mot malm og stein; malmverdien ligger vanligvis under 100 %, slik at kampsvinget ikke blir en raskere måte å hakke på. Venstreklikk er fortsatt det vanlige hakkesvinget.\n\nModden er en del av GC Server ([[gc.kern.stufe|nivå]] 4 «GC lett»), og serveren og alle spillere trenger den. Mens den kjører, regnes den med 1 % per boss for den automatiske modusen i [[gc.kern.bossscale|bossprogresjonen]].",
+    "aliases": [
+      "klubbeslag"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Hakk: klubbeslag",
+    "short": "Serverregel: kampsving med hakken på midtre museknapp. Av: hakker har ikke noe sekundærangrep igjen.",
+    "body": "Denne [[gc.serverrules|serverregelen]] er {gc_spitzhacke_pickaxe}; hvordan svinget virker, er forklart under [[gc.spitzhacke]]. Serveren setter også verdiene, slik at alle spiller med de samme tallene:\n\n- Skade mot fiender: {gc_spitzhacke_pickaxe_enemy} av hakkens skade; det siste treffet i kombinasjonen teller dobbelt, som med en klubbe\n- Skade mot malm og stein: {gc_spitzhacke_pickaxe_ore}, lik for hvert treff i kombinasjonen"
+  }
+}

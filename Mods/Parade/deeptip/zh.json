@@ -1,0 +1,16 @@
+{
+  "$locale": "zh",
+  "gc.parade": {
+    "title": "弹反回掷",
+    "short": "完美弹反会把箭、弩箭和石头等实心投射物掷回给投掷者。",
+    "body": "如果你[[valheim.combat.parry|弹反]]一个投射物，并且[[valheim.combat.block|格挡]]成功，就会有一个新的投射物从你这里飞向投掷者当时所在的位置。它不会追踪目标：躲开的人不会被击中。飞回去的有箭和弩箭，火焰箭、蛊毒箭和冰霜箭也一样（可调整），以及只造成物理伤害的实心投射物，例如石头和巨石；火球和其他魔法则永远不会。\n\n该模组属于GC Server（[[gc.kern.stufe|等级]]4“GC轻度”），服务器和所有玩家都需要它。它运行期间，会在[[gc.kern.bossscale|首领进度]]的自动模式中按每个首领2%计入。",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "弹反把投射物掷回",
+    "short": "服务器规则：完美弹反会把投射物掷回。关闭：弹反与Valheim中的效果相同。",
+    "body": "这条[[gc.serverrules|服务器规则]]当前为{gc_parade_deflect}；回掷的原理见[[gc.parade]]。下面的数值同样由服务器设定：\n\n- 包括箭和弩箭：{gc_parade_deflect_arrows}。开启时，它们总会飞回，火焰箭、蛊毒箭和冰霜箭也包括在内；关闭时，它们和其他投射物一样处理。\n- 作用于投射物原始伤害的系数：{gc_parade_deflect_damage}"
+  }
+}

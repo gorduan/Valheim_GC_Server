@@ -1,0 +1,66 @@
+{
+  "$locale": "no",
+  "gc.seelenstein": {
+    "title": "Sjelestein",
+    "short": "Tar opp et tamt dyr og kaller det frem dit du ser; tilhører dette dyret for alltid.",
+    "body": "Du lager sjelesteinen ved [[valheim.station.magetable|galderbordet]]: av svartkjerne og raffinert eiter fra [[valheim.biome.mistlands|Tåkeheim]] og én sjefsgjenstand fra hvert av de tidligere biomene (hardt gevir, sumpnøkkel, ønskebein, dragetåre, revnet sjel). I hånden fanger et venstreklikk inn et [[valheim.tame.taming|tamt]] dyr opptil {gc_seelenstein_capturerange} unna; fra da av [[gc.seelenstein.binding|tilhører steinen dette dyret for alltid]].\n\nMed dyret i steinen kaller et venstreklikk det frem dit du ser, opptil {gc_seelenstein_summonrange} unna. Ser du på en fiende, dukker dyret opp ved siden av den og angriper med en gang, ellers følger det deg. Et venstreklikk på dyret eller høyre museknapp (opptil {gc_seelenstein_recallrange}) kaller det tilbake. I steinen står tiden stille for det: Det blir ikke sultent, vokser ikke og forblir drektig, slik det var. Med et dyr i seg kan steinen gå gjennom portaler.\n\nDør dyret, [[gc.seelenstein.return|vender sjelen dens tilbake til steinen]]. Modden hører til GC Server; serveren og alle spillere trenger den.",
+    "aliases": [
+      "Sjelestein",
+      "Sjelesteiner"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Bånd til ett dyr",
+    "short": "En sjelestein tar bare dyret den tok inn først, og et dyr hører bare til én stein.",
+    "body": "Det første dyret en tom [[gc.seelenstein|sjelestein]] tar inn, binder den for alltid: fra da av tar den bare det dyret, og dyret kan ikke fanges med noen annen stein. Ville dyr, dyr som noen rir på, og dyr innenfor en annens verge kan ikke fanges. I steinen bevares alt ved dyret: nivå, stjerner, størrelse, navn, sal og verdiene fra avl og erfaring; et bånd løsner.\n\nStein og dyr deler skjebne: hvis steinen blir ødelagt eller ofret, dør dyret uansett hvor det er. Hvis du slakter dyret med slaktekniven, smuldrer steinen. Enhver annen død sender [[gc.seelenstein.return|sjelen tilbake inn i steinen]]."
+  },
+  "gc.seelenstein.return": {
+    "title": "Sjelens retur",
+    "short": "Dør dyret til en sjelestein, vender sjelen tilbake og hviler 10, 8, 6 eller 5 minutter etter steinens nivå.",
+    "body": "Hvis et påkalt dyr dør, mister det verken bytte eller sal: sjelen vender tilbake til [[gc.seelenstein|sjelesteinen]], selv om den ligger i en kiste. Der hviler den, i en stein med [[valheim.item.quality|nivå]] 1 i {gc_seelenstein_rest1}, nivå 2 i {gc_seelenstein_rest2}, nivå 3 i {gc_seelenstein_rest3} og nivå 4 i {gc_seelenstein_rest4} verdenstid. Fortryllelsen for kortere sjelehvile kutter dette med opptil 80 %, men aldri under 60 sekunder. Deretter påkaller steinen dyret igjen med full helse, slik det var ved forrige påkalling; det dyret har lært siden da, går tapt. Du oppgraderer steinen ved galderbordet med et runebord (nivå 2) og evige vokslys (nivå 3 og 4)."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Sjelestein",
+    "short": "Serverregel: sjelesteiner kan lages og brukes.",
+    "body": "Denne [[gc.serverrules|serverregelen]] er satt til {gc_seelenstein_enabled}. Er den av, kan [[gc.seelenstein|sjelesteiner]] verken lages eller brukes; dyr blir i steinene sine, tilkalte dyr blir der de er."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Hviletid nivå 1",
+    "short": "Serverregel: så lenge hviler sjelen etter døden i en stein på nivå 1.",
+    "body": "Akkurat nå {gc_seelenstein_rest1}. Så lenge [[gc.seelenstein.return|hviler sjelen]] til et dyr som døde i en [[gc.seelenstein|sjelestein]] på nivå 1, før det kan kalles frem igjen. Innstillingen er en [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Hviletid nivå 2",
+    "short": "Serverregel: hviletid etter døden i en stein på nivå 2 (runebord).",
+    "body": "Akkurat nå {gc_seelenstein_rest2}. Så lenge [[gc.seelenstein.return|hviler sjelen]] i en [[gc.seelenstein|sjelestein]] på nivå 2, oppgradert ved galderbordet med et runebord. Innstillingen er en [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Hviletid nivå 3",
+    "short": "Serverregel: hviletid etter døden i en stein på nivå 3 (evige vokslys).",
+    "body": "Akkurat nå {gc_seelenstein_rest3}. Så lenge [[gc.seelenstein.return|hviler sjelen]] i en [[gc.seelenstein|sjelestein]] på nivå 3, oppgradert ved galderbordet med evige vokslys. Innstillingen er en [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Rekkevidde for innfanging",
+    "short": "Serverregel: så langt unna kan et dyr være for å fanges inn eller kalles tilbake med venstreklikk.",
+    "body": "Akkurat nå {gc_seelenstein_capturerange}. Opptil denne avstanden fanger et venstreklikk med [[gc.seelenstein|sjelesteinen]] inn dyret du ser på, eller kaller dyret tilbake. Innstillingen er en [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Rekkevidde for tilkalling",
+    "short": "Serverregel: så langt kaller sjelesteinen et dyr frem dit du ser.",
+    "body": "Akkurat nå {gc_seelenstein_summonrange}. Opptil denne avstanden dukker dyret fra [[gc.seelenstein|sjelesteinen]] opp der du ser; kalt frem på en fiende angriper det med en gang. Innstillingen er en [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Rekkevidde for tilbakekalling",
+    "short": "Serverregel: så langt kaller høyre museknapp sjelesteinens dyr tilbake.",
+    "body": "Akkurat nå {gc_seelenstein_recallrange}. Opptil denne avstanden kaller høyre museknapp [[gc.seelenstein|sjelesteinens]] dyr tilbake, selv uten at du ser på det. Innstillingen er en [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "Hviletid nivå 4",
+    "short": "Serverregel: hviletid etter døden i en stein på nivå 4.",
+    "body": "For øyeblikket {gc_seelenstein_rest4}. Så lenge [[gc.seelenstein.return|hviler sjelen]] i en [[gc.seelenstein|sjelestein]] på nivå 4, med fortryllelse aldri under 60 sekunder. Innstillingen er en [[gc.serverrules|serverregel]]."
+  }
+}

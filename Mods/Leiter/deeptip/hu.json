@@ -1,0 +1,19 @@
+{
+  "$locale": "hu",
+  "gc.leiter": {
+    "title": "Létra",
+    "short": "Építhető függőleges létra: az E a tetejére vagy az aljára visz, és több darab egymásra rakható.",
+    "body": "A kalapáccsal építed az Egyéb alatt a [[valheim.station.workbench|munkaasztalnál]]; minden darab 1 m magas, és az egymásra tett darabok egy hosszú létrának számítanak. Nincs mászási animáció: az E az alsó fokokon egészen felvisz, a felsőkön egészen lefelé, a Shift+E mindig lefelé. Fent a létra mögötti emelvényen landolsz, lent előtte, a szabad oldalon, esési sebzés nélkül és soha nem valaki más védőkövének területén belül.\n\nA mod a GC Server része ([[gc.kern.stufe|szint]] 4 „GC light”), és a szervernek és minden játékosnak szüksége van rá. A faköltséget és a távolságot a [[gc.leiter.ladder|beállításai]] adják meg.",
+    "aliases": [
+      "függőleges létra"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Létra",
+    "short": "Szerverszabály: a létra építhető és használható. Ki: nem építhető tovább, a megépítettek maradnak.",
+    "body": "Ez a [[gc.serverrules|szerverszabály]]: {gc_leiter_ladder}. Ha ki van kapcsolva, a [[gc.leiter|létra]] eltűnik a kalapácsból; a megépített létrák állva maradnak, de nem visznek sehová.\n\n- Fa 2 m létrához: {gc_leiter_ladder_cost}; egy 1 m-es darab a felébe kerül, felfelé kerekítve (szerverszabály)\n- Távolság leszállásnál: {gc_leiter_ladder_exit}, milyen messze landolsz a létra előtt vagy mögött (csak rád vonatkozik)"
+  }
+}

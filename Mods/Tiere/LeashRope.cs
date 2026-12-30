@@ -317,7 +317,7 @@ internal sealed class RopeMesh
 {
 	private const int MaxTiles = 1000; // 60 m: auch bei Störungen (Teleport) bleibt die Rechnung klein
 
-	/// <summary>Länger kann keine Leine sein (Höchstlänge 18,5 m + Aufwerten + Dehnung): darüber ist es ein Teleport-Bild, kein Seil.</summary>
+	/// <summary>Länger kann keine Leine sein (Höchstlänge 54,5 m + Dehnung): darüber ist es ein Teleport-Bild, kein Seil.</summary>
 	private const float MaxLength = 150f;
 
 	internal readonly Mesh Mesh;

@@ -1,0 +1,62 @@
+{
+  "$locale": "sr",
+  "gc.walkuerentransport": {
+    "title": "Transport valkirom (mod)",
+    "short": "GC mod: valkira nosi tvoja natovarena kola kroz vazduh, čak i teret koji ne sme kroz portale.",
+    "body": "Zviždi [[gc.walkuerentransport.whistle|valkirinom pištaljkom]] pored kola: valkira ih [[gc.walkuerentransport.pickup|podiže]], a tvoj sledeći zvižduk ih [[gc.walkuerentransport.delivery|poziva]] tamo gde stojiš. Između toga sledi [[gc.walkuerentransport.courier_raid|napad]], a po želji i [[gc.walkuerentransport.courier_easter|uskršnje jaje]].\n\nMod traži [[gc.tiere|GC_Tiere]], jer je valkirina pištaljka jedna od pištaljki za životinje. Sve vrednosti su [[gc.serverrules|pravila servera]]; [[gc.kern.stufe|nivo]] 5 „GC“.",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Transport valkirom",
+    "short": "Valkirina pištaljka kod natovarenih kola: valkira ih podiže, tvoj sledeći zvižduk ih zove k tebi. Trenutno {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Podizanje]]: u kolima je {gc_walkuerentransport_courier_meat} Lox mesa i {gc_walkuerentransport_courier_ymir} Ymirovog mesa, a zviždiš najviše 1 m od njih.\n- [[gc.walkuerentransport.courier_raid|Napad]] na mestu podizanja: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Isporuka]]: tvoj sledeći zvižduk spušta kola gde god stojiš napolju.\n\nNa taj način putuje i teret koji ne sme kroz portale ([[valheim.item.noteleport]]). Svaki igrač može imati jedna kola u vazduhu, a zvati ih može samo onaj ko ih je poslao. Isključeno: nema podizanja, a valkirina pištaljka se više ne može izraditi.",
+    "aliases": [
+      "transport valkirom"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Valkirina pištaljka",
+    "short": "Treća od četiri pištaljke za životinje (Crni metal + Gromovni kamen, kovačnica); poziva i valkiru za tvoja kola.",
+    "body": "Za životinje radi kao [[gc.tiere.whistle|pištaljka za životinje]] (pauza komandi −35 %, +18 % brzine pri zviždanju); pored toga, životinje koje slušaju 5 s nanose 5 % dodatnog [[valheim.damage.lightning|oštećenja od munje]] i 5 % manje običnog oštećenja. Najviše 1 m pored natovarenih kola ili sa kolima u vazduhu poziva valkiru umesto životinja ([[gc.walkuerentransport.courier]]). Pri tome se ne lomi; može se izraditi samo dok je transport valkirom uključen.",
+    "aliases": [
+      "valkirina pištaljka",
+      "valkirine pištaljke"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Podizanje",
+    "short": "Zviždi najviše 1 m od svojih kola sa Lox mesom i Ymirovim mesom: valkira ih odnosi.",
+    "body": "U kolima mora biti {gc_walkuerentransport_courier_meat} Lox mesa i {gc_walkuerentransport_courier_ymir} Ymirovog mesa; valkira uzima oboje kao nagradu, ostatak tereta stiže kasnije. Kola ne smeju biti vučena niti otvorena, niko ne sme sedeti na njima, a u tuđoj zaštićenoj zoni ne ide. Kratko se smrkne, nadvije se oluja, i posle 3 s munja udari u kola i nanosi oštećenje: odmakni se posle zviždanja. Ako valkira upravo donosi druga kola, tvoja čekaju u redu.\n\nZatim na mestu podizanja počinje [[gc.walkuerentransport.courier_raid|napad]]; tek kad se završi, možeš dati da se kola [[gc.walkuerentransport.delivery|isporuče]].",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Isporuka",
+    "short": "Tvoj sledeći zvižduk valkirinom pištaljkom poziva kola: padaju tamo s neba i razbijaju se, a teret pada na tlo.",
+    "body": "Ovo radi svuda napolju, ne u tamnicama, i tek kad se završi [[gc.walkuerentransport.courier_raid|napad]] posle podizanja. Posle zviždanja znak na tlu upozorava, nakon 3 s udara munja, a zatim kola padaju tačno tamo: udar nanosi [[valheim.damage.blunt|tupo oštećenje]] u visini težine kola, pomažu oklop, [[valheim.combat.block|blokiranje]] i izbegavanje. Zato se odmakni posle zviždanja. Pitome životinje i zgrade su pošteđene; Lox meso i Ymirovo meso valkira je zadržala.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Napad posle podizanja",
+    "short": "Posle podizanja kod kola počinje napad koji je trenutno moguć, i bez zgrada. Trenutno {gc_walkuerentransport_courier_raid}.",
+    "body": "Koji su napadi mogući odlučuje Valheim prema poraženim bossovima i biomu. Valheim poznaje samo jedan napad istovremeno: ako već traje neki, ovaj čeka do 10 minuta; ako kod kola više nema nikoga, otpada. Tek kad se napad završi, kola se mogu [[gc.walkuerentransport.delivery|isporučiti]]. Uz [[gc.walkuerentransport.courier_easter|uskršnje jaje]] dolaze borbene kokoške. Isključeno: nema napada, teret je odmah slobodan."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Uskršnje jaje",
+    "short": "Preterana predstava pri podizanju: čuvari, galeb umesto valkire i borbene kokoške. Trenutno {gc_walkuerentransport_courier_easter}.",
+    "body": "Osam scena sa bukom, munjama, potresima i vatrom na nebu; izgledaju opasno, ali oštećenje, kao i inače, nanosi samo jedna munja. Zatim se dižu tri čuvara sa trakama bossa: Sivi patuljak, Sivi patuljak siledžija i Sivi patuljak šaman, sa dve zvezde i dvostrukim zdravljem i oštećenjem. Tek kad sva trojica padnu, galeb odnosi kola, a napad posle toga čine borbene kokoške koje udaraju kao divlje svinje, napadaju samo igrače i ne ostavljaju plen. Isporuka ostaje ista.",
+    "aliases": [
+      "borbena kokoška",
+      "borbene kokoške"
+    ]
+  }
+}

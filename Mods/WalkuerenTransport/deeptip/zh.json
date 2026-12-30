@@ -1,0 +1,60 @@
+{
+  "$locale": "zh",
+  "gc.walkuerentransport": {
+    "title": "女武神运输（模组）",
+    "short": "GC模组：女武神会载着你装满货物的板车飞越空中，即使是不能穿过传送门的货物也可以。",
+    "body": "在板车旁用[[gc.walkuerentransport.whistle|女武神哨子]]吹哨：一位女武神会[[gc.walkuerentransport.pickup|将它接走]]，你的下一次吹哨会把它[[gc.walkuerentransport.delivery|召唤]]到你所站的位置。中间会发生一场[[gc.walkuerentransport.courier_raid|袭击]]，还可以选择开启[[gc.walkuerentransport.courier_easter|彩蛋]]。\n\n该模组需要[[gc.tiere|GC_Tiere]]，因为女武神哨子是动物哨子之一。所有数值都是[[gc.serverrules|服务器规则]]；[[gc.kern.stufe|等级]]5“GC”。",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "女武神运输",
+    "short": "对着装满货物的板车吹女武神哨子：一位女武神会将它接走，你的下一次吹哨会把它召唤到你身边。当前为{gc_walkuerentransport_courier}。",
+    "body": "- [[gc.walkuerentransport.pickup|接走]]：板车里放有{gc_walkuerentransport_courier_meat}个平原牦牛肉和{gc_walkuerentransport_courier_ymir}个尤弥尔之身，并且你在离板车不超过1米处吹哨。\n- 接走地点的[[gc.walkuerentransport.courier_raid|袭击]]：{gc_walkuerentransport_courier_raid}。\n- [[gc.walkuerentransport.delivery|送达]]：你的下一次吹哨会把板车投放在你所站的室外位置。\n\n这样即使是不能穿过传送门的货物也能运输（[[valheim.item.noteleport]]）。每位玩家同一时间只能有一辆板车在空中，只有送出它的人才能召唤它。关闭：不再接走板车，女武神哨子也无法再制作。",
+    "aliases": [
+      "女武神运输"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "女武神哨子",
+    "short": "四种动物哨子中的第三种（黑金属 + 雷电石，在熔炉处制作）；它还能为你的板车召唤女武神。",
+    "body": "对动物而言，它的作用与[[gc.tiere.whistle|动物哨子]]相同（命令间隔−35%，吹哨时速度+18%）；此外，服从的动物会在5秒内额外造成5%的[[valheim.damage.lightning|闪电伤害]]，同时普通伤害减少5%。在离装满货物的板车不超过1米处，或者有板车在空中时，它召唤的是女武神而不是动物（[[gc.walkuerentransport.courier]]）。这样做不会使它损坏；只有在女武神运输开启时才能制作它。",
+    "aliases": [
+      "女武神哨子"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "接走",
+    "short": "在离装有平原牦牛肉和尤弥尔之身的板车不超过1米处吹哨：一位女武神会把它带走。",
+    "body": "板车里必须放有{gc_walkuerentransport_courier_meat}个平原牦牛肉和{gc_walkuerentransport_courier_ymir}个尤弥尔之身；女武神把这两样当作报酬，其余的货物稍后才会送达。板车不能正被拉着或处于打开状态，也不能有人坐在上面，在他人守护石的保护区域内也不起作用。天色会变暗，雷暴来临，3秒后一道闪电会劈中板车并造成伤害：吹哨后请走开。如果女武神正在接另一辆板车，你的板车会排队等候。\n\n之后会在接走地点开始一场[[gc.walkuerentransport.courier_raid|袭击]]；只有等它结束后，你才能让板车被[[gc.walkuerentransport.delivery|送达]]。",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "送达",
+    "short": "用女武神哨子进行下一次吹哨会召唤你的板车：它会从天而降并摔碎，货物散落在地上。",
+    "body": "这在室外任何地方都可以，地下城中不行，而且必须等接走后的[[gc.walkuerentransport.courier_raid|袭击]]结束之后。吹哨后，地面上会出现标记作为警告，3秒后闪电劈下，然后板车恰好落在那里：撞击会造成与板车重量相等的[[valheim.damage.blunt|锤击伤害]]，护甲、[[valheim.combat.block|格挡]]和闪避会减少伤害。因此吹哨后请走开。驯养的动物和建筑不会受到影响；平原牦牛肉和尤弥尔之身已被女武神留下。",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "接走后的袭击",
+    "short": "接走后，板车处会开始一场当前可能发生的袭击，即使没有建筑也一样。当前为{gc_walkuerentransport_courier_raid}。",
+    "body": "哪些袭击可能发生，由Valheim根据已击败的首领和生物群系决定。Valheim同一时间只允许一场袭击：如果已经有一场在进行，这场最多等待10分钟；如果板车旁已没有人，它就会取消。只有袭击结束后，板车才能被[[gc.walkuerentransport.delivery|送达]]。开启[[gc.walkuerentransport.courier_easter|彩蛋]]后，会来战斗母鸡。关闭：没有袭击，货物立即自由。"
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "彩蛋",
+    "short": "接走时的夸张表演：守卫、用海鸥代替女武神，还有战斗母鸡。当前为{gc_walkuerentransport_courier_easter}。",
+    "body": "八个场景，有噪音、闪电、震动和天空中的火焰；它们看起来很危险，但和平常一样，只有那一道闪电会造成伤害。然后三个带有首领血条的守卫会站起来：灰矮人、灰矮人暴徒和灰矮人萨满，两颗星，生命值和伤害翻倍。只有三个都倒下后，才会有一只海鸥把板车带走，之后的袭击由战斗母鸡组成，它们像鬓猪一样冲撞，只攻击玩家，也不掉落任何东西。送达的方式保持不变。",
+    "aliases": [
+      "战斗母鸡"
+    ]
+  }
+}

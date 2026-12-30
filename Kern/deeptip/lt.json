@@ -1,0 +1,108 @@
+{
+  "$locale": "lt",
+  "gc.about": {
+    "title": "GC modifikacijos",
+    "short": "Gorduan Community modifikacijos: trys paketai, kiekviena funkcija – sava modifikacija, viskas nustatoma GC Option meniu.",
+    "body": "GC modifikacijos yra Gorduan Community Valheim modifikacijos. Jos pateikiamos trimis paketais: **GC Server**, **GC Client** ir **ValheimPlusPlus**. Kiekviena jų funkcija yra sava maža modifikacija su [[gc.kern.stufe|lygiu]] nuo Labai vanilla iki GC; kiekvieną galima [[gc.modswitch|išjungti]] atskirai, ir visoms reikia [[gc.kern|GC branduolio]].\n\nViskas nustatoma [[gc.option]] meniu. Modifikacijos nemokamos ir platinamos pagal MIT licenciją: kiekvienas gali jas naudoti, keisti ir įkelti iš naujo.",
+    "aliases": [
+      "GC modifikacijos",
+      "GC modifikacija",
+      "Gorduan Community"
+    ],
+    "see": [
+      "gc.option",
+      "gc.kern"
+    ]
+  },
+  "gc.option": {
+    "title": "GC Option",
+    "short": "Bendras visų GC modifikacijų nustatymų meniu, su mygtuku pauzės meniu ir pagrindiniame meniu.",
+    "body": "Mygtuką „GC Option“ rasite pauzės meniu ir pagrindiniame meniu tiesiai po „Nustatymai“; pageidaujant meniu atidaro ir [[gc.kern.menukey|jūsų pačių klavišas]]. Skirtukas **Nustatymai** rodo GC modifikacijas surikiuotas pagal [[gc.kern.stufe|lygius]], žemiau – visų kitų modifikacijų nustatymus, o paieškos laukas filtruoja pagal vardą, aprašymą ir modifikaciją. Skirtukuose **Mods** ir **Profiliai** [[gc.modswitch|išjungiate modifikacijas]].\n\nBe varnelės ties „Rodyti serverio taisykles“ matote tik savo nustatymus, su varnele – ir [[gc.serverrules|serverio taisykles]]. Pakeitimai galioja iškart, kai kurios modifikacijos juos perima tik po perkrovimo; visos vertės yra ir `BepInEx/config`.",
+    "aliases": [
+      "GC Option"
+    ],
+    "see": [
+      "gc.serverrules",
+      "gc.modswitch"
+    ]
+  },
+  "gc.serverrules": {
+    "title": "Serverio taisyklės",
+    "short": "Nustatymai, kuriuos serveris nustato visiems: visada galioja jo vertė, o keisti jas gali tik adminai.",
+    "body": "Serverio taisyklė visiems žaidėjams vienoda. Serveris savo vertę siunčia kiekvienam prisijungiančiam, ir kol ten žaidžiate, ji pakeičia vertę iš jūsų pačių konfigūracijos. [[gc.option]] meniu serverio taisyklės pasirodo tik su varnele ties „Rodyti serverio taisykles“; pasaulyje jas keisti gali tik serverio adminas ir tik jei serveris turi modifikaciją.\n\nPasaulyje, kurį laikote patys, galite jas keisti. Pagrindiniame meniu redaguojate savo konfigūraciją, kuri galioja, vos patys pradedate laikyti pasaulį.",
+    "aliases": [
+      "serverio taisyklės",
+      "serverio taisyklė"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.modswitch": {
+    "title": "Modifikacijų išjungimas",
+    "short": "Kiekvieną modifikaciją galima išjungti atskirai: GC Option skirtuke „Mods“, serveryje – failu aus.txt.",
+    "body": "**Mods** skirtuke [[gc.option]] meniu kiekviena įdiegta modifikacija turi varnelę; nuimkite ją, ir po kito paleidimo iš r2modman ji nebebus įkeliama. Modifikacijos, kurioms reikia išjungtos modifikacijos, išsijungia kartu, o tai, ko reikia pačiam meniu, pavyzdžiui, [[gc.kern|GC branduolys]], lieka įjungta visada.\n\nSąrašas laikomas `BepInEx/config/GC_Kern/aus.txt`, po vieną GUID eilutėje; serveryje modifikacijas ten įrašote rankomis. Perjungimui reikia išankstinio įkroviklio GC_ModSchalter aplanke `BepInEx/patchers`, be jo varnelės užrakintos. Skiltyje **Profiliai** įsimenate, kurios modifikacijos išjungtos, ir tokius rinkinius vėliau vėl įkeliate.",
+    "aliases": [
+      "modifikacijų profilis",
+      "modifikacijų profiliai"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.kern": {
+    "title": "GC branduolys",
+    "short": "Bendras visų GC modifikacijų pagrindas: GC Option meniu, tekstai, serverio lygis ir modifikacijų palyginimas.",
+    "body": "GC branduolys (GC_Kern) pateikiamas su kiekvienu paketu, ir kiekvienai [[gc.about|GC modifikacijai]] jo reikia; jam pačiam reikia Jötunn ir [[deeptip.about|DeepTip]]. Jis suteikia [[gc.option]] meniu, visų GC modifikacijų tekstus vokiečių ir anglų kalbomis bei [[gc.modswitch|atskirų modifikacijų išjungimą]], ir užregistruoja kiekvienos modifikacijos paaiškinimus DeepTip.\n\nJo paties nustatymai yra [[gc.kern.stufe|lygis žaidėjų modifikacijoms]], [[gc.kern.bossscale|bosų progresas]], [[gc.kern.modcheck|modifikacijų palyginimas]] ir [[gc.kern.menukey|GC Option klavišas]]. Rasite juos skyriuje „GC branduolys“ po lygiais.",
+    "aliases": [
+      "GC branduolys",
+      "GC_Kern"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.kern.stufe": {
+    "title": "Lygis",
+    "short": "Kiekviena GC modifikacija turi lygį nuo 1 Labai vanilla iki 5 GC; serveris nusprendžia, iki kurio lygio žaidėjų modifikacijos veikia.",
+    "body": "Lygiai vadinasi 1 **Labai vanilla**, 2 **Vanilla**, 3 **Vanilla+**, 4 **GC lengvas** ir 5 **GC**; jie parodo, kiek modifikacija nukrypsta nuo įprasto žaidimo, ir surikiuoja [[gc.option]] meniu.\n\nGC modifikacijos, veikiančios pas žaidėją, serveryje išsijungia, jei jų lygis viršija jo ribą; tada jų eilutėje rašoma „Šiame serveryje išjungta“. Riba „Lygis žaidėjų modifikacijoms“ yra [[gc.serverrules|serverio taisyklė]], nustatyta {gc_kern_stufe}; 0 reiškia automatiškai, tai yra aukščiausią serveryje esančių GC modifikacijų lygį. 1 lygis veikia visada, taip pat kiekviena modifikacija su serverio dalimi, kurią turi pats serveris, o serveris be [[gc.kern|GC branduolio]] jokios ribos nenustato. Eilutė meniu rodo, koks lygis galioja dabar.",
+    "aliases": [
+      "Lygis žaidėjų modifikacijoms",
+      "Labai vanilla",
+      "GC lengvas"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.bossscale": {
+    "title": "Bosų progresas",
+    "short": "Priešai stiprėja su kiekvienu nugalėtu pagrindiniu bosu; kiek – priklauso nuo veikiančių modifikacijų arba nuo fiksuotos vertės.",
+    "body": "Už kiekvieną iš aštuonių pagrindinių bosų nuo Eiktyro iki Kall Fimbulbringer, kurį nugalėjote, priešai ir bosai sustiprėja tam tikru procentu, sudedant: jie stipriau smogia jums ir jūsų prijaukintiems gyvūnams ir patiria mažiau žalos, tarsi turėtų daugiau gyvybių. Skaičiuojama jūsų pačių pažanga, su World Advancement Progression ar Guilds_Progress – jų būsena, kitaip pasaulio; tai galioja jūsų pačių pasaulyje ir serveriuose su [[gc.kern|GC branduoliu]].\n\nAutomatinis režimas yra {gc_kern_bossscale}: jis ima aukščiausią veikiančių GC modifikacijų kompensaciją, su EpicLoot mažiausiai 10 %, be žaidimą lengvinančių modifikacijų 0 % kaip Valheim. Kai jis išjungtas, galioja fiksuota vertė, šiuo metu {gc_kern_bossscale_percent} už kiekvieną bosą; kol jis įjungtas, ta vertė užrakinta. Abu yra [[gc.serverrules|serverio taisyklė]], o eilutė meniu rodo, kas galioja dabar.",
+    "aliases": [
+      "bosų progresas"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.modcheck": {
+    "title": "Modifikacijų palyginimas",
+    "short": "Prisijungiant palygina jūsų modifikacijas su serverio ir parodo, ko trūksta ar kas skiriasi.",
+    "body": "Serveris su [[gc.kern|GC branduoliu]] prisijungiant atsiunčia savo modifikacijų sąrašą. Jei prisijungti nepavyksta, pagrindinis meniu parodo langą su modifikacijomis, kurių jums trūksta, kurios kitos versijos ir kurios veikia tik pas jus (dažniausiai nekenksminga); mygtukas nukopijuoja sąrašą, pavyzdžiui, Discord. Jei prisijungus trūksta serverio modifikacijų, langas pasirodo kartą per sesiją, o žaidime jį atidaro konsolės komanda `modcheck`.\n\nAbu rodymus galima išjungti atskirai; palyginimas taikomas tik jums ir dabar yra {gc_kern_modcheck}. Jei serveris jį išjungė, lango nėra.",
+    "aliases": [
+      "modifikacijų palyginimas"
+    ],
+    "see": [
+      "gc.modswitch"
+    ]
+  },
+  "gc.kern.menukey": {
+    "title": "GC Option klavišas",
+    "short": "Jūsų pačių klavišas atidaro ir uždaro GC Option meniu; be priskyrimo veikia tik mygtukas.",
+    "body": "Norėdami priskirti, [[gc.option]] meniu spustelėkite vertę ir paspauskite norimą klavišą, taip pat kartu su Shift, Ctrl ar Alt, arba vieną iš pelės mygtukų nuo 3 iki 7; dešinysis spustelėjimas pašalina priskyrimą, Esc nutraukia. Klavišas veikia pagrindiniame meniu ir žaidime, bet ne pokalbyje, konsolėje ar kituose teksto laukuose. Vieno žaidėjo režime žaidimas sustoja, kol meniu atidarytas. Priskyrimas galioja tik jums.",
+    "aliases": [
+      "GC Option klavišas"
+    ]
+  }
+}

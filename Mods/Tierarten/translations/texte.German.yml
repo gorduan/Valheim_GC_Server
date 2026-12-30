@@ -4,7 +4,7 @@ gcsv_t_species_tame_hare_desc: "Hasen fressen Jotun-Bläschen und Karotten vom B
 
 gcsv_t_species_star2_desc: "Prozent-Chance, dass ein Junges oder Ei mit einem Stern zwei bekommt. Der Züchter bekommt eine Meldung."
 gcsv_t_species_star3_name: "Drei Sterne aus der Zucht"
-gcsv_t_species_star3_desc: "Prozent-Chance auf ein Junges mit drei Sternen, wenn beide Eltern drei Sterne haben (Gorduan: 5 %). Je Elternteil mit einem Stern weniger mal 0,22, mit zwei weniger mal 0,02: zwei Eltern mit zwei Sternen 0,25 %, drei und zwei Sterne 1,1 %, drei und ein Stern 0,1 %. Sicher vererbt werden höchstens zwei Sterne."
+gcsv_t_species_star3_desc: "Prozent-Chance auf ein Junges mit drei Sternen, wenn beide Eltern drei Sterne haben. Fehlt einem Elternteil ein Stern, sinkt sie auf ein Fünftel; fehlen ihm zwei, auf ein Fünfzigstel. Sicher vererbt werden höchstens zwei Sterne."
 gcsv_t_species_star4_name: "Vier Sterne aus der Zucht"
 gcsv_t_species_star4_desc: "Prozent-Chance auf ein Junges mit vier Sternen, wenn beide Eltern vier Sterne haben (1 %). Zwei Eltern mit drei Sternen: 0,05 %."
 gcsv_t_species_star5_name: "Fünf Sterne aus der Zucht"
@@ -18,7 +18,7 @@ gcs_star_egg3: "Ein besonderes Ei: $1 mit drei Sternen!"
 gcs_star_egg4: "Ein besonderes Ei: $1 mit vier Sternen!"
 gcs_star_egg5: "Ein besonderes Ei: $1 mit fünf Sternen!"
 gcsv_t_species_star_skill_name: "Tierpflege und Sterne"
-gcsv_t_species_star_skill_desc: "Die Tierpflege des Züchters vervielfacht alle Stern-Chancen der Zucht bis zu diesem Faktor bei Stufe 100 (Gorduan: 10-fach); dazwischen erst langsam, gegen 100 steil (Stufe 50: 1,8-fach, 75: 4,3-fach, 90: 7,2-fach). Züchter ist, wessen Futter die Mutter zuletzt gefressen hat."
+gcsv_t_species_star_skill_desc: "Ab Tierpflege 50 verdoppeln sich alle Stern-Chancen der Zucht, ab 75 gilt dieser Faktor. Es zählt der Züchter, also wessen Futter die Mutter zuletzt gefressen hat."
 
 gcs_unbjorn_died: "$1 hat das verdorbene Fleisch nicht überlebt."
 gcsv_t_species_unbjorn_death_name: "Bär stirbt am verdorbenen Fleisch"

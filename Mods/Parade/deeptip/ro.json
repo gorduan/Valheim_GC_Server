@@ -1,0 +1,16 @@
+{
+  "$locale": "ro",
+  "gc.parade": {
+    "title": "Parare cu ricoșare",
+    "short": "O parare perfectă trimite înapoi săgeți, proiectile de arbaletă și proiectile solide, ca pietrele, spre cel care le-a aruncat.",
+    "body": "Dacă [[valheim.combat.parry|parezi]] un proiectil și [[valheim.combat.block|blocarea]] ține, un nou proiectil zboară de la tine spre locul unde se afla în acel moment cel care l-a aruncat. Nu se ghidează singur: cine se ferește nu este lovit. Săgețile și proiectilele de arbaletă zboară înapoi, la fel și săgețile de foc, otravă și îngheț (reglabil), precum și proiectilele solide care fac doar daune fizice, cum sunt pietrele și bolovanii; bilele de foc și altă magie nu o fac niciodată.\n\nModul face parte din GC Server ([[gc.kern.stufe|nivel]] 4 „GC light”), iar serverul și toți jucătorii au nevoie de el. Cât timp rulează, contează cu 2 % per boss pentru modul automat al [[gc.kern.bossscale|progresiei boșilor]].",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "Pararea aruncă proiectilele înapoi",
+    "short": "Regulă de server: parările perfecte trimit proiectilele înapoi. Oprit: parările funcționează ca în Valheim.",
+    "body": "Această [[gc.serverrules|regulă de server]] este {gc_parade_deflect}; cum funcționează ricoșarea este explicat la [[gc.parade]]. Serverul stabilește și valorile de mai jos:\n\n- Inclusiv săgeți și proiectile de arbaletă: {gc_parade_deflect_arrows}. Pornit, ele zboară mereu înapoi, inclusiv săgețile de foc, otravă și îngheț; oprit, contează ca orice alt proiectil.\n- Factor aplicat daunelor originale ale proiectilului: {gc_parade_deflect_damage}"
+  }
+}

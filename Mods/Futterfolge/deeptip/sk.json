@@ -1,0 +1,34 @@
+{
+  "$locale": "sk",
+  "gc.futterfolge": {
+    "title": "Poradie kŕmenia (mod)",
+    "short": "GC mod: ochočené zvieratá vidia jedlo ďalej a ako prvé je zviera s najvyššou úrovňou.",
+    "body": "Mod zabezpečuje, že pri nedostatku jedla sa najedia a spária najlepšie zvieratá ([[gc.futterfolge.enabled]]). S [[gc.tiere|GC_Tiere]] sa počíta [[gc.tiere.breedlevel|úroveň chovu]], inak hviezdy z Valheimu; s GC_Tiere sa pri chove počíta aj [[gc.futterfolge.partner|najlepší partner]].\n\nVšetky hodnoty okrem zobrazenia poradia sú [[gc.serverrules|pravidlá servera]]. [[gc.kern.stufe|Úroveň]] 4 „GC light“; keď je mod zapnutý, pripočíta k [[gc.kern.bossscale|postupu bossov]] 1 % za bossa.",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Poradie kŕmenia",
+    "short": "Ochočené zvieratá vidia jedlo {gc_futterfolge_range} tak ďaleko ako vo Valheime, ak tam vedie cesta; ako prvá žerie najvyššia úroveň.",
+    "body": "Hladné ochočené zvieratá rovnakého druhu stoja v rade, podľa úrovne a potom podľa hviezd. Mladé zvieratá sú samostatný druh; sýte zvieratá a zvieratá v boji alebo pod jazdcom v rade nestoja. Postupne si každé zviera vezme kúsok z najbližšieho jedla, ku ktorému sa dostane. Zviera nechá vyššie postavené jesť prvé najviac {gc_futterfolge_wait}, potom žerie aj tak.\n\n- Gravidné naposledy: {gc_futterfolge_pregnant}\n- Divoké zvieratá pri ochočovaní vidia jedlo rovnako ďaleko, bez poradia: {gc_futterfolge_wild}\n- Zvieratá na vôdzke alebo pri kolíku sa počítajú len pre jedlo, ku ktorému sa tam dostanú.\n\nMomentálne {gc_futterfolge_enabled}. Vyp.: ako vo Valheime.",
+    "aliases": [
+      "poradie kŕmenia",
+      "poradie pri jedle"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Najlepší partner",
+    "short": "S GC_Tiere sa pre úroveň mláďaťa berie najlepší sýty partner pri počatí. Momentálne {gc_futterfolge_partner}.",
+    "body": "Keď zviera zabreznie, zapamätá si najvyššiu [[gc.tiere.breedlevel|úroveň chovu]] medzi sýtymi partnermi svojho druhu v dosahu párenia, namiesto toho, aby pri pôrode vzalo najbližšie zviera. Z nej a z vlastnej úrovne GC_Tiere vyhodí úroveň mláďaťa. Na gravidnom zvierati ukazuje nápoveda „Partner: Lvl X“. Bez GC_Tiere úrovne chovu neexistujú a nastavenie sa nezobrazí."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Zobraziť poradie kŕmenia",
+    "short": "Ukáže na hladnom ochočenom zvierati, na ktorom mieste v poradí stojí; tvoje vlastné nastavenie, momentálne {gc_futterfolge_rank}.",
+    "body": "Nápoveda znie napríklad „Poradie kŕmenia 2 z 5“, plus „Nechá vyššie postaveným zvieratám prednosť“, kým zviera čaká. Toto nastavenie platí len pre teba, nie pre server. Samotné poradie: [[gc.futterfolge.enabled]]."
+  }
+}

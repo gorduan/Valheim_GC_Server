@@ -1,0 +1,62 @@
+{
+  "$locale": "sk",
+  "gc.walkuerentransport": {
+    "title": "Doprava Valkýr (mod)",
+    "short": "GC mod: valkýra prenesie tvoj naložený vozík vzduchom, aj náklad, ktorý nesmie cez portály.",
+    "body": "Zapíšťaj [[gc.walkuerentransport.whistle|píšťalkou valkýry]] vedľa vozíka: valkýra ho [[gc.walkuerentransport.pickup|zdvihne]] a tvoje ďalšie zapískanie ho [[gc.walkuerentransport.delivery|zavolá]] tam, kde stojíš. Medzi tým je [[gc.walkuerentransport.courier_raid|nájazd]] a na želanie aj [[gc.walkuerentransport.courier_easter|veľkonočné vajíčko]].\n\nMod potrebuje [[gc.tiere|GC_Tiere]], lebo píšťalka valkýry je jednou zo zvieracích píšťaliek. Všetky hodnoty sú [[gc.serverrules|pravidlá servera]]; [[gc.kern.stufe|úroveň]] 5 „GC“.",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Doprava Valkýr",
+    "short": "Píšťalka valkýry pri naloženom vozíku: valkýra ho zdvihne, ďalšie zapískanie ho zavolá k tebe. Momentálne {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Vyzdvihnutie]]: vozík obsahuje {gc_walkuerentransport_courier_meat} Mäsa z Loxa a {gc_walkuerentransport_courier_ymir} Mäsa z Ymira a pískaš najviac 1 m od neho.\n- [[gc.walkuerentransport.courier_raid|Nájazd]] na mieste vyzdvihnutia: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Doručenie]]: ďalšie zapískanie zhodí vozík tam, kde vonku stojíš.\n\nTakto cestuje aj náklad, ktorý nesmie cez portály ([[valheim.item.noteleport]]). Každý hráč môže mať jeden vozík vo vzduchu a zavolať ho môže len ten, kto ho poslal. Vyp.: žiadne vyzdvihnutie a píšťalku valkýry už nemožno vyrobiť.",
+    "aliases": [
+      "Doprava Valkýr"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Píšťalka valkýry",
+    "short": "Tretia zo štyroch zvieracích píšťaliek (Černokov + Hromový kameň, vyhňa); volá aj valkýru pre tvoj vozík.",
+    "body": "Pre zvieratá funguje ako [[gc.tiere.whistle|zvieracia píšťalka]] (pauza príkazu −35 %, pri zapískaní +18 % rýchlosti); poslúchajúce zvieratá navyše 5 s spôsobujú 5 % poškodenia navyše ako [[valheim.damage.lightning|poškodenie bleskom]] a 5 % menej bežného poškodenia. Najviac 1 m od naloženého vozíka alebo s vozíkom vo vzduchu volá namiesto zvierat valkýru ([[gc.walkuerentransport.courier]]). Pritom sa nezlomí; vyrobiť sa dá, len kým je doprava valkýr zapnutá.",
+    "aliases": [
+      "píšťalka valkýry",
+      "píšťalky valkýry"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Vyzdvihnutie",
+    "short": "Zapískaj najviac 1 m od vozíka s Mäsom z Loxa a Mäsom z Ymira: valkýra ho odnesie.",
+    "body": "Vo vozíku musí byť {gc_walkuerentransport_courier_meat} Mäsa z Loxa a {gc_walkuerentransport_courier_ymir} Mäsa z Ymira; valkýra si oboje vezme ako odmenu, zvyšok nákladu dorazí neskôr. Vozík sa nesmie ťahať ani byť otvorený, nikto na ňom nesmie sedieť a v cudzej chránenej zóne to nejde. Na chvíľu sa zotmie, príde búrka a po 3 s udrie do vozíka blesk, ktorý spôsobí poškodenie: po zapískaní odíď. Ak valkýra práve vyzdvihuje iný vozík, tvoj čaká v rade.\n\nPotom sa na mieste vyzdvihnutia začne [[gc.walkuerentransport.courier_raid|nájazd]]; až keď skončí, môžeš vozík nechať [[gc.walkuerentransport.delivery|doručiť]].",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Doručenie",
+    "short": "Ďalšie zapískanie píšťalkou valkýry zavolá tvoj vozík: spadne tam z neba a rozbije sa, náklad padne na zem.",
+    "body": "Funguje to kdekoľvek vonku, nie v dungeonoch, a až keď skončí [[gc.walkuerentransport.courier_raid|nájazd]] po vyzdvihnutí. Po zapískaní varuje značka na zemi, po 3 s udrie blesk a potom vozík spadne presne tam: náraz spôsobí [[valheim.damage.blunt|otupujúce poškodenie]] vo výške váhy vozíka, pomáha zbroj, [[valheim.combat.block|blokovanie]] a uhýbanie. Po zapískaní teda uhni z cesty. Ochočené zvieratá a stavby zostanú ušetrené; Mäso z Loxa a Mäso z Ymira si valkýra nechala.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Nájazd po vyzdvihnutí",
+    "short": "Po vyzdvihnutí sa pri vozíku začne práve možný nájazd, aj bez stavieb. Momentálne {gc_walkuerentransport_courier_raid}.",
+    "body": "Ktoré nájazdy sú možné, rozhoduje Valheim podľa porazených bossov a biómu. Valheim pozná naraz len jeden nájazd: ak už nejaký beží, tento čaká až 10 minút; ak pri vozíku nikto nezostane, zruší sa. Až keď nájazd skončí, dá sa vozík [[gc.walkuerentransport.delivery|doručiť]]. S [[gc.walkuerentransport.courier_easter|veľkonočným vajíčkom]] prídu bojové sliepky. Vyp.: žiadny nájazd, náklad je hneď voľný."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Veľkonočné vajíčko",
+    "short": "Prehnané divadlo pri vyzdvihnutí: strážcovia, čajka namiesto valkýry a bojové sliepky. Momentálne {gc_walkuerentransport_courier_easter}.",
+    "body": "Osem scén s hlukom, bleskami, otrasmi a ohňom na oblohe; vyzerajú nebezpečne, ale poškodenie spôsobí ako inak len jeden blesk. Potom povstanú traja strážcovia s lištami bossa: Šedivec, Šedivec surovec a Šedivec šaman, s dvoma hviezdami a dvojnásobným životom a poškodením. Až keď padnú všetci traja, vozík odnesie čajka a nájazd potom tvoria bojové sliepky, ktoré udierajú ako diviaky, napádajú len hráčov a nenechávajú korisť. Doručenie zostáva rovnaké.",
+    "aliases": [
+      "bojová sliepka",
+      "bojové sliepky"
+    ]
+  }
+}

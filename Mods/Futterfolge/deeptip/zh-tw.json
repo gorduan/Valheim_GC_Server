@@ -1,0 +1,34 @@
+{
+  "$locale": "zh-tw",
+  "gc.futterfolge": {
+    "title": "餵食順序（模組）",
+    "short": "GC 模組：馴服的動物能在更遠處發現食物，等級最高的動物先進食。",
+    "body": "此模組確保食物不足時，最好的動物能吃飽並交配（[[gc.futterfolge.enabled]]）。搭配 [[gc.tiere|GC_Tiere]] 時，計算的是[[gc.tiere.breedlevel|繁殖等級]]，否則是 Valheim 的星數；搭配 GC_Tiere 時，繁殖時還會計入[[gc.futterfolge.partner|最佳配偶]]。\n\n除了順位顯示以外，所有數值都是[[gc.serverrules|伺服器規則]]。[[gc.kern.stufe|等級]] 4「GC 輕量」；開啟期間，此模組會為每名 Boss 在 [[gc.kern.bossscale|Boss 進程]]上加計 1 %。",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "餵食順序",
+    "short": "馴服的動物能發現食物的距離是 Valheim 的 {gc_futterfolge_range} 倍（需有路可達）；等級最高的先進食。",
+    "body": "同一種類中飢餓的馴服動物會排隊，先依等級，再依星數。幼年動物自成一種；吃飽的動物，以及處於戰鬥中或有人騎乘的動物，則不排隊。輪到時，每隻動物會從牠能到達的最近食物中取走一份。動物最多會讓順位較高的動物先吃 {gc_futterfolge_wait}，之後無論如何都會自己吃。\n\n- 懷孕的最後吃：{gc_futterfolge_pregnant}\n- 正在被馴服的野生動物同樣能在那麼遠的地方發現食物，但沒有順序：{gc_futterfolge_wild}\n- 被牽繩拴住或拴在柱子上的動物，只計入牠們在那裡能到達的食物。\n\n目前為 {gc_futterfolge_enabled}。關閉：與 Valheim 相同。",
+    "aliases": [
+      "餵食順序",
+      "餵食順位"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "最佳配偶",
+    "short": "搭配 GC_Tiere 時，幼年動物的等級以受孕時吃得最飽的最佳配偶為準。目前為 {gc_futterfolge_partner}。",
+    "body": "動物懷孕時，會記住其交配範圍內同種已吃飽配偶中最高的[[gc.tiere.breedlevel|繁殖等級]]，而不是在出生時才取最近的動物。GC_Tiere 會依此以及它自己的等級，擲出幼年動物的等級。懷孕動物身上的提示會顯示「配偶：Lvl X」。沒有 GC_Tiere 時就沒有繁殖等級，這項設定也不會顯示。"
+  },
+  "gc.futterfolge.rank": {
+    "title": "顯示餵食順位",
+    "short": "在飢餓的馴服動物身上顯示牠在餵食順序中排第幾；這是你自己的設定，目前為 {gc_futterfolge_rank}。",
+    "body": "提示類似「餵食順位：5 隻中的第 2 隻」，動物在等待時還會加上「讓順位較高的動物先吃」。此設定只對你有效，不影響伺服器。順序本身請見：[[gc.futterfolge.enabled]]。"
+  }
+}

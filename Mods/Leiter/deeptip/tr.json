@@ -1,0 +1,19 @@
+{
+  "$locale": "tr",
+  "gc.leiter": {
+    "title": "Merdiven",
+    "short": "İnşa edilen dikey bir merdiven: E seni üst veya alt ucuna götürür ve birkaç parça üst üste dizilir.",
+    "body": "Çekiçle, [[valheim.station.workbench|tezgâhta]] Diğer sekmesi altında inşa edersin; her parça 1 m yüksekliğindedir ve üst üste konan parçalar tek bir uzun merdiven sayılır. Tırmanma animasyonu yoktur: alt basamaklarda E seni tepeye kadar çıkarır, üst basamaklarda en alta kadar indirir, Shift+E ise her zaman aşağı. Tepede merdivenin arkasındaki platforma, altta ise önündeki boş tarafa inersin; düşme hasarı almazsın ve asla başkasının nazarlık alanının içine inmezsin.\n\nMod, GC Server'ın bir parçasıdır ([[gc.kern.stufe|seviye]] 4 “GC hafif”) ve sunucunun ve tüm oyuncuların buna ihtiyacı vardır. Odun maliyeti ve mesafe onun [[gc.leiter.ladder|ayarlarından]] belirlenir.",
+    "aliases": [
+      "dikey merdiven"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Merdiven",
+    "short": "Sunucu kuralı: merdiven inşa edilebilir ve kullanılabilir. Kapalı: artık inşa edilemez, inşa edilmiş merdivenler kalır.",
+    "body": "Bu [[gc.serverrules|sunucu kuralı]] {gc_leiter_ladder}. Kapalıyken [[gc.leiter|merdiven]] çekiçten kaybolur; inşa edilmiş merdivenler ayakta kalır ama seni hiçbir yere götürmez.\n\n- 2 m merdiven başına odun: {gc_leiter_ladder_cost}; 1 m'lik bir parça yarısına mal olur, yukarı yuvarlanır (sunucu kuralı)\n- İnerken mesafe: {gc_leiter_ladder_exit}, merdivenin önüne veya arkasına ne kadar uzağa ineceğin (yalnızca senin için geçerli)"
+  }
+}

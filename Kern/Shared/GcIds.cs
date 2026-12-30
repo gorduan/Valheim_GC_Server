@@ -112,7 +112,10 @@ public static class GcWard
 		return true;
 	}
 
-	/// <summary>Echte, vom Spieler gebaute Kiste (keine Fahrzeug-Ladefläche, kein Obliterator, kein Grabstein, keine Dungeon-Kiste).</summary>
+	/// <summary>
+	/// Echte, vom Spieler gebaute Kiste (keine Fahrzeug-Ladefläche, kein Obliterator, kein Grabstein, keine Dungeon-Kiste, kein
+	/// Futtertrog: Tröge lassen sich nicht verbinden und nicht als Kiste einer Station wählen, GC_Tiere (Futtertröge) über GcHooks).
+	/// </summary>
 	public static bool IsPlayerChest(Container? container)
 	{
 		if (container == null)
@@ -125,6 +128,7 @@ public static class GcWard
 			&& container.GetComponentInParent<Vagon>() == null
 			&& container.GetComponentInParent<Ship>() == null
 			&& container.GetComponentInParent<Incinerator>() == null
-			&& container.GetComponent<TombStone>() == null;
+			&& container.GetComponent<TombStone>() == null
+			&& !GcHooks.IsTrough(container);
 	}
 }

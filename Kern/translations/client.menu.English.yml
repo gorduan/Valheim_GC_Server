@@ -79,7 +79,7 @@ gccm_t_massharvest_hold_name: "Only while holding"
 gccm_t_massharvest_hold_desc: "A single press harvests one plant like vanilla."
 
 gccm_t_autodoor_name: "Automatic doors"
-gccm_t_autodoor_desc: "Doors open and close by themselves, except when enemies are near or a raid is running. Never crypt doors or foreign wards."
+gccm_t_autodoor_desc: "Doors open and close by themselves, except when enemies are near or a raid is running. Never crypt doors, and never doors inside another player's ward."
 gccm_t_autodoor_open_name: "Open distance"
 gccm_t_autodoor_open_desc: "The door opens when you come closer."
 gccm_t_autodoor_close_name: "Close distance"

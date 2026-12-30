@@ -1,0 +1,62 @@
+{
+  "$locale": "pl",
+  "gc.walkuerentransport": {
+    "title": "Transport Walkirii (mod)",
+    "short": "Mod GC: walkiria niesie twój załadowany wózek w powietrzu, także ładunek, który nie przejdzie przez portal.",
+    "body": "Zagwiżdż [[gc.walkuerentransport.whistle|gwizdkiem Walkirii]] obok wózka: walkiria [[gc.walkuerentransport.pickup|zabiera go]], a następny gwizd [[gc.walkuerentransport.delivery|przywołuje go]] tam, gdzie stoisz. Pomiędzy jest [[gc.walkuerentransport.courier_raid|najazd]], a jeśli chcesz, także [[gc.walkuerentransport.courier_easter|easter egg]].\n\nMod wymaga [[gc.tiere|GC_Tiere]], ponieważ gwizdek Walkirii jest jednym z gwizdków na zwierzęta. Wszystkie wartości to [[gc.serverrules|reguły serwera]]; [[gc.kern.stufe|poziom]] 5 „GC”.",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Transport Walkirii",
+    "short": "Gwizdek Walkirii przy wózku: walkiria go zabiera, kolejny gwizd przywołuje go do ciebie. Obecnie {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Odbiór]]: w wózku leży {gc_walkuerentransport_courier_meat} Mięsa Lox'a i {gc_walkuerentransport_courier_ymir} Ciała Ymira, a gwiżdżesz nie dalej niż 1 m.\n- [[gc.walkuerentransport.courier_raid|Najazd]] w miejscu odbioru: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Dostawa]]: następny gwizd zrzuca wózek tam, gdzie stoisz na otwartej przestrzeni.\n\nW ten sposób podróżuje także ładunek, który nie przejdzie przez portale ([[valheim.item.noteleport]]). Każdy gracz może mieć w powietrzu jeden wózek, a przywołać go może tylko ten, kto go wysłał. Wył.: brak odbioru, a gwizdka Walkirii nie da się już wytworzyć.",
+    "aliases": [
+      "Transport Walkirii"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Gwizdek Walkirii",
+    "short": "Trzeci z czterech gwizdków na zwierzęta (Czarny metal + Kamień grzmotu, kuźnia); przywołuje też walkirię po twój wózek.",
+    "body": "Dla zwierząt działa jak [[gc.tiere.whistle|gwizdek na zwierzęta]] (przerwa między rozkazami −35 %, +18 % szybkości przy gwizdnięciu); ponadto posłuszne zwierzęta zadają przez 5 s dodatkowe 5 % jako [[valheim.damage.lightning|obrażenia od pioruna]] i 5 % mniej zwykłych obrażeń. Nie dalej niż 1 m od załadowanego wózka lub z wózkiem w powietrzu przywołuje zamiast zwierząt walkirię ([[gc.walkuerentransport.courier]]). Przy tym się nie psuje; można go wytworzyć tylko wtedy, gdy transport Walkirii jest włączony.",
+    "aliases": [
+      "gwizdek Walkirii",
+      "gwizdki Walkirii"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Odbiór",
+    "short": "Zagwiżdż nie dalej niż 1 m od wózka z Mięsem Lox'a i Ciałem Ymira: walkiria go zabierze.",
+    "body": "W wózku muszą leżeć {gc_walkuerentransport_courier_meat} Mięsa Lox'a i {gc_walkuerentransport_courier_ymir} Ciała Ymira; walkiria bierze obie rzeczy jako zapłatę, reszta ładunku dotrze później. Wózek nie może być ciągnięty ani otwarty, nikt nie może na nim siedzieć, a w cudzej strefie ochronnej to nie działa. Robi się ciemno, nadciąga burza, a po 3 s piorun uderza w wózek i zadaje obrażenia: po gwizdnięciu odsuń się. Jeśli walkiria akurat zabiera inny wózek, twój czeka w kolejce.\n\nPotem w miejscu odbioru zaczyna się [[gc.walkuerentransport.courier_raid|najazd]]; dopiero gdy się skończy, możesz kazać [[gc.walkuerentransport.delivery|dostarczyć]] wózek.",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Dostawa",
+    "short": "Następny gwizd gwizdkiem Walkirii przywołuje twój wózek: spada tam z nieba i rozbija się, a ładunek ląduje na ziemi.",
+    "body": "Działa to wszędzie na otwartej przestrzeni, nie w lochach, i dopiero gdy [[gc.walkuerentransport.courier_raid|najazd]] po odbiorze się skończy. Po gwizdnięciu znak na ziemi ostrzega, po 3 s uderza piorun, a potem wózek spada dokładnie tam: uderzenie zadaje [[valheim.damage.blunt|obrażenia obuchowe]] równe ciężarowi wózka, pomagają pancerz, [[valheim.combat.block|blokowanie]] i unik. Po gwizdnięciu usuń się więc z drogi. Oswojone zwierzęta i budynki są oszczędzone; Mięso Lox'a i Ciało Ymira walkiria zatrzymała.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Najazd po odbiorze",
+    "short": "Po odbiorze przy wózku zaczyna się najazd, który jest akurat możliwy, także bez budynków. Obecnie {gc_walkuerentransport_courier_raid}.",
+    "body": "To, jakie najazdy są możliwe, rozstrzyga Valheim na podstawie pokonanych bossów i biomu. Valheim zna naraz tylko jeden najazd: jeśli jakiś trwa, ten czeka do 10 minut; jeśli przy wózku nikogo już nie ma, odpada. Wózek można [[gc.walkuerentransport.delivery|dostarczyć]] dopiero po zakończeniu najazdu. Z [[gc.walkuerentransport.courier_easter|easter eggiem]] przychodzą bitewne kury. Wył.: brak najazdu, a ładunek jest od razu wolny."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Easter egg",
+    "short": "Przesadne przedstawienie przy odbiorze: strażnicy, mewa zamiast walkirii i bitewne kury. Obecnie {gc_walkuerentransport_courier_easter}.",
+    "body": "Osiem scen z hałasem, piorunami, trzęsieniami i ogniem na niebie; wyglądają groźnie, ale obrażenia, jak zwykle, zadaje tylko ten jeden piorun. Potem powstają trzej strażnicy z paskami bossa: Szarzeł, Szarzeł Brutal i Szarzeł Czarownik, z dwiema gwiazdkami oraz podwójnym życiem i obrażeniami. Dopiero gdy wszyscy trzej polegną, mewa zabiera wózek, a najazd po tym składa się z bitewnych kur, które uderzają jak dziki, atakują tylko graczy i nie zostawiają łupu. Dostawa pozostaje taka sama.",
+    "aliases": [
+      "bitewna kura",
+      "bitewne kury"
+    ]
+  }
+}

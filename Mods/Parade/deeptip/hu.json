@@ -1,0 +1,16 @@
+{
+  "$locale": "hu",
+  "gc.parade": {
+    "title": "Visszaverő hárítás",
+    "short": "A tökéletes hárítás nyílvesszőket, vesszőket és szilárd lövedékeket, például köveket, visszadob a dobóra.",
+    "body": "Ha [[valheim.combat.parry|hárítasz]] egy lövedéket, és a [[valheim.combat.block|blokkolás]] kitart, egy új lövedék repül tőled oda, ahol a dobó abban a pillanatban állt. Nem követi a célt: aki kitér, azt nem találja el. A nyílvesszők és vesszők visszarepülnek, a tűz-, méreg- és fagynyílvesszők is (állítható), és azok a szilárd lövedékek is, amelyek csak fizikai sebzést okoznak, mint a kövek és sziklák; a tűzgolyók és más mágia soha.\n\nA mod a GC Server része ([[gc.kern.stufe|szint]] 4 „GC light”), és a szervernek és minden játékosnak szüksége van rá. Amíg fut, bossonként 2 %-kal számol a [[gc.kern.bossscale|boss-előrehaladás]] automatikus módjában.",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "A hárítás visszadobja a lövedékeket",
+    "short": "Szerverszabály: a tökéletes hárítás visszadobja a lövedékeket. Ki: a hárítás úgy működik, mint a Valheimben.",
+    "body": "Ez a [[gc.serverrules|szerverszabály]]: {gc_parade_deflect}; a visszaverés működését a [[gc.parade]] magyarázza. A szerver az alábbi értékeket is megadja:\n\n- A nyílvesszők és vesszők is: {gc_parade_deflect_arrows}. Bekapcsolva mindig visszarepülnek, a tűz-, méreg- és fagynyílvesszőket is beleértve; kikapcsolva úgy számítanak, mint bármely más lövedék.\n- Szorzó a lövedék eredeti sebzésére: {gc_parade_deflect_damage}"
+  }
+}

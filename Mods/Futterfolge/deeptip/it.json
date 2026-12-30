@@ -1,0 +1,34 @@
+{
+  "$locale": "it",
+  "gc.futterfolge": {
+    "title": "Ordine di alimentazione (mod)",
+    "short": "Mod GC: gli animali addomesticati vedono il cibo più lontano e mangia per primo l'animale di livello più alto.",
+    "body": "La mod fa in modo che, quando il cibo scarseggia, gli animali migliori vengano sfamati e si accoppino ([[gc.futterfolge.enabled]]). Con [[gc.tiere|GC_Tiere]] conta il [[gc.tiere.breedlevel|livello di allevamento]], altrimenti le stelle di Valheim; con GC_Tiere, per l'allevamento conta anche il [[gc.futterfolge.partner|miglior partner]].\n\nTutti i valori tranne la visualizzazione del rango sono [[gc.serverrules|regole del server]]. [[gc.kern.stufe|Livello]] 4 “GC leggero”; finché è attiva, la mod aggiunge l'1% per boss alla [[gc.kern.bossscale|progressione dei boss]].",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Ordine di alimentazione",
+    "short": "Animali addomesticati: cibo visibile {gc_futterfolge_range} più lontano che in Valheim, se c'è un percorso; prima il livello più alto.",
+    "body": "Gli animali addomesticati affamati della stessa specie si mettono in coda, per livello e poi per stelle. I cuccioli sono una specie a sé; gli animali sazi e quelli in combattimento o con un cavaliere non si mettono in coda. A turno ogni animale prende un pezzo del cibo più vicino che può raggiungere. Un animale lascia mangiare prima quelli di rango superiore al massimo per {gc_futterfolge_wait}, poi mangia comunque.\n\n- Le gravide per ultime: {gc_futterfolge_pregnant}\n- Gli animali selvatici in fase di addomesticamento vedono il cibo altrettanto lontano, senza ordine: {gc_futterfolge_wild}\n- Gli animali al guinzaglio o al palo contano solo per il cibo che possono raggiungere lì.\n\nAttualmente {gc_futterfolge_enabled}. Disattivo: come in Valheim.",
+    "aliases": [
+      "ordine di alimentazione",
+      "rango di alimentazione"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Miglior partner",
+    "short": "Con GC_Tiere, per il livello del cucciolo conta il miglior partner sazio al concepimento. Attualmente {gc_futterfolge_partner}.",
+    "body": "Quando un animale diventa gravido, ricorda il [[gc.tiere.breedlevel|livello di allevamento]] più alto tra i partner sazi della sua specie nel raggio di accoppiamento, invece di prendere l'animale più vicino alla nascita. Da questo e dal suo livello GC_Tiere determina a sorte il livello del cucciolo. Sull'animale gravido il suggerimento mostra “Partner: Liv. X”. Senza GC_Tiere non ci sono livelli di allevamento e l'impostazione non viene mostrata."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Mostra il rango",
+    "short": "Mostra a che punto è un animale addomesticato affamato nell'ordine di alimentazione; impostazione tua, attualmente {gc_futterfolge_rank}.",
+    "body": "Il suggerimento recita ad esempio “Rango di alimentazione 2 di 5”, più “Lascia mangiare prima gli animali di rango superiore” finché l'animale aspetta. Questa impostazione vale solo per te, non per il server. L'ordine in sé: [[gc.futterfolge.enabled]]."
+  }
+}

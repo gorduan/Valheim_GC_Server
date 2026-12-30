@@ -1,0 +1,41 @@
+{
+  "$locale": "ja",
+  "gc.blitzspule": {
+    "title": "雷コイル",
+    "short": "抹消機の隣に最大3つのコイルを置くと雷が逸れ、抹消したアイテムから作成素材が戻ってきます。",
+    "body": "抹消機は、内部にあるものを雷撃で破壊します。抹消機の隣に、[[valheim.station.forge|鍛冶場]]でハンマーの「作成」から建てられる雷コイルを置くと、[[gc.blitzspule.chain|コイルチェーン]]の各段階が雷ダメージの3分の1を受け持ち、3つすべてがそろうと何も傷つけなくなります。同時に、抹消機が作成素材の一部を[[gc.blitzspule.recycling|返却]]します。チェーンが長いほど返却量は増え、EpicLootの生贄素材も返ってきます。\n\nコイルIにはモデル（[[valheim.biome.mountain]]）のドラゴンの涙、コイルIIにはクイーンのドロップ品（[[valheim.biome.mistlands]]）、コイルIIIにはフィンヴルを招くもの、カル（[[valheim.biome.deepnorth]]）の犠牲の血が必要です。このModはGC Serverの一部（[[gc.kern.stufe|レベル]]4「GCライト」）で、サーバーと全プレイヤーに必要です。",
+    "aliases": [
+      "雷コイル",
+      "雷のコイル"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "雷コイル",
+    "short": "サーバールール：雷コイルを建てられ、効果を発揮します。オフの場合は建てられず、建設済みのコイルは残りますが効果はありません。",
+    "body": "この[[gc.serverrules|サーバールール]]は{gc_blitzspule_enabled}です。コイルの効果は[[gc.blitzspule]]で説明しています。以下の値もサーバーが決めます。\n\n- 範囲：{gc_blitzspule_range}。コイルは抹消機からこの距離以内に置く必要があります\n- コイルI単独、IとII、3つすべてがそろったときの返却量：作成素材の{gc_blitzspule_rate1}、{gc_blitzspule_rate2}、{gc_blitzspule_rate3}\n- EpicLootの最小値と最大値：生贄素材の{gc_blitzspule_epicmin}と{gc_blitzspule_epicmax}。この行はEpicLootがある場合のみ表示されます",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "コイルチェーン",
+    "short": "コイルIから途切れずにつながったチェーンだけが有効です。I、I+II、I+II+IIIのいずれかで、最も高い段階が効果を決めます。",
+    "body": "コイルは、抹消機から{gc_blitzspule_range}以内にあるとその抹消機に属します。コイルIIはコイルIがすでにある場所にしか建てられず、コイルIIIはIとIIがそろっている場合にのみ建てられます。同じ段階のコイルを2つ建てることはできません。コイルを1つ解体すると、その上の段階のコイルは、空いた箇所が再び埋まるまで効果を失います。\n\nチェーンの各段階が雷ダメージの3分の1を受け持ち、最も高い段階が[[gc.blitzspule.recycling|返却]]量を決めます。コイル自体は雷ダメージも火ダメージも受けません。",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "抹消機での返却",
+    "short": "雷コイルがあると、抹消機が作成素材の一部を返却します。EpicLootでは生贄素材も返ります。",
+    "body": "レシピの材料が返ってきます。通常の最高品質までのアップグレード分も含まれ、スタックはその数に応じた割合で返却されます。返却率はコイルIで{gc_blitzspule_rate1}、IとIIで{gc_blitzspule_rate2}、3つすべてで{gc_blitzspule_rate3}で、種類ごとに積み荷全体で切り捨てられます。EpicLootのアイテムは、生贄素材の{gc_blitzspule_epicmin}から{gc_blitzspule_epicmax}までのランダムな量も返却します。コイルIIは下限を中間まで引き上げ、レバーを操作するプレイヤーの[[valheim.skill.crafting|作成]]スキルは、その値に応じた割合で引き上げます。3つすべてのコイルがあるか、作成スキルが100の場合は、常に最大値が適用されます。返却分は抹消機の中に入り、入りきらないものはその手前にドロップされ、レバーを操作したプレイヤーにメッセージが表示されます。\n\n複数の材料のうちどれか1つを使うレシピ（生魚など）、通常品質を超えるアップグレード、作成コストのないワールドでは、作成素材は返却されません。",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "$locale": "da",
+  "gc.outfit": {
+    "title": "Outfit",
+    "short": "Bær andet udstyrs udseende: Din karakter viser outfittet, mens værdier og angreb forbliver de rigtige stykkers.",
+    "body": "Ved [[gc.outfit.wardrobe|garderoben]] lægger du rustning og våben i dit outfit. Hvis du bærer et stykke, hvis [[gc.outfit.slots|plads]] i outfittet er fyldt, viser din karakter outfit-stykket; værdier, angreb og effekter forbliver det rigtige stykkes. En tom plads viser det rigtige stykke, en plads uden båret stykke viser intet, og du kan [[gc.outfit.hide|skjule]] rustning helt.\n\nGenstande i outfittet er ikke i din oppakning: De tilføjer ingen [[valheim.stat.carryweight|vægt]], bliver hos dig, når du dør, og kan kun ændres ved garderoben. Alle andre spillere ser dit outfit, også uden modden, fordi Valheim sender udseendet som almindeligt udstyr; modden er en del af GC Server ([[gc.kern.stufe|niveau]] 1 “Meget vanilla”).",
+    "aliases": [
+      "Outfit"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit.enabled"
+    ]
+  },
+  "gc.outfit.enabled": {
+    "title": "Outfits og garderobe",
+    "short": "Serverregel for outfits. Fra: alle ser det rigtige udstyr, og garderoben kan ikke bygges.",
+    "body": "Denne [[gc.serverrules|serverregel]] er {gc_outfit_enabled}. Når den er slået fra, ser alle det rigtige udstyr, [[gc.outfit.wardrobe|garderoben]] forsvinder fra hammeren, og ved en eksisterende garderobe kan du kun tage genstande ud; vinduet hedder så “Outfit (fra på denne server)”. Dit [[gc.outfit|outfit]] forbliver gemt og vises igen, så snart reglen er slået til.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.wardrobe": {
+    "title": "Garderobe",
+    "short": "Møbel, hvor du skifter outfit; bygges med hammeren ved arbejdsbordet af 10 splintvedstræ og 10 bronzesøm.",
+    "body": "Du bygger den med hammeren under Møbler ved [[valheim.station.workbench|arbejdsbordet]]. E på garderoben åbner dens døre og din oppakning; hvor en kiste ville være, ser du de 18 [[gc.outfit.slots|pladser]] i dit outfit i tre tabeller: rustning, ethåndsvåben, tohånds- og afstandsvåben. Træk og slip virker som med en kiste, Shift-klik flytter et stykke til dets plads eller tilbage i oppakningen, og et stykke, der allerede ligger på den plads, bytter plads med det. Øjet ved siden af en plads eller et højreklik på den [[gc.outfit.hide|skjuler den]].\n\nGarderoben selv rummer intet, den åbner ikke inden for en andens vagtfigur, og går du mere end 4 m væk, lukker vinduet. Du kan trække garderobepanelet i kanten, og det bliver der; et dobbeltklik på kanten sætter det tilbage ved siden af oppakningen.",
+    "aliases": [
+      "Garderobe"
+    ],
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.slots": {
+    "title": "Outfit-pladser",
+    "short": "18 pladser: seks til rustningsdele fra hjelm til bælte, tolv til våbentyper. Værktøj kommer ikke ind.",
+    "body": "De seks rustningspladser tager kun stykker af deres slags. De tolv våbenpladser står for sværd, økse, morgenstjerne, kniv, spyd, stagevåben (atgeir), tohåndssværd, tohåndsøkse, tohåndskølle, bue, armbrøst og stav; ethvert våben passer ind i dem, og det vises, så snart du holder et våben af den slags. På den måde kan et sværd i din hånd ligne en økse.\n\nVærktøj som hakken, kultivatoren eller fiskestangen har ingen plads, og fakkelen forbliver altid ægte.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.hide": {
+    "title": "Skjul stykker",
+    "short": "Øjet ved siden af en plads ved garderoben skjuler det stykke: Din karakter viser intet dér.",
+    "body": "Det virker for hver plads: For rustning viser din karakter intet dér, for våben er et våben af den slags usynligt i din hånd og på din ryg. Et højreklik på pladsen gør det samme. Mens et stykke er skjult, er øjet streget over, og rækken er grå; et nyt klik viser stykket igen. Det bårne stykkes værdier bliver, kun dets udseende forsvinder.",
+    "see": [
+      "gc.outfit.wardrobe"
+    ]
+  },
+  "gc.outfit.sets": {
+    "title": "Udstyrssæt",
+    "short": "Fire sæt ved garderoben: rustning, hurtiglinje, otte forsyninger og snorelinje, byttet med ét klik. Lige nu {gc_outfit_sets}.",
+    "body": "Ved [[gc.outfit.wardrobe|garderoben]] er fanerne øverst **Stil** (dit [[gc.outfit|outfit]], kun udseende) og fire **sæt**. Du bærer ét af dem: Dets fane (grøn) viser live, hvad du har på dig, og det, du lægger dér, går direkte til dig, rustning og våben tages på med det samme. De andre bliver i garderoben. Det første hedder først “Hverdag”, de andre “Sæt 2” til “Sæt 4”. Hvert sæt viser sit **udstyr** i to tabeller (rustning: hoved, bryst, ben, kappe; hænder og tilbehør: højre og venstre hånd, bælte, smykke), under dem **hurtiglinjen** til våben, værktøj og forsyninger og **forsyningerne** (mad, eliksirer og mjød, ammunition; lige så mange pladser som din forsyningslinje, otte pr. række). Hurtiglinjen er Valheims første række i oppakningen, forsyningerne er din [[gc.vorratsleiste|forsyningslinje]]. Tomme pladser viser et svagt billede af det, der hører hjemme dér.\n\n**Tag på** bytter: Det, der ligger i din hurtiglinje og din forsyningslinje, og det, du bærer, går ind i dit forrige sæt, det valgte kommer til de samme pladser og tages på. Det, der ligger længere nede, bliver hos dig, ligesom alt, der ikke må komme i sættet på sin plads. Med [[gc.tiere.leashbar|snorelinjen]] har hvert sæt en tredje tabel med sine fem pladser, kun til snore og fløjter; Tag på bytter dem med linjen. En snor, der holder et dyr, kommer aldrig i et sæt og bliver hos dig. Hvis der ikke er plads nok, sker der intet. **Navngiv** giver et sæt et navn, f.eks. “Nærkamp” eller “Mager”.\n\nSæt tilhører din karakter ligesom outfittet: Hver garderobe viser dem, de vejer ingenting og bliver, når du dør. Materialer, malm og trofæer kommer aldrig ind, ellers ville hver garderobe være et vægtløst lager, der er tilgængeligt ved enhver anden garderobe. Er [[gc.serverrules|serverreglen]] slået fra, kan du kun tømme sæt.",
+    "aliases": [
+      "sæt",
+      "sættene",
+      "udrustningssæt"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit"
+    ]
+  }
+}

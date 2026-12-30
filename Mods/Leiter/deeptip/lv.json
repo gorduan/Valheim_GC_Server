@@ -1,0 +1,19 @@
+{
+  "$locale": "lv",
+  "gc.leiter": {
+    "title": "Kāpnes",
+    "short": "Stāvas kāpnes, ko uzbūvēt: E aizvedīs tevi līdz to augšējam vai apakšējam galam, vairākus gabalus var kraut kopā.",
+    "body": "Tu tās uzbūvē ar āmuru sadaļā Citi pie [[valheim.station.workbench|darba galda]]; katrs gabals ir 1 m augsts, un viens virs otra novietoti gabali skaitās kā viena gara kāpņu virkne. Kāpšanas animācijas nav: E uz apakšējām pakāpienām aizved tevi līdz pašai augšai, uz augšējām — līdz pašai apakšai, Shift+E vienmēr uz leju. Augšā tu nolaidies uz platformas aiz kāpnēm, apakšā — to priekšā brīvajā pusē, bez kritiena bojājuma un nekad cita sargakmens zonā.\n\nModifikācija pieder pie GC Server ([[gc.kern.stufe|pakāpe]] 4 “GC light”), un tā vajadzīga serverim un visiem spēlētājiem. Koka izmaksas un attālumu nosaka tās [[gc.leiter.ladder|uzstādījumi]].",
+    "aliases": [
+      "stāvas kāpnes"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Kāpnes",
+    "short": "Servera noteikums: kāpnes var uzbūvēt un izmantot. Atslēgts: tās vairs nevar uzbūvēt, uzbūvētās paliek.",
+    "body": "Šis [[gc.serverrules|servera noteikums]] ir {gc_leiter_ladder}. Ja tas ir atslēgts, [[gc.leiter|kāpnes]] pazūd no āmura; uzbūvētās kāpnes paliek stāvam, bet nekur tevi neaizved.\n\n- Koks uz katriem 2 m kāpņu: {gc_leiter_ladder_cost}; 1 m gabals maksā pusi, noapaļojot uz augšu (servera noteikums)\n- Attālums, nokāpjot: {gc_leiter_ladder_exit}, cik tālu kāpņu priekšā vai aizmugurē tu nolaidies (attiecas tikai uz tevi)"
+  }
+}

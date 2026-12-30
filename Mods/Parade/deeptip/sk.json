@@ -1,0 +1,16 @@
+{
+  "$locale": "sk",
+  "gc.parade": {
+    "title": "Odrážajúci parry",
+    "short": "Dokonalý parry hodí šípy, šípy z kuše a pevné projektily ako kamene späť na vrhača.",
+    "body": "Ak [[valheim.combat.parry|odrazíš]] projektil a [[valheim.combat.block|blok]] vydrží, z tvojho miesta vyletí nový projektil tam, kde vrhač v tom okamihu stál. Nenavádza sa na cieľ: kto uhne, nie je zasiahnutý. Späť letia šípy a šípy z kuše, aj ohnivé, jedovaté a ľadové šípy (nastaviteľné), a pevné projektily so čisto fyzickým poškodením ako kamene a balvany; ohnivé gule a iná mágia nikdy.\n\nMod je súčasťou GC Server ([[gc.kern.stufe|úroveň]] 4 „GC light“) a potrebuje ho server aj všetci hráči. Kým beží, počíta sa do automatiky [[gc.kern.bossscale|postupu bossov]] s 2 % za bossa.",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "Parry hádže projektily späť",
+    "short": "Pravidlo servera: dokonalé parry hádžu projektily späť. Vyp.: parry fungujú ako vo Valheime.",
+    "body": "Toto [[gc.serverrules|pravidlo servera]] je nastavené na {gc_parade_deflect}; ako odrážanie funguje, vysvetľuje [[gc.parade]]. Hodnoty nižšie určuje tiež server:\n\n- Aj šípy a šípy z kuše: {gc_parade_deflect_arrows}. Zap.: vždy letia späť, aj ohnivé, jedovaté a ľadové šípy; vyp.: počítajú sa ako všetky ostatné projektily.\n- Faktor na pôvodné poškodenie projektilu: {gc_parade_deflect_damage}"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "$locale": "sr",
+  "gc.tierarten": {
+    "title": "Vrste životinja i sedla",
+    "short": "GC mod: najviši nivo po vrsti, zvezde pri rođenju, više plena, još pitomih životinja, medveđa mladunčad, Vile i medveđa sedla.",
+    "body": "Mod proširuje [[gc.tiere|GC_Tiere]] i traži ga. Svaka vrsta dobija sopstveni [[gc.tierarten.maxlevel|najviši nivo]], mladunci imaju malu šansu za [[gc.tierarten.stars|još jednu zvezdu]], a životinje sa nivoom ispuštaju [[gc.tierarten.loot|više plena]]. Po izboru se mogu pripitomiti [[gc.tierarten.species_tame_bjorn|medved]], [[gc.tierarten.species_tame_neck|Neck]], [[gc.tierarten.species_tame_deer|jelen]], [[gc.tierarten.species_tame_hare|zec]] i [[gc.tierarten.species_tame_seal|foka]], svaki sa sopstvenim mladuncima ([[gc.tierarten.bearcub|medvedić]] i [[gc.tierarten.young|još]]); kod medveda dolaze [[gc.tierarten.unbjorn|Vile]] i [[gc.tierarten.bearsaddle|sedla]]. Osim toga [[gc.tierarten.species_young_fight|mladunci se mogu boriti]], a pitome životinje drže [[gc.tierarten.peace|mir sa sopstvenom vrstom]].\n\nSve vrednosti su [[gc.serverrules|pravila servera]]. [[gc.kern.stufe|Nivo]] 5 „GC“; dok su povodci ili Nega životinja uključeni, mod dodaje 5 % po bossu u [[gc.kern.bossscale|napredak bossova]].",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "Najviši nivo po vrsti",
+    "short": "Do ovog nivoa životinja raste kroz uzgoj i iskustvo: lox i Vile 300, vuk i medved 200, ostali 150.",
+    "body": "Granica važi za [[gc.tiere.breedlevel|nivo uzgoja]] pri rođenju i u jajima, za napredovanje kroz [[gc.tiere.animalxp|iskustvo životinja]] i za probnu komandu `gc_tierstufe`; mladunci se računaju kao svoja vrsta. Viši nivoi čine životinju jačom, ali samo sporo, vidi [[gc.tierarten.species_cap]]. Trenutno važi:\n\n- Vuk {gc_tierarten_species_max_wolf}, lox {gc_tierarten_species_max_lox}, divlja svinja {gc_tierarten_species_max_boar}, kokoška {gc_tierarten_species_max_hen}\n- Asksvin {gc_tierarten_species_max_asksvin}, los {gc_tierarten_species_max_moose}, medved {gc_tierarten_species_max_bjorn}, Vile {gc_tierarten_species_max_unbjorn}\n- Neck {gc_tierarten_species_max_neck}, jelen {gc_tierarten_species_max_deer}, zec {gc_tierarten_species_max_hare}, foka {gc_tierarten_species_max_seal}, ostale životinje {gc_tierarten_species_max_other}",
+    "aliases": [
+      "najviši nivo"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "Granica sopstveni nivo + negovatelj",
+    "short": "Za bonuse se polovina nivoa životinje i Nega životinja negovatelja zajedno računaju najviše do ovde; trenutno {gc_tierarten_species_cap}.",
+    "body": "Negovatelj je držalac životinje na povocu, inače igrač sa najvišom [[gc.tiere.care|Negom životinja]] u blizini. Što je viši sopstveni [[gc.tiere.breedlevel|nivo uzgoja]], to negovatelj manje donosi: pri granici 150 i nivou životinje 300 ne donosi ništa. Svi bonusi nivoa računaju se sa 5/12 da visoki nivoi ne postanu premoćni; [[gc.tiere.leashbonus|bonus povodca]] se dodaje nezavisno od toga."
+  },
+  "gc.tierarten.species_star1": {
+    "title": "Šansa za zvezdu 0 → 1",
+    "short": "Šansa da mladunče ili jaje bez zvezde ipak dobije jednu; trenutno {gc_tierarten_species_star1}.",
+    "body": "Baca se pri svakom porođaju i pri nošenju jajeta. Uzgajivač to saznaje porukom. Više: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star2": {
+    "title": "Šansa za zvezdu 1 → 2",
+    "short": "Šansa da mladunče ili jaje sa jednom zvezdom dobije dve; trenutno {gc_tierarten_species_star2}.",
+    "body": "Važi za mladunce majki sa jednom zvezdom, i za jaja pri nošenju. Uzgajivač dobija poruku. Više: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.stars": {
+    "title": "Zvezde pri rođenju",
+    "short": "Mladunci nasleđuju do dve majčine zvezde; tri do pet zvezda traži mnogo sreće i jake roditelje.",
+    "body": "Valheim daje mladunčetu majčine zvezde, ali se sigurno nasleđuju najviše dve. Ako majka nema nijednu, mladunče dobija jednu sa šansom {gc_tierarten_species_star1}; ako ima jednu, dve sa šansom {gc_tierarten_species_star2}.\n\n**Tri do pet zvezda** je veoma retko, i za to se računaju oba roditelja: majka i partner sa najviše zvezda koji je bio u blizini kad je ostala steona. Ako oboje već imaju onoliko zvezda koliko mladunče treba da dobije, šansa je {gc_tierarten_species_star3} za tri, {gc_tierarten_species_star4} za četiri i {gc_tierarten_species_star5} za pet zvezda; inače dobija manje. Za svakog roditelja kome nedostaje jedna zvezda šansa pada na petinu; ako mu nedostaju dve, na pedeseti deo.\n\nSve te šanse rastu sa [[gc.tiere.care|Negom životinja]] uzgajivača (uzgajivač je onaj čiju je hranu majka poslednju pojela): dvostruko od nivoa 50, {gc_tierarten_species_star_skill} puta od nivoa 75. Udvostručuju se i za svakih 100 nivoa koje mladunče ima pri rođenju ([[gc.tiere.breedlevel|nivo uzgoja]]). Oboje se množi, nijedna šansa ne prelazi 100 %. Kod jaja se baca pri nošenju. Ako se mladunče rodi sa više zvezda nego što se očekivalo, uzgajivač dobija poruku, inače najbliži igrač do 30 m. Tri do pet zvezda moguće je i u svetu: [[gc.tierarten.species_wild_stars]]. Šta zvezde donose: [[valheim.tame.breeding]].\n\nZvezde čine životinju ovih vrsta većom, mereno prema njenoj sopstvenoj veličini, divlju kao i pitomu, i kao mladunče: jedna zvezda 5 %, dve 15 %, tri 30 %, četiri 50 %, pet 75 %; boja se menja zajedno s tim. Boja sa zvezdama ide fiksnim putem: svaka zvezda čini krzno bogatijim, od dve zvezde postaje sve crvenije, sa pet je potpuno crvena i preteća. Kod svih ostalih stvorenja jedna i dve zvezde ostaju kao u Valheimu, od tri važi isti put ka crvenoj. Komandom ima do 15 zvezda: od šest velika traka na vrhu pokazuje zdravlje kao kod bossa, boja ide od žute preko zelene, tirkizne i plave do roze, a sa 15 je životinja duplo veća nego sa pet. Zdravlje i oštećenje i dalje rastu sa svakim nivoom. Sve zvezde stoje iznad trake zdravlja."
+  },
+  "gc.tierarten.loot": {
+    "title": "Više plena prema nivou",
+    "short": "Životinja od nivoa uzgoja 50 pri smrti sa 50 % šanse ispušta dvostruki plen, a od nivoa 300 trostruki.",
+    "body": "Računa se [[gc.tiere.breedlevel|nivo uzgoja]]. Valheimove zvezde se računaju kao i uvek; po stavci plena ispada najviše 100 komada."
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "Mladunci se bore",
+    "short": "Pitomi mladunci napadaju neprijatelje kao odrasle životinje, i na naredbe povodca i pištaljke. Trenutno {gc_tierarten_species_young_fight}.",
+    "body": "Važi za prase, vučića, lox tele, Asksvin mladunče, tele losa i [[gc.tierarten.bearcub|medvedića]], ne za piliće. Nanose {gc_tierarten_species_young_damage} oštećenja odrasle životinje istog nivoa, ali zadržavaju zdravlje i brzinu mladunčeta. Igrače i pitome životinje nikad ne napadaju. Isključeno: ne traže neprijatelje i odbijaju naredbe za napad.",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "Najviši nivo vuka",
+    "short": "Do ovog nivoa vukovi i vučići rastu kroz uzgoj i iskustvo; trenutno {gc_tierarten_species_max_wolf}.",
+    "body": "Podrazumevano 200, više nego kod većine životinja. Šta viši nivo donosi: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "Najviši nivo loxa",
+    "short": "Do ovog nivoa loxovi i lox telad rastu kroz uzgoj i iskustvo; trenutno {gc_tierarten_species_max_lox}.",
+    "body": "Podrazumevano 300, zajedno sa Vile najviša granica. Šta viši nivo donosi: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "Najviši nivo divlje svinje",
+    "short": "Do ovog nivoa divlje svinje i prasad rastu kroz uzgoj i iskustvo; trenutno {gc_tierarten_species_max_boar}.",
+    "body": "Podrazumevano 150. Šta viši nivo donosi: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "Najviši nivo kokoške",
+    "short": "Do ovog nivoa kokoške i pilići rastu kroz uzgoj i iskustvo; trenutno {gc_tierarten_species_max_hen}.",
+    "body": "Podrazumevano 150. Nivo jajeta je već pri nošenju ograničen na ovu vrednost. Šta viši nivo donosi: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "Najviši nivo asksvina",
+    "short": "Do ovog nivoa asksvini i njihovi mladunci rastu kroz uzgoj i iskustvo; trenutno {gc_tierarten_species_max_asksvin}.",
+    "body": "Podrazumevano 150. Šta viši nivo donosi: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "Najviši nivo losa",
+    "short": "Do ovog nivoa losovi i telad losa rastu kroz uzgoj i iskustvo; trenutno {gc_tierarten_species_max_moose}.",
+    "body": "Podrazumevano 150. Šta viši nivo donosi: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "Najviši nivo Vile",
+    "short": "Do ovog nivoa Vile raste kroz iskustvo; trenutno {gc_tierarten_species_max_unbjorn}.",
+    "body": "Podrazumevano 300. [[gc.tierarten.unbjorn|Vile]] nastaje samo od medveda, zadržava njegov nivo i dalje raste kroz borbe; mladunce nema. Šta viši nivo donosi: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "Najviši nivo ostalih životinja",
+    "short": "Do ovog nivoa rastu sve ostale pitome životinje, i iz drugih modova; trenutno {gc_tierarten_species_max_other}.",
+    "body": "Podrazumevano 150. Šta viši nivo donosi: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "Medvedi se pripitomljavaju",
+    "short": "Medvedi se mogu pripitomiti, vezati povocem i jahati, imaju mladunce i mogu postati Vile. Trenutno {gc_tierarten_species_tame_bjorn}.",
+    "body": "Medvedi jedu med i sve vrste sirovog mesa, ne bobice. Kao pri [[valheim.tame.taming|pripitomljavanju]] u Valheimu trebaju im 30 minuta sitosti i bez straha, manje uz [[gc.tiere.care|Negu životinja]]. Računa se i hrana koju su poslednju pojeli: med pripitomljava duplo brže (15 minuta), Lox meso jedan i po put brže (20 minuta); Lox meso tako pomaže svim mesojedima, i vuku. Sa divljim medvedima pitomi drže [[gc.tierarten.peace|mir]] dok oni ne napadnu ili ti to ne narediš. Najviši nivo {gc_tierarten_species_max_bjorn}.\n\n- [[gc.tierarten.bearcub|Medvedići]] iz uzgoja\n- Pokvareno meso pretvara medveda u [[gc.tierarten.unbjorn|Vile]]\n- [[gc.tierarten.bearsaddle|Sedla za medveda i Vile]] kod kovačnice\n\nIsključeno (podrazumevano): medvedi se ponašaju kao u Valheimu, a sedla se ne mogu izrađivati."
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "Neckovi se pripitomljavaju",
+    "short": "Neckovi jedu sirovu ribu i mogu se pripitomiti za 30 minuta, vezati povocem i uzgajati. Trenutno {gc_tierarten_species_tame_neck}.",
+    "body": "Baci sirovu ribu blizu Necka (najviše 10 m): dok je gladan i riba leži tamo, ne beži od tebe i ne boji se vatre, ide da jede. Posle je ponovo plašljiv, ali pripitomljavanje teče i dok beži. Ne prilazi mu bliže od 6 m, inače napada i pripitomljavanje miruje. Sit postaje pitom za 30 minuta, brže uz [[gc.tiere.care|Negu životinja]]; kad je pitom, više nikad ne beži. Pitomi Neckovi imaju [[gc.tierarten.young|mladunce]] (mladi Neck) i mogu se vezati povocem kao svaka pitoma životinja. Najviši nivo {gc_tierarten_species_max_neck}. Isključeno (podrazumevano): kao u Valheimu."
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "Jeleni se pripitomljavaju",
+    "short": "Jeleni jedu bobice i pečurke sa tla i mogu se pripitomiti, vezati povocem i uzgajati. Trenutno {gc_tierarten_species_tame_deer}.",
+    "body": "Hrana: maline, borovnice i pečurka. Jeleni beže od tebe: spusti hranu i drži rastojanje, tada je jedu u krugu od 10 m i postaju pitomi za 30 minuta, brže uz [[gc.tiere.care|Negu životinja]]. Pripitomljeni više ne beže, sami traže hranu kad su gladni i imaju [[gc.tierarten.young|jelenčad]]. Ne mogu da napadaju i odbijaju naredbe za napad. Najviši nivo {gc_tierarten_species_max_deer}. Isključeno (podrazumevano): kao u Valheimu."
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "Zečevi se pripitomljavaju",
+    "short": "Zečevi jedu Jotun mehuriće i šargarepe sa tla i mogu se pripitomiti, vezati povocem i uzgajati. Trenutno {gc_tierarten_species_tame_hare}.",
+    "body": "Hrana: Jotun mehurići i šargarepe, za pripitomljavanje kao i za uzgoj. Zečevi žive u [[valheim.biome.mistlands|Maglovitim zemljama]] i beže od tebe: spusti hranu i drži rastojanje, tada je jedu u krugu od 10 m i postaju pitomi, sa Jotun mehurićima za 30 minuta, sa šargarepama upola sporije za 60, brže uz [[gc.tiere.care|Negu životinja]]. Pripitomljeni više ne beže i imaju [[gc.tierarten.young|zečiće]]; ne mogu da napadaju. Najviši nivo {gc_tierarten_species_max_hare}. Isključeno (podrazumevano): kao u Valheimu."
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "Foke se pripitomljavaju",
+    "short": "Foke Dubokog severa jedu sirovu ribu sa tla i mogu se pripitomiti, vezati povocem i uzgajati. Trenutno {gc_tierarten_species_tame_seal}.",
+    "body": "Foke žive na [[valheim.biome.deepnorth|Dubokom severu]] i beže od tebe: spusti ribu i drži rastojanje, tada je jedu u krugu od 10 m i postaju pitome za 30 minuta, brže uz [[gc.tiere.care|Negu životinja]]. Pripitomljene više ne beže i imaju [[gc.tierarten.young|mladunčad foke]]; ne mogu da napadaju. Najviši nivo {gc_tierarten_species_max_seal}. Isključeno (podrazumevano): kao u Valheimu."
+  },
+  "gc.tierarten.bearcub": {
+    "title": "Medvedić",
+    "short": "Mladunče pitomih medveda: trećina veličine, sa trećinom zdravlja; posle 100 minuta je medved.",
+    "body": "Pitomi, siti medvedi imaju mladunce kao lox dok su [[gc.tierarten.species_tame_bjorn|medvedi pitomi]]. Medvedić nasleđuje svoj [[gc.tiere.breedlevel|nivo uzgoja]] kao svaka životinja, može se vezati povocem i, dok je uključeno [[gc.tierarten.species_young_fight|Mladunci se bore]], bori se sa {gc_tierarten_species_young_damage} oštećenja medveda. Kad odraste, nivo, ime i povodac ostaju.",
+    "aliases": [
+      "medvedić",
+      "medvedići"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "Vile (Unbjørn)",
+    "short": "Ako medved pojede pokvareno meso, obično od toga umre 30 minuta kasnije; samo inače postaje Vile, pitom ili divlji.",
+    "body": "To je moguće samo dok su [[gc.tierarten.species_tame_bjorn|medvedi pitomi]]. Sa šansom {gc_tierarten_species_unbjorn_death} medved ne preživi meso: umire kao u borbi i ispušta plen. Inače se preobražava: nivo, zvezde, ime, povodac, stub i stanje pitomosti ostaju; medveđe sedlo pri tome spada, a igrači do 40 m dobijaju poruku. Ako niko nije blizu, medved se preobražava čim se njegov kraj ponovo učita. Pitomi Vile sam napada sve divlje, ali nikad igrače ni pitome životinje. Vile jedu med i meso kao medvedi, ne mogu se pripitomiti i nemaju mladunce; njihov najviši nivo je {gc_tierarten_species_max_unbjorn}, a jašu se sa [[gc.tierarten.bearsaddle|sedlom za Vile]].",
+    "aliases": [
+      "Unbjørn",
+      "Unbjorn",
+      "Vile"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "Medveđe sedlo",
+    "short": "Sedla za pitome medvede i Vile, izrađuju se kod kovačnice samo dok se medvedi mogu pripitomiti; jaši se kao lox.",
+    "body": "- Medveđe sedlo: 5 medveđe kože, 10 bronze\n- Sedlo za Vile: 5 Vile grudnih koševa, 5 medveđe kože, 20 crnog metala\n\nStavi sedlo na pitomog medveda ili Vile; zatim E jaše životinju čak i ako gledaš u telo umesto u sedlo. Sa povodcem u ruci, E ostaje na povocu. Ako se osedlani medved pretvori u Vile, sedlo spada. Uz EpicLoot oba se mogu začarati kao sva [[gc.tiere.saddle|sedla]].",
+    "aliases": [
+      "medveđe sedlo",
+      "sedlo za Vile"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "Mladunci novih vrsta",
+    "short": "Pitomi jeleni, zečevi, foke i Neckovi imaju mladunce: jelenče, zečić, mladunče foke i mladi Neck.",
+    "body": "Mladunci su upola manji sa upola zdravlja i izrastaju u životinju za 50 minuta, zečić za 25; pitomi su kao njihovi roditelji. Uzgajaju se samo dok se vrsta može pripitomiti, a [[gc.tiere.breedlevel|nivo uzgoja]] nasleđuju kao svaka životinja. Mogu se vezati povocem kao sva [[gc.tiere.young|mladunčad]].",
+    "aliases": [
+      "jelenče",
+      "zečić",
+      "mladunče foke",
+      "mladi Neck"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "Tri zvezde iz uzgoja",
+    "short": "Šansa za mladunče sa tri zvezde kad oba roditelja imaju tri; trenutno {gc_tierarten_species_star3}.",
+    "body": "Ako roditelju nedostaje jedna zvezda, šansa pada na petinu; ako nedostaju dve, na pedeseti deo. Više: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star4": {
+    "title": "Četiri zvezde iz uzgoja",
+    "short": "Šansa za mladunče sa četiri zvezde kad oba roditelja imaju četiri; trenutno {gc_tierarten_species_star4}.",
+    "body": "Dva roditelja sa tri zvezde dobijaju dvadesetinu toga. Više: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star5": {
+    "title": "Pet zvezda iz uzgoja",
+    "short": "Šansa za mladunče sa pet zvezda kad oba roditelja imaju pet; trenutno {gc_tierarten_species_star5}.",
+    "body": "Dva roditelja sa četiri zvezde dobijaju dvadesetinu toga. Više: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "Tri do pet zvezda u svetu",
+    "short": "Ko se u svetu pojavi sa dve zvezde, ima tri sa šansom {gc_tierarten_species_wild_stars}.",
+    "body": "Važi za sve životinje i neprijatelje osim bossova, pri pojavljivanju u svetu (ne pri uzgoju). Od onih sa tri zvezde svaki deseti ima četiri, od njih svaki deseti pet. Valheim računa sa zvezdama: zdravlje puta zvezde plus jedan, oštećenje plus 50 % po zvezdi, plen puta zvezde plus jedan; neprijatelj sa pet zvezda ima šestostruko zdravlje, tri i po puta veće oštećenje i šestostruki plen. Više: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "Nega životinja i zvezde",
+    "short": "Nega životinja 75 množi sve šanse za zvezde iz uzgoja sa {gc_tierarten_species_star_skill}.",
+    "body": "Od Nege životinja 50 udvostručuju se sve šanse za zvezde iz uzgoja, a od 75 važi ovaj faktor; nijedna šansa ne prelazi 100 %. Računa se uzgajivač, to jest onaj čiju je hranu majka poslednju pojela. Više: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.peace": {
+    "title": "Mir sa sopstvenom vrstom",
+    "short": "Pitome životinje ne diraju divlje svoje vrste dok one ne napadnu igrača ili pitomu životinju, ili dok ti ne narediš napad.",
+    "body": "Pitoma životinja ne napada sama divlje životinje svoje vrste, a ni divlje nju. Ovo važi za sve pitome životinje, i vuka i medveda; mladunci se računaju kao njihova vrsta.\n\nAko divlja životinja napadne igrača ili pitomu životinju, 30 sekundi je neprijatelj: pitome životinje njene vrste do 20 m udaljene kreću na nju. Naredbom „Napadni“ preko [[gc.tiere.leash|povodca]] ili [[gc.tiere.whistle|pištaljke]] napadaju u bilo koje vreme. Divlje životinje drugih vrsta ostaju neprijatelji kao u Valheimu.",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Kosturi i lutke za vežbanje",
+    "short": "Pravilo servera: prizvani kosturi napadaju lutke za vežbanje kada nema neprijatelja u blizini.",
+    "body": "Trenutno: {gc_tierarten_species_skeleton_dummy}. Prizvani kosturi napadaju lutke za vežbanje udaljene do 15 m kada nema neprijatelja u blizini; njihovi udarci vežbaju tvoju [[valheim.skill.bloodmagic|magiju krvi]]. Zauzvrat ih lutka udara dvostruko jače, a posle svakog njenog udarca 10 sekundi se ne leče. Podešavanje je [[gc.serverrules|pravilo servera]]."
+  }
+}

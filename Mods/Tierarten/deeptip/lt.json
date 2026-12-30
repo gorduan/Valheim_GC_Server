@@ -1,0 +1,199 @@
+{
+  "$locale": "lt",
+  "gc.tierarten": {
+    "title": "Gyvūnų rūšys ir balnai",
+    "short": "GC modifikacija: didžiausias lygis pagal rūšį, žvaigždutės, daugiau grobio ir jaukinamų gyvūnų, lokių jaunikliai, Šlykštus ir balnai.",
+    "body": "Modifikacija išplečia [[gc.tiere|GC_Tiere]] ir jos reikalauja. Kiekviena gyvūnų rūšis gauna savo [[gc.tierarten.maxlevel|didžiausią lygį]], jaunikliai turi mažą šansą gauti [[gc.tierarten.stars|vieną žvaigždutę daugiau]], o gyvūnai su lygiu palieka [[gc.tierarten.loot|daugiau grobio]]. Pasirinktinai galima prijaukinti [[gc.tierarten.species_tame_bjorn|lokį]], [[gc.tierarten.species_tame_neck|neckas]], [[gc.tierarten.species_tame_deer|elnią]], [[gc.tierarten.species_tame_hare|kiškį]] ir [[gc.tierarten.species_tame_seal|ruonį]], kiekvieną su savais jaunikliais ([[gc.tierarten.bearcub|lokio jauniklis]] ir [[gc.tierarten.young|kiti]]); prie lokio prisideda [[gc.tierarten.unbjorn|Šlykštus]] ir [[gc.tierarten.bearsaddle|balnai]]. Taip pat [[gc.tierarten.species_young_fight|jaunikliai gali kovoti]], o prijaukinti gyvūnai [[gc.tierarten.peace|taikiai sugyvena su savo rūšimi]].\n\nVisos vertės yra [[gc.serverrules|serverio taisyklės]]. [[gc.kern.stufe|Lygis]] 5 „GC“; kol įjungti pavadėliai ar Gyvūnų priežiūra, modifikacija prideda po 5 % už kiekvieną bosą prie [[gc.kern.bossscale|bosų progreso]].",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "Didžiausias lygis pagal rūšį",
+    "short": "Iki šio lygio gyvūnas kyla veisimu ir patirtimi: loksas ir Šlykštus 300, vilkas ir lokys 200, kiti 150.",
+    "body": "Riba taikoma [[gc.tiere.breedlevel|veisimo lygiui]] gimstant ir kiaušinyje, kilimui per [[gc.tiere.animalxp|gyvūno patirtį]] ir bandomajai komandai `gc_tierstufe`; jaunikliai skaičiuojami kaip jų rūšis. Aukštesni lygiai gyvūną stiprina, bet tik lėtai, žr. [[gc.tierarten.species_cap]]. Dabar galioja:\n\n- Vilkas {gc_tierarten_species_max_wolf}, loksas {gc_tierarten_species_max_lox}, šernas {gc_tierarten_species_max_boar}, višta {gc_tierarten_species_max_hen}\n- Pelenkiaulė {gc_tierarten_species_max_asksvin}, briedis {gc_tierarten_species_max_moose}, lokys {gc_tierarten_species_max_bjorn}, Šlykštus {gc_tierarten_species_max_unbjorn}\n- Neckas {gc_tierarten_species_max_neck}, elnias {gc_tierarten_species_max_deer}, kiškis {gc_tierarten_species_max_hare}, ruonis {gc_tierarten_species_max_seal}, kiti gyvūnai {gc_tierarten_species_max_other}",
+    "aliases": [
+      "didžiausias lygis"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "Riba: savas lygis + globėjas",
+    "short": "Bonusams pusė gyvūno lygio ir globėjo Gyvūnų priežiūra kartu skaičiuojama iki šios ribos; dabar {gc_tierarten_species_cap}.",
+    "body": "Globėjas yra ant pavadėlio vedamo gyvūno laikytojas, kitaip – žaidėjas su didžiausia [[gc.tiere.care|Gyvūnų priežiūra]] netoliese. Kuo aukštesnis paties gyvūno [[gc.tiere.breedlevel|veisimo lygis]], tuo mažiau prideda globėjas: esant ribai 150 ir gyvūno lygiui 300 jis nebeprideda nieko. Visi lygio bonusai skaičiuojami 5/12, kad aukšti lygiai netaptų pernelyg galingi; [[gc.tiere.leashbonus|pavadėlio bonusas]] pridedamas nepriklausomai."
+  },
+  "gc.tierarten.species_star1": {
+    "title": "Žvaigždutės šansas 0 → 1",
+    "short": "Šansas, kad jauniklis ar kiaušinis be žvaigždutės vis dėlto ją gaus; dabar {gc_tierarten_species_star1}.",
+    "body": "Metama kiekvieno gimimo metu ir dedant kiaušinį. Veisėjas apie tai sužino iš pranešimo. Daugiau: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star2": {
+    "title": "Žvaigždutės šansas 1 → 2",
+    "short": "Šansas, kad jauniklis ar kiaušinis su viena žvaigždute gaus dvi; dabar {gc_tierarten_species_star2}.",
+    "body": "Taikoma motinų su viena žvaigždute jaunikliams, taip pat kiaušiniams juos dedant. Veisėjas gauna pranešimą. Daugiau: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.stars": {
+    "title": "Žvaigždutės gimstant",
+    "short": "Jaunikliai paveldi iki dviejų motinos žvaigždučių; trys–penkios žvaigždutės reikalauja daug sėkmės ir stiprių tėvų.",
+    "body": "Valheim jaunikliui suteikia motinos žvaigždutes, bet užtikrintai paveldimos daugiausia dvi. Jei motina jų neturi, jauniklis gauna vieną su {gc_tierarten_species_star1} šansu; jei turi vieną, gauna dvi su {gc_tierarten_species_star2} šansu.\n\n**Trys–penkios žvaigždutės** yra labai retos, ir tam skaičiuojami abu tėvai: motina ir partneris su daugiausia žvaigždučių, kuris buvo netoliese jai tapus nėščiai. Jei abu jau turi tiek žvaigždučių, kiek turi gauti jauniklis, šansas yra {gc_tierarten_species_star3} trims, {gc_tierarten_species_star4} keturioms ir {gc_tierarten_species_star5} penkioms žvaigždutėms; kitaip jų gaunama mažiau. Už kiekvieną tėvą, kuriam trūksta vienos žvaigždutės, šansas sumažėja iki penktadalio; jei trūksta dviejų – iki penkiasdešimtadalio.\n\nVisi šie šansai didėja su veisėjo [[gc.tiere.care|gyvūnų priežiūra]] (veisėjas yra tas, kurio maistą motina valgė paskutinį kartą): dvigubai nuo lygio 50, {gc_tierarten_species_star_skill} karto nuo lygio 75. Jie taip pat padvigubėja už kiekvienus 100 lygių, kuriuos jauniklis turi gimdamas ([[gc.tiere.breedlevel|veisimo lygis]]). Abu dauginami, joks šansas nepakyla virš 100 %. Kiaušiniams metama juos dedant. Jei jauniklis gimsta su daugiau žvaigždučių nei tikėtasi, pranešimą gauna veisėjas, kitaip artimiausias žaidėjas iki 30 m. Trys–penkios žvaigždutės gali atsirasti ir pasaulyje: [[gc.tierarten.species_wild_stars]]. Ką duoda žvaigždutės: [[valheim.tame.breeding]].\n\nŽvaigždutės šių rūšių gyvūną padaro didesnį, matuojant nuo jo paties dydžio, laukinį ir prijaukintą, taip pat jauniklį: viena žvaigždutė 5 %, dvi 15 %, trys 30 %, keturios 50 %, penkios 75 %; kartu keičiasi spalva. Spalva su žvaigždutėmis eina nustatytu keliu: kiekviena žvaigždutė daro kailį sodresnį, nuo dviejų žvaigždučių jis tampa vis raudonesnis, su penkiomis yra visiškai raudonas ir grėsmingas. Visoms kitoms būtybėms viena ir dvi žvaigždutės lieka kaip Valheim, nuo trijų galioja tas pats kelias į raudoną. Komanda galima iki 15 žvaigždučių: nuo šešių didelė juosta viršuje rodo gyvybes kaip bosui, spalva eina nuo geltonos per žalią, turkio ir mėlyną iki rožinės, o su 15 gyvūnas yra dvigubai didesnis nei su penkiomis. Gyvybės ir žala toliau auga su kiekvienu lygiu. Virš gyvybių juostos rodomos visos žvaigždutės."
+  },
+  "gc.tierarten.loot": {
+    "title": "Daugiau grobio pagal lygį",
+    "short": "Gyvūnas nuo veisimo lygio 50 mirdamas su 50 % šansu palieka dvigubą grobį, nuo lygio 300 – trigubą.",
+    "body": "Skaičiuojamas [[gc.tiere.breedlevel|veisimo lygis]]. Valheim žvaigždutės skaičiuojamos kaip visada; kiekvienam grobio įrašui iškrenta daugiausia 100 vienetų."
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "Jaunikliai kovoja",
+    "short": "Prijaukinti jaunikliai puola priešus kaip suaugėliai, pagal pavadėlio ir švilpuko komandas. Dabar {gc_tierarten_species_young_fight}.",
+    "body": "Taikoma Kiaulei, Vilko jaunikliui, Lokso jaunikliui, Pelenparšiui, briedžio jaunikliui ir [[gc.tierarten.bearcub|lokio jaunikliui]], ne viščiukams. Jie daro {gc_tierarten_species_young_damage} to paties lygio suaugėlio žalos, bet išlaiko jauniklio gyvybes ir greitį. Žaidėjų ir prijaukintų gyvūnų jie niekada nepuola. Išjungta: jie neieško priešų ir atmeta puolimo komandas.",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "Didžiausias vilko lygis",
+    "short": "Iki šio lygio vilkai ir vilkų jaunikliai kyla veisimu ir patirtimi; dabar {gc_tierarten_species_max_wolf}.",
+    "body": "Numatyta 200, daugiau nei daugumos gyvūnų. Ką duoda aukštesnis lygis: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "Didžiausias lokso lygis",
+    "short": "Iki šio lygio loksai ir lokso jaunikliai kyla veisimu ir patirtimi; dabar {gc_tierarten_species_max_lox}.",
+    "body": "Numatyta 300, kartu su Šlykščiuoju aukščiausia riba. Ką duoda aukštesnis lygis: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "Didžiausias šerno lygis",
+    "short": "Iki šio lygio šernai ir kiaulės kyla veisimu ir patirtimi; dabar {gc_tierarten_species_max_boar}.",
+    "body": "Numatyta 150. Ką duoda aukštesnis lygis: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "Didžiausias viščiuko lygis",
+    "short": "Iki šio lygio vištos ir viščiukai kyla veisimu ir patirtimi; dabar {gc_tierarten_species_max_hen}.",
+    "body": "Numatyta 150. Kiaušinio lygis jau dedant apribojamas šia verte. Ką duoda aukštesnis lygis: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "Didžiausias pelenkiaulės lygis",
+    "short": "Iki šio lygio pelenkiaulės ir jų parščiai kyla veisimu ir patirtimi; dabar {gc_tierarten_species_max_asksvin}.",
+    "body": "Numatyta 150. Ką duoda aukštesnis lygis: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "Didžiausias briedžio lygis",
+    "short": "Iki šio lygio briedžiai ir briedžių jaunikliai kyla veisimu ir patirtimi; dabar {gc_tierarten_species_max_moose}.",
+    "body": "Numatyta 150. Ką duoda aukštesnis lygis: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "Didžiausias Šlykščiojo lygis",
+    "short": "Iki šio lygio Šlykštusis kyla patirtimi; dabar {gc_tierarten_species_max_unbjorn}.",
+    "body": "Numatyta 300. [[gc.tierarten.unbjorn|Šlykštusis]] atsiranda tik iš lokio, išlaiko jo lygį ir toliau kyla kovose; jauniklių jis neturi. Ką duoda aukštesnis lygis: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "Didžiausias kitų gyvūnų lygis",
+    "short": "Iki šio lygio kyla visi kiti prijaukinti gyvūnai, taip pat iš kitų modifikacijų; dabar {gc_tierarten_species_max_other}.",
+    "body": "Numatyta 150. Ką duoda aukštesnis lygis: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "Lokiai jaukinami",
+    "short": "Lokius galima jaukinti, vesti ant pavadėlio, joti; turi jauniklių, gali virsti Šlykščiuoju. Dabar {gc_tierarten_species_tame_bjorn}.",
+    "body": "Lokiai valgo Medų ir visų rūšių žalią mėsą, uogų – ne. Kaip [[valheim.tame.taming|jaukinant]] Valheim, jiems reikia 30 minučių būti sotiems ir be baimės, su [[gc.tiere.care|Gyvūnų priežiūra]] mažiau. Skaičiuojamas ir paskutinis suvalgytas maistas: Medus jaukina dvigubai greičiau (15 minučių), Lokso mėsa pusantro karto greičiau (20 minučių); Lokso mėsa taip padeda visiems mėsėdžiams, ir vilkui. Su laukiniais lokiais prijaukinti [[gc.tierarten.peace|taikiai sugyvena]], kol jie užpuola arba jūs įsakote. Didžiausias lygis {gc_tierarten_species_max_bjorn}.\n\n- [[gc.tierarten.bearcub|Lokių jaunikliai]] iš veisimo\n- Supuvusi mėsa paverčia lokį [[gc.tierarten.unbjorn|Šlykščiuoju]]\n- [[gc.tierarten.bearsaddle|Lokio ir Šlykščiojo balnai]] kalvėje\n\nIšjungta (numatyta): lokiai elgiasi kaip Valheim, o balnų pagaminti negalima."
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "Neckai jaukinami",
+    "short": "Neckai valgo žalią žuvį, per 30 minučių prijaukinami, vedami ant pavadėlio ir veisiami. Dabar {gc_tierarten_species_tame_neck}.",
+    "body": "Numeskite žalios žuvies šalia necko (ne toliau kaip 10 m): kol jis alkanas ir ten guli žuvis, jis nebėga nuo jūsų ir nebijo ugnies, eina valgyti. Po to vėl tampa bailus, bet jaukinimas tęsiasi ir jam bėgant. Nesiartinkite arčiau nei 6 m, antraip jis puola ir jaukinimas sustoja. Sotus per 30 minučių pasidaro nuolankus, su [[gc.tiere.care|Gyvūnų priežiūra]] greičiau; prijaukintas daugiau nebebėga. Prijaukinti neckai turi [[gc.tierarten.young|jauniklių]] (neckas jauniklis) ir gali būti vedami ant pavadėlio kaip bet kuris prijaukintas gyvūnas. Didžiausias lygis {gc_tierarten_species_max_neck}. Išjungta (numatyta): kaip Valheim."
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "Elniai jaukinami",
+    "short": "Elniai ėda uogas ir grybus nuo žemės; jaukinami, vedami ant pavadėlio, veisiami. Dabar {gc_tierarten_species_tame_deer}.",
+    "body": "Maistas: Avietės, Mėlynės ir Grybas. Elniai bėga nuo jūsų: padėkite maistą ir laikykitės atstumo, tada jie jį suėda 10 m spinduliu ir per 30 minučių pasidaro nuolankūs, su [[gc.tiere.care|Gyvūnų priežiūra]] greičiau. Prijaukinti jie nebebėga, alkani patys ieško maisto ir turi [[gc.tierarten.young|elnių jauniklių]]. Pulti jie negali, puolimo komandas atmeta. Didžiausias lygis {gc_tierarten_species_max_deer}. Išjungta (numatyta): kaip Valheim."
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "Kiškiai jaukinami",
+    "short": "Kiškiai ėda Jotuno išsipūtimus ir morkas nuo žemės; jaukinami, vedami ant pavadėlio, veisiami. Dabar {gc_tierarten_species_tame_hare}.",
+    "body": "Maistas: Jotuno išsipūtimai ir morkos, jaukinimui ir veisimui. Kiškiai gyvena [[valheim.biome.mistlands|Miglos žemėje]] ir bėga nuo jūsų: padėkite maistą ir laikykitės atstumo, tada jie jį suėda 10 m spinduliu ir pasidaro nuolankūs: su Jotuno išsipūtimais per 30 minučių, su morkomis perpus lėčiau per 60, su [[gc.tiere.care|Gyvūnų priežiūra]] greičiau. Prijaukinti jie nebebėga ir turi [[gc.tierarten.young|kiškių jauniklių]]; pulti negali. Didžiausias lygis {gc_tierarten_species_max_hare}. Išjungta (numatyta): kaip Valheim."
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "Ruoniai jaukinami",
+    "short": "Tolimosios šiaurės ruoniai ėda žalią žuvį nuo žemės; jaukinami, vedami ant pavadėlio, veisiami. Dabar {gc_tierarten_species_tame_seal}.",
+    "body": "Ruoniai gyvena [[valheim.biome.deepnorth|Tolimojoje šiaurėje]] ir bėga nuo jūsų: padėkite žuvį ir laikykitės atstumo, tada jie ją suėda 10 m spinduliu ir per 30 minučių pasidaro nuolankūs, su [[gc.tiere.care|Gyvūnų priežiūra]] greičiau. Prijaukinti jie nebebėga ir turi [[gc.tierarten.young|ruonių jauniklių]]; pulti negali. Didžiausias lygis {gc_tierarten_species_max_seal}. Išjungta (numatyta): kaip Valheim."
+  },
+  "gc.tierarten.bearcub": {
+    "title": "Lokio jauniklis",
+    "short": "Prijaukintų lokių jauniklis: trečdalis dydžio, trečdalis gyvybių; po 100 minučių tampa lokiu.",
+    "body": "Prijaukinti, sotūs lokiai turi jauniklių kaip loksas, kol [[gc.tierarten.species_tame_bjorn|lokiai jaukinami]]. Jauniklis paveldi savo [[gc.tiere.breedlevel|veisimo lygį]] kaip bet kuris gyvūnas, gali būti vedamas ant pavadėlio ir, kol įjungta [[gc.tierarten.species_young_fight|Jaunikliai kovoja]], kovoja su {gc_tierarten_species_young_damage} lokio žalos. Užaugus lygis, vardas ir pavadėlis lieka.",
+    "aliases": [
+      "lokio jauniklis",
+      "lokių jaunikliai"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "Šlykštusis (Unbjørn)",
+    "short": "Jei lokys suėda supuvusią mėsą, 30 minučių vėliau dažniausiai nuo to miršta; tik kitaip virsta Šlykščiuoju, prijaukintu ar laukiniu.",
+    "body": "Tai vyksta tik kol [[gc.tierarten.species_tame_bjorn|lokiai jaukinami]]. Su {gc_tierarten_species_unbjorn_death} šansu lokys mėsos neišgyvena: jis miršta kaip kovoje ir palieka savo grobį. Kitaip jis pasikeičia: lygis, žvaigždutės, vardas, pavadėlis, stulpas ir prijaukinimo būsena lieka; lokio balnas nukrenta, o žaidėjai iki 40 m gauna pranešimą. Jei šalia nieko nėra, lokys pasikeičia, vos jo apylinkė vėl įkeliama. Prijaukintas Šlykštusis pats puola viską, kas laukinė, bet niekada žaidėjų ar prijaukintų gyvūnų. Šlykštieji kaip lokiai valgo Medų ir mėsą, jų jaukinti negalima ir jauniklių jie neturi; jų didžiausias lygis yra {gc_tierarten_species_max_unbjorn}, o joti juos galima su [[gc.tierarten.bearsaddle|Šlykščiojo balnu]].",
+    "aliases": [
+      "Unbjørn",
+      "Unbjorn",
+      "Šlykštusis"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "Lokio balnas",
+    "short": "Balnai prijaukintiems lokiams ir Šlykščiesiems, gaminami kalvėje tik kol lokiai jaukinami; joma kaip loksu.",
+    "body": "- Lokio balnas: 5 Lokio odos, 10 Bronzos\n- Šlykščiojo balnas: 5 Šlykščiojo krūtinės ląstos, 5 Lokio odos, 20 Juodojo metalo\n\nUždėkite balną ant prijaukinto lokio ar Šlykščiojo; tada E jodinėja gyvūną, net jei žiūrite į kūną, o ne į balną. Su pavadėliu rankoje E lieka prie pavadėlio. Jei apsibalnotas lokys virsta Šlykščiuoju, balnas nukrenta. Su EpicLoot abu galima užkeikti kaip visus [[gc.tiere.saddle|balnus]].",
+    "aliases": [
+      "lokio balnas",
+      "Šlykščiojo balnas"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "Naujų rūšių jaunikliai",
+    "short": "Prijaukinti elniai, kiškiai, ruoniai ir neckai turi jauniklių: elnio, kiškio, ruonio ir necko jauniklį.",
+    "body": "Jaunikliai perpus mažesni, turi perpus gyvybių ir užauga į gyvūną per 50 minučių, kiškio jauniklis per 25; jie nuolankūs kaip jų tėvai. Veisiami tik kol rūšis jaukinama, o [[gc.tiere.breedlevel|veisimo lygį]] paveldi kaip bet kuris gyvūnas. Vesti ant pavadėlio galima kaip visus [[gc.tiere.young|jauniklius]].",
+    "aliases": [
+      "elnio jauniklis",
+      "kiškio jauniklis",
+      "ruonio jauniklis",
+      "necko jauniklis"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "Trys žvaigždutės iš veisimo",
+    "short": "Šansas gauti jauniklį su trimis žvaigždutėmis, kai abu tėvai turi tris; dabar {gc_tierarten_species_star3}.",
+    "body": "Jei vienam iš tėvų trūksta vienos žvaigždutės, šansas sumažėja iki penktadalio; jei trūksta dviejų – iki penkiasdešimtadalio. Daugiau: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star4": {
+    "title": "Keturios žvaigždutės iš veisimo",
+    "short": "Šansas gauti jauniklį su keturiomis žvaigždutėmis, kai abu tėvai turi keturias; dabar {gc_tierarten_species_star4}.",
+    "body": "Du tėvai su trimis žvaigždutėmis gauna dvidešimtąją to dalį. Daugiau: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star5": {
+    "title": "Penkios žvaigždutės iš veisimo",
+    "short": "Šansas gauti jauniklį su penkiomis žvaigždutėmis, kai abu tėvai turi penkias; dabar {gc_tierarten_species_star5}.",
+    "body": "Du tėvai su keturiomis žvaigždutėmis gauna dvidešimtąją to dalį. Daugiau: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "Trys–penkios žvaigždutės pasaulyje",
+    "short": "Kas pasaulyje pasirodo su dviem žvaigždutėmis, su {gc_tierarten_species_wild_stars} šansu turi tris.",
+    "body": "Taikoma visiems gyvūnams ir priešams, išskyrus bosus, kai jie pasirodo pasaulyje (ne veisiant). Iš turinčiųjų tris žvaigždutes kas dešimtas turi keturias, iš jų kas dešimtas – penkias. Valheim skaičiuoja pagal žvaigždutes: gyvybės padauginamos iš žvaigždučių plius vienas, žala didėja 50 % už žvaigždutę, grobis dauginamas iš žvaigždučių plius vienas; priešas su penkiomis žvaigždutėmis turi šešis kartus daugiau gyvybių, tris su puse karto didesnę žalą ir šešis kartus daugiau grobio. Daugiau: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "Gyvūnų priežiūra ir žvaigždutės",
+    "short": "Gyvūnų priežiūra 75 padaugina visus veisimo žvaigždučių šansus {gc_tierarten_species_star_skill} karto.",
+    "body": "Nuo Gyvūnų priežiūros 50 visi veisimo žvaigždučių šansai padvigubėja, nuo 75 galioja šis daugiklis; joks šansas nepakyla virš 100 %. Skaičiuojamas veisėjas, tai yra tas, kurio maistą motina valgė paskutinį kartą. Daugiau: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.peace": {
+    "title": "Taika su savo rūšimi",
+    "short": "Prijaukinti gyvūnai nelieka laukinių savo rūšies gyvūnų, kol šie nepuola žaidėjo ar prijaukinto gyvūno arba jūs neįsakote.",
+    "body": "Prijaukintas gyvūnas pats nepuola laukinių savo rūšies gyvūnų, ir laukiniai jo taip pat nelieka. Tai galioja visiems prijaukintiems gyvūnams, taip pat vilkui ir lokiui; jaunikliai skaičiuojami kaip jų rūšis.\n\nJei laukinis gyvūnas puola žaidėją ar prijaukintą gyvūną, jis 30 sekundžių yra priešas: jo rūšies prijaukinti gyvūnai ne toliau kaip 20 m puola jį. Su komanda „Pulti“ per [[gc.tiere.leash|pavadėlį]] ar [[gc.tiere.whistle|švilpuką]] jie puola bet kada. Kitų rūšių laukiniai gyvūnai lieka priešais kaip Valheim.",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Skeletai ir treniruočių manekenai",
+    "short": "Serverio taisyklė: iškviesti skeletai puola treniruočių manekenus, kai netoliese nėra priešo.",
+    "body": "Šiuo metu {gc_tierarten_species_skeleton_dummy}. Iškviesti skeletai puola iki 15 m atstumu esančius treniruočių manekenus, kai netoliese nėra priešo; jų smūgiai lavina jūsų [[valheim.skill.bloodmagic|kruvinąją magiją]]. Užtat manekenas į juos smogia dvigubai stipriau, o po kiekvieno manekeno smūgio jie 10 sekundžių negyja. Šis nustatymas yra [[gc.serverrules|serverio taisyklė]]."
+  }
+}

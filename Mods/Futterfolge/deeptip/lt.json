@@ -1,0 +1,34 @@
+{
+  "$locale": "lt",
+  "gc.futterfolge": {
+    "title": "Maitinimo eilė (modifikacija)",
+    "short": "GC modifikacija: prijaukinti gyvūnai maistą mato toliau, o aukščiausio lygio gyvūnas valgo pirmas.",
+    "body": "Modifikacija pasirūpina, kad stokojant maisto geriausi gyvūnai pasisotintų ir poruotųsi ([[gc.futterfolge.enabled]]). Su [[gc.tiere|GC_Tiere]] skaičiuojamas [[gc.tiere.breedlevel|veisimo lygis]], kitaip – Valheim žvaigždutės; su GC_Tiere veisiant taip pat skaičiuojamas [[gc.futterfolge.partner|geriausias partneris]].\n\nVisos vertės, išskyrus rango rodymą, yra [[gc.serverrules|serverio taisyklės]]. [[gc.kern.stufe|Lygis]] 4 „GC lengvas“; kai įjungta, modifikacija prideda po 1 % už kiekvieną bosą prie [[gc.kern.bossscale|bosų progreso]].",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Maitinimo eilė",
+    "short": "Prijaukinti gyvūnai maistą mato {gc_futterfolge_range} toliau nei Valheim, jei į jį veda kelias; aukščiausias lygis valgo pirmas.",
+    "body": "Išalkę tos pačios rūšies prijaukinti gyvūnai stoja į eilę pagal lygį, o tada pagal žvaigždutes. Jaunikliai yra atskira rūšis; sotūs gyvūnai ir gyvūnai kovoje ar su raitelių į eilę nestoja. Eilės tvarka kiekvienas gyvūnas ima po gabalėlį artimiausio pasiekiamo maisto. Aukštesnio rango gyvūnams gyvūnas užleidžia kelią daugiausia {gc_futterfolge_wait}, tada vis tiek valgo.\n\n- Nėščios paskutinės: {gc_futterfolge_pregnant}\n- Laukiniai gyvūnai jaukinant maistą mato taip pat toli, be eilės: {gc_futterfolge_wild}\n- Gyvūnai ant pavadėlio ar prie stulpo skaičiuojami tik maistui, kurį ten pasiekia.\n\nDabar {gc_futterfolge_enabled}. Išjungta: kaip Valheim.",
+    "aliases": [
+      "maitinimo eilė",
+      "maitinimo rangas"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Geriausias partneris",
+    "short": "Su GC_Tiere jauniklio lygiui skaičiuojamas geriausias sotus partneris apsivedimo metu. Dabar {gc_futterfolge_partner}.",
+    "body": "Gyvūnui tapus nėščiam, jis įsimena aukščiausią [[gc.tiere.breedlevel|veisimo lygį]] tarp savo rūšies sočių partnerių poravimosi spinduliu, užuot gimimo metu paėmęs artimiausią gyvūną. Iš to ir savo paties lygio GC_Tiere išmeta jauniklio lygį. Nėščio gyvūno užuomina rodo „Partneris: Lvl X“. Be GC_Tiere veisimo lygių nėra, todėl nustatymas nerodomas."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Rodyti maitinimo rangą",
+    "short": "Rodo išalkusiam prijaukintam gyvūnui, kelintas jis maitinimo eilėje; jūsų pačių nustatymas, dabar {gc_futterfolge_rank}.",
+    "body": "Užuomina skamba maždaug „Maitinimo rangas 2 iš 5“, o gyvūnui laukiant pridedama „Užleidžia kelią aukštesnio rango gyvūnams“. Nustatymas taikomas tik jums, ne serveriui. Pati eilė: [[gc.futterfolge.enabled]]."
+  }
+}

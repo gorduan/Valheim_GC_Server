@@ -1,0 +1,34 @@
+{
+  "$locale": "ko",
+  "gc.futterfolge": {
+    "title": "먹이 순서 (모드)",
+    "short": "GC 모드: 길들인 동물이 더 먼 곳의 먹이를 발견하고, 레벨이 가장 높은 동물이 먼저 먹습니다.",
+    "body": "먹이가 부족할 때 가장 좋은 동물이 먹이를 먹고 짝짓기를 하도록 해 주는 모드입니다([[gc.futterfolge.enabled]]). [[gc.tiere|GC_Tiere]]가 있으면 [[gc.tiere.breedlevel|번식 레벨]]이, 없으면 Valheim의 별이 기준이 됩니다. GC_Tiere가 있으면 번식 시 [[gc.futterfolge.partner|최적의 짝]]도 고려됩니다.\n\n순위 표시를 제외한 모든 값은 [[gc.serverrules|서버 규칙]]입니다. [[gc.kern.stufe|레벨]] 4 “GC 라이트”이며, 켜져 있는 동안 이 모드는 [[gc.kern.bossscale|보스 진행도]]에 보스당 1 %를 더합니다.",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "먹이 순서",
+    "short": "길들인 동물은 길이 이어져 있으면 Valheim보다 {gc_futterfolge_range} 먼 곳의 먹이를 발견하며, 레벨이 가장 높은 동물이 먼저 먹습니다.",
+    "body": "배고픈 같은 종류의 길들인 동물은 레벨, 그다음 별 수 순으로 줄을 섭니다. 새끼는 별도의 종류로 취급하며, 배부른 동물과 전투 중이거나 탑승자가 있는 동물은 줄을 서지 않습니다. 순서대로 각 동물이 자신이 닿을 수 있는 가장 가까운 먹이를 하나씩 먹습니다. 동물은 순위가 높은 동물에게 최대 {gc_futterfolge_wait} 동안 먼저 먹도록 양보하며, 그 뒤에는 그냥 먹습니다.\n\n- 임신한 동물은 마지막: {gc_futterfolge_pregnant}\n- 길들이는 중인 야생 동물도 같은 거리에서 먹이를 발견하지만 순서는 없습니다: {gc_futterfolge_wild}\n- 목줄에 묶여 있거나 말뚝에 매인 동물은 그곳에서 닿을 수 있는 먹이만 대상이 됩니다.\n\n현재 {gc_futterfolge_enabled} 상태입니다. 꺼짐: Valheim과 같습니다.",
+    "aliases": [
+      "먹이 순서",
+      "먹이 순위"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "최적의 짝",
+    "short": "GC_Tiere가 있으면 새끼의 레벨은 임신 시점에 가장 좋은 배부른 짝을 기준으로 합니다. 현재 {gc_futterfolge_partner}.",
+    "body": "동물이 임신하면, 출산 시점에 가장 가까운 동물을 쓰는 대신 짝짓기 범위 안에 있는 같은 종의 배부른 짝 중에서 가장 높은 [[gc.tiere.breedlevel|번식 레벨]]을 기억해 둡니다. GC_Tiere는 이 값과 어미 자신의 레벨로 새끼의 레벨을 굴립니다. 임신한 동물에는 “짝: 레벨 X”라는 안내가 표시됩니다. GC_Tiere가 없으면 번식 레벨도 없으므로 이 설정은 나타나지 않습니다."
+  },
+  "gc.futterfolge.rank": {
+    "title": "먹이 순위 표시",
+    "short": "배고픈 길들인 동물이 먹이 순서에서 몇 번째인지 표시합니다. 내 설정이며 현재 {gc_futterfolge_rank}.",
+    "body": "안내문은 “먹이 순위 2/5”처럼 표시되며, 동물이 기다리는 동안에는 “순위가 높은 동물에게 양보 중”이 함께 표시됩니다. 이 설정은 서버가 아니라 나에게만 적용됩니다. 순서 자체는 [[gc.futterfolge.enabled]]에서 설명합니다."
+  }
+}

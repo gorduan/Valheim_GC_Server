@@ -1,0 +1,62 @@
+{
+  "$locale": "hu",
+  "gc.walkuerentransport": {
+    "title": "Valkűrszállítás (mod)",
+    "short": "GC mod: egy valkűr a levegőn át viszi a megrakott kocsidat, a portálokon át nem vihető rakományt is.",
+    "body": "Fújj a [[gc.walkuerentransport.whistle|valkűrsípba]] egy kocsi mellett: egy valkűr [[gc.walkuerentransport.pickup|felveszi]], és a következő sípolásod [[gc.walkuerentransport.delivery|odahívja]], ahol állsz. Közben [[gc.walkuerentransport.courier_raid|rajtaütés]] zajlik, és opcionálisan egy [[gc.walkuerentransport.courier_easter|húsvéti tojás]].\n\nA mod a [[gc.tiere|GC_Tiere]] modot igényli, mert a valkűrsíp az állatsípok egyike. Minden érték [[gc.serverrules|szerverszabály]]; [[gc.kern.stufe|szint]] 5 „GC”.",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Valkűrszállítás",
+    "short": "Valkűrsíp egy megrakott kocsinál: egy valkűr felveszi, a következő sípolásod hozzád hívja. Jelenleg {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Felvétel]]: a kocsiban van {gc_walkuerentransport_courier_meat} Loxhús és {gc_walkuerentransport_courier_ymir} Ymirhús, és legfeljebb 1 m-re sípolsz.\n- [[gc.walkuerentransport.courier_raid|Rajtaütés]] a felvétel helyén: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Kézbesítés]]: a következő sípolásod oda dobja le a kocsit, ahol a szabadban állsz.\n\nÍgy még a portálokon át nem vihető rakomány is utazik ([[valheim.item.noteleport]]). Minden játékosnak egy kocsija lehet a levegőben, és csak az hívhatja, aki elküldte. Ki: nincs felvétel, és a valkűrsípot már nem lehet barkácsolni.",
+    "aliases": [
+      "Valkűrszállítás"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Valkűrsíp",
+    "short": "A négy állatsíp harmadika (Feketefém + Viharkő, kohó); a valkűrt is hívja a kocsidhoz.",
+    "body": "Az állatoknak úgy működik, mint egy [[gc.tiere.whistle|állatsíp]] (parancsszünet −35 %, +18 % sebesség sípoláskor); ezen kívül az engedelmeskedő állatok 5 s-ig 5 % extra [[valheim.damage.lightning|villámsebzést]] okoznak és 5 %-kal kevesebb normál sebzést. Ha legfeljebb 1 m-re vagy egy megrakott kocsitól, vagy van egy kocsi a levegőben, az állatok helyett a valkűrt hívja ([[gc.walkuerentransport.courier]]). Eközben nem törik el; csak akkor barkácsolható, ha a valkűrszállítás be van kapcsolva.",
+    "aliases": [
+      "valkűrsíp",
+      "valkűrsípok"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Felvétel",
+    "short": "Fújj a sípba legfeljebb 1 m-re a kocsidtól, amelyben Loxhús és Ymirhús van: egy valkűr elviszi.",
+    "body": "A kocsiban kell lennie {gc_walkuerentransport_courier_meat} Loxhúsnak és {gc_walkuerentransport_courier_ymir} Ymirhúsnak; a valkűr mindkettőt díjként viszi, a rakomány többi része később érkezik. A kocsit nem húzhatja senki, és nem lehet nyitva, senki sem ülhet rajta, és valaki más védett területén nem működik. Zivatarral elsötétedik, és 3 s után egy villám csap a kocsiba, és sebzést okoz: sípolás után lépj félre. Ha a valkűr egy másik kocsit hoz, a tiéd sorban vár.\n\nEzután a felvétel helyén [[gc.walkuerentransport.courier_raid|rajtaütés]] kezdődik; csak ha véget ért, kérheted a kocsi [[gc.walkuerentransport.delivery|kézbesítését]].",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Kézbesítés",
+    "short": "A következő valkűrsípos sípolásod hívja a kocsidat: az ott lehullik az égből és összetörik, a rakomány a földre kerül.",
+    "body": "Ez bárhol a szabadban működik, dungeonben nem, és csak miután a felvételt követő [[gc.walkuerentransport.courier_raid|rajtaütés]] véget ért. A sípolás után egy jel jelöli a talajt, 3 s után villám csap le, aztán a kocsi pontosan ott zuhan le: az ütközés a kocsi súlyának megfelelő [[valheim.damage.blunt|tompa sebzést]] okoz, amelyet a páncél, a [[valheim.combat.block|blokkolás]] és a kitérés csökkent. Ezért sípolás után lépj ki az útból. A megszelídített állatokat és az épületeket kíméli; a valkűr megtartja a Loxhúst és az Ymirhúst.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Rajtaütés felvétel után",
+    "short": "Felvétel után egy éppen lehetséges rajtaütés kezdődik a kocsinál, épületek nélkül is. Jelenleg {gc_walkuerentransport_courier_raid}.",
+    "body": "Hogy milyen rajtaütések lehetségesek, azt a Valheim a legyőzött bossokból és a biomból dönti el. A Valheim egyszerre csak egy rajtaütést ismer: ha éppen fut egy, ez legfeljebb 10 percet vár; ha senki sem maradt a kocsinál, elmarad. A kocsi csak a rajtaütés végét követően [[gc.walkuerentransport.delivery|kézbesíthető]]. A [[gc.walkuerentransport.courier_easter|húsvéti tojással]] harci tyúkok jönnek. Ki: nincs rajtaütés, és a rakomány azonnal szabad."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Húsvéti tojás",
+    "short": "Túlzó felvétel: őrök, egy sirály a valkűr helyett és harci tyúkok. Jelenleg {gc_walkuerentransport_courier_easter}.",
+    "body": "Nyolc jelenet zajjal, villámlással, földrengésekkel és tűzzel az égen; veszélyesnek látszanak, de a szokásos módon csak az az egy villámcsapás okoz sebzést. Aztán három őr emelkedik fel bossok életerősávjával: Szürketörp, Szürketörp barbár és Szürketörp sámán, két csillaggal és dupla életerővel és sebzéssel. Csak ha mind a három elesett, visz el egy sirály a kocsit, és az utána következő rajtaütés harci tyúkokból áll, amelyek úgy támadnak, mint a vaddisznók, csak a játékosokat támadják, és nem hagynak zsákmányt. A kézbesítés ugyanaz marad.",
+    "aliases": [
+      "harci tyúk",
+      "harci tyúkok"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$locale": "fr",
+  "gc.zuchtgrenze": {
+    "title": "Limite de reproduction (mod)",
+    "short": "Mod GC : plus d'animaux par zone avant que la reproduction s'arrête ; les animaux en laisse comptent moins.",
+    "body": "Valheim interrompt la [[valheim.tame.breeding|reproduction]] dès que trop d'animaux d'une même espèce se trouvent au même endroit. Ce mod relève la limite ([[gc.zuchtgrenze.breed]]) ; avec [[gc.tiere|GC_Tiere]], les animaux en laisse ou attachés à un poteau ne comptent qu'en partie.\n\nToutes les valeurs sont des [[gc.serverrules|règles du serveur]]. [[gc.kern.stufe|Niveau]] 4 « GC léger » ; lorsqu'il est activé, le mod ajoute 1 % par boss à la [[gc.kern.bossscale|progression des boss]].",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Limite de reproduction",
+    "short": "Combien d'animaux d'une espèce peuvent se tenir à proximité avant que plus aucun ne se reproduise. Actuellement {gc_zuchtgrenze_breed}.",
+    "body": "Valheim compte les adultes et les petits de la même espèce à proximité, y compris les animaux sauvages, et n'autorise de descendance qu'en dessous d'une limite par espèce, par exemple 4 loups dans un rayon de 10 m. Ici :\n\n- Limite : {gc_zuchtgrenze_breed_factor} la valeur de Valheim, rayon : {gc_zuchtgrenze_breed_radius} la valeur de Valheim\n- Un animal en laisse ou attaché à un poteau compte {gc_zuchtgrenze_breed_leashed} (avec GC_Tiere).\n- Pour les poulets, on compte les cocottes et les œufs pondus, pas les poussins, avec des valeurs propres : limite {gc_zuchtgrenze_breed_chicken_factor} et rayon {gc_zuchtgrenze_breed_chicken_radius} la valeur de Valheim, une cocotte en laisse compte {gc_zuchtgrenze_breed_chicken_leashed}.\n\nDésactivé : exactement comme dans Valheim. Les limites par espèce sont écrites dans le journal du serveur au démarrage.",
+    "aliases": [
+      "limite de reproduction"
+    ]
+  }
+}

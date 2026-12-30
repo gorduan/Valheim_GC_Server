@@ -1,0 +1,19 @@
+{
+  "$locale": "es",
+  "gc.spitzhacke": {
+    "title": "Pico como arma",
+    "short": "El botón central del ratón blande cualquier pico como una maza; el clic izquierdo sigue picando.",
+    "body": "Con el botón central del ratón, cualquier pico realiza el ataque principal de una maza de bronce: el mismo movimiento, combo de tres golpes, alcance y [[valheim.stat.stamina|vigor]]. El daño es el de tu pico, {gc_spitzhacke_pickaxe_enemy} contra enemigos y {gc_spitzhacke_pickaxe_ore} contra mineral y roca; el valor contra mineral suele estar por debajo del 100 % para que el golpe de combate no sea una forma más rápida de picar. El clic izquierdo sigue siendo el golpe normal de picar.\n\nEl mod forma parte de GC Server ([[gc.kern.stufe|nivel]] 4 “GC ligero”), y el servidor y todos los jugadores lo necesitan. Mientras está activo, cuenta con un 1 % por jefe para el modo automático del [[gc.kern.bossscale|progreso de jefes]].",
+    "aliases": [
+      "golpe de maza"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Pico: golpe de maza",
+    "short": "Regla del servidor: golpe de combate del pico con el botón central. Desactivado: los picos vuelven a no tener ataque secundario.",
+    "body": "Esta [[gc.serverrules|regla del servidor]] está en {gc_spitzhacke_pickaxe}; cómo funciona el golpe se explica en [[gc.spitzhacke]]. El servidor también fija los valores, para que todos jueguen con los mismos números:\n\n- Daño contra enemigos: {gc_spitzhacke_pickaxe_enemy} del daño del pico; el último golpe del combo cuenta el doble, como con una maza\n- Daño contra mineral y roca: {gc_spitzhacke_pickaxe_ore}, igual en cada golpe del combo"
+  }
+}

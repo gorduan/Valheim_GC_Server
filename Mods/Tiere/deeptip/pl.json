@@ -1,0 +1,328 @@
+{
+  "$locale": "pl",
+  "gc.tiere": {
+    "title": "Zwierzęta: smycze, gwizdki, Opieka nad zwierzętami, koryta",
+    "short": "Mod GC dla oswojonych zwierząt: prowadź je na smyczy, wydawaj rozkazy kliknięciem lub gwizdkiem i wzmacniaj je Opieką nad zwierzętami.",
+    "body": "Prowadzisz oswojone zwierzęta na [[gc.tiere.leash|smyczy]], wydajesz im [[gc.tiere.commands|rozkazy]] kliknięciem lub [[gc.tiere.whistle|gwizdkiem na zwierzęta]] i wzmacniasz je umiejętnością [[gc.tiere.care|Opieka nad zwierzętami]]. Wyhodowane zwierzęta dostają [[gc.tiere.breedlevel|poziom hodowli]], który stale rośnie dzięki [[gc.tiere.animalxp|doświadczeniu zwierząt]]. Odliczania nad zwierzętami i jajami (w promieniu 20 m) pokazują, kiedy zwierzę zostanie oswojone, przyjdzie na świat, dorośnie lub się wykluje.\n\n- Smycze: {gc_tiere_leash}, Opieka nad zwierzętami: {gc_tiere_care}\n- [[gc.futtertrog|Koryta]] w trzech rozmiarach, z których jedzą głodne zwierzęta\n- Z EpicLoot: [[gc.tiere.magic|zaklęcia]] i [[gc.tiere.unique|unikalne elementy]]\n- Na tym bazują: [[gc.tierarten]], [[gc.walkuerentransport|Transport Walkirii]], [[gc.futterfolge|Kolejność karmienia]], [[gc.zuchtgrenze|Limit hodowli]]\n\nWszystkie wartości to [[gc.serverrules|reguły serwera]]. [[gc.kern.stufe|Poziom]] 5 „GC”; dopóki smycze lub Opieka nad zwierzętami są włączone, mod dolicza po 5 % za każdego bossa do [[gc.kern.bossscale|postępu bossów]].",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Opłata portalowa za zwierzęta",
+    "short": "Zwierzęta na smyczy kosztują w portalu surowce zależnie od biomu; obecnie {gc_tiere_leash_portal_cost}.",
+    "body": "Przy portalu okno pokazuje łączny koszt za wszystkie zwierzęta na twoich [[gc.tiere.leash|smyczach]]; płacisz i przechodzisz dopiero po wybraniu Tak. Jeśli czegoś brakuje, portal to wymienia, a ty zostajesz na miejscu. Przedmioty z czerwoną kłódką nigdy nie służą do zapłaty.\n\nZa każde zwierzę, o ile serwer nie ustawi inaczej:\n\n- Łąki (dzik, kura, jeleń, niks): 1 Twarde poroże\n- Czarny las (niedźwiedź): 1 Rdzeń pomiotu Surtra\n- Góry (wilk): 1 Gruczoł zamrażania\n- Równiny (lox, Podlec): 1 Czarny metal\n- Kraina Mgieł (zając): 1 Czarny rdzeń\n- Ziemie Popiołów (Szarowieprz): 1 Stopiony rdzeń\n- Daleka Północ (łoś, foka): 1 Krwawe złoto\n\nMłode zwierzęta, wejścia do lochów i zwierzęta w kamieniu duszy są darmowe.",
+    "aliases": [
+      "opłata portalowa",
+      "koszt portalu"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Smycze",
+    "short": "Smycz w ręce, E na oswojonym zwierzęciu: podąża za tobą na smyczy, staje się silniejsze i przyjmuje rozkazy kliknięciem.",
+    "body": "Na każdy biom przypada jedna smycz, wytwarzana przy [[valheim.station.workbench|warsztacie]]: Skóra jelenia, Skóra trolla, Skóra wilka, Skóra Lox'a, Skóra łuskowa, Skóra szarowieprza i Skóra łosia, od Skóry wilka dochodzą sztaby metalu. Włóż ją na pasek szybkiego wyboru lub na [[gc.tiere.leashbar|pasek smyczy]] i weź do ręki jej klawiszem: E na oswojonym zwierzęciu zakłada lub zdejmuje smycz, lewy i prawy przycisk myszy wydają [[gc.tiere.commands|rozkazy]]. Każda smycz trzyma jedno zwierzę, a na pasku szybkiego wyboru tylko jedna smycz trzyma zwierzę.\n\n- Zwierzęta na smyczy dostają [[gc.tiere.leashbonus|bonus smyczy]].\n- Jak daleko zwierzę może odejść i kiedy smycz się zużywa: [[gc.tiere.length|długość smyczy]] i [[gc.tiere.leashload|obciążenie smyczy]].\n- [[gc.tiere.post|Przywiązuj]] zwierzęta do słupków, płotów i murów; [[gc.tiere.young|młode zwierzęta]] także można prowadzić na smyczy.\n- Zwierzę idzie z tobą przez portale i do lochów: {gc_tiere_leash_portal}.\n- Jeśli dosiadasz swojego zwierzęcia na smyczy, smycz zostaje założona.\n\nObecnie {gc_tiere_leash}. Wył.: smyczy i gwizdków nie da się już wytwarzać i nic nie robią; istniejące zostają.",
+    "aliases": [
+      "smycz",
+      "smycze"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Opieka nad zwierzętami",
+    "short": "Nowa umiejętność: oswojone zwierzęta w pobliżu stają się silniejsze, oswajanie idzie szybciej, a młode dziedziczą więcej. Teraz {gc_tiere_care}.",
+    "body": "Doświadczenie zdobywasz za karmienie upuszczonym lub zebranym pokarmem ({gc_tiere_care_feed}, co {gc_tiere_care_feed_cd} dla każdego zwierzęcia), głaskanie bez smyczy w ręku ({gc_tiere_care_pet}, co {gc_tiere_care_pet_cd} dla każdego zwierzęcia), oswajanie ({gc_tiere_care_tame}), hodowlę ({gc_tiere_care_breed}) oraz gdy zwierzę na twojej smyczy coś zabije ({gc_tiere_care_kill} za każdy poziom ofiary).\n\nOswojone zwierzęta w promieniu {gc_tiere_care_radius} dostają więcej życia, obrażeń, szybkości i leczenia, a oswajanie idzie szybciej. Od poziomu 75 daje to +20 % życia, +10 % obrażeń, +5 % szybkości, 5 życia + 0,4 % na sekundę i trzykrotną szybkość oswajania. Liczy się gracz z najwyższą opieką nad zwierzętami; zwierzę na smyczy dostaje opiekę swojego opiekuna. Lista umiejętności pokazuje twoje bonusy, a Alt+E przy oswojonym zwierzęciu pokazuje jego bonusy.\n\n- **Leczenie** działa tylko poza walką: gdy zwierzę nie ma celu i przez 10 sekund ani nie zostało trafione, ani w nic nie trafiło.\n- **Przeciwko bossom** wszystkie premie zwierzęcia liczą się tylko w połowie, zarówno dla obrażeń, jak i obrony: poziomy, smycz, zaklęcia, Kamień duszy i gwiazdki powyżej dwóch.\n\nOpieka nad zwierzętami odblokowuje też miejsca [[gc.tiere.leashbar|paska smyczy]] oraz podnosi [[gc.tiere.breedlevel|poziom hodowli]] młodych. Wył.: brak doświadczenia, brak bonusów i brak poziomów hodowli.",
+    "aliases": [
+      "Opieka nad zwierzętami"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Długość smyczy",
+    "short": "Każda smycz ma minimalną i maksymalną długość; dalej rozciąga się, zużywa i w końcu ciągnie zwierzę za sobą.",
+    "body": "Gdy idziesz, zwierzę trzyma minimalną długość; gdy stoisz, swobodnie krąży wokół ciebie do 90 % maksymalnej długości. Do maksymalnej długości nic nie kosztuje [[valheim.item.durability|wytrzymałości]], także podczas walki. Do 15 % dalej (granica naciągu) smycz się rozciąga i traci co {gc_tiere_leash_interval} tyle wytrzymałości, ile zwierzę ma [[gc.tiere.leashload|obciążenia smyczy]]. Dalej ciągniesz zwierzę za sobą, ale poruszasz się tylko z połową prędkości; jeśli smycz nie może go pociągnąć, na przykład przez głęboką krawędź, wyślizguje się z ręki {gc_tiere_leash_slip} za granicą naciągu.\n\n- Długość minimalna i maksymalna wahają się od 2 i 5 m (Skóra jelenia) do 10 i 54,5 m (Skóra łosia, [[valheim.item.quality|jakość]] 4); opis przedmiotu pokazuje je jako długość.\n- Shift + kółko myszy skraca smycz w ręce do 1 m, a wszystkie strefy kurczą się razem z nią. Skrócona zużywa się szybciej przy szarpaniu i przy rozkazach ustępuje do normalnej długości.\n- Jeśli smycz pęknie, zwierzę uciekło: nikogo nie słucha, dopóki nie złapiesz go ponownie inną lub naprawioną smyczą.",
+    "aliases": [
+      "długość smyczy",
+      "długość minimalna",
+      "długość maksymalna",
+      "granica naciągu"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Obciążenie smyczy",
+    "short": "Jak mocno zwierzę szarpie smycz: przeciągnięta smycz traci tyle wytrzymałości przy każdym sprawdzeniu.",
+    "body": "Zależy od wielkości, siły i wagi zwierzęcia: kura 0,5, dzik 1, wilk 1,5, szarowieprz 2,5, łoś 3, lox 3,5, młode połowę tego. Z [[gc.tierarten|GC_Tierarten]]: niks i zając 0,5, jeleń 1,5, foka 2, niedźwiedź 3, Podlec 3,5. Kosztuje tylko wtedy, gdy smycz jest rozciągnięta ponad swoją maksymalną długość ([[gc.tiere.length|długość smyczy]]), i to raz na {gc_tiere_leash_interval}.\n\nZwierzęta z innych modów mod szacuje na podstawie ich danych z gry; administratorzy mogą ustawić własne wartości w konfiguracji (`AnimalRules`). Z EpicLoot zaklęcie Obciążenie smyczy obniża wartość co 0,5, najwyżej do 0,5.",
+    "aliases": [
+      "obciążenie smyczy"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Bonus smyczy",
+    "short": "Zwierzęta na smyczy mają więcej życia i obrażeń: od +10 % (Skóra jelenia) do +120 % (Skóra łosia, jakość 4).",
+    "body": "Każda smycz daje co najmniej 1,25 raza więcej niż poprzednia, a każdy poziom [[valheim.item.quality|jakości]] trochę więcej; opis smyczy pokazuje wartość. Bonus obowiązuje, dopóki zwierzę wisi na działającej smyczy lub jest nią [[gc.tiere.post|przywiązane]], i dodaje się do bonusów z [[gc.tiere.care|Opieki nad zwierzętami]]. Życie rośnie jako prawdziwe maksymalne życie, a udział bieżącego życia pozostaje taki sam: założenie smyczy więc nie leczy.",
+    "aliases": [
+      "bonus smyczy"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Rozkazy smyczy",
+    "short": "Ze smyczą w ręce lewy przycisk wysyła zwierzę w wybrane miejsce, a prawy każe mu atakować wroga.",
+    "body": "Zwierzę przyjmuje rozkazy dopiero od poziomu {gc_tiere_leash_cmd_level} ([[gc.tiere.leash_cmd_level|minimalny poziom]]); po każdym rozkazie następuje [[gc.tiere.leash_cmd_cooldown|przerwa między rozkazami]] trwająca do {gc_tiere_leash_cmd_cooldown}. Gdy trzymasz jego smycz, podpowiedź przy zwierzęciu pokazuje, czy jest gotowe.\n\n- Lewy przycisk: zwierzę idzie w miejsce, w które celujesz, najdalej tam, dokąd smycz pozwala mu swobodnie chodzić, i czeka tam. Po drodze nie daje się rozpraszać.\n- Prawy przycisk: zwierzę atakuje cel, na który patrzysz, jeśli jest to wróg (nie gracze ani oswojone zwierzęta), najwyżej {gc_tiere_leash_chase} od zwierzęcia i w zasięgu smyczy. Walczy, aż wróg zginie lub się oddali.\n\nZ [[gc.tiere.whistle|gwizdkiem na zwierzęta]] rozkazy dotyczą wszystkich twoich zwierząt w pobliżu. Młode zwierzęta atakują tylko wtedy, gdy włączone jest [[gc.tierarten.species_young_fight|Młode zwierzęta walczą]] (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Przywiązywanie",
+    "short": "E na słupku, płocie lub murze przywiązuje tam twoje zwierzę na smyczy; smycz wisi wtedy na elemencie jako węzeł.",
+    "body": "Ze smyczą w ręce E na elemencie przywiązuje jej zwierzę, bez smyczy w ręce wszystkie twoje zwierzęta na smyczy w zasięgu. Zwierzę pozostaje w zasięgu swojej smyczy i zachowuje [[gc.tiere.leashbonus|bonus smyczy]]. Węzeł smyczy traci wytrzymałość tylko od bezpośrednich obrażeń, w jednej czwartej, i można go naprawić młotem; jeśli zostanie zniszczony, zwierzę jest wolne, a zepsuta smycz leży na ziemi.\n\nSmycz odzyskujesz klawiszem E na węźle lub, ze smyczą w ręce, klawiszem E na przywiązanym zwierzęciu; jeśli na elemencie wisi kilka zwierząt, pojawia się wybór. Smycz trafia do wolnego miejsca na [[gc.tiere.leashbar|pasku smyczy]] lub na pasek szybkiego wyboru, jeśli żadna smycz tam jeszcze nie trzyma zwierzęcia.",
+    "aliases": [
+      "węzeł smyczy"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Pasek smyczy",
+    "short": "Pięć dodatkowych miejsc po prawej od paska szybkiego wyboru na smycze i gwizdki; Alt+1 do Alt+5 bierze je do ręki.",
+    "body": "Miejsca otwierają się dzięki [[gc.tiere.care|Opiece nad zwierzętami]] na poziomach 1, 20, 40, 60 i 75; jeśli Opieka nad zwierzętami jest wyłączona, wszystkie są otwarte. Smycze i gwizdki pasują do każdego miejsca, ale działają tylko w otwartych: tam smycz trzyma swoje zwierzę, a Alt+cyfra bierze smycz lub gwizdek do ręki. Razem z jedną smyczą na pasku szybkiego wyboru możesz w ten sposób prowadzić do sześciu zwierząt.\n\n- Smyczy trzymającej zwierzę nie da się włożyć w zablokowane miejsce. Jeśli twoja Opieka nad zwierzętami spadnie, smycz zostaje na swoim miejscu, ale jej zwierzę jest wolne.\n- Smycze zdjęte ze słupka trafiają tylko do otwartych miejsc.\n- Gdy umierasz, pasek trafia do twojego grobu. Gdy zbierasz zawartość grobu, każdy element wraca na swoje dawne miejsce; to, co tam teraz leży, przenosi się do ekwipunku.\n\nSmycze przeciągasz do ekwipunku i z niego na ekranie ekwipunku; warsztat naprawia je tam również. W ekwipunku pasek można przeciągnąć za krawędź, a wyświetlanie w grze przesuwa się razem z nim; dwukrotne kliknięcie krawędzi przywraca go na miejsce.",
+    "aliases": [
+      "pasek smyczy",
+      "miejsce na smycz"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Gwizdek na zwierzęta",
+    "short": "Z gwizdkiem w ręce lewy i prawy przycisk dotyczą naraz wszystkich twoich zwierząt w pobliżu.",
+    "body": "Są cztery gwizdki: ze szlachetnego drewna przy [[valheim.station.workbench|warsztacie]], żelazny, [[gc.walkuerentransport.whistle|gwizdek Walkirii]] (tylko z transportem Walkirii) i z ogniometalu w [[valheim.station.forge|kuźni]]. Gwizdka słuchają zwierzęta na twoich smyczach i wszystkie [[gc.tiere.owner|twoje własne zwierzęta]] w zasięgu: szlachetne drewno 20 m, żelazo 30 m, gwizdek Walkirii 40 m, ogniometal 50 m. Lewy przycisk wysyła je do celu, rozstawiając w kręgu wokół niego; zwierzęta bez smyczy tam zostają. Prawy przycisk każe wszystkim atakować; potem robią to, co przedtem. Każdego zwierzęcia dotyczą zasady [[gc.tiere.commands|rozkazów]]; przywiązane i dosiadane zwierzęta nie słuchają.\n\n- [[gc.tiere.leash_cmd_cooldown|Przerwa między rozkazami]] się skraca: szlachetne drewno −5%, żelazo −20%, gwizdek Walkirii −35%, ogniometal −50%.\n- Każde posłuszne zwierzę jest przez 5 s szybsze (od +3% do +25%), a jego smycz nie otrzymuje w tym czasie obrażeń. [[gc.tiere.magic|Zaklęcia]] gwizdka działają tylko na zwierzęta na smyczy.\n- Po każdym gwizdnięciu gwizdek jest zablokowany na 5 s.\n\nGwizdki działają z paska szybkiego wyboru i z otwartych miejsc [[gc.tiere.leashbar|paska smyczy]]. Gwizdki na zwierzęta: {gc_tiere_leash_whistles}; wymagają włączonych smyczy.",
+    "aliases": [
+      "Gwizdek na zwierzęta",
+      "Gwizdki na zwierzęta",
+      "gwizdek",
+      "gwizdki",
+      "gwizd"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Młode zwierzęta na smyczy",
+    "short": "Na smyczy można prowadzić, przywiązywać i głaskać Warchlaka, Szczenię Wilka, Cielę Loxa, pisklę, Prosię szarowieprza i Cielę Łosia.",
+    "body": "Valheim na to nie pozwala w przypadku młodych zwierząt; z tym modem podążają na smyczy jak dorosłe, z połową [[gc.tiere.leashload|obciążenia smyczy]]. Jeśli młode zwierzę dorośnie na smyczy lub przy słupku, dorosłe zostaje na niej, razem z imieniem. Atakują tylko z [[gc.tierarten.species_young_fight|Młode zwierzęta walczą]] z GC_Tierarten; w przeciwnym razie odrzucają rozkaz ataku.",
+    "aliases": [
+      "młode zwierzę",
+      "młode zwierzęta"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Poziom hodowli",
+    "short": "Poziom oswojonego zwierzęcia (poz. po imieniu) z hodowli i doświadczenia bojowego; trwale czyni zwierzę silniejszym.",
+    "body": "Młode dostaje losowy poziom między ¾ średniej rodziców a poziomem wyższego z rodziców, plus do 25 poziomów z [[gc.tiere.care|Opieki nad zwierzętami]] hodowcy (pełne 25 od Opieki nad zwierzętami 75). Hodowcą jest ten, czyje jedzenie matka zjadła ostatnio, rzucone lub zerwane; nie musi być przy narodzinach. W jajkach poziom jest już zapisany w jajku, a jajka o różnych poziomach nie układają się w stos.\n\n- Za każde 10 poziomów zwierzę ma trwale +4 % życia, +2 % obrażeń, +1 % szybkości i nieco więcej leczenia, także bez graczy w pobliżu.\n- Poziom rośnie dalej dzięki [[gc.tiere.animalxp|doświadczeniu zwierząt]], do maksimum 150 lub, z [[gc.tierarten.maxlevel|GC_Tierarten]], maksimum swojego gatunku.\n- Partnerem jest najbliższe oswojone zwierzę tego gatunku, z [[gc.futterfolge.partner|GC_Futterfolge]] najlepszy najedzony partner.\n- Do testów `gc_tierstufe` (konsola, z devcommands) ustawia poziom zwierzęcia pod celownikiem.",
+    "aliases": [
+      "poziom hodowli",
+      "poziom zwierzęcia"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Doświadczenie zwierząt",
+    "short": "Oswojone zwierzęta zdobywają w walce doświadczenie i awansują; to ten sam poziom, co z hodowli.",
+    "body": "Każdy atak, który trafia przeciwnika, daje 1 doświadczenia, zabójstwo dodaje {gc_tiere_care_xp_kill} razy poziom ofiary (bez gwiazdki 1, jedna gwiazdka 2, dwie gwiazdki 3). Liczą się tylko potwory i dzikie zwierzęta, nie manekiny treningowe. Poziom kosztuje tyle, co przy [[valheim.skill.overview|umiejętnościach]] broni w Valheimie (1 na poziomie 1, 178 na 50, 501 na 100, 920 na 150), a zwierzęta uczą się {gc_tiere_care_xp_factor} tak szybko jak tam; działa też ustawienie świata Valheima dla umiejętności.\n\nPrzy awansie nad zwierzęciem pojawia się „Poz. X!”, a Alt+E pokazuje postęp. Złudzenia Lokiego przekazują swoje doświadczenie prawdziwemu zwierzęciu, przywołane nie dostają żadnego. Obecnie {gc_tiere_care_xp}; doświadczenie zwierząt wymaga [[gc.tiere.care|Opieki nad zwierzętami]].",
+    "aliases": [
+      "doświadczenie zwierząt"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Siodła",
+    "short": "Jazda ze smyczą i, z EpicLoot, zaklęte siodła, których efekty działają podczas jazdy na wierzchowcu i jeźdźcu.",
+    "body": "Jeśli dosiadasz swojego zwierzęcia na smyczy, smycz zostaje założona, a [[gc.tiere.leashbonus|bonus smyczy]] działa dalej; gdy siedzisz w siodle, smycz nie ciągnie, nie zużywa się i nie przyjmuje rozkazów. Jeśli dosiada go ktoś inny, smycz zostaje zdjęta.\n\nZ EpicLoot siodła loxa i szarowieprza oraz [[gc.tierarten.bearsaddle|siodła niedźwiedzi]] losują bojowe efekty gwizdków (bez blasku i szybkości ataku) oraz własne efekty dla [[valheim.stat.stamina|kondycji]] wierzchowca. Podczas [[valheim.skill.ride|jazdy]] szybkość, życie, ochrona i kondycja działają na wierzchowcu, obrażenia, żywioły, kradzież życia i ogłuszenie na twoich trafieniach. Przy zakładaniu siodła przedmiot siodła wraz z zaklęciem przechodzi do zwierzęcia i wraca, gdy siodło spada. Siodła wypadają też jako łup (0,5 % na stworzenie), a są też [[gc.tiere.unique|unikalne siodła]].",
+    "aliases": [
+      "siodło",
+      "siodła"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Zaklęte smycze, gwizdki i siodła",
+    "short": "Z EpicLoot smycze, gwizdki na zwierzęta i siodła można zaklinać; losują własne efekty dla zwierząt zamiast efektów broni.",
+    "body": "Obowiązują wszystkie drogi EpicLoot: zaklinanie, ulepszanie, odczarowywanie, poświęcanie, runy i gniazda. Jako łup z szansą 1 % na stworzenie wypada smycz danego biomu, na Łąkach i w Czarnym lesie co najwyżej epicka.\n\n- Smycze: efekty dla smyczy (zasięg, wytrzymałość, [[gc.tiere.leashload|obciążenie smyczy]] …), dla zwierzęcia (obrażenia, życie, szybkość, ugryzienia z żywiołami, [[gc.tiere.obedience|Posłuszeństwo]], [[gc.tiere.revive|Powrót]] …) i dla ciebie. Działają, dopóki smycz działa i wisi na niej zwierzę; przy węźle tylko Niezniszczalność i wytrzymałość.\n- [[gc.tiere.whistle|Gwizdki]]: tylko efekty bojowe dla zwierząt, przy gwizdnięciu przez 5 s dla każdego zwierzęcia, które słucha.\n- [[gc.tiere.saddle|Siodła]]: działają tylko podczas jazdy.\n- Obrażenia i szybkość ataku z poziomu, smyczy, zaklęć i Kamienia duszy sumują się. Leczenie ustaje w walce, działa dalej tylko Kradzież życia. Ochrona przed żywiołami działa najwyżej w 75 %.\n\nRzadkie efekty mają własną stałą skalę gwiazdek: ★ Ugryzienie ognia, mrozu, jadu i ducha, Grzmot, Kradzież życia, Zasłona oszustwa, Odstraszanie, Gniew Fenrira i Złote szczeciny; ★★ Niewzruszony; ★★★ Powrót i Niezniszczalność. Bez EpicLoot zaklęcia pozostają zapisane, ale nie działają.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Unikalne elementy",
+    "short": "Legendarne, mityczne i prastare smycze, gwizdki i siodła ze stałymi efektami specjalnymi, tylko z EpicLoot.",
+    "body": "Każdy element nosi imię z mitologii nordyckiej, na przykład Gleipnir, Miraż Lokiego lub Gjallarhorn, i stałe efekty, wiele z nich tylko tutaj. EpicLoot wybiera go jako łup lub przy zaklinaniu dopiero po pokonaniu jego bossa i tylko na smyczy lub gwizdku co najmniej tak dobrym, jak wymaga tego boss, albo na pasującym siodle. Smycze gatunkowe działają tylko na swój gatunek, niedźwiedzia tylko wtedy, gdy [[gc.tierarten.species_tame_bjorn|niedźwiedzie są oswajalne]].\n\nDo testów polecenie konsoli `gc_einzigartig` (z devcommands) wkłada element do ekwipunku, na przykład `gc_einzigartig gleipnir 4` dla jakości 4; bez argumentów wypisuje wszystkie elementy.",
+    "aliases": [
+      "smycz gatunkowa"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Posłuszeństwo",
+    "short": "Efekt EpicLoot smyczy: gdy się poruszasz, zwierzę idzie z tobą i rzadziej daje się rozproszyć.",
+    "body": "Przy 100 % zwierzę po drodze nikogo nie atakuje. Poniżej tej wartości chętniej atakuje bliskich przeciwników niż dalekich: szansa to (100 % − Posłuszeństwo) × {gc_tiere_leash_chase} ÷ odległość, losowana co 2 s. Gdy idziesz, zostawia też jedzenie z prawdopodobieństwem równym swojemu posłuszeństwu. Gdy stoisz w miejscu, walczy normalnie, a za rozkazem ataku zawsze idzie.",
+    "aliases": [
+      "Posłuszeństwo"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Powrót",
+    "short": "Rzadki efekt EpicLoot smyczy: śmiertelny cios nie zabija zwierzęcia, tylko na jakiś czas traci przytomność.",
+    "body": "W omdleniu zwierzę jest niewidoczne, nieruchome, nietykalne i nie jest celem dla przeciwników; nie można go wtedy dosiąść ani wziąć na smycz. Potem wstaje z pełnym życiem, ale smycz jest zdjęta. Załóż ją ponownie, a Powrót znów działa. Efekt losuje się dopiero od legendarnych, a im lepsza rzadkość, tym krótsze omdlenie.",
+    "aliases": [
+      "omdlenie"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Złudzenia Lokiego",
+    "short": "Mityczna smycz Miraż Lokiego przyzywa jedno lub dwa złudzenia zwierzęcia, które walczą razem (tylko z EpicLoot).",
+    "body": "Ile ich jest, losuje EpicLoot raz przy tworzeniu smyczy. Złudzenie to kopia zwierzęcia z tymi samymi gwiazdkami i tym samym imieniem; podąża za tobą i walczy ze statystykami zwierzęcia ze smyczy, niczego nie upuszcza, nie je ani się nie rozmnaża i nie da się go wziąć na smycz ani mu rozkazywać. Jego doświadczenie trafia do prawdziwego zwierzęcia.\n\nZabite złudzenie samo wraca po {gc_tiere_leash_loki}, dopóki zwierzę jest na smyczy. Czas biegnie dalej w smyczy, nawet jeśli założysz ją ponownie; Loki informuje cię, ile to potrwa, przy zakładaniu smyczy i gdy złudzenie ginie. Jeśli smycz zostanie zdjęta, przywiązana lub odłożona, złudzenia znikają.",
+    "aliases": [
+      "Złudzenia Lokiego",
+      "Złudzenie Lokiego"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Rozkazy od poziomu zwierzęcia",
+    "short": "Zwierzę przyjmuje rozkazy kliknięciem ze smyczy i gwizdków dopiero od tego poziomu; obecnie od {gc_tiere_leash_cmd_level}.",
+    "body": "Chodzi o [[gc.tiere.breedlevel|poziom hodowli]] widoczny jako poz. po imieniu. Wyhodowane zwierzęta go dziedziczą, świeżo oswojone mają 0 i awansują dopiero dzięki [[gc.tiere.animalxp|doświadczeniu zwierząt]] w walce. Limit obowiązuje tylko wtedy, gdy [[gc.tiere.care|Opieka nad zwierzętami]] jest włączona; odrzucone rozkazy nie uruchamiają przerwy."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Przerwa między rozkazami",
+    "short": "Po rozkazie zwierzę czeka do {gc_tiere_leash_cmd_cooldown}, zanim przyjmie następny.",
+    "body": "Przerwa jest zapisana w zwierzęciu, więc obowiązuje także po ponownym założeniu smyczy i dla innych graczy. Jest o 1 % krótsza za każde 2 poziomy zwierzęcia, od poziomu 200 przerwy nie ma. [[gc.tiere.whistle|Gwizdek na zwierzęta]] skraca ją dodatkowo, od −5 % (Szlachetne drewno) do −50 % (Ogniometal).",
+    "aliases": [
+      "przerwa między rozkazami"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Wytrzymałość smyczy",
+    "short": "Bazowa wytrzymałość smyczy: smycz ze Skóry jelenia ma {gc_tiere_leash_durability}, każda lepsza jej wielokrotność.",
+    "body": "Skóra trolla ×2, Skóra wilka ×3, Skóra Lox'a ×4, Skóra łuskowa ×5, Skóra szarowieprza ×6, Skóra łosia ×8. Każdy poziom [[valheim.item.quality|jakości]] dodaje połowę bazowej wytrzymałości, więc jakość 4 ma 2,5 raza więcej. Wytrzymałość traci tylko przeciągnięta smycz ([[gc.tiere.length|długość smyczy]]) lub węzeł trafiony bezpośrednio; smycze naprawia [[valheim.station.workbench|warsztat]], węzły młot."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Wahanie przy ruszaniu",
+    "short": "Gdy ruszasz, zwierzę na smyczy chwilę się waha, zanim pójdzie za tobą: do {gc_tiere_care_delay}, zależnie od jego poziomu.",
+    "body": "Czas namysłu jest losowany za każdym razem od nowa; w tym czasie zwierzę nadal się kręci, a smycz ciągnie jak zwykle. Im wyższy [[gc.tiere.breedlevel|poziom]] zwierzęcia, tym krócej się waha; od poziomu {gc_tiere_care_delay_level} idzie za tobą od razu. Nowy czas namysłu pojawia się dopiero wtedy, gdy chwilę postoisz. Bez Opieki nad zwierzętami żadne zwierzę się nie waha."
+  },
+  "gc.tiere.ride": {
+    "title": "Walka podczas jazdy",
+    "short": "Lewy, prawy i środkowy przycisk każą wierzchowcowi atakować, A/D obraca go w miejscu. Obecnie {gc_tiere_ride}.",
+    "body": "Na loxie, szarowieprzu, niedźwiedziu i [[gc.tierarten.unbjorn|Podlecu]]: **lewy przycisk** to lekki atak, **prawy** ciężki, **środkowy przycisk myszy** trzeci, na przeciwnika, na którego patrzysz, w przeciwnym razie tam, gdzie patrzysz. Niedźwiedź i Podlec gryzą, skaczą z uderzeniem o ziemię i uderzają łapami, lox gryzie i tupie (trzeciego ataku nie ma), szarowieprz gryzie, skacze na wroga i uderza głową. Każdy atak ma czas odnowienia zwierzęcia i kosztuje kondycję wierzchowca: lekki {gc_tiere_ride_stamina}, ciężki {gc_tiere_ride_stamina_heavy} z 240. Siodło Hildisvíni (wierzchowiec bojowy) atakuje bez kondycji i jest gotowe dwa razy szybciej.\n\n**A/D** obraca wierzchowca w miejscu na postoju i kieruje nim w ruchu; W, S i bieg zostają jak w Valheimie; zsiadasz tylko klawiszem E, przyciski myszy, skok i unik już cię nie zrzucają. Niedźwiedź i Podlec są podczas jazdy o {gc_tiere_ride_bear_speed} % szybsze i skręcają {gc_tiere_ride_bear_turn} razy szybciej; lox pozostaje ociężały.\n\nWył.: jak w Valheimie, lewy przycisk, środkowy przycisk myszy, skok i unik powodują zsiadanie, a prawy przycisk myszy zawraca zwierzę.",
+    "aliases": [
+      "walka podczas jazdy",
+      "walka konna"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Koryta",
+    "short": "Część GC_Tiere: koryta w trzech rozmiarach na pokarm dla zwierząt, z których jedzą głodne zwierzęta i które uzupełniają się ze skrzyń.",
+    "body": "[[gc.futtertrog.trough|Koryto]] to skrzynia tylko na pokarm dla zwierząt. Głodne zwierzęta w pobliżu jedzą z niego tak, jakby pokarm leżał na ziemi, zarówno oswojone, jak i dzikie, które właśnie są oswajane ([[valheim.tame.taming|oswajanie]]). Pokarm z ziemi ma pierwszeństwo. Koryto uzupełnia się tym samym pokarmem ze [[gc.futtertrog.refill|skrzyń w pobliżu]].\n\nZ [[gc.tiere|GC_Tiere]] doświadczenie za karmienie ([[gc.tiere.care|Opieka nad zwierzętami]]) dostaje ten, kto włożył pokarm; z [[gc.futterfolge|GC_Futterfolge]] jego kolejność obowiązuje także przy korycie; z [[gc.tierarten|GC_Tierarten]] jedzą z niego także niedźwiedź, niks, jeleń, zając i foka.\n\nWszystkie wartości to [[gc.serverrules|reguły serwera]]. Koryta należą do [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|poziom]] 5 „GC”) i można je tam wyłączyć osobno; serwer i wszyscy gracze potrzebują moda.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Koryto",
+    "short": "Skrzynia tylko na pokarm dla zwierząt, z której jedzą głodne zwierzęta: małe i średnie po 2, duże 4 miejsca.",
+    "body": "Budujesz je młotem w kategorii meble przy [[valheim.station.workbench|warsztacie]]. E otwiera je jak skrzynię. Pasuje do niego tylko to, co zjada jakieś zwierzę: mięso, ryby, jagody, grzyby, warzywa, nasiona, miód i tak dalej; wszystko inne odrzuca, także przy odkładaniu całego stosu i przy automatycznym układaniu stosów z ValheimPlus.\n\n**Rozmiary:** Małe zwierzęta dosięgną tylko małego koryta, średnie także średniego, duże wszystkich ([[gc.futtertrog.sizematch]]).\n- małe, drewniany żłób nad korytem: dla wszystkich zwierząt; 10 drewna, 2 miejsca\n- średnie, pół beczki z miedzianymi obręczami na klinach: dla średnich i dużych zwierząt; 10 szlachetnego drewna, 3 miedzi, 2 miejsca\n- duże, dwie połówki beczek z żelaznymi obręczami na drewnianych kozłach: tylko dla dużych zwierząt; 10 szlachetnego drewna, 4 gwoździe z brązu, 4 miejsca\n\n**Jedzenie:** Głodne zwierzę, które nie znajdzie pokarmu na ziemi, szuka najbliższego koryta w swoim zasięgu ([[gc.futtertrog.search]]), w którym jest coś, co zjada, i do którego prowadzi droga. Idzie tam, zjada jedną sztukę i jest najedzone tak jak po pokarmie z ziemi: oswajanie, parowanie i [[valheim.tame.breeding|hodowla]] działają jak zwykle. Nie zjada zablokowanych przedmiotów ([[gc.schloesser.itemlock|kłódki]]), a dopóki ktoś ma koryto otwarte, czeka. Zwierzęta na [[gc.tiere.leash|smyczy]] lub przy [[gc.tiere.post|słupku]] idą tylko do koryt, do których tam dosięgną.\n\n**Gra wieloosobowa:** Sztukę zawsze zabiera gra, do której koryto aktualnie należy, i dopiero potem zwierzę je zjada; dzięki temu nic się nie dubluje i nic nie ginie.",
+    "aliases": [
+      "koryto",
+      "koryta",
+      "Małe koryto",
+      "Średnie koryto",
+      "Duże koryto"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Koryta",
+    "short": "Reguła serwera dla koryt, teraz {gc_futtertrog_enabled}. Wył.: nie można już budować, istniejące koryta są zwykłymi skrzyniami.",
+    "body": "Jeśli ta [[gc.serverrules|reguła serwera]] jest wyłączona, wszystkie [[gc.futtertrog.trough|koryta]] znikają z młota. Te, które już stoją, zostają i zachowują zawartość, ale są zwykłymi skrzyniami: zwierzęta z nich nie jedzą, nic się nie uzupełnia, a pasuje do nich wszystko.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "Rozmiar zwierzęcia pasuje do koryta",
+    "short": "Reguła serwera, teraz {gc_futtertrog_sizematch}: zwierzę je przy korycie swojego rozmiaru i przy wszystkich mniejszych.",
+    "body": "Dopóki ta [[gc.serverrules|reguła serwera]] jest włączona, nie każde zwierzę dosięgnie każdego [[gc.futtertrog.trough|koryta]]: je przy korycie swojego rozmiaru i przy wszystkich mniejszych.\\n- **małe zwierzęta** tylko przy małym korycie: kura, zając, niks i wszystkie młode zwierzęta, dopóki nie dorosną (kurczęta, prosięta, szczenięta, cielęta loxa, młode niedźwiedzie)\\n- **średnie zwierzęta** przy małym i średnim: dziki, wilki, jelenie, foki\\n- **duże zwierzęta** przy wszystkich trzech: loxy, szarowieprze, niedźwiedzie, plugawce\\n\\nZwierzęta z innych modów są przydzielane według rozmiaru ciała. Gdy reguła jest wyłączona, każde zwierzę je przy każdym korycie.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Zasięg wzroku zwierząt",
+    "short": "Jak daleko głodne zwierzę widzi koryto: {gc_futtertrog_search} promienia Valheima dla pokarmu.",
+    "body": "W Valheimie każde zwierzę szuka pokarmu w swoim własnym promieniu, co 10 sekund, dopóki jest głodne. Przy 1 widzi [[gc.futtertrog.trough|koryto]] tak daleko jak pokarm na ziemi; więcej pozwala znaleźć koryta położone dalej. Przy [[gc.futterfolge.enabled|kolejności karmienia]] dochodzi do tego jej zasięg dla oswojonych zwierząt, a jej kolejność obowiązuje także przy korycie: wyżej postawione zwierzęta tego samego rodzaju, które dosięgną koryta, dostają najpierw po jednej sztuce. Jeleń, zając i foka z [[gc.tierarten|GC_Tierarten]] szukają w promieniu 10 m razy ta wartość. Zawsze musi tam prowadzić droga. To ustawienie jest [[gc.serverrules|regułą serwera]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Uzupełnianie ze skrzyń",
+    "short": "Koryta co 10 sekund uzupełniają się tym samym pokarmem ze skrzyń w promieniu {gc_futtertrog_refillrange}. Teraz {gc_futtertrog_refill}.",
+    "body": "Każde miejsce [[gc.futtertrog.trough|koryta]] pamięta swój pokarm. Gdy zwierzęta go wyjedzą, uzupełnia się dokładnie tym pokarmem, aż stos będzie pełny, ze skrzyń w zasięgu ([[gc.futtertrog.refillrange]]), najbliższej najpierw. Jeśli sam wyjmiesz wszystko z miejsca, zapomina ono swój pokarm; jeśli włożysz coś innego, zapamięta to.\n\nNietknięte pozostają zablokowane przedmioty ([[gc.schloesser.itemlock|kłódki]]), skrzynie z [[gc.schloesser.chestlock|zamkiem automatyki]], skrzynie, które ktoś ma otwarte, inne koryta, wozy i statki, prywatne skrzynie innych graczy oraz skrzynie w strefach ochrony, w których budowniczy koryta nie ma dostępu. Karmienie liczy się temu, kto jako ostatni włożył ten rodzaj pokarmu, a w innym razie budowniczemu ([[gc.tiere.care|Opieka nad zwierzętami]]). To ustawienie jest [[gc.serverrules|regułą serwera]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Promień skrzyń",
+    "short": "Koryta uzupełniają się ze skrzyń w promieniu do {gc_futtertrog_refillrange} wokół nich.",
+    "body": "Ta [[gc.serverrules|reguła serwera]] dotyczy [[gc.futtertrog.refill|uzupełniania]] każdego koryta, mierzonego od jego środka do skrzyni, od 2 do 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Jedna sztuka zostaje w skrzyni",
+    "short": "Uzupełnianie zostawia po jednej sztuce każdego rodzaju w każdej skrzyni. Teraz {gc_futtertrog_keepone}.",
+    "body": "Dzięki temu skrzynia nadal wie, co do niej należy, a odkładanie stosów i sortowanie wkładają ten rodzaj z powrotem, jak przy [[gc.kisten.keepone|Jedna sztuka zostaje w skrzyni]] z GC_Kisten. Zablokowana sztuka tego rodzaju liczy się jako ta jedna. To ustawienie jest [[gc.serverrules|regułą serwera]] dla [[gc.futtertrog.refill|uzupełniania]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Właściciele zwierząt",
+    "short": "Każde oswojone zwierzę należy do jednego gracza; smycz, gwizdek i kamień duszy działają tylko na zwierzęta twoje i twojej gildii.",
+    "body": "Zwierzę należy do tego, czyje jedzenie je oswoiło, młode do hodowcy. Karmić i głaskać może je każdy i w ten sposób zyskuje przywiązanie, najwyżej 100 na gracza i zwierzę.\n\n- Karmienie daje 5, głaskanie 10, z przerwami według [[gc.tiere.care|Opieki nad zwierzętami]].\n- Przy 100 zwierzę należy do nowego przyjaciela. Gdy właściciel sam się nim zajmuje, przywiązanie wszystkich innych spada.\n- Gdy właściciel jest offline, nic się nie zmienia. Członkowie gildii właściciela mogą korzystać ze zwierzęcia, ale nigdy go nie przejmą.\n- Zwierzęcia z [[gc.seelenstein|kamieniem duszy]] nie da się przeciągnąć na swoją stronę; należy do tego, kto je przyzywa.\n- Alt+Shift+E przy własnym zwierzęciu podarowuje je graczowi obok ciebie.\n\nWłaściciel jest widoczny przy zwierzęciu, Alt+E pokazuje przywiązanie. /gc_tiere na czacie wyświetla listę twoich zwierząt. Właściciele zwierząt: {gc_tiere_owner}.",
+    "aliases": [
+      "Właściciele zwierząt"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

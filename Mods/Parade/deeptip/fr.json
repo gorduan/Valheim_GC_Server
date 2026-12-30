@@ -1,0 +1,16 @@
+{
+  "$locale": "fr",
+  "gc.parade": {
+    "title": "Parade avec renvoi",
+    "short": "Une parade parfaite renvoie à son lanceur les flèches, les carreaux et les projectiles solides comme les pierres.",
+    "body": "Si vous [[valheim.combat.parry|parez]] un projectile et que le [[valheim.combat.block|blocage]] tient, un nouveau projectile part de vous vers l'endroit où se trouvait le lanceur à cet instant. Il ne cherche pas sa cible : qui esquive n'est pas touché. Sont renvoyés les flèches et les carreaux, y compris les flèches de feu, de poison et de glace (réglable), ainsi que les projectiles solides qui n'infligent que des dégâts physiques, comme les pierres et les rochers ; les boules de feu et les autres sorts de magie, jamais.\n\nLe mod fait partie de GC Server ([[gc.kern.stufe|niveau]] 4 « GC léger »), et le serveur comme tous les joueurs en ont besoin. Tant qu'il fonctionne, il compte pour 2 % par boss dans le mode automatique de la [[gc.kern.bossscale|progression des boss]].",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "La parade renvoie les projectiles",
+    "short": "Règle du serveur : les parades parfaites renvoient les projectiles. Désactivé : les parades fonctionnent comme dans Valheim.",
+    "body": "Cette [[gc.serverrules|règle du serveur]] est réglée sur {gc_parade_deflect} ; le fonctionnement du renvoi est expliqué sous [[gc.parade]]. Le serveur impose aussi les valeurs ci-dessous :\n\n- Flèches et carreaux également : {gc_parade_deflect_arrows}. Activé, ils sont toujours renvoyés, y compris les flèches de feu, de poison et de glace ; désactivé, ils comptent comme n'importe quel autre projectile.\n- Facteur appliqué aux dégâts d'origine du projectile : {gc_parade_deflect_damage}"
+  }
+}

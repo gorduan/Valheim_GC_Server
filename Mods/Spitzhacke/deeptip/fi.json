@@ -1,0 +1,19 @@
+{
+  "$locale": "fi",
+  "gc.spitzhacke": {
+    "title": "Hakku aseena",
+    "short": "Hiiren keskipainike heilauttaa mitä tahansa hakkua kuin nuijaa; vasen napsautus louhii edelleen.",
+    "body": "Hiiren keskipainikkeella jokainen hakku tekee pronssinuijan pääiskun: sama liike, kolmen iskun yhdistelmä, kantama ja [[valheim.stat.stamina|energia]]. Vahinko on hakkusi vahinko, {gc_spitzhacke_pickaxe_enemy} vihollisia vastaan ja {gc_spitzhacke_pickaxe_ore} malmia ja kiveä vastaan; malmiarvo jää yleensä alle 100 %, jotta taisteluisku ei ole nopeampi tapa louhia. Vasen napsautus pysyy tavallisena louhintaiskuna.\n\nModi kuuluu GC Serveriin ([[gc.kern.stufe|taso]] 4 ”GC-kevyt”), ja palvelin sekä kaikki pelaajat tarvitsevat sen. Niin kauan kuin se on käynnissä, se lasketaan [[gc.kern.bossscale|pomojen etenemisen]] automatiikkaan 1 %:lla pomoa kohti.",
+    "aliases": [
+      "nuijaisku"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Hakku: nuijaisku",
+    "short": "Palvelimen sääntö: hakun taisteluisku hiiren keskipainikkeella. Pois: hakuilla ei ole taas toissijaista lyöntiä.",
+    "body": "Tämä [[gc.serverrules|palvelimen sääntö]] on {gc_spitzhacke_pickaxe}; miten isku toimii, kerrotaan kohdassa [[gc.spitzhacke]]. Palvelin määrää myös arvot, jotta kaikki pelaavat samoilla luvuilla:\n\n- Vahinko vihollisia vastaan: {gc_spitzhacke_pickaxe_enemy} hakun vahingosta; yhdistelmän viimeinen isku lasketaan kaksinkertaisena kuten nuijalla\n- Vahinko malmia ja kiveä vastaan: {gc_spitzhacke_pickaxe_ore}, sama jokaiselle yhdistelmän iskulle"
+  }
+}

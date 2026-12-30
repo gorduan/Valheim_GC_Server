@@ -1,0 +1,34 @@
+{
+  "$locale": "pl",
+  "gc.futterfolge": {
+    "title": "Kolejność karmienia (mod)",
+    "short": "Mod GC: oswojone zwierzęta dostrzegają jedzenie z dalszej odległości, a zwierzę z najwyższym poziomem je pierwsze.",
+    "body": "Mod dba o to, by przy niedoborze jedzenia najlepsze zwierzęta były najedzone i się rozmnażały ([[gc.futterfolge.enabled]]). Z [[gc.tiere|GC_Tiere]] liczy się przy tym [[gc.tiere.breedlevel|poziom hodowli]], w przeciwnym razie gwiazdki Valheima; z GC_Tiere przy hodowli liczy się dodatkowo [[gc.futterfolge.partner|najlepszy partner]].\n\nWszystkie wartości poza wyświetlaniem rangi to [[gc.serverrules|reguły serwera]]. [[gc.kern.stufe|Poziom]] 4 „GC lekki”; gdy mod jest włączony, dolicza po 1 % za bossa do [[gc.kern.bossscale|postępu bossów]].",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Kolejność karmienia",
+    "short": "Oswojone zwierzęta widzą jedzenie {gc_futterfolge_range} dalej niż w Valheimie, o ile da się dojść; pierwszy je najwyższy poziom.",
+    "body": "Głodne oswojone zwierzęta tego samego rodzaju ustawiają się w kolejce, według poziomu, a potem według gwiazdek. Młode są osobnym rodzajem; najedzone zwierzęta oraz zwierzęta w walce lub pod jeźdźcem nie stoją w kolejce. Po kolei każde zwierzę bierze jeden kawałek najbliższego jedzenia, do którego może dotrzeć. Zwierzę ustępuje pierwszeństwa wyżej postawionym najwyżej przez {gc_futterfolge_wait}, a potem i tak je.\n\n- Ciężarne na końcu: {gc_futterfolge_pregnant}\n- Dzikie zwierzęta podczas oswajania widzą jedzenie równie daleko, bez kolejki: {gc_futterfolge_wild}\n- Zwierzęta na smyczy lub przy słupku liczą się tylko dla jedzenia, do którego tam dosięgną.\n\nObecnie {gc_futterfolge_enabled}. Wył.: jak w Valheimie.",
+    "aliases": [
+      "kolejność karmienia",
+      "ranga karmienia"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Najlepszy partner",
+    "short": "Z GC_Tiere do poziomu młodego liczy się najlepszy najedzony partner przy zajściu w ciążę. Obecnie {gc_futterfolge_partner}.",
+    "body": "Gdy zwierzę zachodzi w ciążę, zapamiętuje najwyższy [[gc.tiere.breedlevel|poziom hodowli]] wśród najedzonych partnerów swojego gatunku w zasięgu partnerów, zamiast przy porodzie brać najbliższe zwierzę. Z niego i z własnego poziomu GC_Tiere losuje poziom młodego. Na ciężarnym zwierzęciu wskazówka pokazuje „Partner: poz. X”. Bez GC_Tiere nie ma poziomów hodowli, a ustawienie się wtedy nie pojawia."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Pokaż rangę karmienia",
+    "short": "Pokazuje na głodnym oswojonym zwierzęciu jego miejsce w kolejce karmienia; twoje ustawienie, obecnie {gc_futterfolge_rank}.",
+    "body": "Wskazówka brzmi mniej więcej „Ranga karmienia 2 z 5”, a do tego „Ustępuje pierwszeństwa wyżej postawionym zwierzętom”, dopóki zwierzę czeka. To ustawienie dotyczy tylko ciebie, nie serwera. Sama kolejność: [[gc.futterfolge.enabled]]."
+  }
+}

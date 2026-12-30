@@ -1,0 +1,40 @@
+{
+  "$locale": "zh-tw",
+  "gc.blitzspule": {
+    "title": "閃電線圈",
+    "short": "寂滅爐旁最多三個線圈，會引導它的閃電，並讓被湮滅的物品退還製作材料。",
+    "body": "寂滅爐會用閃電擊毀裡面的東西。如果你用錘子在[[valheim.station.forge|鍛造爐]]的製作分類下，於它旁邊建造閃電線圈，[[gc.blitzspule.chain|線圈鏈]]的每一階都會吸收三分之一的閃電傷害，三個都有時，閃電就什麼也打不到了。同時，寂滅爐會[[gc.blitzspule.recycling|退還]]一部分製作材料，鏈越長退還越多，搭配 EpicLoot 時也會退還獻祭產物。\n\n線圈 I 需要摩德寒冰龍的龍淚珠（[[valheim.biome.mountain]]），線圈 II 需要女王掉落物（[[valheim.biome.mistlands]]），線圈 III 需要寒冽之王芬布爾使者的獻祭之血（[[valheim.biome.deepnorth]]）。此模組屬於 GC Server（[[gc.kern.stufe|等級]] 4「GC 輕量」），伺服器與所有玩家都需要它。",
+    "aliases": [
+      "閃電線圈"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "閃電線圈",
+    "short": "伺服器規則：閃電線圈可建造並生效。關閉：無法再建造，已建造的線圈仍會保留但沒有作用。",
+    "body": "這項[[gc.serverrules|伺服器規則]]目前為 {gc_blitzspule_enabled}；線圈的作用請見[[gc.blitzspule]]。下方的數值同樣由伺服器決定：\n\n- 範圍：{gc_blitzspule_range}，線圈必須離寂滅爐這麼近\n- 使用線圈 I、I 與 II、以及三個全有時的退還比例：製作材料的 {gc_blitzspule_rate1}、{gc_blitzspule_rate2} 與 {gc_blitzspule_rate3}\n- EpicLoot 至少與至多：獻祭產物的 {gc_blitzspule_epicmin} 與 {gc_blitzspule_epicmax}；這些列只有搭配 EpicLoot 時才會出現",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "線圈鏈",
+    "short": "只有從線圈 I 開始、沒有缺口的鏈才會生效：I、I+II 或 I+II+III；最高階決定效果。",
+    "body": "線圈與寂滅爐的距離不超過 {gc_blitzspule_range} 時，就屬於該寂滅爐。線圈 II 只能建在線圈 I 已存在的地方，線圈 III 只有在 I 與 II 都在時才能建，同一階的第二個線圈則完全無法建造。如果你拆掉某個線圈，其上方的線圈就會停止作用，直到缺口被補上為止。\n\n鏈的每一階都會吸收三分之一的閃電傷害，而最高的那一階決定[[gc.blitzspule.recycling|退還]]。線圈本身不會受到閃電與火焰傷害。",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "寂滅爐的退還",
+    "short": "有了閃電線圈，寂滅爐會退還一部分製作材料，搭配 EpicLoot 時也會退還獻祭產物。",
+    "body": "你會拿回配方的材料，也包括升級直到最高一般品質的材料，堆疊則按比例計算：線圈 I 為 {gc_blitzspule_rate1}，I 與 II 為 {gc_blitzspule_rate2}，三個都有為 {gc_blitzspule_rate3}，每種材料在整批物品上無條件捨去。EpicLoot 物品還會隨機退還其獻祭產物的 {gc_blitzspule_epicmin} 至 {gc_blitzspule_epicmax}；線圈 II 會把下限提高到中間值，拉動拉桿的玩家的[[valheim.skill.crafting|製作]]技能則按比例提高，而有三個線圈或製作技能 100 時，一律採用最大值。退還的物品會進入寂滅爐，放不下的會掉在它前面，而拉動拉桿的玩家會收到訊息。\n\n對於只需要多種材料其中之一的配方（例如生魚肉）、超過一般品質的升級，以及沒有製作成本的世界，則不會退還製作材料。",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

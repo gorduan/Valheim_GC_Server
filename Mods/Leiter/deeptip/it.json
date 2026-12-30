@@ -1,0 +1,19 @@
+{
+  "$locale": "it",
+  "gc.leiter": {
+    "title": "Scaletta",
+    "short": "Una scaletta verticale da costruire: E ti porta all'estremità superiore o inferiore e più pezzi si possono impilare.",
+    "body": "La costruisci con il martello alla voce Varie presso il [[valheim.station.workbench|banco di lavoro]]; ogni pezzo è alto 1 m e i pezzi collocati uno sopra l'altro contano come un'unica scaletta lunga. Non c'è alcuna animazione di arrampicata: E sui pioli inferiori ti porta fino in cima, su quelli superiori fino in fondo, Shift+E sempre in basso. In cima atterri sulla piattaforma dietro la scaletta, in basso davanti a essa sul lato libero, senza danni da caduta e mai all'interno dell'area della pietra guardiana di un altro.\n\nLa mod fa parte di GC Server ([[gc.kern.stufe|livello]] 4 “GC leggero”) e servono al server e a tutti i giocatori. Il costo in legno e la distanza si regolano nelle sue [[gc.leiter.ladder|impostazioni]].",
+    "aliases": [
+      "scaletta verticale"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Scaletta",
+    "short": "Regola del server: la scaletta si può costruire e usare. Disattivo: non si può più costruire, quelle costruite restano.",
+    "body": "Questa [[gc.serverrules|regola del server]] è {gc_leiter_ladder}. Quando è disattivata, la [[gc.leiter|scaletta]] scompare dal martello; le scalette costruite restano in piedi ma non ti portano da nessuna parte.\n\n- Legno ogni 2 m di scaletta: {gc_leiter_ladder_cost}; un pezzo da 1 m costa la metà, arrotondato per eccesso (regola del server)\n- Distanza quando scendi: {gc_leiter_ladder_exit}, a che distanza davanti o dietro la scaletta atterri (vale solo per te)"
+  }
+}

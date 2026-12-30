@@ -1,0 +1,41 @@
+{
+  "$locale": "sr",
+  "gc.blitzspule": {
+    "title": "Kalemovi munje",
+    "short": "Do tri kalema pored Obliteratora skreću njegovu munju i vraćaju materijale za izradu uništenih predmeta.",
+    "body": "Obliterator munjom uništava sve što leži u njemu. Ako pored njega čekićem pod Izrada kod [[valheim.station.forge|kovačnice]] sagradiš kalemove munje, svaki stepen [[gc.blitzspule.chain|lanca kalemova]] preuzima trećinu oštećenja od munje, a sa sva tri ne pogađa više ništa. Istovremeno Obliterator [[gc.blitzspule.recycling|vraća]] deo materijala za izradu, što duži lanac to više, uz EpicLoot i proizvode žrtvovanja.\n\nKalem I traži Zmajevu suzu od Modera ([[valheim.biome.mountain]]), kalem II Kraljičin plen ([[valheim.biome.mistlands]]) a kalem III Žrtvenu krv od Kalla Fimbulbringera ([[valheim.biome.deepnorth]]). Mod je deo paketa GC Server ([[gc.kern.stufe|nivo]] 4 „GC light“), a server i svi igrači ga moraju imati.",
+    "aliases": [
+      "kalem munje",
+      "kalemovi munje"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Kalemovi munje",
+    "short": "Pravilo servera: kalemovi munje se mogu graditi i rade. Isključeno: ne mogu se graditi, sagrađeni ostaju ali ne rade.",
+    "body": "Ovo [[gc.serverrules|pravilo servera]] je {gc_blitzspule_enabled}; šta kalemovi rade objašnjeno je pod [[gc.blitzspule]]. Vrednosti ispod takođe zadaje server:\n\n- Domet: {gc_blitzspule_range}, toliko blizu Obliteratora mora stajati kalem\n- Povraćaj sa kalemom I, sa I i II i sa sva tri: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} i {gc_blitzspule_rate3} materijala za izradu\n- EpicLoot najmanje i najviše: {gc_blitzspule_epicmin} i {gc_blitzspule_epicmax} proizvoda žrtvovanja; ovi redovi se pojavljuju samo uz EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Lanac kalemova",
+    "short": "Radi samo neprekinut lanac od kalema I: I, I+II ili I+II+III; njegov najviši stepen određuje dejstvo.",
+    "body": "Kalem pripada Obliteratoru ako stoji najviše {gc_blitzspule_range} od njega. Kalem II može se sagraditi samo tamo gde kalem I već stoji, kalem III samo uz I i II, a drugi kalem istog stepena nikako. Ako srušiš kalem, kalemovi iznad njega ne rade dok se praznina ponovo ne popuni.\n\nSvaki stepen lanca preuzima trećinu oštećenja od munje, a najviši određuje [[gc.blitzspule.recycling|povraćaj]]. Sami kalemovi ne primaju oštećenje od munje ni od vatre.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Povraćaj kod Obliteratora",
+    "short": "Uz kalemove munje Obliterator vraća deo materijala za izradu, a uz EpicLoot i proizvode žrtvovanja.",
+    "body": "Vraćaju se sastojci recepata, i oni za nadogradnje do najvišeg običnog kvaliteta, za gomile srazmerno: {gc_blitzspule_rate1} uz kalem I, {gc_blitzspule_rate2} uz I i II, {gc_blitzspule_rate3} uz sva tri, zaokruženo naniže po vrsti preko celog tovara. EpicLoot predmeti dodatno vraćaju nasumičnih {gc_blitzspule_epicmin} do {gc_blitzspule_epicmax} svojih proizvoda žrtvovanja; kalem II podiže donju granicu na sredinu, veština [[valheim.skill.crafting|Izrada]] igrača na ručici srazmerno, a uz sva tri kalema ili Izradu 100 uvek važi maksimum. Povraćaj stiže u Obliterator, ono što ne stane pada ispred njega, a igrač na ručici dobija poruku.\n\nNikakvi materijali za izradu se ne vraćaju za recepte koji uzimaju jedan od više sastojaka (poput Sirove ribe), za nadogradnje preko običnog kvaliteta, niti u svetovima bez troškova izrade.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

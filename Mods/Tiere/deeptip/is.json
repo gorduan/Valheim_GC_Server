@@ -1,0 +1,327 @@
+{
+  "$locale": "is",
+  "gc.tiere": {
+    "title": "Dýr: taumar, flautur, dýraumönnun, fóðurtrog",
+    "short": "GC-mod fyrir tamin dýr: leiddu þau í taumi, stjórnaðu þeim með smelli eða flautu og styrktu þau með dýraumönnun.",
+    "body": "Þú leiðir tamin dýr í [[gc.tiere.leash|taumi]], gefur þeim [[gc.tiere.commands|skipanir]] með smelli eða [[gc.tiere.whistle|dýraflautu]] og styrkir þau með kunnáttunni [[gc.tiere.care|Dýraumönnun]]. Ræktuð dýr fá [[gc.tiere.breedlevel|ræktunarstig]] sem hækkar áfram með [[gc.tiere.animalxp|dýrareynslu]]. Niðurtalning fyrir ofan dýr og egg (innan 20 m) sýnir hvenær dýr verður tamið, fæðist, vex úr grasi eða klekst út.\n\n- Taumar: {gc_tiere_leash}, Dýraumönnun: {gc_tiere_care}\n- [[gc.futtertrog|Fóðurtrog]] í þremur stærðum sem svöng dýr éta úr\n- Með EpicLoot: [[gc.tiere.magic|töfrar]] og [[gc.tiere.unique|einstakir hlutir]]\n- Byggt ofan á þetta: [[gc.tierarten]], [[gc.walkuerentransport|Valkyrjuflutningur]], [[gc.futterfolge|Fóðurröð]], [[gc.zuchtgrenze|Ræktunarmörk]]\n\nAllt eru þetta [[gc.serverrules|netþjónareglur]]. [[gc.kern.stufe|Stig]] 5 „GC“; á meðan taumar eða dýraumönnun eru í gangi bætir modið 5 % við fyrir hvern yfirmann í [[gc.kern.bossscale|framvindu yfirmanna]].",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Gáttargjald fyrir dýr",
+    "short": "Dýr í taumi um gátt kosta hráefni eftir heimalífbelti; núna {gc_tiere_leash_portal_cost}.",
+    "body": "Við gáttina sýnir gluggi heildarkostnaðinn fyrir öll dýr í [[gc.tiere.leash|taumunum]] þínum; þú borgar og stígur aðeins í gegn ef þú velur Já. Vanti eitthvað nefnir gáttin það og þú stendur kyrr. Hlutir með rauðum lás eru aldrei notaðir til að borga.\n\nFyrir hvert dýr, nema þjónninn ákveði annað:\n\n- Engi (villisvín, hæna, dádýr, nykur): 1 Hart horn\n- Svartiskógur (björn): 1 Múspellskjarni\n- Fjall (úlfur): 1 Frystikyrtill\n- Sléttur (luxi, Argnár): 1 Svartmálmur\n- Dimmuborgir (héri): 1 Svartikjarni\n- Gjóskulönd (Asksvín): 1 Bráðinn kjarni\n- Norðurskaut (elgur, selur): 1 Bloodgold\n\nUng dýr, inngangar að dýflissum og dýr inni í sálarsteini eru ókeypis.",
+    "aliases": [
+      "gáttargjald"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Taumar",
+    "short": "Taumur í hendi, E á tamið dýr: það eltir þig í taumnum, verður sterkara og tekur við skipunum með smelli.",
+    "body": "Til er einn taumur fyrir hvert lífvæði, smíðaður við [[valheim.station.workbench|vinnustöðina]]: Dádýrafeldur, Tröllaleður, Úlfapels, Luxafeldur, Hreisturfeldur, Asksvínsleður og Elgfeldur, frá Úlfapels með málmstöngum. Settu hann á flýtistikuna eða í [[gc.tiere.leashbar|taumastikuna]] og taktu hann í hönd með lyklinum hans: E á tamið dýr festir hann eða fjarlægir, vinstri og hægri smellur gefa [[gc.tiere.commands|skipanir]]. Hver taumur heldur einu dýri, og á flýtistikunni heldur aðeins einn taumur dýri.\n\n- Dýr í taumi fá [[gc.tiere.leashbonus|taumabónusinn]].\n- Hversu langt dýrið má fara og hvenær taumurinn slitnar: [[gc.tiere.length|lengd taums]] og [[gc.tiere.leashload|álag á taum]].\n- [[gc.tiere.post|Bindðu]] dýr við staura, girðingar og veggi; [[gc.tiere.young|ung dýr]] má líka taka í tauminn.\n- Dýrið kemur með í gegnum gáttir og inn í dýflissur: {gc_tiere_leash_portal}.\n- Ef þú ríður dýrinu í taumnum helst taumurinn á.\n\nNúna {gc_tiere_leash}. Slökkt: ekki er lengur hægt að smíða tauma og flautur og þeir gera ekkert; þeir sem eru til eru geymdir.",
+    "aliases": [
+      "taumur",
+      "taumar"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Dýraumönnun",
+    "short": "Ný kunnátta: tamin dýr nálægt þér verða sterkari, tamning gengur hraðar og afkvæmi erfa meira. Núna {gc_tiere_care}.",
+    "body": "Þú færð reynslu fyrir að gefa mat sem þú slepptir eða tíndir ({gc_tiere_care_feed}, á hvert dýr á {gc_tiere_care_feed_cd} fresti), fyrir að klappa án taums í hendi ({gc_tiere_care_pet}, á hvert dýr á {gc_tiere_care_pet_cd} fresti), fyrir tamningu ({gc_tiere_care_tame}), ræktun ({gc_tiere_care_breed}) og þegar dýr í taumnum þínum drepur eitthvað ({gc_tiere_care_kill} fyrir hvert stig fórnarlambsins).\n\nTamin dýr innan {gc_tiere_care_radius} fá meiri lífskraft, skaða, hraða og lækningu og tamning gengur hraðar. Frá stigi 75 er það +20 % lífskraftur, +10 % skaði, +5 % hraði, 5 lífskraftur + 0,4 % á sekúndu og þrefaldur tamningarhraði. Sá leikmaður sem hefur hæsta dýraumönnun gildir; dýr í taumi fær umönnun þess sem heldur á taumnum. Kunnáttulistinn sýnir bónusana þína, Alt+E á tömdu dýri sýnir bónusa þess.\n\n- **Lækning** virkar aðeins utan bardaga: þegar dýrið hefur ekkert skotmark og hefur hvorki orðið fyrir höggi né hitt neitt í 10 sekúndur.\n- **Gegn endakörlum** telja allir bónusar dýrs aðeins til hálfs, bæði í skaða og vörn: stig, taumur, töfrar, Sálarsteinn og stjörnur umfram tvær.\n\nDýraumönnun opnar líka rauf í [[gc.tiere.leashbar|taumastikunni]] og hækkar [[gc.tiere.breedlevel|ræktunarstig]] afkvæma. Slökkt: engin reynsla, engir bónusar og engin ræktunarstig.",
+    "aliases": [
+      "Dýraumönnun"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Lengd taums",
+    "short": "Hver taumur hefur lágmarks- og hámarkslengd; umfram það teygist hann, slitnar og dregur loks dýrið með.",
+    "body": "Meðan þú gengur heldur dýrið sig við lágmarkslengdina; meðan þú stendur ráfar það frjálst upp að 90 % af hámarkslengd. Upp að hámarkslengd kostar ekkert [[valheim.item.durability|endingu]], bardaga meðtaldan. Allt að 15 % umfram hana (togmörkin) teygist taumurinn og tapar jafn mikilli endingu á {gc_tiere_leash_interval} fresti og dýrið hefur [[gc.tiere.leashload|álag á taum]]. Umfram það dregurðu dýrið með en ferð á hálfum hraða; ef taumurinn getur ekki togað það, til dæmis yfir djúpa brún, rennur það úr hendi þinni {gc_tiere_leash_slip} fram yfir togmörkin.\n\n- Lágmarks- og hámarkslengd er frá 2 og 5 m (Dádýrafeldur) til 10 og 54,5 m (Elgfeldur, [[valheim.item.quality|gæði]] 4); ábendingin sýnir þær sem lengd.\n- Shift + músarhjól styttir tauminn í hendi þinni niður í 1 m, og öll svæði minnka með. Styttur slitnar hann hraðar þegar dýrið togar og gefur eftir upp að eðlilegri lengd sinni fyrir skipanir.\n- Ef taumurinn slitnar hefur dýrið sloppið: það hlýðir engum fyrr en þú nærð því aftur með öðrum eða löguðum taumi.",
+    "aliases": [
+      "lengd taums",
+      "lágmarkslengd",
+      "hámarkslengd",
+      "togmörk"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Álag á taum",
+    "short": "Hversu fast dýr togar í tauminn: ofteygður taumur tapar svo mikilli endingu við hverja athugun.",
+    "body": "Það fer eftir stærð, styrk og þyngd dýrsins: hæna 0,5, villisvín 1, úlfur 1,5, asksvín 2,5, elgur 3, luxi 3,5, ung dýr helmingur. Með [[gc.tierarten|GC_Tierarten]]: nykur og héri 0,5, dádýr 1,5, selur 2, björn 3, Argnár 3,5. Það kostar aðeins endingu meðan taumurinn er teygður umfram hámarkslengd sína ([[gc.tiere.length|lengd taums]]), þá einu sinni á {gc_tiere_leash_interval} fresti.\n\nDýr úr öðrum modum eru metin út frá leikgögnum sínum; stjórnendur geta sett eigin gildi í stillingaskránni (`AnimalRules`). Með EpicLoot lækkar töfrinn Álag á taum gildið í þrepum um 0,5, niður í 0,5 í mesta lagi.",
+    "aliases": [
+      "álag á taum"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Taumabónus",
+    "short": "Dýr í taumi hafa meiri lífskraft og skaða: frá +10 % (Dádýrafeldur) til +120 % (Elgfeldur, gæði 4).",
+    "body": "Hver taumur gefur að minnsta kosti 1,25 sinnum meira en sá fyrri, og hvert [[valheim.item.quality|gæða]]stig aðeins meira; ábending taumsins sýnir gildið. Bónusinn gildir meðan dýrið hangir á virkum taumi eða er [[gc.tiere.post|bundið]] með honum, og hann bætist við bónusana frá [[gc.tiere.care|Dýraumönnun]]. Lífskraftur hækkar sem raunverulegur hámarkslífskraftur og hlutfall núverandi lífskrafts helst það sama, svo taumur læknar ekki.",
+    "aliases": [
+      "taumabónus"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Taumaskipanir",
+    "short": "Með tauminn í hendi sendir vinstri smellur dýrið á stað og hægri smellur lætur það ráðast á óvin.",
+    "body": "Dýr tekur ekki við skipunum fyrr en frá stigi {gc_tiere_leash_cmd_level} ([[gc.tiere.leash_cmd_level|lágmarksstig]]); eftir hverja skipun kemur [[gc.tiere.leash_cmd_cooldown|skipanahlé]] í allt að {gc_tiere_leash_cmd_cooldown}. Á meðan þú heldur í taum þess sýnir ábendingin á dýrinu hvort það er tilbúið.\n\n- Vinstri smellur: dýrið gengur á staðinn sem þú miðar á, í mesta lagi eins langt og taumurinn leyfir því að ganga laust, og bíður þar. Það lætur ekkert trufla sig á leiðinni.\n- Hægri smellur: dýrið ræðst á skotmarkið sem þú horfir á ef það er óvinur (engir spilarar, engin tamin dýr), í mesta lagi {gc_tiere_leash_chase} frá dýrinu og innan seilingar taumsins. Það berst þar til óvinurinn er dauður eða kominn lengra í burtu.\n\nMeð [[gc.tiere.whistle|dýraflautu]] gilda skipanirnar fyrir öll dýrin þín í nágrenninu. Ung dýr ráðast aðeins á meðan kveikt er á [[gc.tierarten.species_young_fight|Ung dýr berjast]] (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Binda",
+    "short": "E á staur, girðingu eða vegg bindur dýrið í taumnum þar; taumurinn hangir þá á byggingarhlutanum sem hnúður.",
+    "body": "Með tauminn í hendi bindur E á hlutinn dýr hans; án taums í hendi öll dýrin í taumum þínum innan seilingar. Dýrið helst innan sviðs taumsins síns og heldur [[gc.tiere.leashbonus|taumabónusnum]]. Taumhnúðurinn tapar endingu aðeins af beinum skaða, fjórðungi hans, og má gera við hann með hamrinum; ef honum er eytt er dýrið laust og slitni taumurinn liggur á jörðinni.\n\nTaktu tauminn aftur með E á hnúðinn eða, með tauminn í hendi, með E á bundna dýrið; ef nokkur dýr hanga á hlutnum birtist val. Taumurinn fer í opið pláss í [[gc.tiere.leashbar|taumastikunni]], eða á flýtistikuna ef enginn taumur þar heldur dýri enn.",
+    "aliases": [
+      "taumhnúður"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Taumastika",
+    "short": "Fimm aukapláss hægra megin við flýtistikuna fyrir tauma og flautur; Alt+1 til Alt+5 taka þá í hönd.",
+    "body": "Plássin opnast með [[gc.tiere.care|Dýraumönnun]] á stigum 1, 20, 40, 60 og 75; ef slökkt er á Dýraumönnun eru öll opin. Taumar og flautur passa í hvert pláss en virka aðeins í opnum: þar heldur taumur dýri sínu, og Alt+númer tekur tauminn eða flautuna í hönd. Ásamt taumnum eina á flýtistikunni geturðu leitt allt að sex dýr.\n\n- Taum sem heldur dýri er ekki hægt að setja í læst pláss. Ef Dýraumönnun þín lækkar helst taumurinn í plássi sínu, en dýr hans er laust.\n- Taumar teknir af staur fara aðeins í opin pláss.\n- Þegar þú deyrð fer stikan í gröfina þína. Þegar þú rænir gröfina fer hver hlutur aftur í sitt gamla pláss; það sem liggur þar núna færist í eignaskrána þína.\n\nDragðu tauma inn og út á eignaskrárskjánum; vinnustöðin gerir við þá þar líka. Í eignaskránni geturðu dregið stikuna á brúninni, og birtingin í leiknum færist með; tvísmellur á brúnina setur hana aftur.",
+    "aliases": [
+      "taumastika",
+      "taumapláss"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Dýraflauta",
+    "short": "Með flautu í hendi gilda vinstri og hægri smellur fyrir öll dýrin þín í nágrenninu í einu.",
+    "body": "Til eru fjórar flautur: fínviður við [[valheim.station.workbench|vinnustöðina]], járn, [[gc.walkuerentransport.whistle|valkyrjuflautan]] (aðeins með valkyrjuflutningnum) og eldjárn í [[valheim.station.forge|smiðjunni]]. Flautið nær til dýranna í taumum þínum og allra [[gc.tiere.owner|þinna eigin dýra]] innan drægni: fínviður 20 m, járn 30 m, valkyrjuflauta 40 m, eldjárn 50 m. Vinstri smellur sendir þau að skotmarkinu, dreifð í hring í kringum það; dýr án taums verða þar eftir. Hægri smellur lætur þau öll ráðast á; eftir það halda þau áfram eins og áður. Reglurnar um [[gc.tiere.commands|skipanir]] gilda fyrir hvert dýr; bundin dýr og dýr með knapa hlusta ekki.\n\n- [[gc.tiere.leash_cmd_cooldown|Skipanahléið]] styttist: fínviður −5 %, járn −20 %, valkyrjuflauta −35 %, eldjárn −50 %.\n- Hvert dýr sem hlýðir er hraðara í 5 s (+3 % til +25 %) og taumur þess verður ekki fyrir skaða á meðan. [[gc.tiere.magic|Álög]] flautunnar hafa aðeins áhrif á dýr í taumi.\n- Eftir hvert flaut er flautan læst í 5 s.\n\nFlautur virka af flýtistikunni og úr opnum plássum á [[gc.tiere.leashbar|taumastikunni]]. Dýraflautur: {gc_tiere_leash_whistles}; þær krefjast þess að kveikt sé á taumum.",
+    "aliases": [
+      "dýraflauta",
+      "dýraflautur",
+      "flauta",
+      "flautur",
+      "flaut"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Ung dýr í taumi",
+    "short": "Gríslingur, Úlfhvolpur, Luxakálfur, Hænuungi, Askgrísungi og Elgskálfur má taka í tauminn, binda og klappa.",
+    "body": "Valheim leyfir það ekki fyrir ung dýr; með þessu modi elta þau í taumnum eins og fullorðnu dýrin, með helming [[gc.tiere.leashload|álags á taum]]. Ef ungt dýr vex upp í taumnum eða við staur helst fullorðna dýrið á honum, nafn þess meðtalið. Þau ráðast aðeins á með [[gc.tierarten.species_young_fight|Ung dýr berjast]] úr GC_Tierarten; annars neita þau árásarskipunum.",
+    "aliases": [
+      "ungt dýr",
+      "ung dýr"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Ræktunarstig",
+    "short": "Stig tamins dýrs (Lvl á eftir nafninu) úr ræktun og bardagareynslu; það gerir dýrið sterkara til frambúðar.",
+    "body": "Ungt dýr fær tilviljunarkennt stig milli ¾ af meðaltali foreldra sinna og stigs hærra foreldrisins, auk allt að 25 stiga af [[gc.tiere.care|Dýraumönnun]] ræktandans (öll 25 frá Dýraumönnun 75). Ræktandinn er sá sem móðirin át síðast mat frá, sleppt eða tekinn upp; hann þarf ekki að vera viðstaddur við fæðinguna. Fyrir egg er stigið þegar geymt í egginu, og egg með ólík stig hrúgast ekki.\n\n- Fyrir hver 10 stig hefur dýr til frambúðar +4 % lífskraft, +2 % skaða, +1 % hraða og örlítið meiri lækningu, jafnvel án spilara í nágrenninu.\n- Stigið heldur áfram að hækka með [[gc.tiere.animalxp|dýrareynslu]], upp að hámarkinu 150 eða, með [[gc.tierarten.maxlevel|GC_Tierarten]], hámarki tegundarinnar.\n- Makinn er næsta tamda dýr af tegundinni, með [[gc.futterfolge.partner|GC_Futterfolge]] best fóðraði makinn.\n- Til prófunar stillir `gc_tierstufe` (stjórnborð, með devcommands) stig dýrsins undir miðpunktinum.",
+    "aliases": [
+      "ræktunarstig",
+      "dýrastig"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Dýrareynsla",
+    "short": "Tamin dýr fá reynslu í bardaga og hækka í stigi; það er sama stig og úr ræktun.",
+    "body": "Hver árás sem hittir óvin gefur 1 reynslu, dráp bætir við {gc_tiere_care_xp_kill} sinnum stigi fórnarlambsins (engin stjarna 1, ein stjarna 2, tvær stjörnur 3). Aðeins skrímsli og villt dýr telja, ekki þjálfunarbrúður. Eitt stig kostar jafn mikið og vopnahæfni Valheim ([[valheim.skill.overview|hæfni]]) (1 á stigi 1, 178 á 50, 501 á 100, 920 á 150), og dýr læra {gc_tiere_care_xp_factor} af þeim hraða; heimsstilling Valheim fyrir hæfni gildir líka.\n\nVið stigshækkun birtist „Lvl X!“ yfir dýrinu, og Alt+E sýnir framvinduna. Blekkingar Loka senda reynslu sína til raunverulega dýrsins, kallaðar verur fá enga. Núna {gc_tiere_care_xp}; dýrareynsla þarf [[gc.tiere.care|Dýraumönnun]].",
+    "aliases": [
+      "dýrareynsla"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Hnakkar",
+    "short": "Reið með taumi og, með EpicLoot, töfraðir hnakkar sem hafa áhrif á reiðskjóta og knapa meðan riðið er.",
+    "body": "Ef þú ríður dýrinu þínu í taumi helst taumurinn á og [[gc.tiere.leashbonus|taumabónusinn]] heldur áfram að virka; meðan þú situr í hnakknum togar taumurinn ekki, slitnar ekki og tekur ekki við skipunum. Ef einhver annar ríður því er taumurinn fjarlægður.\n\nMeð EpicLoot draga hnakkar Luxa og Asksvíns og [[gc.tierarten.bearsaddle|bjarnarhnakkarnir]] bardagaáhrif flautnanna (án ljóma og árásarhraða) auk eigin áhrifa fyrir [[valheim.stat.stamina|þol]] reiðskjótans. Meðan [[valheim.skill.ride|riðið er]] virka hraði, lífskraftur, vörn og þol á reiðskjótann, skaði, frumefni, lífsþjófnaður og rot á högg þín. Þegar þú sest í hnakkinn færist hnakkhluturinn með töfrum sínum inn í dýrið og kemur til baka þegar hnakkurinn fellur. Hnakkar falla líka sem herfang (0,5 % á hverja veru), og til eru [[gc.tiere.unique|einstakir hnakkar]].",
+    "aliases": [
+      "hnakkur",
+      "hnakkar"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Töfraðir taumar, flautur og hnakkar",
+    "short": "Með EpicLoot má töfra tauma, dýraflautur og hnakka; þeir draga eigin dýraáhrif í stað vopnaáhrifa.",
+    "body": "Allar leiðir EpicLoot gilda: töfrun, efling, afgaldrun, fórn, rúnir og raufar. Sem herfang fellur taumur lífvæðisins með 1 % á hverja veru, á Engjum og í Svartiskógi mest í flokknum epic.\n\n- Taumar: áhrif fyrir tauminn (seilingu, endingu, [[gc.tiere.leashload|álag á taum]] …), fyrir dýrið (skaða, lífskraft, hraða, frumefnabit, [[gc.tiere.obedience|Hlýðni]], [[gc.tiere.revive|Endurkomu]] …) og fyrir þig. Þeir virka meðan taumurinn virkar og dýr hangir á honum; við hnúð aðeins Óbrjótanlegt og ending.\n- [[gc.tiere.whistle|Flautur]]: aðeins bardagaáhrif fyrir dýr, í 5 s á hvert dýr sem hlýðir flautunni.\n- [[gc.tiere.saddle|Hnakkar]]: aðeins meðan riðið er.\n- Skaði og árásarhraði frá stigi, taumi, töfrum og Sálarsteini leggjast saman. Lækning liggur niðri í bardaga, aðeins Lífsþjófnaður virkar áfram. Frumefnavörn virkar mest með 75 %.\n\nSjaldgæf áhrif bera eigin fastan stjörnukvarða: ★ Eldbit, Frostbit, Eiturbit, Bit helgs krafts, Þrumuskellur, Lífsþjófnaður, Blekkingarhula, Fælni, Reiði Fenris og Gullnir burstar; ★★ Staðfastur; ★★★ Endurkoma og Óbrjótanlegt. Án EpicLoot haldast töfrar geymdir en gera ekkert.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Einstakir hlutir",
+    "short": "Goðsagnakenndir, mýtískir og fornir taumar, flautur og hnakkar með föstum sérstökum áhrifum, aðeins með EpicLoot.",
+    "body": "Hver hlutur ber nafn úr norrænni goðafræði, eins og Gleipnir, Hilling Loka eða Gjallarhorn, og föst áhrif, mörg þeirra hvergi annars staðar. EpicLoot velur hann sem herfang eða við töfrun aðeins eftir að þú hefur sigrað yfirmann hans, og aðeins á tauma eða flautu sem er að minnsta kosti jafn góð og yfirmaðurinn krefst, eða á samsvarandi hnakk. Tegundartaumar virka aðeins á tegund sína, sá fyrir birni aðeins meðan [[gc.tierarten.species_tame_bjorn|birnir eru temjanlegir]].\n\nTil prófunar setur stjórnborðsskipunin `gc_einzigartig` (með devcommands) hlut í eignaskrána þína, til dæmis `gc_einzigartig gleipnir 4` fyrir gæði 4; án raka telur hún upp alla hluti.",
+    "aliases": [
+      "tegundartaumur"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Hlýðni",
+    "short": "EpicLoot áhrif taums: meðan þú hreyfir þig gengur dýrið með þér og truflast síður.",
+    "body": "Við 100 % ræðst dýrið á engan á leiðinni. Undir því er líklegra að það ráðist á nálæga óvini en fjarlæga: líkurnar eru (100 % − Hlýðni) × {gc_tiere_leash_chase} ÷ fjarlægð, dregnar upp á nýtt á 2 s fresti. Meðan þú gengur lætur það líka mat liggja með líkunum sem hlýðni þess segir til um. Þegar þú stendur kyrr berst það eðlilega, og það fylgir alltaf árásarskipun.",
+    "aliases": [
+      "Hlýðni"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Endurkoma",
+    "short": "Sjaldgæf EpicLoot áhrif taums: banvænt högg drepur ekki dýrið, það fellur aðeins meðvitundarlaust um stund.",
+    "body": "Meðan dýrið er meðvitundarlaust er það ósýnilegt, hreyfingarlaust, óskaddanlegt og ekkert skotmark fyrir óvini; ekki er hægt að ríða því eða taka það í tauminn þá. Á eftir stendur það upp með fullan lífskraft, en taumurinn er fjarlægður. Taktu það í tauminn aftur og Endurkoma virkar aftur. Áhrifin dragast aðeins upp frá goðsagnakenndu, og því betra sem sjaldgæfið er, því styttra er meðvitundarleysið.",
+    "aliases": [
+      "meðvitundarlaust"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Blekkingar Loka",
+    "short": "Mýtíski taumurinn Hilling Loka kallar fram eina eða tvær blekkingar dýrsins sem berjast með (aðeins með EpicLoot).",
+    "body": "EpicLoot dregur hversu margar þær eru einu sinni þegar taumurinn er búinn til. Blekking er afrit af dýrinu með sömu stjörnur og sama nafn; hún fylgir þér og berst með dýragildum taumsins, sleppir engu, étur hvorki né ræktar og ekki er hægt að taka hana í tauminn eða skipa henni. Reynsla hennar fer til raunverulega dýrsins.\n\nDrepin blekking kemur sjálf aftur eftir {gc_tiere_leash_loki} meðan dýrið er í taumnum. Tíminn heldur áfram að líða í taumnum jafnvel þótt þú takir dýrið aftur í tauminn; Loki segir þér hversu lengi það tekur þegar þú tekur dýrið í tauminn og þegar blekking deyr. Ef taumurinn er fjarlægður, bundinn eða lagður frá hverfa blekkingarnar.",
+    "aliases": [
+      "Blekkingar Loka",
+      "Blekking Loka"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Skipanir frá dýrastigi",
+    "short": "Dýr tekur aðeins við smellaskipunum frá taumum og flautum frá þessu stigi; núna frá {gc_tiere_leash_cmd_level}.",
+    "body": "Þetta er [[gc.tiere.breedlevel|ræktunarstigið]] sem sést sem Lvl á eftir nafninu. Ræktuð dýr erfa það; nýtamin hafa 0 og hækka aðeins með [[gc.tiere.animalxp|dýrareynslu]] í bardaga. Mörkin gilda aðeins meðan kveikt er á [[gc.tiere.care|Dýraumönnun]]; hafnað skipun hefur ekkert hlé."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Skipanahlé",
+    "short": "Eftir skipun bíður dýr í allt að {gc_tiere_leash_cmd_cooldown} áður en það tekur þá næstu.",
+    "body": "Hléið er geymt í dýrinu, svo það gildir líka eftir að það er tekið í tauminn aftur og fyrir aðra spilara. Það er 1 % styttra fyrir hver 2 stig dýrsins, frá stigi 200 er ekkert hlé. [[gc.tiere.whistle|Dýraflauta]] styttir það enn frekar, frá −5 % (Fínviður) til −50 % (Eldjárn).",
+    "aliases": [
+      "skipanahlé"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Ending tauma",
+    "short": "Grunnending tauma: taumur úr Dádýrafeldi hefur {gc_tiere_leash_durability}, hver betri margfeldi af því.",
+    "body": "Tröllaleður ×2, Úlfapels ×3, Luxafeldur ×4, Hreisturfeldur ×5, Asksvínsleður ×6, Elgfeldur ×8. Hvert [[valheim.item.quality|gæða]]stig bætir við helmingi grunnendingar, svo gæði 4 hafa 2,5 sinnum meira. Aðeins ofteygður taumur ([[gc.tiere.length|lengd taums]]) eða hnúður sem er sleginn beint missir endingu; [[valheim.station.workbench|vinnustöðin]] gerir við tauma, hamarinn gerir við hnúða."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Hik við að leggja af stað",
+    "short": "Þegar þú byrjar að ganga hikar dýr í taumi stutta stund áður en það fylgir: allt að {gc_tiere_care_delay}, eftir stigi þess.",
+    "body": "Töfin er dregin upp á nýtt í hvert skipti; á meðan heldur dýrið áfram að ráfa og taumurinn togar eins og venjulega. Því hærra sem [[gc.tiere.breedlevel|stig]] dýrsins er, því styttra hikar það; frá stigi {gc_tiere_care_delay_level} fylgir það strax. Ný töf kemur aðeins eftir að þú hefur staðið kyrr smástund. Án Dýraumönnunar hikar ekkert dýr."
+  },
+  "gc.tiere.ride": {
+    "title": "Bardagi á baki",
+    "short": "Vinstri, hægri og miðjusmellur láta reiðskjótann ráðast, A/D snýr honum á staðnum. Núna {gc_tiere_ride}.",
+    "body": "Á luxa, asksvíni, birni og [[gc.tierarten.unbjorn|Argnár]]: **vinstri smellur** er létt árás, **hægri smellur** þung, **miðjuhnappur músar** þriðja, á óvininn sem þú horfir á, annars þangað sem þú horfir. Björn og Argnár bíta, stökkva með skelli og slá með klónum, luxinn bítur og stappar (hann hefur enga þriðju árás), asksvínið bítur, stekkur á og skallar. Hver árás hefur niðurkólnun dýrsins og kostar þol reiðskjótans: létt {gc_tiere_ride_stamina}, þung {gc_tiere_ride_stamina_heavy} af 240. Hnakkurinn Hildisvíni (stríðsreiðskjóti) ræðst án þols og er tilbúinn aftur tvöfalt hraðar.\n\n**A/D** snýr reiðskjótanum á staðnum þegar hann stendur og stýrir honum á hreyfingu; W, S og að hlaupa haldast eins og í Valheim; niðurstíg aðeins með E, músarhnappar, hopp og að víkja kasta þér ekki lengur af baki. Á baki eru björn og Argnár {gc_tiere_ride_bear_speed} % hraðari og snúa sér {gc_tiere_ride_bear_turn} sinnum hraðar; luxinn er áfram tregur.\n\nSlökkt: eins og í Valheim, vinstri smellur, miðjuhnappur músar, hopp og að víkja stíga þig af baki og hægri músarhnappur snýr dýrinu.",
+    "aliases": [
+      "bardagi á baki",
+      "bardagi á reiðskjóta"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Fóðurtrog",
+    "short": "Hluti af GC_Tiere: fóðurtrog í þremur stærðum fyrir dýramat sem svöng dýr éta úr og fyllast á úr kistum.",
+    "body": "[[gc.futtertrog.trough|Fóðurtrog]] er kista eingöngu fyrir dýramat. Svöng dýr í grenndinni éta úr því eins og maturinn lægi á jörðinni, bæði tamin dýr og villt dýr sem verið er að temja ([[valheim.tame.taming|tamning]]). Matur á jörðinni gengur fyrir. Trog fyllist aftur með sama mat úr [[gc.futtertrog.refill|kistum í grenndinni]].\n\nMeð [[gc.tiere|GC_Tiere]] fær sá sem lagði matinn í reynsluna fyrir fóðrun ([[gc.tiere.care|Dýraumönnun]]); með [[gc.futterfolge|GC_Futterfolge]] gildir röð þess líka við troginu; með [[gc.tierarten|GC_Tierarten]] éta björn, nykur, dádýr, héri og selur líka úr því.\n\nAllt eru þetta [[gc.serverrules|netþjónareglur]]. Fóðurtrogin tilheyra [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|stig]] 5 „GC“) og hægt er að slökkva á þeim þar sérstaklega; netþjónninn og allir leikmenn þurfa modið.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Fóðurtrog",
+    "short": "Kista eingöngu fyrir dýramat sem svöng dýr éta úr: lítið og meðal 2 raufar hvort, stórt 4 raufar.",
+    "body": "Þú byggir það með hamrinum undir húsgögnum við [[valheim.station.workbench|vinnustöðina]]. E opnar það eins og kistu. Aðeins það sem eitthvert dýr étur passar í það: kjöt, fiskur, ber, sveppir, grænmeti, fræ, hunang og svo framvegis; það hafnar öllu öðru, líka þegar öllu er staflað og með sjálfvirkri stöflun ValheimPlus.\n\n**Stærðir:** Lítil dýr ná aðeins í litla troginu, meðalstór dýr líka í meðaltroginu, stór dýr í öll ([[gc.futtertrog.sizematch]]).\n- lítið, viðarjata yfir trogi: fyrir öll dýr; 10 viður, 2 raufar\n- meðal, hálf tunna með koparhringjum á fleygum: fyrir meðalstór og stór dýr; 10 fínviður, 3 kopar, 2 raufar\n- stórt, tvær hálfar tunnur með járnhringjum á trébukkum: aðeins fyrir stór dýr; 10 fínviður, 4 bronsnaglar, 4 raufar\n\n**Að éta:** Svangt dýr sem finnur engan mat á jörðinni leitar að næsta trogi innan sviðs síns ([[gc.futtertrog.search]]) sem inniheldur eitthvað sem það étur og sem leið liggur að. Það gengur þangað, étur einn hlut og er mett alveg eins og af mat af jörðinni: tamning, pörun og [[valheim.tame.breeding|ræktun]] virka eins og venjulega. Það étur ekki læsta hluti ([[gc.schloesser.itemlock|lásar]]) og á meðan einhver hefur troginu opið bíður það. Dýr í [[gc.tiere.leash|taumi]] eða við [[gc.tiere.post|staur]] fara aðeins að trogum sem þau ná til þar.\n\n**Fjölspilun:** Hlutinn er alltaf tekinn af þeim leik sem á troginu á þeirri stundu og aðeins þá étur dýrið; þannig tvöfaldast ekkert og ekkert týnist.",
+    "aliases": [
+      "fóðurtrog",
+      "fóðurtrogin",
+      "Lítið fóðurtrog",
+      "Meðal fóðurtrog",
+      "Stórt fóðurtrog"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Fóðurtrog",
+    "short": "Netþjónaregla fyrir fóðurtrogin, núna {gc_futtertrog_enabled}. Slökkt: ekki lengur hægt að byggja, núverandi trog eru venjulegar kistur.",
+    "body": "Ef þessi [[gc.serverrules|netþjónaregla]] er slökkt hverfa öll [[gc.futtertrog.trough|fóðurtrog]] úr hamrinum. Trog sem þegar hafa verið byggð standa áfram og halda innihaldi sínu, en þau eru venjulegar kistur: dýr éta ekki úr þeim, ekkert fyllist á og allt passar í þau.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "Stærð dýrs passar við trogið",
+    "short": "Netþjónaregla, núna {gc_futtertrog_sizematch}: dýr étur við fóðurtrog af sinni stærð og öll minni.",
+    "body": "Á meðan þessi [[gc.serverrules|netþjónaregla]] er kveikt nær ekki hvert dýr í hvert [[gc.futtertrog.trough|fóðurtrog]]: það étur við trog af sinni stærð og við öll minni.\\n- **lítil dýr** aðeins við litla troginu: hænur, héri, nykur og öll ungviði þar til þau eru fullvaxin (ungar, grísir, hvolpar, luxakálfar, bjarnarhúnar)\\n- **meðalstór dýr** við litla og meðal troginu: göltur, úlfar, dádýr, selir\\n- **stór dýr** við öll þrjú: luxar, asksvín, birnir, Vile\\n\\nDýr úr öðrum modum eru flokkuð eftir líkamsstærð. Á meðan reglan er slökkt étur hvert dýr við hvert trog.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Sjónsvið dýranna",
+    "short": "Hversu langt svangt dýr sér fóðurtrog: {gc_futtertrog_search} af sviði Valheims fyrir mat.",
+    "body": "Í Valheim leitar hvert dýr að mat innan síns eigin sviðs, á 10 sekúndna fresti á meðan það er svangt. Við 1 sér það [[gc.futtertrog.trough|fóðurtrog]] jafn langt og mat á jörðinni; meira lætur það finna trog sem eru fjær. Með [[gc.futterfolge.enabled|fóðurröðinni]] bætist svið hennar við fyrir tamin dýr og röð hennar gildir líka við troginu: dýr af sömu tegund með hærri stöðu sem ná til trogsins fá einn hlut hvert fyrst. Dádýr, héri og selur með [[gc.tierarten|GC_Tierarten]] leita innan 10 m sinnum þetta gildi. Leið verður alltaf að liggja þangað. Þessi stilling er [[gc.serverrules|netþjónaregla]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Fyllt á úr kistum",
+    "short": "Trog fyllast á með sama mat á 10 sekúndna fresti úr kistum innan {gc_futtertrog_refillrange}. Núna {gc_futtertrog_refill}.",
+    "body": "Hver rauf [[gc.futtertrog.trough|fóðurtrogs]] man matinn sinn. Þegar dýr éta hana tóma fyllist hún aftur með nákvæmlega þeim mat þar til stafninn er fullur, úr kistum innan sviðs ([[gc.futtertrog.refillrange]]), þeirri næstu fyrst. Ef þú tekur sjálfur allt úr rauf gleymir hún matnum sínum; ef þú leggur eitthvað annað í hana man hún það.\n\nÓsnert eru læstir hlutir ([[gc.schloesser.itemlock|lásar]]), kistur með [[gc.schloesser.chestlock|sjálfvirka læsingu]], kistur sem einhver hefur opnar, önnur trog, kerrur og skip, einkakistur annarra leikmanna og kistur á verndarsvæðum þar sem smiður trogsins hefur engan aðgang. Fóðrunin telst til þess sem síðast lagði þá tegund í, annars til smiðsins ([[gc.tiere.care|Dýraumönnun]]). Þessi stilling er [[gc.serverrules|netþjónaregla]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Svið kistna",
+    "short": "Trog fyllast á úr kistum allt að {gc_futtertrog_refillrange} í kringum þau.",
+    "body": "Þessi [[gc.serverrules|netþjónaregla]] gildir um [[gc.futtertrog.refill|áfyllingu]] allra fóðurtroga, mælt frá miðju þeirra að kistunni, frá 2 til 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Eitt verður eftir í kistunni",
+    "short": "Áfylling skilur eftir einn hlut af hverri tegund í hverri kistu. Núna {gc_futtertrog_keepone}.",
+    "body": "Þannig veit kistan áfram hvað á heima í henni og þegar öllu er staflað og raðað setur það tegundina aftur þangað, eins og [[gc.kisten.keepone|eitt stykki verður eftir í kistunni]] í GC_Kisten. Læstur hlutur af þeirri tegund telst sem þessi eini. Þessi stilling er [[gc.serverrules|netþjónaregla]] fyrir [[gc.futtertrog.refill|áfyllingu]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Eigendur dýra",
+    "short": "Hvert tamið dýr tilheyrir einum spilara; taumur, flauta og sálarsteinn virka aðeins á þín dýr og gildisins.",
+    "body": "Dýr tilheyrir þeim sem átti matinn sem tamdi það, afkvæmi tilheyrir ræktandanum. Allir mega gefa því að éta og klappa því og vinna sér þannig inn væntumþykju, í mesta lagi 100 á hvern spilara og dýr.\n\n- Fóðrun gefur 5, klapp 10, með hléunum úr [[gc.tiere.care|Dýraumönnun]].\n- Við 100 tilheyrir dýrið nýja vininum. Þegar eigandinn sinnir því minnkar væntumþykjan hjá öllum öðrum.\n- Á meðan eigandinn er ótengdur breytist ekkert. Félagar í gildi eigandans mega nota dýrið en taka það aldrei yfir.\n- Ekki er hægt að vinna til sín dýr með [[gc.seelenstein|sálarstein]]; það tilheyrir þeim sem kallar það fram.\n- Alt+Shift+E á þínu eigin dýri gefur það spilaranum við hliðina á þér.\n\nEigandinn sést á dýrinu, Alt+E sýnir væntumþykjuna. /gc_tiere í spjallinu listar upp dýrin þín. Eigendur dýra: {gc_tiere_owner}.",
+    "aliases": [
+      "Eigendur dýra"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

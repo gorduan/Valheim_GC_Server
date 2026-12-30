@@ -1,0 +1,41 @@
+{
+  "$locale": "tr",
+  "gc.blitzspule": {
+    "title": "Yıldırım bobinleri",
+    "short": "Yok edicinin yanındaki üç bobine kadar, yıldırımını saptırır ve yok edilen eşyaların üretim malzemelerini geri verir.",
+    "body": "Yok edici, içinde duran her şeyi bir yıldırım çarpmasıyla yok eder. Yok edicinin yanına çekiçle, Atölye sekmesinden, [[valheim.station.forge|ocağın]] başında yıldırım bobinleri inşa edersen, [[gc.blitzspule.chain|bobin zincirinin]] her basamağı yıldırım hasarının üçte birini üstlenir ve üçü birlikte olunca yıldırım artık hiçbir şeye isabet etmez. Aynı zamanda Yok edici üretim malzemelerinin bir kısmını [[gc.blitzspule.recycling|geri verir]]; zincir ne kadar uzunsa o kadar çok, EpicLoot kurban ürünleri de dahil.\n\nI. bobin için Moder'den bir Ejderha gözyaşı ([[valheim.biome.mountain]]), II. bobin için bir Kraliçe eşyası ([[valheim.biome.mistlands]]) ve III. bobin için Kall Dehşetsaçan'dan Kurbanlık Kan ([[valheim.biome.deepnorth]]) gerekir. Mod, GC Server'ın bir parçasıdır ([[gc.kern.stufe|seviye]] 4 “GC hafif”) ve sunucunun ve tüm oyuncuların buna ihtiyacı vardır.",
+    "aliases": [
+      "Yıldırım bobini",
+      "Yıldırım bobinleri"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Yıldırım bobinleri",
+    "short": "Sunucu kuralı: yıldırım bobinleri inşa edilebilir ve çalışır. Kapalı: artık inşa edilemez, mevcut bobinler kalır ama bir işe yaramaz.",
+    "body": "Bu [[gc.serverrules|sunucu kuralı]] {gc_blitzspule_enabled}; bobinlerin ne yaptığı [[gc.blitzspule]] altında açıklanır. Sunucu aşağıdaki değerleri de belirler:\n\n- Menzil: {gc_blitzspule_range}, bir bobin Yok edicinin bu kadar yakınında durmalıdır\n- Geri verilen üretim malzemeleri, I. bobinle, I ve II ile ve üçüyle sırasıyla: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} ve {gc_blitzspule_rate3}\n- EpicLoot kurban ürünlerinin en az ve en çok kısmı: {gc_blitzspule_epicmin} ve {gc_blitzspule_epicmax}; bu satırlar yalnızca EpicLoot ile görünür",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Bobin zinciri",
+    "short": "Yalnızca I. bobinden başlayan kesintisiz zincir çalışır: I, I+II veya I+II+III; en yüksek basamak etkiyi belirler.",
+    "body": "Bir bobin, Yok ediciden en fazla {gc_blitzspule_range} uzaktaysa ona aittir. II. bobin yalnızca I. bobinin durduğu yere, III. bobin yalnızca I ve II ile birlikte inşa edilebilir, aynı basamaktan ikinci bir bobin ise hiç inşa edilemez. Bir bobini yıkarsan, üstündeki bobinler boşluk yeniden kapanana kadar çalışmaz.\n\nZincirin her basamağı yıldırım hasarının üçte birini üstlenir ve en yüksek basamak [[gc.blitzspule.recycling|geri verilenleri]] belirler. Bobinlerin kendileri yıldırım veya ateş hasarı almaz.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Yok edicide geri verme",
+    "short": "Yıldırım bobinleriyle Yok edici, üretim malzemelerinin bir kısmını geri verir; EpicLoot kurban ürünlerini de.",
+    "body": "Tariflerin malzemelerini geri alırsın, normal kaliteye kadar olan geliştirmelerinkiler dahil, yığınlar için orantılı olarak: I. bobinle {gc_blitzspule_rate1}, I ve II ile {gc_blitzspule_rate2}, üçüyle {gc_blitzspule_rate3}; tüm yük üzerinden tür başına aşağı yuvarlanır. EpicLoot eşyaları ayrıca kurban ürünlerinin rastgele {gc_blitzspule_epicmin} ile {gc_blitzspule_epicmax} arasında bir kısmını geri verir; II. bobin alt sınırı ortaya yükseltir, koldaki oyuncunun [[valheim.skill.crafting|Atölye]] yeteneği bunu orantılı olarak yapar ve üç bobinle ya da Atölye 100 ile üst sınır her zaman geçerlidir. Geri verilenler Yok edicinin içine düşer, sığmayanlar önüne düşer ve koldaki oyuncuya bir mesaj gelir.\n\nSeçeneklerden birini alan tarifler (örneğin Çiğ balık), normal kalitenin ötesindeki geliştirmeler için ve üretim maliyeti olmayan dünyalarda hiç üretim malzemesi geri gelmez.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

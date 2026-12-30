@@ -1,0 +1,16 @@
+{
+  "$locale": "es",
+  "gc.parade": {
+    "title": "Parada con desvío",
+    "short": "Una parada perfecta devuelve flechas, virotes y proyectiles sólidos, como piedras, a quien los lanzó.",
+    "body": "Si haces una [[valheim.combat.parry|parada]] a un proyectil y el [[valheim.combat.block|bloqueo]] aguanta, sale de ti un nuevo proyectil hacia donde estaba el lanzador en ese momento. No busca objetivo: quien esquiva no recibe el golpe. Se devuelven flechas y virotes, también las flechas de fuego, veneno y escarcha (configurable), y los proyectiles sólidos con daño puramente físico, como piedras y peñascos; las bolas de fuego y otra magia, nunca.\n\nEl mod forma parte de GC Server ([[gc.kern.stufe|nivel]] 4 “GC ligero”), y el servidor y todos los jugadores lo necesitan. Mientras está activo, cuenta con un 2 % por jefe para el modo automático del [[gc.kern.bossscale|progreso de jefes]].",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "La parada devuelve los proyectiles",
+    "short": "Regla del servidor: las paradas perfectas devuelven los proyectiles. Desactivado: las paradas funcionan como en Valheim.",
+    "body": "Esta [[gc.serverrules|regla del servidor]] está en {gc_parade_deflect}; cómo funciona el desvío se explica en [[gc.parade]]. El servidor también fija los valores siguientes:\n\n- También flechas y virotes: {gc_parade_deflect_arrows}. Activado, siempre se devuelven, incluidas las flechas de fuego, veneno y escarcha; desactivado, cuentan como cualquier otro proyectil.\n- Factor sobre el daño original del proyectil: {gc_parade_deflect_damage}"
+  }
+}

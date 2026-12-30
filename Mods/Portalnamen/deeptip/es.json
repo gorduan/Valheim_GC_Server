@@ -1,0 +1,22 @@
+{
+  "$locale": "es",
+  "gc.portalnamen": {
+    "title": "Nombres de portales",
+    "short": "Al renombrar un portal aparece a su lado una lista de nombres guardados; un clic renombra el portal.",
+    "body": "Cuando abres el cuadro de diálogo para renombrar un portal, aparece una lista en el borde derecho de la pantalla: tus propios nombres arriba y, debajo, la lista del servidor si el servidor tiene el mod. Un clic en un nombre renombra el portal al instante, “+ Guardar el nombre del campo” conserva el nombre que has escrito, y “×” elimina una entrada. Como los portales con el mismo nombre están conectados entre sí, así siempre aciertas con un nombre exacto.\n\nTu propia lista se queda en tu PC; la lista del servidor es igual para todos, y una [[gc.serverrules|regla del servidor]] decide quién puede editarla. El mod forma parte de GC Server ([[gc.kern.stufe|nivel]] 1 “Muy vanilla”).",
+    "aliases": [
+      "nombres de portales"
+    ],
+    "see": [
+      "gc.portalnamen.portalnames"
+    ]
+  },
+  "gc.portalnamen.portalnames": {
+    "title": "Activar y desactivar los nombres de portales",
+    "short": "Dos interruptores: tu propia lista de nombres al renombrar y la lista compartida del servidor.",
+    "body": "“Lista de nombres de portales” se aplica solo a ti y muestra la lista junto al cuadro de diálogo. Cuando “Un clic renombra al instante” está desactivado (ahora {gc_portalnamen_portalnames_click}), un clic solo escribe el nombre en el campo de entrada; tus nombres se guardan en `BepInEx/config/gorduan.gc_client.portalnames.txt`.\n\n“Lista del servidor de nombres de portales” es una [[gc.serverrules|regla del servidor]]: da a todos los jugadores la misma lista de hasta 200 nombres, guardada en el servidor por mundo. Debajo encontrarás quién puede editarla, solo los administradores o todos; verla y usarla pueden siempre todos.",
+    "see": [
+      "gc.portalnamen"
+    ]
+  }
+}

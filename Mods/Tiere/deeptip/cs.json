@@ -1,0 +1,328 @@
+{
+  "$locale": "cs",
+  "gc.tiere": {
+    "title": "Zvířata: vodítka, píšťaly, péče o zvířata, krmné žlaby",
+    "short": "GC mod pro ochočená zvířata: veď je na vodítku, velej jim kliknutím či píšťalou a posiluj je Péčí o zvířata.",
+    "body": "Ochočená zvířata vedeš na [[gc.tiere.leash|vodítku]], dáváš jim [[gc.tiere.commands|příkazy]] kliknutím nebo [[gc.tiere.whistle|zvířecí píšťalou]] a posiluješ je dovedností [[gc.tiere.care|Péče o zvířata]]. Vychovaná zvířata dostanou [[gc.tiere.breedlevel|úroveň chovu]], která dál roste díky [[gc.tiere.animalxp|zkušenostem zvířat]]. Odpočty nad zvířaty a vejci (do 20 m) ukazují, kdy se zvíře ochočí, narodí, dospěje nebo vylíhne.\n\n- Vodítka: {gc_tiere_leash}, Péče o zvířata: {gc_tiere_care}\n- [[gc.futtertrog|Krmné žlaby]] ve třech velikostech, ze kterých žerou hladová zvířata\n- S EpicLoot: [[gc.tiere.magic|očarování]] a [[gc.tiere.unique|jedinečné kusy]]\n- Na tom staví: [[gc.tierarten]], [[gc.walkuerentransport|Přeprava Valkýr]], [[gc.futterfolge|Pořadí krmení]], [[gc.zuchtgrenze|Hranice chovu]]\n\nVšechny hodnoty jsou [[gc.serverrules|pravidla serveru]]. [[gc.kern.stufe|Úroveň]] 5 „GC“; dokud jsou zapnutá vodítka nebo Péče o zvířata, přidává mod 5 % za každého bosse k [[gc.kern.bossscale|postupu bossů]].",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Cena portálu za zvířata",
+    "short": "Zvířata na vodítku stojí v portálu suroviny podle svého biomu; nyní {gc_tiere_leash_portal_cost}.",
+    "body": "U portálu okno ukáže celkovou cenu za všechna zvířata na tvých [[gc.tiere.leash|vodítkách]]; zaplatíš a projdeš, jen když zvolíš Ano. Pokud něco chybí, portál to vyjmenuje a zůstaneš na místě. Červeně zamčenými předměty se nikdy neplatí.\n\nZa každé zvíře, pokud server nenastaví jinak:\n\n- Louky (kanec, slepice, jelen, hastrman): 1 Tvrdý paroh\n- Černý les (medvěd): 1 Jádro Surtlinga\n- Hory (vlk): 1 Mrazivá žláza\n- Planiny (lox, Děs): 1 Černokov\n- Mlžné krajiny (zajíc): 1 Černé Jádro\n- Země Popelu (Asksvin): 1 Žhavé Jádro\n- Daleký sever (los, tuleň): 1 Zlatá\n\nMláďata, vchody do kobek a zvířata v kameni duše jsou zdarma.",
+    "aliases": [
+      "cena portálu"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Vodítka",
+    "short": "Vodítko v ruce, E na ochočené zvíře: jde s tebou na vodítku, sílí a plní příkazy kliknutím.",
+    "body": "Pro každý biom existuje jedno vodítko, vyrábí se u [[valheim.station.workbench|pracovního stolu]]: Jelení kůže, Trollí kůže, Vlčí kůže, Kůže z Loxe, Šupinatá kožešina, Kůže asksvina a Losí kůže, od Vlčí kůže s kovovými slitky. Vlož ho do rychlé lišty nebo [[gc.tiere.leashbar|lišty vodítek]] a vezmi ho do ruky jeho klávesou: E na ochočeném zvířeti ho přiváže nebo odváže, levé a pravé kliknutí dávají [[gc.tiere.commands|příkazy]]. Každé vodítko drží jedno zvíře a v rychlé liště drží zvíře jen jedno vodítko.\n\n- Zvířata na vodítku dostávají [[gc.tiere.leashbonus|bonus vodítka]].\n- Jak daleko smí zvíře a kdy se vodítko opotřebuje: [[gc.tiere.length|délka vodítka]] a [[gc.tiere.leashload|zátěž vodítka]].\n- Zvířata lze [[gc.tiere.post|uvázat]] ke kůlům, plotům a zdem; vodit na vodítku se dají i [[gc.tiere.young|mláďata]].\n- Zvíře jde s tebou portály i do kobek: {gc_tiere_leash_portal}.\n- Když na zvířeti na vodítku jedeš, vodítko zůstane.\n\nNyní {gc_tiere_leash}. Vypnuto: vodítka a píšťaly už nelze vyrábět a nic nedělají; stávající zůstanou zachována.",
+    "aliases": [
+      "vodítko",
+      "vodítka"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Péče o zvířata",
+    "short": "Nová dovednost: ochočená zvířata v tvém okolí zesílí, ochočování jde rychleji a mláďata zdědí víc. Nyní {gc_tiere_care}.",
+    "body": "Zkušenosti získáš za krmení jídlem, které jsi zahodil nebo natrhal ({gc_tiere_care_feed}, u každého zvířete každých {gc_tiere_care_feed_cd}), za pohlazení bez vodítka v ruce ({gc_tiere_care_pet}, u každého zvířete každých {gc_tiere_care_pet_cd}), za ochočování ({gc_tiere_care_tame}), chov ({gc_tiere_care_breed}) a když zvíře na tvém vodítku něco zabije ({gc_tiere_care_kill} za každou úroveň oběti).\n\nOchočená zvířata v okruhu {gc_tiere_care_radius} dostanou víc života, poškození, rychlosti a léčení a ochočování jde rychleji. Od úrovně 75 je to +20 % života, +10 % poškození, +5 % rychlosti, 5 života + 0,4 % za sekundu a trojnásobná rychlost ochočování. Počítá se hráč s nejvyšší péčí o zvířata; zvíře na vodítku dostane péči svého držitele. Seznam dovedností ukazuje tvé bonusy, Alt+E na ochočeném zvířeti ukáže jeho bonusy.\n\n- **Léčení** funguje jen mimo boj: když zvíře nemá cíl a 10 sekund nedostalo zásah ani nic nezasáhlo.\n- **Proti bossům** se všechny bonusy zvířete počítají jen z poloviny, pro poškození i obranu: úrovně, vodítko, očarování, Kámen duše a hvězdy nad dvě.\n\nPéče o zvířata navíc otevírá místa [[gc.tiere.leashbar|lišty vodítek]] a zvyšuje [[gc.tiere.breedlevel|úroveň chovu]] mláďat. Vypnuto: žádné zkušenosti, žádné bonusy a žádné úrovně chovu.",
+    "aliases": [
+      "Péče o zvířata"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Délka vodítka",
+    "short": "Každé vodítko má minimální a maximální délku; za ní se natahuje, opotřebovává a nakonec zvíře táhne s sebou.",
+    "body": "Když jdeš, zvíře drží minimální délku; když stojíš, volně se pohybuje kolem tebe až do 90 % maximální délky. Až do maximální délky nic nestojí [[valheim.item.durability|výdrž]], ani boj. Do 15 % za ní (hranice tahu) se vodítko natahuje a ztrácí výdrž za každých {gc_tiere_leash_interval} tolik, kolik má zvíře [[gc.tiere.leashload|zátěže vodítka]]. Za tím zvíře táhneš s sebou, ale jdeš jen poloviční rychlostí; pokud ho vodítko nemůže přitáhnout, například přes hlubokou hranu, vyklouzne ti {gc_tiere_leash_slip} za hranicí tahu z ruky.\n\n- Minimální a maximální délka sahají od 2 a 5 m (Jelení kůže) do 10 a 54,5 m (Losí kůže, [[valheim.item.quality|kvalita]] 4); popis je ukazuje jako délku.\n- Shift + kolečko myši zkracuje vodítko v ruce až na 1 m a všechna pásma se s ním zmenšují. Zkrácené se při škubání opotřebovává rychleji a při příkazech povoluje až do své běžné délky.\n- Když vodítko praskne, zvíře uteklo: neposlouchá nikoho, dokud ho znovu nechytíš jiným nebo opraveným vodítkem.",
+    "aliases": [
+      "délka vodítka",
+      "minimální délka",
+      "maximální délka",
+      "hranice tahu"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Zátěž vodítka",
+    "short": "Jak silně zvíře škube vodítkem: přetažené vodítko ztrácí tolik výdrže při každé kontrole.",
+    "body": "Závisí na velikosti, síle a váze zvířete: slepice 0,5, kanec 1, vlk 1,5, asksvin 2,5, los 3, lox 3,5, mláďata polovinu. S [[gc.tierarten|GC_Tierarten]]: hastrman a zajíc 0,5, jelen 1,5, tuleň 2, medvěd 3, Děs 3,5. Stojí výdrž, jen dokud je vodítko natažené za svou maximální délku ([[gc.tiere.length|délka vodítka]]), a to jednou za {gc_tiere_leash_interval}.\n\nZvířata z jiných modů mod odhaduje z jejich herních dat; admini mohou nastavit vlastní hodnoty v configu (`AnimalRules`). S EpicLoot snižuje očarování Zátěž vodítka hodnotu po krocích 0,5, nejvýše však až na 0,5.",
+    "aliases": [
+      "zátěž vodítka"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Bonus vodítka",
+    "short": "Zvířata na vodítku mají více života a poškození: od +10 % (Jelení kůže) do +120 % (Losí kůže, kvalita 4).",
+    "body": "Každé vodítko dává nejméně 1,25násobek předchozího a každá úroveň [[valheim.item.quality|kvality]] o něco víc; popis vodítka ukazuje hodnotu. Bonus platí, dokud zvíře visí na funkčním vodítku nebo je s ním [[gc.tiere.post|uvázáno]], a přičítá se k bonusům z [[gc.tiere.care|Péče o zvířata]]. Život roste jako skutečný maximální život a podíl aktuálního života zůstává stejný: nasazení vodítka tedy nelečí.",
+    "aliases": [
+      "bonus vodítka"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Příkazy vodítkem",
+    "short": "S vodítkem v ruce pošle levé kliknutí zvíře na místo a pravé kliknutí ho nechá zaútočit na nepřítele.",
+    "body": "Zvíře přijímá příkazy až od úrovně {gc_tiere_leash_cmd_level} ([[gc.tiere.leash_cmd_level|minimální úroveň]]); po každém příkazu následuje [[gc.tiere.leash_cmd_cooldown|pauza mezi příkazy]] až {gc_tiere_leash_cmd_cooldown}. Když držíš jeho vodítko, nápověda u zvířete ukazuje, zda je připraveno.\n\n- Levé kliknutí: zvíře dojde na místo, na které míříš, nejdále tam, kam ho vodítko volně pustí, a počká tam. Cestou se nenechá rozptylovat.\n- Pravé kliknutí: zvíře zaútočí na cíl, na který se díváš, pokud je to nepřítel (žádní hráči, žádná ochočená zvířata), nejvýše {gc_tiere_leash_chase} od zvířete a v dosahu vodítka. Bojuje, dokud nepřítel nezemře nebo se nevzdálí.\n\nS [[gc.tiere.whistle|zvířecí píšťalou]] platí příkazy pro všechna tvá zvířata poblíž. Mláďata útočí, jen když je zapnuto [[gc.tierarten.species_young_fight|Mláďata bojují]] (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Uvázání",
+    "short": "E na kůlu, plotu nebo zdi uváže tvé zvíře na vodítku; vodítko pak visí na stavebním dílu jako uzel.",
+    "body": "S vodítkem v ruce E na dílu uváže jeho zvíře, bez vodítka v ruce všechna tvá zvířata na vodítku v dosahu. Zvíře zůstane v okruhu svého vodítka a zachová si [[gc.tiere.leashbonus|bonus vodítka]]. Uzel vodítka ztrácí výdrž jen od přímého poškození, a to čtvrtinu, a lze ho opravit kladivem; pokud je zničen, je zvíře volné a rozbité vodítko leží na zemi.\n\nVodítko vezmeš zpět klávesou E na uzlu nebo, s vodítkem v ruce, klávesou E na uvázaném zvířeti; pokud na dílu visí více zvířat, objeví se výběr. Vodítko jde do volného místa [[gc.tiere.leashbar|lišty vodítek]] nebo do rychlé lišty, pokud tam ještě žádné vodítko nedrží zvíře.",
+    "aliases": [
+      "uzel vodítka"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Lišta vodítek",
+    "short": "Pět vlastních míst vpravo vedle rychlé lišty pro vodítka a píšťaly; Alt+1 až Alt+5 je vezme do ruky.",
+    "body": "Místa se otevírají s [[gc.tiere.care|Péčí o zvířata]] na úrovních 1, 20, 40, 60 a 75; je-li Péče o zvířata vypnutá, jsou otevřená všechna. Vodítka a píšťaly se vejdou do každého místa, ale fungují jen v otevřených: tam vodítko drží své zvíře a Alt+číslo vezme vodítko nebo píšťalu do ruky. Spolu s jedním vodítkem v rychlé liště tak vedeš až šest zvířat.\n\n- Vodítko se zvířetem nelze vložit do zamčeného místa. Když tvá Péče o zvířata klesne, vodítko zůstane na místě, ale jeho zvíře je volné.\n- Vodítka sundaná z kůlu jdou jen do otevřených míst.\n- Při smrti jde lišta s tebou do hrobu. Při vybrání hrobu se každý kus vrátí na své staré místo; co tam mezitím leží, přejde do inventáře.\n\nVodítka přetahuješ dovnitř a ven na obrazovce inventáře; pracovní stůl je tam opravuje také. V inventáři lze lištu přetáhnout za okraj a zobrazení ve hře se přesune s ní; dvojklik na okraj ji vrátí.",
+    "aliases": [
+      "lišta vodítek",
+      "místo pro vodítko"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Zvířecí píšťala",
+    "short": "S píšťalou v ruce platí levé a pravé kliknutí pro všechna tvá zvířata poblíž najednou.",
+    "body": "Existují čtyři píšťaly: z kvalitního dřeva u [[valheim.station.workbench|pracovního stolu]], železná, [[gc.walkuerentransport.whistle|valkýří píšťala]] (jen s přepravou Valkýr) a z ohňokovu v [[valheim.station.forge|kovárně]]. Píšťalu slyší zvířata na tvých vodítkách a všechna [[gc.tiere.owner|tvá vlastní zvířata]] v dosahu: kvalitní dřevo 20 m, železo 30 m, valkýří píšťala 40 m, ohňokov 50 m. Levé kliknutí je pošle k cíli, rozmístí je do kruhu kolem něj; zvířata bez vodítka tam zůstanou. Pravé kliknutí je všechna nechá zaútočit; potom pokračují jako předtím. Pro každé zvíře platí pravidla [[gc.tiere.commands|příkazů]]; uvázaná a osedlaná zvířata s jezdcem neposlouchají.\n\n- [[gc.tiere.leash_cmd_cooldown|Pauza mezi příkazy]] se zkracuje: kvalitní dřevo −5 %, železo −20 %, valkýří píšťala −35 %, ohňokov −50 %.\n- Každé zvíře, které poslechne, je na 5 s rychlejší (+3 % až +25 %) a jeho vodítko po tu dobu neutrpí žádné poškození. [[gc.tiere.magic|Očarování]] píšťaly působí jen na zvířata na vodítku.\n- Po každém zapískání je píšťala na 5 s zablokovaná.\n\nPíšťaly fungují z rychlé lišty i z otevřených míst [[gc.tiere.leashbar|lišty vodítek]]. Zvířecí píšťaly: {gc_tiere_leash_whistles}; vyžadují zapnutá vodítka.",
+    "aliases": [
+      "Zvířecí píšťala",
+      "Zvířecí píšťaly",
+      "píšťala",
+      "píšťaly",
+      "zapískání"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Mláďata na vodítku",
+    "short": "Selátko, Vlče, Loxí tele, Kuře, Mládě asksvina a Losí tele lze vodit na vodítku, uvázat a hladit.",
+    "body": "Valheim to u mláďat nedovoluje; s tímto modem jdou na vodítku jako dospělá zvířata, s polovinou [[gc.tiere.leashload|zátěže vodítka]]. Když mládě vyroste na vodítku nebo u kůlu, dospělé zvíře na něm zůstane, i se jménem. Útočí jen s [[gc.tierarten.species_young_fight|Mláďata bojují]] z GC_Tierarten; jinak příkaz k útoku odmítají.",
+    "aliases": [
+      "mládě",
+      "mláďata"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Úroveň chovu",
+    "short": "Úroveň ochočeného zvířete (úr. za jménem) z chovu a bojových zkušeností; trvale zvíře posiluje.",
+    "body": "Mládě dostane náhodnou úroveň mezi ¾ průměru svých rodičů a úrovní vyššího rodiče, plus až 25 úrovní z [[gc.tiere.care|Péče o zvířata]] svého chovatele (všech 25 od Péče o zvířata 75). Chovatel je ten, jehož jídlo matka naposledy snědla, pustěné na zem nebo natrhané; při narození tam být nemusí. U vajec je úroveň uložená už ve vejci, vejce různých úrovní se neskládají do jedné hromady.\n\n- Za každých 10 úrovní má zvíře trvale +4 % života, +2 % poškození, +1 % rychlosti a o něco více léčení, i bez hráčů poblíž.\n- Úroveň dál stoupá díky [[gc.tiere.animalxp|zkušenostem zvířat]], až po nejvyšší úroveň 150 nebo s [[gc.tierarten.maxlevel|GC_Tierarten]] úroveň jejich druhu.\n- Jako partner se počítá nejbližší ochočené zvíře druhu, s [[gc.futterfolge.partner|GC_Futterfolge]] nejlepší sytý partner.\n- Na zkoušku nastaví `gc_tierstufe` (konzole, s devcommands) úroveň zvířete pod zaměřovačem.",
+    "aliases": [
+      "úroveň chovu",
+      "úroveň zvířete"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Zkušenosti zvířat",
+    "short": "Ochočená zvířata sbírají v boji zkušenosti a stoupají na úrovni; je to stejná úroveň jako z chovu.",
+    "body": "Každý útok, který zasáhne nepřítele, dává 1 zkušenost, zabití přidá {gc_tiere_care_xp_kill}× úrovně oběti (bez hvězdy 1, jedna hvězda 2, dvě hvězdy 3). Počítají se jen příšery a divoká zvířata, ne cvičné panáky. Úroveň stojí tolik jako u zbraňových [[valheim.skill.overview|dovedností]] Valheimu (1 na úrovni 1, 178 na 50, 501 na 100, 920 na 150) a zvířata se učí {gc_tiere_care_xp_factor} tak rychle jako tam; platí i herní nastavení světa pro dovednosti Valheimu.\n\nPři postupu na vyšší úroveň se nad zvířetem objeví „Úr. X!“, Alt+E ukazuje pokrok. Lokiho přeludy předávají své zkušenosti svému skutečnému zvířeti, přivolaná stvoření žádné nezískávají. Nyní {gc_tiere_care_xp}; zkušenosti zvířat vyžadují [[gc.tiere.care|Péči o zvířata]].",
+    "aliases": [
+      "zkušenosti zvířat"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Sedla",
+    "short": "Jízda s vodítkem a, s EpicLoot, očarovaná sedla, jejichž efekty při jízdě působí na zvíře i jezdce.",
+    "body": "Když jedeš na svém zvířeti na vodítku, vodítko zůstane a [[gc.tiere.leashbonus|bonus vodítka]] dál působí; dokud sedíš v sedle, vodítko netáhne, neopotřebovává se a nepřijímá příkazy. Pokud na něm jede někdo jiný, vodítko se uvolní.\n\nS EpicLoot losují sedla pro Loxe a Asksvina a [[gc.tierarten.bearsaddle|medvědí sedla]] bojové efekty píšťal (bez záře a rychlosti útoku) a vlastní efekty pro [[valheim.stat.stamina|výdrž]] zvířete. Při [[valheim.skill.ride|jízdě]] působí rychlost, život, ochrana a výdrž na zvíře, poškození, živly, vysávání života a otřes na tvé zásahy. Při osedlání přejde předmět sedla s očarováním do zvířete a při pádu sedla se vrátí. Sedla padají také jako kořist (0,5 % za tvora) a existují [[gc.tiere.unique|jedinečná sedla]].",
+    "aliases": [
+      "sedlo",
+      "sedla"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Očarovaná vodítka, píšťaly a sedla",
+    "short": "S EpicLoot lze vodítka, zvířecí píšťaly a sedla očarovat; losují vlastní efekty pro zvířata místo efektů zbraní.",
+    "body": "Platí všechny cesty EpicLoot: očarování, zesílení, rozčarování, obětování, runy a patice. Jako kořist spadne s 1 % za tvora vodítko biomu, na Loukách a v Černém lese nejvýše epické.\n\n- Vodítka: efekty pro vodítko (dosah, výdrž, [[gc.tiere.leashload|zátěž vodítka]] …), pro zvíře (poškození, život, rychlost, kousnutí s živly, [[gc.tiere.obedience|Poslušnost]], [[gc.tiere.revive|Návrat]] …) a pro tebe. Působí, dokud vodítko funguje a visí na něm zvíře; na uzlu jen Nezničitelné a výdrž.\n- [[gc.tiere.whistle|Píšťaly]]: jen bojové efekty pro zvířata, při zapískání 5 s pro každé zvíře, které poslechne.\n- [[gc.tiere.saddle|Sedla]]: působí jen při jízdě.\n- Poškození a rychlost útoku z úrovně, vodítka, očarování a Kamene duše se sčítají. Léčení v boji ustává, jen Vysávání života působí dál. Ochrana proti živlům působí nejvýše 75 %.\n\nVzácné efekty mají pevnou vlastní hvězdnou škálu: ★ Ohnivé, Mrazivé, Jedovaté a Duchovní kousnutí, Úder hromu, Vysávání života, Závoj klamu, Odstrašení, Fenrirův hněv a Zlaté štětiny; ★★ Neochvějnost; ★★★ Návrat a Nezničitelné. Bez EpicLoot zůstanou očarování uložená, ale nic nedělají.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Jedinečné kusy",
+    "short": "Legendární, mýtická a prastará vodítka, píšťaly a sedla s pevnými zvláštními efekty, jen s EpicLoot.",
+    "body": "Každý kus nese jméno z nordických pověstí, například Gleipnir, Lokiho přelud nebo Gjallarhorn, a pevné efekty, mnohé z nich jen zde. EpicLoot ho vybere jako kořist nebo při očarování až poté, co porazíš jeho bosse, a jen na vodítku nebo píšťale, které odpovídá alespoň tomuto bossovi, nebo na odpovídajícím sedle. Vodítka druhů fungují jen u svého druhu zvířat, medvědí jen tehdy, když jsou [[gc.tierarten.species_tame_bjorn|medvědi ochočitelní]].\n\nNa zkoušku vloží příkaz konzole `gc_einzigartig` (s devcommands) kus do inventáře, například `gc_einzigartig gleipnir 4` pro kvalitu 4; bez zadání vypíše všechny kusy.",
+    "aliases": [
+      "vodítko druhu"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Poslušnost",
+    "short": "Efekt EpicLoot u vodítka: dokud se pohybuješ, zvíře jde s tebou a méně se nechá rozptýlit.",
+    "body": "Při 100 % zvíře cestou na nikoho nezaútočí. Pod tím spíš zaútočí na blízké nepřátele než na vzdálené: šance je (100 % − Poslušnost) × {gc_tiere_leash_chase} ÷ vzdálenost, každé 2 s znovu losovaná. Dokud jdeš, nechává také jídlo ležet s pravděpodobností své poslušnosti. Když stojíš, bojuje normálně a příkaz k útoku vždy poslechne.",
+    "aliases": [
+      "Poslušnost"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Návrat",
+    "short": "Vzácný efekt EpicLoot u vodítka: smrtelný zásah zvíře nezabije, jen na chvíli omdlí.",
+    "body": "V bezvědomí je zvíře neviditelné, nehybné, nezranitelné a není cílem pro nepřátele; nelze na něm jezdit ani ho přivázat na vodítko. Potom vstane s plným životem, vodítko je ale uvolněné. Přiváž ho znovu a Návrat zase funguje. Efekt se losuje až od legendárního a čím lepší vzácnost, tím kratší bezvědomí.",
+    "aliases": [
+      "Oživení",
+      "bezvědomí"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Lokiho přeludy",
+    "short": "Mýtické vodítko Lokiho přelud přivolá jeden nebo dva přeludy zvířete, které s ním bojují (jen s EpicLoot).",
+    "body": "Kolik jich je, losuje EpicLoot jednou při vytvoření vodítka. Přelud je kopie zvířete se stejnými hvězdami a stejným jménem; jde za tebou a bojuje s hodnotami zvířete z vodítka, nic nepouští, nežere ani se nemnoží a nelze ho přivázat ani mu velet. Jeho zkušenosti dostává skutečné zvíře.\n\nZabitý přelud se sám vrátí po {gc_tiere_leash_loki}, dokud je zvíře na vodítku. Čas běží ve vodítku dál, i když zvíře přiváže znovu; Loki ti při navázání i při smrti oznámí, jak dlouho to ještě potrvá. Pokud je vodítko uvolněno, uvázáno nebo odloženo, přeludy zmizí.",
+    "aliases": [
+      "Lokiho přeludy",
+      "Lokiho přelud"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Příkazy od úrovně zvířete",
+    "short": "Příkazy kliknutím od vodítka a píšťaly zvíře přijímá až od této úrovně; nyní od {gc_tiere_leash_cmd_level}.",
+    "body": "Jde o [[gc.tiere.breedlevel|úroveň chovu]], která se zobrazuje jako úr. za jménem. Chovaná zvířata ji dědí, čerstvě ochočená mají 0 a stoupají až díky [[gc.tiere.animalxp|zkušenostem zvířat]] v boji. Limit platí jen tehdy, když je zapnutá [[gc.tiere.care|Péče o zvířata]]; odmítnuté příkazy nespouštějí pauzu."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Pauza mezi příkazy",
+    "short": "Po příkazu zvíře čeká až {gc_tiere_leash_cmd_cooldown}, než přijme další.",
+    "body": "Pauza je uložena ve zvířeti, platí tedy i po opětovném nasazení vodítka a pro ostatní hráče. Za každé 2 úrovně zvířete je o 1 % kratší, od úrovně 200 žádná pauza není. [[gc.tiere.whistle|Zvířecí píšťala]] ji zkracuje dál, od −5 % (Kvalitní dřevo) do −50 % (Ohňokov).",
+    "aliases": [
+      "pauza mezi příkazy"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Výdrž vodítek",
+    "short": "Základní výdrž vodítek: vodítko z Jelení kůže má {gc_tiere_leash_durability}, každé lepší jeho násobek.",
+    "body": "Trollí kůže ×2, Vlčí kůže ×3, Kůže z Loxe ×4, Šupinatá kožešina ×5, Kůže asksvina ×6, Losí kůže ×8. Každá úroveň [[valheim.item.quality|kvality]] přidá polovinu základní výdrže, kvalita 4 má tedy 2,5násobek. Výdrž ztrácí jen přetažené vodítko ([[gc.tiere.length|délka vodítka]]) nebo uzel, který je zasažen přímo; vodítka opravuje [[valheim.station.workbench|pracovní stůl]], uzly kladivo."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Váhání při rozjezdu",
+    "short": "Když vyrazíš, zvíře na vodítku chvíli váhá, než tě začne následovat: až {gc_tiere_care_delay}, podle jeho úrovně.",
+    "body": "Doba rozmyslu se losuje pokaždé znovu; zvíře se mezitím dál potuluje a vodítko táhne jako vždy. Čím vyšší je [[gc.tiere.breedlevel|úroveň]] zvířete, tím kratší dobu váhá; od úrovně {gc_tiere_care_delay_level} následuje okamžitě. Nová doba rozmyslu přijde až poté, co chvíli postojíš. Bez Péče o zvířata žádné zvíře neváhá."
+  },
+  "gc.tiere.ride": {
+    "title": "Boj při jízdě",
+    "short": "Levé, pravé a prostřední kliknutí nechají tvé zvíře útočit, A/D ho otáčí na místě. Nyní {gc_tiere_ride}.",
+    "body": "Na loxovi, asksvinovi, medvědovi a [[gc.tierarten.unbjorn|Děsovi]]: **levé kliknutí** je lehký útok, **pravé kliknutí** těžký, **prostřední tlačítko myši** třetí, na nepřítele, na kterého se díváš, jinak ve směru pohledu. Medvěd a Děs kousají, skáčou s dopadem a škrábou drápy, lox kouše a dupe (třetí útok nemá), asksvin kouše, skáče na cíl a bije hlavou. Každý útok má pauzu zvířete a stojí výdrž zvířete: lehký {gc_tiere_ride_stamina}, těžký {gc_tiere_ride_stamina_heavy} z 240. Sedlo Hildisvíni (válečné zvíře) útočí bez výdrže a je znovu připraveno dvakrát rychleji.\n\n**A/D** otáčí zvíře ve stoje na místě a při jízdě ho řídí; W, S a běh zůstávají jako ve Valheimu; sesednout lze jen klávesou E, tlačítka myši, skok a vyhnutí tě už nesesadí. Při jízdě jsou medvěd a Děs o {gc_tiere_ride_bear_speed} % rychlejší a otáčejí se {gc_tiere_ride_bear_turn}× rychleji; lox zůstává těžkopádný.\n\nVypnuto: jako ve Valheimu, levé kliknutí, prostřední tlačítko myši, skok a vyhnutí tě sesadí a pravé tlačítko myši zvíře otáčí.",
+    "aliases": [
+      "boj při jízdě",
+      "jízdní boj"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Krmné žlaby",
+    "short": "Součást GC_Tiere: krmné žlaby ve třech velikostech na krmivo, ze kterých žerou hladová zvířata a které se doplňují z truhel.",
+    "body": "[[gc.futtertrog.trough|Krmný žlab]] je truhla jen pro krmivo pro zvířata. Hladová zvířata poblíž z něj žerou, jako by krmivo leželo na zemi, ochočená i divoká, která se právě ochočují ([[valheim.tame.taming|ochočování]]). Krmivo na zemi má přednost. Žlab se stejným krmivem doplňuje z [[gc.futtertrog.refill|truhel poblíž]].\n\nS [[gc.tiere|GC_Tiere]] dostane zkušenosti za krmení ten, kdo krmivo vložil ([[gc.tiere.care|Péče o zvířata]]); s [[gc.futterfolge|GC_Futterfolge]] platí jeho pořadí i u žlabu; s [[gc.tierarten|GC_Tierarten]] z něj žerou i medvěd, neck, jelen, zajíc a tuleň.\n\nVšechny hodnoty jsou [[gc.serverrules|pravidla serveru]]. Krmné žlaby patří k [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|úroveň]] 5 „GC“) a dají se tam vypnout samostatně; mod potřebuje server i všichni hráči.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Krmný žlab",
+    "short": "Truhla jen pro krmivo pro zvířata, ze které žerou hladová zvířata: malý a střední po 2, velký 4 místa.",
+    "body": "Postavíš ho kladivem v nábytku u [[valheim.station.workbench|pracovního stolu]]. E ho otevře jako truhlu. Vejde se do něj jen to, co nějaké zvíře žere: maso, ryby, bobule, houby, zelenina, semena, med a podobně; všechno ostatní odmítne, i při ukládání všeho na hromádku a při automatickém stackování ValheimPlus.\n\n**Velikosti:** Malá zvířata dosáhnou jen na malý žlab, střední i na střední, velká na všechny ([[gc.futtertrog.sizematch]]).\n- malý, dřevěné jesle nad žlabem: pro všechna zvířata; 10 dřeva, 2 místa\n- střední, půlka sudu s měděnými obručemi na klínech: pro střední a velká zvířata; 10 jemného dřeva, 3 mědi, 2 místa\n- velký, dvě půlky sudů se železnými obručemi na dřevěných kozách: jen pro velká zvířata; 10 jemného dřeva, 4 bronzové hřebíky, 4 místa\n\n**Krmení:** Hladové zvíře, které na zemi nenajde krmivo, hledá nejbližší žlab v dosahu ([[gc.futtertrog.search]]), který obsahuje něco, co žere, a ke kterému vede cesta. Dojde tam, sní jeden kus a je nakrmené stejně jako krmivem ze země: ochočování, páření a [[valheim.tame.breeding|chov]] fungují jako obvykle. Zamčené předměty ([[gc.schloesser.itemlock|zámky]]) nežere a dokud má někdo žlab otevřený, čeká. Zvířata na [[gc.tiere.leash|vodítku]] nebo u [[gc.tiere.post|kůlu]] chodí jen ke žlabům, na které tam dosáhnou.\n\n**Multiplayer:** Kus vždy odebere hra, které žlab právě patří, a teprve potom zvíře žere; takže se nic nezdvojí a nic se neztratí.",
+    "aliases": [
+      "krmný žlab",
+      "krmné žlaby",
+      "Malý krmný žlab",
+      "Střední krmný žlab",
+      "Velký krmný žlab"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Krmné žlaby",
+    "short": "Pravidlo serveru pro krmné žlaby, nyní {gc_futtertrog_enabled}. Vypnuto: už nejdou postavit, stávající žlaby jsou obyčejné truhly.",
+    "body": "Pokud je toto [[gc.serverrules|pravidlo serveru]] vypnuté, všechny [[gc.futtertrog.trough|krmné žlaby]] zmizí z kladiva. Už postavené zůstanou stát a zachovají obsah, ale jsou to obyčejné truhly: zvířata z nich nežerou, nic se nedoplňuje a vejde se do nich všechno.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "Velikost zvířete odpovídá žlabu",
+    "short": "Pravidlo serveru, nyní {gc_futtertrog_sizematch}: zvíře žere u krmného žlabu své velikosti a u všech menších.",
+    "body": "Dokud je toto [[gc.serverrules|pravidlo serveru]] zapnuté, nedosáhne každé zvíře na každý [[gc.futtertrog.trough|krmný žlab]]: žere u žlabu své velikosti a u všech menších.\\n- **malá zvířata** jen u malého žlabu: slepice, zajíc, neck a všechna mláďata, dokud nedospějí (kuřata, selata, štěňata, mláďata loxe, medvíďata)\\n- **střední zvířata** u malého a středního: kanec, vlk, jelen, tuleň\\n- **velká zvířata** u všech tří: lox, asksvin, medvěd, vile\\n\\nZvířata z jiných modů se řadí podle velikosti těla. Dokud je pravidlo vypnuté, žere každé zvíře u každého žlabu.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Dohled zvířat",
+    "short": "Jak daleko vidí hladové zvíře krmný žlab: {gc_futtertrog_search} okruhu Valheimu pro krmivo.",
+    "body": "Každé zvíře ve Valheimu hledá krmivo v okruhu své vlastní velikosti, každých 10 sekund, dokud je hladové. Při hodnotě 1 vidí [[gc.futtertrog.trough|krmný žlab]] stejně daleko jako krmivo na zemi; víc mu umožní najít i vzdálenější žlaby. S [[gc.futterfolge.enabled|pořadím krmení]] se u ochočených zvířat přičte jeho dosah a jeho pořadí platí i u žlabu: zvířata stejného druhu s vyšším postavením, která na žlab dosáhnou, dostanou nejdřív po jednom kusu. Jelen, zajíc a tuleň s [[gc.tierarten|GC_Tierarten]] hledají v okruhu 10 m krát tato hodnota. Vždy musí vést cesta. Toto nastavení je [[gc.serverrules|pravidlo serveru]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Doplňovat z truhel",
+    "short": "Žlaby se každých 10 sekund doplňují stejným krmivem z truhel do {gc_futtertrog_refillrange}. Nyní {gc_futtertrog_refill}.",
+    "body": "Každé místo [[gc.futtertrog.trough|krmného žlabu]] si pamatuje své krmivo. Když ho zvířata vyžerou, doplní se přesně tímto krmivem, dokud není hromádka plná, z truhel v dosahu ([[gc.futtertrog.refillrange]]), nejbližší první. Pokud z místa sám vyndáš všechno, krmivo zapomene; pokud tam vložíš něco jiného, zapamatuje si to.\n\nNedotčené zůstanou zamčené předměty ([[gc.schloesser.itemlock|zámky]]), truhly se [[gc.schloesser.chestlock|zámkem automatiky]], truhly, které má někdo otevřené, jiné žlaby, vozíky a lodě, soukromé truhly jiných hráčů a truhly v chráněných oblastech, kde stavitel žlabu nemá přístup. Krmení se počítá tomu, kdo tento druh naposledy vložil, jinak staviteli ([[gc.tiere.care|Péče o zvířata]]). Toto nastavení je [[gc.serverrules|pravidlo serveru]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Okruh truhel",
+    "short": "Žlaby se doplňují z truhel až do {gc_futtertrog_refillrange} kolem nich.",
+    "body": "Toto [[gc.serverrules|pravidlo serveru]] platí pro [[gc.futtertrog.refill|doplňování]] každého krmného žlabu, měřeno od jeho středu k truhle, od 2 do 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Jeden kus zůstane v truhle",
+    "short": "Při doplňování zůstane od každého druhu jeden kus v každé truhle. Nyní {gc_futtertrog_keepone}.",
+    "body": "Truhla tak dál ví, co do ní patří, a ukládání na hromádku i třídění tam druh vrátí, jako u [[gc.kisten.keepone|Jeden kus zůstane v truhle]] z GC_Kisten. Zamčený kus tohoto druhu se počítá jako tento jeden. Toto nastavení je [[gc.serverrules|pravidlo serveru]] pro [[gc.futtertrog.refill|doplňování]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Vlastníci zvířat",
+    "short": "Každé ochočené zvíře patří jednomu hráči; vodítko, píšťala a kámen duše fungují jen na tvá zvířata a zvířata tvé gildy.",
+    "body": "Zvíře patří tomu, čí potrava ho ochočila, mládě chovateli. Krmit a hladit ho smí každý a získává tím náklonnost, nejvýše 100 na hráče a zvíře.\n\n- Krmení dává 5, hlazení 10, s pauzami podle [[gc.tiere.care|Péče o zvířata]].\n- Při 100 zvíře patří novému příteli. Když se o něj stará sám vlastník, náklonnost všech ostatních klesá.\n- Dokud je vlastník offline, nic se nemění. Členové vlastníkovy gildy smějí zvíře používat, ale nikdy ho nepřevezmou.\n- Zvíře s [[gc.seelenstein|kamenem duše]] nelze přetáhnout; patří tomu, kdo ho vyvolá.\n- Alt+Shift+E u vlastního zvířete ho daruje hráči vedle tebe.\n\nVlastník je uveden u zvířete, náklonnost ukáže Alt+E. /gc_tiere v chatu vypíše tvá zvířata. Vlastníci zvířat: {gc_tiere_owner}.",
+    "aliases": [
+      "Vlastníci zvířat"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

@@ -1,0 +1,324 @@
+{
+  "$locale": "zh-tw",
+  "gc.tiere": {
+    "title": "動物：牽繩、哨子、動物照護、餵食槽",
+    "short": "適用於已馴服動物的 GC 模組：用牽繩帶領牠們，以點擊或哨子下達指令，並以動物照護強化牠們。",
+    "body": "你可以用[[gc.tiere.leash|牽繩]]帶領已馴服的動物，對牠們下達[[gc.tiere.commands|指令]]（透過點擊或[[gc.tiere.whistle|動物哨子]]），並藉由[[gc.tiere.care|動物照護]]技能讓牠們變得更強。繁殖出的動物會獲得[[gc.tiere.breedlevel|繁殖等級]]，並隨著[[gc.tiere.animalxp|動物經驗]]持續提升。動物與蛋上方的倒數計時（20 公尺內）會顯示動物何時被馴服、出生、長大或孵化。\n\n- 牽繩：{gc_tiere_leash}，動物照護：{gc_tiere_care}\n- 三種尺寸的[[gc.futtertrog|餵食槽]]，飢餓的動物會從中進食\n- 搭配 EpicLoot：[[gc.tiere.magic|附魔]]與[[gc.tiere.unique|獨特物品]]\n- 以此為基礎的模組：[[gc.tierarten]]、[[gc.walkuerentransport|女武神運輸]]、[[gc.futterfolge|餵食順序]]、[[gc.zuchtgrenze|繁殖上限]]\n\n所有數值皆為[[gc.serverrules|伺服器規則]]。[[gc.kern.stufe|等級]] 5「GC」；只要牽繩或動物照護開啟，此模組每個 Boss 會為 [[gc.kern.bossscale|Boss 進程]]增加 5 %。",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "動物傳送代價",
+    "short": "帶著牽繩上的動物穿過傳送門，需依牠們原生的生態域支付資源；目前為 {gc_tiere_leash_portal_cost}。",
+    "body": "在傳送門前，會有視窗顯示你[[gc.tiere.leash|牽繩]]上所有動物的總代價；只有選擇「是」，才會付出代價並穿過。若有東西不足，傳送門會告訴你缺什麼，而你留在原地。以紅色鎖定的物品絕不會被拿來支付。\n\n除非伺服器另有設定，每隻動物需要：\n\n- 草地（野豬、母雞、鹿、蜥蛙）：1 個硬鹿角\n- 黑森林（熊）：1 個火靈核心\n- 山地（狼）：1 個冷腺體\n- 平原（蜥牛、邪目）：1 個黑金屬\n- 迷霧之地（野兔）：1 個黑色核心\n- 灰燼之地（燼豬）：1 個熔火之心\n- 北境（駝鹿、海豹）：1 個血金\n\n幼年動物、地城入口和靈魂石裡的動物免費。",
+    "aliases": [
+      "傳送代價",
+      "傳送費用"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "牽繩",
+    "short": "手持牽繩，對馴服的動物按 E：牠會被牽繩帶著跟隨、變得更強，並接受點擊指令。",
+    "body": "每個生態域各有一條牽繩，在[[valheim.station.workbench|工作台]]製作：鹿皮、巨魔皮、狼皮、蜥牛皮、帶鱗獸皮、燼豬皮與駝鹿皮，從狼皮起還需要金屬錠。把它放進你的快捷列或[[gc.tiere.leashbar|牽繩列]]，並用它的按鍵拿在手上：對馴服的動物按 E 可以繫上或解開牽繩，點擊左鍵與右鍵則是下達[[gc.tiere.commands|指令]]。每條牽繩只能拴住一隻動物，而在快捷列中，只有一條牽繩能拴住動物。\n\n- 被牽繩拴住的動物會獲得[[gc.tiere.leashbonus|牽繩加成]]。\n- 動物能走多遠、牽繩何時磨損：見[[gc.tiere.length|牽繩長度]]與[[gc.tiere.leashload|牽繩負荷]]。\n- 可以把動物[[gc.tiere.post|拴]]在柱子、柵欄與牆壁上；[[gc.tiere.young|幼年動物]]也可以繫上牽繩。\n- 動物會跟著你穿過傳送門、進入地下城：{gc_tiere_leash_portal}。\n- 若你騎乘被牽繩拴住的動物，牽繩會保持繫著。\n\n目前為 {gc_tiere_leash}。關閉：無法再製作牽繩與哨子，它們也不會有作用；現有的會保留。",
+    "aliases": [
+      "牽繩",
+      "動物牽繩"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "動物照護",
+    "short": "新技能：你身邊已馴服的動物會變強，馴服更快，幼獸也繼承更多。目前為 {gc_tiere_care}。",
+    "body": "餵食你丟下或採集的飼料可獲得經驗（{gc_tiere_care_feed}，每隻動物每 {gc_tiere_care_feed_cd} 一次），不持牽繩時撫摸動物（{gc_tiere_care_pet}，每隻動物每 {gc_tiere_care_pet_cd} 一次），馴服（{gc_tiere_care_tame}）、繁殖（{gc_tiere_care_breed}），以及你牽繩上的動物殺死目標時（每級被殺目標 {gc_tiere_care_kill}）。\n\n{gc_tiere_care_radius} 範圍內已馴服的動物會獲得更多生命值、傷害、速度與治療，馴服也更快。從等級 75 起為生命值 +20 %、傷害 +10 %、速度 +5 %、每秒 5 生命值 + 0.4 % 以及三倍馴服速度。以動物照護最高的玩家為準；被牽繩的動物會獲得牽繩持有者的加成。技能列表會顯示你的加成，對已馴服的動物按 Alt+E 則會顯示該動物的加成。\n\n- **治療**僅在脫戰時生效：也就是動物沒有目標，且 10 秒內既未被擊中也未擊中任何東西。\n- **對抗首領時**，動物的所有加成在傷害與防禦上只算一半：等級、牽繩、附魔、靈魂石以及超過兩顆的星級。\n\n動物照護還會開啟[[gc.tiere.leashbar|牽繩列]]的欄位，並提高幼獸的[[gc.tiere.breedlevel|繁殖等級]]。關閉：沒有經驗、沒有加成，也沒有繁殖等級。",
+    "aliases": [
+      "動物照護"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "牽繩長度",
+    "short": "每條牽繩都有最短與最長長度；超出後會拉長、磨損，最後把動物硬拖著走。",
+    "body": "你行走時，動物會保持最短長度；你站著不動時，牠可以在你周圍自由活動，最遠為最長長度的 90 %。在最長長度以內，任何動作都不會消耗[[valheim.item.durability|耐久性]]，戰鬥也一樣。超出最長長度 15 % 以內（拉扯極限），牽繩會被拉長，並且每 {gc_tiere_leash_interval} 損失的耐久性，等同於動物的[[gc.tiere.leashload|牽繩負荷]]。超過這個範圍，你會把動物拖著走，但自己的移動速度只有一半；若牽繩拉不動牠，例如越過很深的落差，牽繩會在超過拉扯極限 {gc_tiere_leash_slip} 後從你手中滑脫。\n\n- 最短與最長長度從 2 公尺與 5 公尺（鹿皮）到 10 公尺與 54.5 公尺（駝鹿皮，[[valheim.item.quality|品質]] 4）；提示會以長度顯示。\n- Shift + 滑鼠滾輪可將手中的牽繩縮短至 1 公尺，所有範圍也會跟著縮小。縮短後，動物拉扯時牽繩磨損更快，而下達指令時則會放寬到正常長度。\n- 牽繩斷裂時，動物就逃脫了：在你用另一條或修好的牽繩再次抓住牠之前，牠不會聽任何人的指令。",
+    "aliases": [
+      "牽繩長度",
+      "最短長度",
+      "最長長度",
+      "拉扯極限"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "牽繩負荷",
+    "short": "動物拉扯牽繩的力道：被過度拉長的牽繩每次檢查會損失這麼多耐久性。",
+    "body": "它取決於動物的體型、力量與重量：母雞 0.5、野豬 1、狼 1.5、燼豬 2.5、駝鹿 3、蜥牛 3.5，幼年動物為一半。搭配 [[gc.tierarten|GC_Tierarten]]：蜥蛙與野兔 0.5、鹿 1.5、海豹 2、熊 3、邪目 3.5。只有在牽繩被拉長超過最長長度時才會消耗（[[gc.tiere.length|牽繩長度]]），之後每 {gc_tiere_leash_interval} 消耗一次。\n\n其他模組的動物會依其遊戲資料估算；管理員可以在設定檔中設定自己的數值（`AnimalRules`）。搭配 EpicLoot 時，附魔「牽繩負荷」會以 0.5 為單位降低該數值，最多降到 0.5。",
+    "aliases": [
+      "牽繩負荷"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "牽繩加成",
+    "short": "被牽繩拴住的動物擁有更多生命值與傷害：從 +10 %（鹿皮）到 +120 %（駝鹿皮，品質 4）。",
+    "body": "每條牽繩至少是前一條的 1.25 倍，而每提升一級[[valheim.item.quality|品質]]會再多一些；牽繩的提示會顯示該數值。只要動物掛在有效的牽繩上，或被它[[gc.tiere.post|拴住]]，加成就會生效，並疊加在[[gc.tiere.care|動物照護]]的加成之上。生命值會以真正的最大生命值提升，目前生命值的比例維持不變：所以繫上牽繩並不會治療。",
+    "aliases": [
+      "牽繩加成"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "牽繩指令",
+    "short": "手持牽繩時，左鍵點擊讓動物前往指定地點，右鍵點擊讓牠攻擊敵人。",
+    "body": "動物從等級 {gc_tiere_leash_cmd_level} 起才會聽從指令（[[gc.tiere.leash_cmd_level|最低等級]]）；每次下令後會有最長 {gc_tiere_leash_cmd_cooldown} 的[[gc.tiere.leash_cmd_cooldown|指令間隔]]。當你手持牠的牽繩時，動物身上的提示會顯示牠是否就緒。\n\n- 左鍵點擊：動物走向你瞄準的地點，最遠不超過牽繩允許牠自由活動的距離，並在那裡等候。途中牠不會分心。\n- 右鍵點擊：如果你注視的目標是敵人（不包括玩家和馴服的動物），動物會攻擊它，目標須距動物不超過 {gc_tiere_leash_chase} 且在牽繩範圍內。牠會一直戰鬥到敵人死亡或跑遠為止。\n\n使用[[gc.tiere.whistle|動物哨子]]時，指令對附近你所有的動物生效。只有開啟[[gc.tierarten.species_young_fight|幼年動物會戰鬥]]時（GC_Tierarten），幼年動物才會攻擊。",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "拴住",
+    "short": "對柱子、柵欄或牆壁按 E，就會把被牽繩拴住的動物繫在那裡；牽繩會以繩結的形式掛在建材上。",
+    "body": "手持牽繩時，對建材按 E 會拴住那條牽繩上的動物；未手持牽繩時，則會拴住你範圍內所有被牽繩拴住的動物。動物會留在牽繩的範圍內，並保有[[gc.tiere.leashbonus|牽繩加成]]。牽繩繩結只會因直接傷害而損失耐久性，且只受到其四分之一，並可用錘子修理；若它被摧毀，動物就恢復自由，損壞的牽繩會掉在地上。\n\n要收回牽繩，可對繩結按 E，或在手持牽繩時對被拴住的動物按 E；如果建材上掛著多隻動物，會出現選單供你選擇。牽繩會進入[[gc.tiere.leashbar|牽繩列]]的空欄位，若快捷列中還沒有牽繩拴住動物，則會進入快捷列。",
+    "aliases": [
+      "牽繩繩結"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "牽繩列",
+    "short": "快捷列右側另有五個欄位，用來放牽繩與哨子；Alt+1 到 Alt+5 可將它們拿在手上。",
+    "body": "這些欄位會隨著[[gc.tiere.care|動物照護]]在等級 1、20、40、60 與 75 開啟；若動物照護已關閉，則全部開啟。牽繩與哨子可以放進每個欄位，但只有在已開啟的欄位中才有作用：牽繩在那裡會拴住牠的動物，而 Alt+數字鍵可將牽繩或哨子拿在手上。加上快捷列中的那一條牽繩，你最多可以牽引六隻動物。\n\n- 拴著動物的牽繩無法放進鎖定的欄位。若你的動物照護等級下降，牽繩會留在原欄位，但牠的動物就恢復自由。\n- 從柱子上取下的牽繩只會進入已開啟的欄位。\n- 你死亡時，牽繩列會一起進入墳墓。你拾取墳墓時，每件物品都會回到原本的欄位；原欄位現有的東西則會移到你的物品欄。\n\n在物品欄畫面中，你可以把牽繩拖入或拖出；在工作台也能一併修理它們。在物品欄中，可以拖曳牽繩列的邊緣，遊戲中的顯示也會跟著移動；雙擊邊緣可將它放回原位。",
+    "aliases": [
+      "牽繩列",
+      "牽繩欄位"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "動物哨子",
+    "short": "手持哨子時，左鍵和右鍵點擊會同時對附近你所有的動物生效。",
+    "body": "共有四種哨子：在[[valheim.station.workbench|工作台]]製作的精木哨子、鐵哨子、[[gc.walkuerentransport.whistle|女武神哨子]]（僅限啟用女武神運輸時），以及在[[valheim.station.forge|鍛造爐]]製作的焰金屬哨子。聽到哨聲的是你牽繩上的動物和範圍內所有[[gc.tiere.owner|屬於你自己的動物]]：精木 20 公尺，鐵 30 公尺，女武神哨子 40 公尺，焰金屬 50 公尺。左鍵點擊讓牠們前往目標，在周圍散開成圈；沒有繫牽繩的動物會留在那裡。右鍵點擊讓牠們全部攻擊；之後牠們照常行動。[[gc.tiere.commands|指令]]規則對每隻動物分別適用；被拴住和正被騎乘的動物不會聽從。\n\n- [[gc.tiere.leash_cmd_cooldown|指令間隔]]縮短：精木 −5 %，鐵 −20 %，女武神哨子 −35 %，焰金屬 −50 %。\n- 每隻服從的動物會加速 5 秒（+3 % 至 +25 %），期間牠的牽繩不會受損。哨子的[[gc.tiere.magic|附魔]]只對牽繩上的動物生效。\n- 每次吹哨後，哨子會鎖定 5 秒。\n\n哨子可從快捷列和[[gc.tiere.leashbar|牽繩列]]中已開啟的格子使用。動物哨子：{gc_tiere_leash_whistles}；需要啟用牽繩。",
+    "aliases": [
+      "動物哨子",
+      "哨子",
+      "哨聲"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "牽繩上的幼年動物",
+    "short": "小豬、幼狼、小蜥牛、小雞、燼豬幼崽與駝鹿幼獸都可以繫上牽繩、被拴住與撫摸。",
+    "body": "Valheim 不允許對幼年動物這麼做；有了這個模組，牠們會像成年動物一樣跟著牽繩走，[[gc.tiere.leashload|牽繩負荷]]只有一半。若幼年動物在牽繩上或柱子旁長大，成年的牠會繼續留在原處，名字也保持不變。只有開啟 GC_Tierarten 的[[gc.tierarten.species_young_fight|幼年動物會戰鬥]]時，牠們才會攻擊；否則牠們會拒絕攻擊指令。",
+    "aliases": [
+      "幼年動物"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "繁殖等級",
+    "short": "馴服動物的等級（名稱後的 Lvl），來自繁殖與戰鬥經驗；它會讓動物永久變強。",
+    "body": "幼年動物會隨機獲得介於雙親平均值的 ¾ 與較高那一方等級之間的等級，再加上來自其繁殖者[[gc.tiere.care|動物照護]]的最多 25 級（動物照護 75 起為完整的 25 級）。繁殖者是母體最後吃下誰的食物（丟下或採集的）；牠出生時不必在場。蛋的等級在蛋裡就已記錄，不同等級的蛋無法堆疊。\n\n- 動物每有 10 級，就永久獲得 +4 % 生命值、+2 % 傷害、+1 % 速度與稍多的治療，即使附近沒有玩家也一樣。\n- 等級還會透過[[gc.tiere.animalxp|動物經驗]]持續提升，上限為 150，或搭配 [[gc.tierarten.maxlevel|GC_Tierarten]] 時為該物種的上限。\n- 配偶是同種中最近的馴服動物；搭配 [[gc.futterfolge.partner|GC_Futterfolge]] 時則是吃得最飽的最佳配偶。\n- 測試時，`gc_tierstufe`（控制台，需 devcommands）可設定準星下動物的等級。",
+    "aliases": [
+      "繁殖等級",
+      "動物等級"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "動物經驗",
+    "short": "馴服的動物會在戰鬥中獲得經驗並升級；與繁殖獲得的是同一種等級。",
+    "body": "每次命中敵人的攻擊可獲得 1 點經驗，擊殺則再加上目標等級的 {gc_tiere_care_xp_kill} 倍（無星 1、一星 2、二星 3）。只計算怪物與野生動物，不包括訓練假人。升一級所需的經驗與 Valheim 武器[[valheim.skill.overview|技能]]相同（等級 1 為 1，50 為 178，100 為 501，150 為 920），而動物的學習速度是那個速度的 {gc_tiere_care_xp_factor}；Valheim 的世界技能設定也會生效。\n\n升級時，動物上方會顯示「Lvl X!」，按 Alt+E 可查看進度。洛基的幻影會把經驗傳給牠們真正的動物，召喚物則不會獲得經驗。目前為 {gc_tiere_care_xp}；動物經驗需要啟用[[gc.tiere.care|動物照護]]。",
+    "aliases": [
+      "動物經驗"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "馬鞍",
+    "short": "騎乘時可搭配牽繩；搭配 EpicLoot 時，附魔馬鞍的效果在騎乘期間對坐騎與騎士都有效。",
+    "body": "若你騎乘被牽繩拴住的動物，牽繩會保持繫著，[[gc.tiere.leashbonus|牽繩加成]]也持續生效；當你坐在馬鞍上時，牽繩不會拉扯、不會磨損，也不接受指令。若由別人騎乘，牽繩就會被解開。\n\n搭配 EpicLoot 時，蜥牛馬鞍、燼豬馬鞍與[[gc.tierarten.bearsaddle|熊馬鞍]]會隨機帶有哨子的戰鬥效果（不含發光與攻擊速度），以及針對坐騎[[valheim.stat.stamina|體力]]的專屬效果。[[valheim.skill.ride|騎乘]]期間，速度、生命值、防護與體力作用在坐騎身上，傷害、元素、生命汲取與踉蹌則作用在你的攻擊上。上鞍時，帶有附魔的馬鞍物品會移入動物身上，並在你摔下來時歸還。馬鞍也會作為戰利品掉落（每隻生物 0.5 %），另外還有[[gc.tiere.unique|獨特馬鞍]]。",
+    "aliases": [
+      "馬鞍"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "附魔的牽繩、哨子與馬鞍",
+    "short": "搭配 EpicLoot 時，牽繩、動物哨子與馬鞍都能附魔；它們會隨機帶有專屬的動物效果，而非武器效果。",
+    "body": "EpicLoot 的所有方式都適用：附魔、強化、解除附魔、獻祭、符文與插槽。作為戰利品時，每隻生物有 1 % 機率掉落該生態域的牽繩，在草地與黑森林最高為史詩品級。\n\n- 牽繩：對牽繩本身的效果（範圍、耐久性、[[gc.tiere.leashload|牽繩負荷]]……）、對動物的效果（傷害、生命值、速度、帶元素的咬擊、[[gc.tiere.obedience|服從]]、[[gc.tiere.revive|歸來]]……）以及對你的效果。它們在牽繩有效且有動物掛在上面時生效；在繩結處只有不可摧毀與耐久性有效。\n- [[gc.tiere.whistle|哨子]]：只有對動物的戰鬥效果，吹哨時對每隻服從的動物持續 5 秒。\n- [[gc.tiere.saddle|馬鞍]]：只在騎乘時生效。\n- 來自等級、牽繩、附魔與靈魂石的傷害和攻擊速度會相加。治療在戰鬥中暫停，只有生命汲取持續生效。元素防護最多以 75 % 生效。\n\n稀有效果有各自固定的星級分級：★ 火焰咬擊、冰霜咬擊、毒液咬擊、精神咬擊、雷鳴一擊、生命汲取、欺瞞之紗、威嚇、芬里爾之怒與金色鬃毛；★★ 堅守不移；★★★ 歸來與不可摧毀。沒有 EpicLoot 時，附魔會保留儲存，但不會生效。",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "獨特物品",
+    "short": "傳說、神話與遠古的牽繩、哨子與馬鞍，帶有固定的特殊效果，僅限搭配 EpicLoot。",
+    "body": "每件物品都以北歐神話中的名字命名，例如 Gleipnir、洛基的幻景或 Gjallarhorn，並帶有固定效果，其中許多效果只在這裡才有。只有在你擊敗它所對應的 Boss 後，EpicLoot 才會在戰利品或附魔時選中它，而且只會出現在至少符合該 Boss 要求的牽繩或哨子上，或是對應的馬鞍上。物種牽繩只對其物種有效，熊牽繩則只在[[gc.tierarten.species_tame_bjorn|熊可被馴服]]時有效。\n\n測試時，控制台指令 `gc_einzigartig`（需 devcommands）會把一件物品放進你的物品欄，例如 `gc_einzigartig gleipnir 4` 可取得品質 4；不帶參數時則列出所有物品。",
+    "aliases": [
+      "物種牽繩"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "服從",
+    "short": "牽繩的 EpicLoot 效果：你移動時，動物會跟著你走，也比較不容易分心。",
+    "body": "達到 100 % 時，動物在途中不會攻擊任何人。低於此值時，牠攻擊近處敵人的機率會比遠處敵人更高：機率為 (100 % − 服從) × {gc_tiere_leash_chase} ÷ 距離，每 2 秒重新擲骰一次。你行走時，牠也會依服從的機率不去理會地上的食物。你站著不動時，牠會正常戰鬥，而且永遠會聽從攻擊指令。",
+    "aliases": [
+      "服從"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "歸來",
+    "short": "牽繩的稀有 EpicLoot 效果：致命一擊不會殺死動物，牠只會暫時昏迷。",
+    "body": "昏迷期間，動物是隱形、不動、無敵的，也不會成為敵人的目標；此時無法騎乘或繫上牽繩。之後牠會以滿生命值站起來，但牽繩會被解開。再次繫上牽繩，歸來就會再次生效。此效果從傳說品級起才會出現，品級越高，昏迷時間越短。",
+    "aliases": [
+      "甦醒",
+      "昏迷"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "洛基的幻影",
+    "short": "神話牽繩「洛基的幻景」會召喚一到兩個動物的幻影與你並肩作戰（僅限搭配 EpicLoot）。",
+    "body": "幻影的數量由 EpicLoot 在牽繩建立時擲出一次。幻影是動物的複製品，星數與名字都相同；它會跟著你，並以牽繩的動物數值戰鬥，不會掉落任何東西，不進食也不繁殖，也無法繫上牽繩或接受指令。它的經驗會歸給真正的動物。\n\n被殺死的幻影會在 {gc_tiere_leash_loki} 後自行回歸，前提是動物還掛在牽繩上。時間會在牽繩中持續計算，即使你重新繫上牽繩也一樣；你繫上動物以及幻影死亡時，洛基會告訴你還要多久。若牽繩被解開、拴住或收起，幻影就會消失。",
+    "aliases": [
+      "洛基的幻影",
+      "幻影"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "指令的最低動物等級",
+    "short": "動物要達到這個等級，才會接受牽繩與哨子的點擊指令；目前從 {gc_tiere_leash_cmd_level} 起。",
+    "body": "這裡指的是顯示在名稱後方 Lvl 的[[gc.tiere.breedlevel|繁殖等級]]。繁殖出的動物會繼承它，剛馴服的動物為 0，只能透過戰鬥中的[[gc.tiere.animalxp|動物經驗]]提升。此限制只在[[gc.tiere.care|動物照護]]啟用時有效；被拒絕的指令不會觸發間隔。"
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "指令間隔",
+    "short": "下達指令後，動物最長要等待 {gc_tiere_leash_cmd_cooldown}，才會接受下一個指令。",
+    "body": "間隔記錄在動物身上，所以重新繫上牽繩後以及對其他玩家也同樣適用。動物每有 2 級，間隔就縮短 1 %，從等級 200 起沒有間隔。[[gc.tiere.whistle|動物哨子]]會進一步縮短它，從 −5 %（精木）到 −50 %（焰金屬）。",
+    "aliases": [
+      "指令間隔"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "牽繩耐久性",
+    "short": "牽繩的基礎耐久性：鹿皮牽繩為 {gc_tiere_leash_durability}，每一種更好的牽繩都是它的倍數。",
+    "body": "巨魔皮 ×2、狼皮 ×3、蜥牛皮 ×4、帶鱗獸皮 ×5、燼豬皮 ×6、駝鹿皮 ×8。每提升一級[[valheim.item.quality|品質]]會增加一半的基礎耐久性，所以品質 4 是 2.5 倍。只有被過度拉長的牽繩（[[gc.tiere.length|牽繩長度]]）或被直接擊中的繩結才會損失耐久性；[[valheim.station.workbench|工作台]]可修理牽繩，錘子則可修理繩結。"
+  },
+  "gc.tiere.care_delay": {
+    "title": "出發時的遲疑",
+    "short": "你開始行走時，被牽繩拴住的動物會先遲疑一下才跟上：最長 {gc_tiere_care_delay}，視牠的等級而定。",
+    "body": "遲疑時間每次都會重新擲骰；這段時間內動物會繼續四處閒晃，牽繩則照常拉扯。動物的[[gc.tiere.breedlevel|等級]]越高，遲疑越短；從等級 {gc_tiere_care_delay_level} 起會立刻跟上。要等你站定片刻後，才會有新的遲疑時間。沒有動物照護時，動物不會遲疑。"
+  },
+  "gc.tiere.ride": {
+    "title": "騎乘時的戰鬥",
+    "short": "點擊左鍵、右鍵與滑鼠中鍵會讓你的坐騎攻擊，A/D 可讓牠原地轉向。目前為 {gc_tiere_ride}。",
+    "body": "在蜥牛、燼豬、熊與[[gc.tierarten.unbjorn|邪目]]上：**點擊左鍵**是輕攻擊，**點擊右鍵**是重攻擊，**滑鼠中鍵**是第三種攻擊，會攻擊你注視的敵人，否則朝你注視的方向。熊與邪目會咬、跳起並重擊落地，並用爪子揮擊；蜥牛會咬與踐踏（沒有第三種攻擊）；燼豬會咬、撲擊與頭槌。每次攻擊都有該動物的冷卻時間，並消耗坐騎的體力：輕攻擊 {gc_tiere_ride_stamina}，重攻擊 {gc_tiere_ride_stamina_heavy}（總量 240）。馬鞍 Hildisvíni（戰爭坐騎）攻擊不消耗體力，且冷卻恢復速度是兩倍。\n\n**A/D** 在站立時讓坐騎原地轉向，移動時則用來操控方向；W、S 與奔跑維持和 Valheim 相同；只能用 E 下馬，滑鼠按鍵、跳躍與閃避不會再把你甩下來。騎乘時，熊與邪目的速度快 {gc_tiere_ride_bear_speed} %，轉向速度是 {gc_tiere_ride_bear_turn} 倍；蜥牛仍然笨重。\n\n關閉：與 Valheim 相同，點擊左鍵、滑鼠中鍵、跳躍與閃避會下馬，滑鼠右鍵則讓動物轉向。",
+    "aliases": [
+      "騎乘時的戰鬥",
+      "騎乘戰鬥"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "餵食槽",
+    "short": "GC_Tiere 的一部分：三種尺寸的動物飼料餵食槽，飢餓的動物會從中進食，並可從寶箱補充。",
+    "body": "[[gc.futtertrog.trough|餵食槽]]是僅供動物飼料使用的寶箱。附近飢餓的動物會像吃地上的飼料一樣從中進食，無論是已馴服的動物，還是正在被[[valheim.tame.taming|馴服]]的野生動物。地上的食物優先。餵食槽會從[[gc.futtertrog.refill|附近的寶箱]]補充相同的飼料。\n\n搭配 [[gc.tiere|GC_Tiere]]，放入飼料的人會獲得餵食經驗（[[gc.tiere.care|動物照護]]）；搭配 [[gc.futterfolge|GC_Futterfolge]]，其順序在餵食槽也適用；搭配 [[gc.tierarten|GC_Tierarten]]，熊、蜥蛙、鹿、野兔與海豹也會從中進食。\n\n所有數值皆為[[gc.serverrules|伺服器規則]]。餵食槽屬於 [[gc.tiere|GC_Tiere]]（[[gc.kern.stufe|等級]] 5「GC」），可在該處單獨關閉；伺服器與所有玩家都需要此模組。",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "餵食槽",
+    "short": "僅供動物飼料使用的寶箱，飢餓的動物會從中進食：小型與中型各 2 個欄位，大型 4 個欄位。",
+    "body": "你用錘子在[[valheim.station.workbench|工作台]]旁的家具分類下建造。按 E 像寶箱一樣打開。只能放入某種動物會吃的東西：肉、魚、莓果、蘑菇、蔬菜、種子、蜂蜜等；其他一律拒收，包括全部堆疊時與 ValheimPlus 的自動堆疊。\n\n**尺寸：**小型動物只吃得到小型餵食槽，中型動物也吃得到中型，大型動物全部都吃得到（[[gc.futtertrog.sizematch]]）。\n- 小型，槽上方有木製飼草架：所有動物皆可；10 木頭，2 個欄位\n- 中型，楔子上的半個銅箍酒桶：中型與大型動物；10 良質木材、3 銅，2 個欄位\n- 大型，木架上的兩個半截鐵箍酒桶：僅限大型動物；10 良質木材、4 銅釘，4 個欄位\n\n**進食：**飢餓的動物在地上找不到食物時，會在自己的範圍內（[[gc.futtertrog.search]]）尋找最近、裡面有牠會吃的東西、且有路可走的餵食槽。牠會走過去，吃一份，並像吃地上的飼料一樣吃飽：馴服、交配與[[valheim.tame.breeding|繁殖]]照常進行。牠不會吃已固定的物品（[[gc.schloesser.itemlock|鎖]]），而且有人打開餵食槽時，牠會等待。[[gc.tiere.leash|牽繩]]上或[[gc.tiere.post|柱子]]旁的動物只會前往在該處能到達的餵食槽。\n\n**多人遊戲：**一份飼料永遠由目前擁有該餵食槽的遊戲端取走，之後動物才進食；因此不會重複，也不會遺失。",
+    "aliases": [
+      "餵食槽",
+      "小型餵食槽",
+      "中型餵食槽",
+      "大型餵食槽"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "餵食槽",
+    "short": "餵食槽的伺服器規則，目前為 {gc_futtertrog_enabled}。關閉：無法再建造，現有的餵食槽會變成普通寶箱。",
+    "body": "若此[[gc.serverrules|伺服器規則]]關閉，所有[[gc.futtertrog.trough|餵食槽]]都會從錘子選單中消失。已建好的會保留，內容物也不變，但會變成普通寶箱：動物不會從中進食，不會補充，什麼都能放入。",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "動物體型與餵食槽相符",
+    "short": "伺服器規則，目前為 {gc_futtertrog_sizematch}：動物會在其體型的餵食槽以及所有更小的餵食槽進食。",
+    "body": "此[[gc.serverrules|伺服器規則]]開啟時，並非每種動物都吃得到每個[[gc.futtertrog.trough|餵食槽]]：牠會在其體型的餵食槽以及所有更小的餵食槽進食。\\n- **小型動物**只吃得到小型槽：母雞、野兔、蜥蛙，以及所有尚未長大的幼獸（小雞、小豬、幼崽、蜥牛幼崽、熊崽）\\n- **中型動物**吃得到小型與中型槽：野豬、狼、鹿、海豹\\n- **大型動物**三種都吃得到：蜥牛、燼豬、熊、穢熊\\n\\n其他模組的動物依體型分類。規則關閉時，每種動物都吃得到每個餵食槽。",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "動物的視野範圍",
+    "short": "飢餓動物能看見餵食槽的距離：{gc_futtertrog_search} 倍 Valheim 尋找食物的範圍。",
+    "body": "在 Valheim 中，每隻動物飢餓時都會每 10 秒在自己的範圍內尋找食物。數值為 1 時，牠看見[[gc.futtertrog.trough|餵食槽]]的距離與地上食物相同；數值更高則能找到更遠的餵食槽。搭配[[gc.futterfolge.enabled|餵食順序]]時，已馴服動物會再加上其範圍，其順序在餵食槽也適用：能到達餵食槽的同種高階動物會先各得一份。搭配 [[gc.tierarten|GC_Tierarten]] 的鹿、野兔與海豹會在 10 公尺乘以此數值的範圍內尋找。始終必須有路可走。此設定為[[gc.serverrules|伺服器規則]]。",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "從寶箱補充",
+    "short": "餵食槽每 10 秒從 {gc_futtertrog_refillrange} 內的寶箱補充相同飼料。目前為 {gc_futtertrog_refill}。",
+    "body": "[[gc.futtertrog.trough|餵食槽]]的每個欄位都會記住自己的飼料。動物把它吃空後，它會從範圍內（[[gc.futtertrog.refillrange]]）最近的寶箱開始，補充完全相同的飼料，直到堆疊滿為止。如果你自己把某個欄位全部取出，它就會忘記該飼料；放入其他東西，它就會記住新的。\n\n不受影響的有：已固定的物品（[[gc.schloesser.itemlock|鎖]]）、帶有[[gc.schloesser.chestlock|自動化鎖]]的寶箱、有人正打開的寶箱、其他餵食槽、推車與船、其他玩家的私人寶箱，以及餵食槽建造者無權限的守護範圍內的寶箱。餵食經驗歸最後放入該種類飼料的人，否則歸建造者（[[gc.tiere.care|動物照護]]）。此設定為[[gc.serverrules|伺服器規則]]。",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "寶箱範圍",
+    "short": "餵食槽會從周圍 {gc_futtertrog_refillrange} 內的寶箱補充。",
+    "body": "此[[gc.serverrules|伺服器規則]]適用於每個餵食槽的[[gc.futtertrog.refill|補充]]，從餵食槽中心量到寶箱，範圍為 2 至 30 公尺。"
+  },
+  "gc.futtertrog.keepone": {
+    "title": "寶箱裡會留下一個",
+    "short": "補充時，每個寶箱中每種物品都會留下一個。目前為 {gc_futtertrog_keepone}。",
+    "body": "這樣寶箱仍知道該放什麼，全部堆疊與排序也會把該種物品放回去，就像 GC_Kisten 的[[gc.kisten.keepone|寶箱裡會留下一個]]。該種類中已固定的一個也算作這一個。此設定為[[gc.serverrules|伺服器規則]]，作用於[[gc.futtertrog.refill|補充]]。"
+  },
+  "gc.tiere.owner": {
+    "title": "動物主人",
+    "short": "每隻馴服的動物都屬於一名玩家；牽繩、哨子和靈魂石只對你自己與公會成員的動物有效。",
+    "body": "用誰的食物馴服，動物就歸誰，幼年動物則歸繁殖者。任何人都可以餵食和撫摸牠，並藉此獲得好感，每名玩家對每隻動物最多 100。\n\n- 餵食增加 5，撫摸增加 10，間隔時間與[[gc.tiere.care|動物照護]]相同。\n- 達到 100 時，動物歸這位新朋友所有。主人親自照顧時，其他所有人的好感會下降。\n- 主人離線時不會有任何變化。主人公會的成員可以使用該動物，但永遠不會接手。\n- 與[[gc.seelenstein|靈魂石]]相連的動物無法被拉攏；牠屬於召喚牠的人。\n- 對自己的動物按 Alt+Shift+E，可將牠送給身旁的玩家。\n\n主人會顯示在動物身上，按 Alt+E 查看好感度。在聊天中輸入 /gc_tiere 可列出你的動物。動物主人：{gc_tiere_owner}。",
+    "aliases": [
+      "動物主人"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

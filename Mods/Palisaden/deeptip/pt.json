@@ -1,0 +1,24 @@
+{
+  "$locale": "pt",
+  "gc.palisaden": {
+    "title": "Paliçadas grandes",
+    "short": "Paliçada e portão grandes de núcleo de madeira: duas vezes mais altos e largos que os originais de Valheim, quatro vezes mais resistentes.",
+    "body": "A **paliçada grande de núcleo de madeira** é a paliçada de Valheim com o dobro da altura e da largura: 4 m de largura, quase 7 m de altura, 4000 de durabilidade em vez de 1000, por 12 em vez de 4 de núcleo de madeira. O **portão grande de núcleo de madeira** é o portão de madeira de Valheim com o dobro do tamanho: uma folha com quase 3,4 m de largura e 6 m de altura, 1600 de durabilidade em vez de 400, por 36 de núcleo de madeira. Como em Valheim, o portão é mais fraco do que a parede. Ambos têm o aspeto dos originais, só que mais escuros, e as estacas são duas vezes mais grossas.\n\nHá ainda a **meia paliçada de núcleo de madeira** (metade da altura e da largura da grande, ou seja, o tamanho de Valheim, 2000 de durabilidade, 6 de núcleo de madeira) e o **portão de núcleo de madeira** (tão largo como o portão de madeira de Valheim, tão alto como a meia paliçada, 800 de durabilidade, 18 de núcleo de madeira), ambos igualmente escuros. Um portão de núcleo de madeira com uma meia paliçada por cima tem a altura da parede grande. As quatro peças têm pontos de encaixe no início, no meio e no fim de cada aresta, pelo que duas meias peças encaixam exatamente numa grande.\n\nConstróis com o martelo na [[valheim.station.workbench|bancada de trabalho]], na mesma categoria dos originais. A mod faz parte do GC Server ([[gc.kern.stufe|nível]] 3 “Vanilla+”), e o servidor e todos os jogadores precisam dela.",
+    "aliases": [
+      "paliçada grande",
+      "paliçada de núcleo de madeira",
+      "portão de núcleo de madeira"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Paliçada e portão grandes",
+    "short": "Regra do servidor: a paliçada e o portão grandes podem ser construídos. Desligado: já não se constroem, o construído fica.",
+    "body": "Esta [[gc.serverrules|regra do servidor]] está definida como {gc_palisaden_enabled}. Quando está desligada, ambas as [[gc.palisaden|paliçadas grandes]] desaparecem do martelo; o que já está de pé fica e pode ser reparado.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

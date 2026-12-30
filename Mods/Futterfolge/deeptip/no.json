@@ -1,0 +1,34 @@
+{
+  "$locale": "no",
+  "gc.futterfolge": {
+    "title": "Fôrrekkefølge (modd)",
+    "short": "GC-modd: tamme dyr oppdager mat lenger unna, og dyret med høyest nivå spiser først.",
+    "body": "Modden sørger for at de beste dyrene blir fôret og paret seg når maten er knapp ([[gc.futterfolge.enabled]]). Med [[gc.tiere|GC_Tiere]] teller [[gc.tiere.breedlevel|avlsnivået]], ellers Valheims stjerner; med GC_Tiere teller også [[gc.futterfolge.partner|den beste partneren]] for avl.\n\nAlle verdier unntatt rangvisningen er [[gc.serverrules|serverregler]]. [[gc.kern.stufe|Nivå]] 4 «GC lett»; mens den er på, legger modden til 1 % per boss i [[gc.kern.bossscale|bossprogresjonen]].",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Fôrrekkefølge",
+    "short": "Tamme dyr oppdager mat {gc_futterfolge_range} så langt som i Valheim hvis en sti leder dit; høyest nivå spiser først.",
+    "body": "Sultne tamme dyr av samme art stiller seg i kø, etter nivå og deretter etter stjerner. Unger er en art for seg; mette dyr og dyr i kamp eller under en rytter stiller seg ikke i kø. Etter tur tar hvert dyr ett stykke av den nærmeste maten det kan nå. Et dyr lar høyere rangerte spise først i høyst {gc_futterfolge_wait}, så spiser det likevel.\n\n- Drektige sist: {gc_futterfolge_pregnant}\n- Ville dyr som temmes, oppdager mat like langt, uten rekkefølge: {gc_futterfolge_wild}\n- Dyr i bånd eller bundet til en påle teller bare for mat de kan nå der.\n\nFor øyeblikket {gc_futterfolge_enabled}. Av: som i Valheim.",
+    "aliases": [
+      "fôrrekkefølge",
+      "fôrrangering"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Beste partner",
+    "short": "Med GC_Tiere bruker ungens nivå den best fôrede partneren ved unnfangelsen. For øyeblikket {gc_futterfolge_partner}.",
+    "body": "Når et dyr blir drektig, husker det det høyeste [[gc.tiere.breedlevel|avlsnivået]] blant de fôrede partnerne av arten sin innenfor paringsrekkevidde, i stedet for å ta nærmeste dyr ved fødselen. Ut fra det og sitt eget nivå trekker GC_Tiere ungens nivå. Hintet på det drektige dyret viser «Partner: nivå X». Uten GC_Tiere finnes det ingen avlsnivåer, og innstillingen vises ikke."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Vis fôrrangering",
+    "short": "Viser på et sultent tamt dyr hvor det står i fôrrekkefølgen; din egen innstilling, for øyeblikket {gc_futterfolge_rank}.",
+    "body": "Hintet lyder som «Fôrrangering 2 av 5», pluss «Lar høyere rangerte dyr spise først» mens dyret venter. Denne innstillingen gjelder bare deg, ikke serveren. Selve rekkefølgen: [[gc.futterfolge.enabled]]."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$locale": "da",
+  "gc.spitzhacke": {
+    "title": "Hakke som våben",
+    "short": "Den midterste museknap svinger enhver hakke som en morgenstjerne; venstreklik udvinder stadig.",
+    "body": "Med den midterste museknap udfører hver hakke hovedangrebet fra en bronzemorgenstjerne: samme bevægelse, kombination med tre slag, rækkevidde og [[valheim.stat.stamina|energi]]. Skaden er din hakkes, {gc_spitzhacke_pickaxe_enemy} mod fjender og {gc_spitzhacke_pickaxe_ore} mod malm og sten; malmværdien bliver normalt under 100 %, så kampsvinget ikke er en hurtigere måde at udvinde på. Venstreklik forbliver det normale udvindingsslag.\n\nModden er en del af GC Server ([[gc.kern.stufe|niveau]] 4 “GC let”), og serveren og alle spillere har brug for den. Så længe den kører, tæller den med 1 % pr. boss i automatikken for [[gc.kern.bossscale|boss-fremskridt]].",
+    "aliases": [
+      "morgenstjernesving"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Hakke: morgenstjernesving",
+    "short": "Serverregel: Hakkens kampsving på den midterste museknap. Fra: Hakker har igen intet sekundært angreb.",
+    "body": "Denne [[gc.serverrules|serverregel]] er {gc_spitzhacke_pickaxe}; hvordan svinget virker, forklares under [[gc.spitzhacke]]. Serveren fastsætter også værdierne, så alle spiller med de samme tal:\n\n- Skade mod fjender: {gc_spitzhacke_pickaxe_enemy} af hakkens skade; det sidste slag i kombinationen tæller dobbelt, som med en morgenstjerne\n- Skade mod malm og sten: {gc_spitzhacke_pickaxe_ore}, den samme for hvert slag i kombinationen"
+  }
+}

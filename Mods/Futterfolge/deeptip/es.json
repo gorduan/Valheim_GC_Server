@@ -1,0 +1,34 @@
+{
+  "$locale": "es",
+  "gc.futterfolge": {
+    "title": "Orden de alimentación (mod)",
+    "short": "Mod GC: los animales domados ven la comida desde más lejos, y el animal de mayor nivel come primero.",
+    "body": "El mod se encarga de que, cuando la comida escasea, los mejores animales se sacien y se apareen ([[gc.futterfolge.enabled]]). Con [[gc.tiere|GC_Tiere]] cuenta el [[gc.tiere.breedlevel|nivel de cría]]; si no, las estrellas de Valheim; con GC_Tiere, en la cría cuenta además la [[gc.futterfolge.partner|mejor pareja]].\n\nTodos los valores salvo la visualización del rango son [[gc.serverrules|reglas del servidor]]. [[gc.kern.stufe|Nivel]] 4 “GC ligero”; mientras está activado, el mod suma un 1 % por jefe al [[gc.kern.bossscale|progreso de jefes]].",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Orden de alimentación",
+    "short": "Los animales domados ven la comida {gc_futterfolge_range} de lejos que en Valheim si hay camino; el de mayor nivel come primero.",
+    "body": "Los animales domados hambrientos de la misma especie hacen cola, por nivel y después por estrellas. Las crías son una especie aparte; los animales saciados y los que están en combate o bajo un jinete no hacen cola. Por turnos, cada animal coge un trozo de la comida más cercana a la que llega. Un animal cede el paso a los de mayor rango durante {gc_futterfolge_wait} como máximo; después come de todos modos.\n\n- Las preñadas, las últimas: {gc_futterfolge_pregnant}\n- Los animales salvajes que se están domando ven la comida igual de lejos, sin orden: {gc_futterfolge_wild}\n- Los animales atados con una correa o a un poste solo cuentan para la comida a la que llegan desde allí.\n\nAhora {gc_futterfolge_enabled}. Desactivado: como en Valheim.",
+    "aliases": [
+      "orden de alimentación",
+      "rango de alimentación"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Mejor pareja",
+    "short": "Con GC_Tiere, el nivel de la cría usa la mejor pareja saciada en el momento de la preñez. Ahora {gc_futterfolge_partner}.",
+    "body": "Cuando un animal queda preñado, recuerda el mayor [[gc.tiere.breedlevel|nivel de cría]] entre las parejas saciadas de su especie dentro del radio de apareamiento, en lugar de tomar el animal más cercano en el parto. A partir de eso y de su propio nivel, GC_Tiere sortea el nivel de la cría. En el animal preñado, la indicación muestra “Pareja: nivel X”. Sin GC_Tiere no hay niveles de cría y el ajuste no aparece."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Mostrar rango de alimentación",
+    "short": "Muestra en un animal domado hambriento en qué puesto está en el orden de alimentación; ajuste propio, ahora {gc_futterfolge_rank}.",
+    "body": "La indicación dice algo como “Rango de alimentación 2 de 5”, y además “Cede el paso a animales de mayor rango” mientras el animal espera. Este ajuste solo se aplica a ti, no al servidor. El orden en sí: [[gc.futterfolge.enabled]]."
+  }
+}

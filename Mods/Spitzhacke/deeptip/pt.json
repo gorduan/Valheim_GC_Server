@@ -1,0 +1,19 @@
+{
+  "$locale": "pt",
+  "gc.spitzhacke": {
+    "title": "Picareta como arma",
+    "short": "O botão do meio do rato balança qualquer picareta como uma clava; o clique esquerdo continua a minerar.",
+    "body": "Com o botão do meio do rato, qualquer picareta executa o ataque principal de uma clava de bronze: o mesmo movimento, combinação de três golpes, alcance e [[valheim.stat.stamina|energia]]. Os danos são os da tua picareta, {gc_spitzhacke_pickaxe_enemy} contra inimigos e {gc_spitzhacke_pickaxe_ore} contra minério e rocha; o valor contra minério fica normalmente abaixo de 100 % para que o golpe de combate não seja uma forma mais rápida de minerar. O clique esquerdo continua a ser o golpe normal de mineração.\n\nA mod faz parte do GC Server ([[gc.kern.stufe|nível]] 4 “GC leve”), e o servidor e todos os jogadores precisam dela. Enquanto está ativa, conta com 1 % por chefe para o modo automático do [[gc.kern.bossscale|progresso dos chefes]].",
+    "aliases": [
+      "golpe de clava"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Picareta: golpe de clava",
+    "short": "Regra do servidor: golpe de combate da picareta no botão do meio do rato. Desligado: as picaretas deixam de ter ataque secundário.",
+    "body": "Esta [[gc.serverrules|regra do servidor]] está {gc_spitzhacke_pickaxe}; o funcionamento do golpe é explicado em [[gc.spitzhacke]]. O servidor define também os valores, para que todos joguem com os mesmos números:\n\n- Danos contra inimigos: {gc_spitzhacke_pickaxe_enemy} dos danos da picareta; o último golpe da combinação conta a dobrar, como com uma clava\n- Danos contra minério e rocha: {gc_spitzhacke_pickaxe_ore}, iguais em todos os golpes da combinação"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$locale": "cs",
+  "gc.vorratsleiste": {
+    "title": "Lišta zásob",
+    "short": "Pod inventářem {gc_vorratsleiste_slots} míst jen pro jídlo, lektvary, medoviny a munici.",
+    "body": "Na obrazovce inventáře je pod místy tvého batohu řádek **Zásoby:** s {gc_vorratsleiste_slots} místy (server nastavuje 1 až 64, osm v řadě, pro batoh i šatník stejně). Vejde se sem jen jídlo, lektvary a medoviny, šípy, šipky a návnady; materiály, zbroj ani zbraně ne. Pravé kliknutí jí nebo pije jako v inventáři a luky a kuše berou munici i odsud, pokud v inventáři žádná vhodná není. Lišta nemá vlastní klávesy: co musí jít v boji rychle, patří do rychlé lišty.\n\nLišta se počítá do tvé nosnosti a při smrti jde s tebou do hrobu; při vybrání se vše vrátí na staré místo. Recepty z lišty nic neberou, na výrobu vlož suroviny do inventáře. U [[gc.outfit.wardrobe|šatníku]] si [[gc.outfit.sets|sady výbavy]] vyměňují své zásoby s touto lištou. Mod je součástí GC Server ([[gc.kern.stufe|úroveň]] 1), potřebují ho server i všichni hráči.\n\nPod místy jsou dvě tlačítka. **Doplnit** doplní hromady lišty, nejdřív z otevřené truhly, pak z truhel v dosahu, nejbližší první; prázdná místa plní jen otevřená truhla. **Uložit** položí zásoby na odpovídající hromady otevřené truhly, pak do truhel v dosahu, které předmět už mají, zbytek do otevřené truhly. Dosah a kontrola strážce pocházejí z ValheimPlus (Doplnit jako *Craft from Chest*, Uložit jako *Auto Stack*, viz [[gc.stackfix|oprava automatického ukládání]]); bez ValheimPlus se počítá jen otevřená truhla. Truhla, kterou má právě někdo otevřenou, se vynechává. [[gc.schloesser.itemlock|Zamčené předměty]] zůstávají, kde jsou, na červeně zamčené hromady se nic nepřidá a [[gc.schloesser.chestlock|zamčených truhel]] se nikdo nedotkne.",
+    "aliases": [
+      "zásoby",
+      "lišta zásob"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Lišta zásob",
+    "short": "Pravidlo serveru: lišta zásob přijímá zásoby. Vypnuto: už jen vyprazdňování.",
+    "body": "Toto [[gc.serverrules|pravidlo serveru]] je nastaveno na {gc_vorratsleiste_enabled}. Když je vypnuté, [[gc.vorratsleiste|lišta zásob]] už nic nepřijímá a nevydává munici; co je v ní, lze vyndat.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Doplnění nechá jeden kus v truhle",
+    "short": "Pravidlo serveru: Doplnit vezme z každé truhly nejvýše vše kromě jednoho kusu každého druhu.",
+    "body": "Nyní {gc_vorratsleiste_keepone}. Při doplňování [[gc.vorratsleiste|lišty zásob]] zůstane v každé truhle od každého druhu jeden kus, i v otevřené. Truhla tak dál ví, co do ní patří, a Uložit a třídění tento druh vrátí zpět. Zamčené předměty se počítají jako tento kus. Nastavení je [[gc.serverrules|pravidlo serveru]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Viditelné řady zásob",
+    "short": "Kolik řad lišty zásob inventář zobrazí najednou; ostatní pomocí posuvníku.",
+    "body": "Právě teď {gc_vorratsleiste_visiblerows}. Inventář zobrazí najednou tolik řad [[gc.vorratsleiste|lišty zásob]]; k ostatním se dostaneš posuvníkem vedle ní nebo kolečkem myši. Pokud by se otevřená truhla jinak nevešla na obrazovku, zobrazí se jich méně, alespoň jedna řada. Nastavení platí jen pro tebe."
+  }
+}

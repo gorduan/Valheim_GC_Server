@@ -1,0 +1,19 @@
+{
+  "$locale": "fr",
+  "gc.leiter": {
+    "title": "Échelle",
+    "short": "Une échelle verticale à construire : E mène à son extrémité haute ou basse, et plusieurs pièces s'empilent.",
+    "body": "Vous la construisez avec le marteau, dans Divers, à la [[valheim.station.workbench|table de fabrication]] ; chaque pièce mesure 1 m de haut, et les pièces posées l'une sur l'autre comptent comme une seule longue échelle. On grimpe sans animation : E sur les barreaux du bas vous emmène tout en haut, sur ceux du haut tout en bas, Maj+E toujours vers le bas. En haut, vous atterrissez sur la plateforme derrière l'échelle, en bas devant elle, du côté dégagé, sans dégâts de chute et jamais dans la zone d'une balise appartenant à quelqu'un d'autre.\n\nLe mod fait partie de GC Server ([[gc.kern.stufe|niveau]] 4 « GC léger »), et le serveur comme tous les joueurs en ont besoin. Le coût en bois et la distance se règlent dans ses [[gc.leiter.ladder|paramètres]].",
+    "aliases": [
+      "échelle verticale"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Échelle",
+    "short": "Règle du serveur : l'échelle peut être construite et utilisée. Désactivé : plus constructible, les échelles posées restent.",
+    "body": "Cette [[gc.serverrules|règle du serveur]] est réglée sur {gc_leiter_ladder}. Lorsqu'elle est désactivée, l'[[gc.leiter|échelle]] disparaît du marteau ; les échelles construites restent debout mais ne mènent nulle part.\n\n- Bois pour 2 m d'échelle : {gc_leiter_ladder_cost} ; une pièce de 1 m coûte la moitié, arrondie à l'entier supérieur (règle du serveur)\n- Distance en descendant : {gc_leiter_ladder_exit}, à quelle distance devant ou derrière l'échelle vous atterrissez (ne vous concerne que vous)"
+  }
+}

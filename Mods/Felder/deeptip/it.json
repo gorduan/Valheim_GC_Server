@@ -1,0 +1,22 @@
+{
+  "$locale": "it",
+  "gc.felder": {
+    "title": "Campi per il Coltivatore",
+    "short": "Delimita un campo col coltivatore: dentro, l'anteprima salta al prossimo posto libero e tenendo premuto E pianti fila per fila.",
+    "body": "Scegli “Segna campo” nel menu di costruzione del coltivatore: il clic sinistro imposta i punti d'angolo, un clic sul punto di partenza chiude il campo, il clic destro annulla l'ultimo punto ed Esc scarta il disegno. Quando poi scegli un seme, l'anteprima all'interno del campo salta al prossimo posto libero in cui la pianta può crescere, in file parallele al primo bordo e tanto fitte quanto Valheim consente. Tenendo premuto E pianti un posto dopo l'altro, anche camminando, con il clic originale di Valheim: costi, [[valheim.stat.stamina|resistenza]] e [[valheim.skill.farming|Agricoltura]] contano come sempre.\n\nTutti quelli che tengono in mano un coltivatore vedono i campi; con “Segna campo” selezionato, un clic destro su un campo lo rimuove dopo una conferma e le piante restano. La mod fa parte di GC Server ([[gc.kern.stufe|livello]] 3 “Vanilla+”) e funziona solo se ce l'ha anche il server; con PlantEasily non pianta in automatico.",
+    "aliases": [
+      "Segna campo"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Attivare e disattivare i campi",
+    "short": "Due interruttori: la regola del server consente i campi sul server e il tuo interruttore li mostra e usa per te.",
+    "body": "“Campi per il Coltivatore” è la [[gc.serverrules|regola del server]]: se è disattivata, “Segna campo” sparisce per tutti e i campi non vengono né mostrati né piantati. “Mostra e pianta i campi” sotto “Campi: visualizzazione” vale solo per te, così come il colore e l'opacità dell'area ({gc_felder_fields_fill}) e del bordo ({gc_felder_fields_line}); di notte il colore è attenuato.\n\nLe altre regole le stabilisce il server:\n- Chi può rimuovere i campi: tutti, creatore e admin, creatore con i capi della sua gilda e admin, oppure solo gli admin; senza una mod di gilde i capi della gilda non contano\n- al massimo {gc_felder_fields_points} punti d'angolo per campo e bordi fino a {gc_felder_fields_edge} (0 = illimitato)\n- si pianta fino a {gc_felder_fields_reach} intorno a te, ogni {gc_felder_fields_interval} mentre tieni premuto E\n- distanza per le piante senza una propria regola di crescita: arbusti {gc_felder_fields_bush}, funghi {gc_felder_fields_mushroom}, altro {gc_felder_fields_other}\n- sempre: i bordi non possono incrociarsi, i campi non possono sovrapporsi e nessun angolo si trova a più di 100 m dal centro",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$locale": "hu",
+  "gc.portalnamen": {
+    "title": "Portálnevek",
+    "short": "Ha átnevezel egy portált, mellette megjelenik a mentett nevek listája; egy kattintás átnevezi a portált.",
+    "body": "Amikor megnyitod a portál átnevezésének ablakát, egy lista jelenik meg a képernyő jobb szélén: felül a saját neveid, alattuk a szerver listája, ha a szerveren van a mod. Egy névre kattintva a portál azonnal átnevezésre kerül, a „+ A mezőben lévő név mentése” megtartja a beírt nevet, az „×” pedig töröl egy bejegyzést. Mivel az azonos címkéjű portálok össze vannak kötve, így mindig pontosan eltalálsz egy nevet.\n\nA saját listád a PC-den marad; a szerver listája mindenkinek ugyanaz, és hogy ki szerkesztheti, azt egy [[gc.serverrules|szerverszabály]] dönti el. A mod a GC Server része ([[gc.kern.stufe|szint]] 1 „Nagyon vanilla”).",
+    "aliases": [
+      "portálnevek"
+    ],
+    "see": [
+      "gc.portalnamen.portalnames"
+    ]
+  },
+  "gc.portalnamen.portalnames": {
+    "title": "Portálnevek be- és kikapcsolása",
+    "short": "Két kapcsoló: a saját névlistád átnevezéskor és a közös szerverlista.",
+    "body": "A „Portálnevek listája” csak rád vonatkozik, és a párbeszédablak mellett mutatja a listát. Ha az „Egy kattintás azonnal átnevez” ki van kapcsolva (jelenleg {gc_portalnamen_portalnames_click}), egy kattintás csak beírja a nevet a beviteli mezőbe; a neveid a `BepInEx/config/gorduan.gc_client.portalnames.txt` fájlban vannak.\n\nA „Portálnevek szerverlistája” [[gc.serverrules|szerverszabály]]: minden játékosnak ugyanazt a legfeljebb 200 nevet tartalmazó listát adja, amely a szerveren világonként van tárolva. Alatta találod, hogy ki szerkesztheti: csak az adminok vagy mindenki; mindenki mindig láthatja és használhatja.",
+    "see": [
+      "gc.portalnamen"
+    ]
+  }
+}

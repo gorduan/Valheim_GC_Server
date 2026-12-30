@@ -1,0 +1,24 @@
+{
+  "$locale": "nl",
+  "gc.palisaden": {
+    "title": "Grote palissaden",
+    "short": "Grote kernhouten palissade en poort: twee keer zo hoog en breed als Valheims originelen, vier keer zo stevig.",
+    "body": "De **grote kernhouten palissade** is Valheims palissade in dubbele hoogte en breedte: 4 m breed, bijna 7 m hoog, 4000 duurzaamheid in plaats van 1000, voor 12 in plaats van 4 kernhout. De **grote kernhouten poort** is Valheims houten poort in dubbele grootte: één vleugel bijna 3,4 m breed en 6 m hoog, 1600 duurzaamheid in plaats van 400, voor 36 kernhout. Net als in Valheim is de poort zwakker dan de muur. Beide zien eruit als de originelen, alleen donkerder, en de palen zijn twee keer zo dik.\n\nDaarnaast zijn er de **halve kernhouten palissade** (half zo hoog en breed als de grote, dus Valheims formaat, 2000 duurzaamheid, 6 kernhout) en de **kernhouten poort** (zo breed als Valheims houten poort, zo hoog als de halve palissade, 800 duurzaamheid, 18 kernhout), beide even donker. Een kernhouten poort met een halve palissade erbovenop is even hoog als de grote muur. Alle vier hebben aan elke rand koppelpunten aan het begin, in het midden en aan het eind, zodat twee halve stukken precies op een groot stuk aansluiten.\n\nJe bouwt ze met de hamer bij de [[valheim.station.workbench|werkbank]], in dezelfde categorie als de originelen. De mod maakt deel uit van GC Server ([[gc.kern.stufe|level]] 3 “Vanilla+”), en de server en alle spelers hebben hem nodig.",
+    "aliases": [
+      "Grote palissade",
+      "Kernhouten palissade",
+      "Kernhouten poort"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Grote palissade en poort",
+    "short": "Serverregel: de grote palissade en poort kunnen worden gebouwd. Uit: niet meer te bouwen, gebouwde stukken blijven.",
+    "body": "Deze [[gc.serverrules|serverregel]] staat op {gc_palisaden_enabled}. Staat hij uit, dan verdwijnen beide [[gc.palisaden|grote palissaden]] uit de hamer; wat al staat, blijft staan en kan worden gerepareerd.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "$locale": "es",
+  "gc.outfit": {
+    "title": "Atuendo",
+    "short": "Luce el aspecto de otro equipo: tu personaje muestra el atuendo, mientras que los valores y ataques son los de las piezas reales.",
+    "body": "En el [[gc.outfit.wardrobe|armario]] colocas armaduras y armas en tu atuendo. Si llevas una pieza cuya [[gc.outfit.slots|casilla]] en el atuendo está ocupada, tu personaje muestra la pieza del atuendo; los valores, los ataques y los efectos siguen siendo los de la pieza real. Una casilla vacía muestra la pieza real, una casilla sin pieza puesta no muestra nada, y puedes [[gc.outfit.hide|ocultar]] la armadura por completo.\n\nLos objetos del atuendo no están en tu inventario: no suman [[valheim.stat.carryweight|peso]], se quedan contigo al morir y solo se pueden cambiar en el armario. Todos los demás jugadores ven tu atuendo, incluso sin el mod, porque Valheim envía el aspecto como si fuera equipo normal; el mod forma parte de GC Server ([[gc.kern.stufe|nivel]] 1 “Muy vanilla”).",
+    "aliases": [
+      "Atuendo",
+      "Outfit"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit.enabled"
+    ]
+  },
+  "gc.outfit.enabled": {
+    "title": "Atuendos y armario",
+    "short": "Regla del servidor para atuendos. Desactivado: todos ven el equipo real y no se puede construir el armario.",
+    "body": "Esta [[gc.serverrules|regla del servidor]] está en {gc_outfit_enabled}. Cuando está desactivada, todos ven el equipo real, el [[gc.outfit.wardrobe|armario]] desaparece del martillo y, en un armario ya existente, solo puedes sacar objetos; la ventana se llama entonces “Atuendo (desactivado en este servidor)”. Tu [[gc.outfit|atuendo]] sigue guardado y vuelve a mostrarse en cuanto la regla esté activada.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.wardrobe": {
+    "title": "Armario",
+    "short": "Mueble donde cambias tu atuendo; se construye con el martillo en el banco de trabajo con 10 de madera noble y 10 clavos de bronce.",
+    "body": "Lo construyes con el martillo, en Decoración, junto al [[valheim.station.workbench|banco de trabajo]]. E en el armario abre sus puertas y tu inventario; donde normalmente habría un cofre ves las 18 [[gc.outfit.slots|casillas]] de tu atuendo en tres tablas: armadura, armas de una mano, y armas de dos manos y a distancia. Arrastrar y soltar funciona como con un cofre, Mayús+clic mueve una pieza a su casilla o de vuelta al inventario, y una pieza que ya estaba en esa casilla se intercambia con ella. El ojo junto a una casilla o un clic derecho sobre ella [[gc.outfit.hide|la oculta]].\n\nEl propio armario no guarda nada, no se abre dentro del área de una estatua guardiana ajena, y si te alejas más de 4 m, la ventana se cierra. Puedes arrastrar el panel del armario por su borde y se queda ahí; un doble clic en el borde lo devuelve junto al inventario.",
+    "aliases": [
+      "Armario"
+    ],
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.slots": {
+    "title": "Casillas del atuendo",
+    "short": "18 casillas: seis para piezas de armadura, del casco al cinturón, y doce para tipos de arma. Las herramientas no entran.",
+    "body": "Las seis casillas de armadura solo aceptan piezas de su tipo. Las doce casillas de arma representan espada, hacha, maza, cuchillo, lanza, piquete (atgeir), espada a dos manos, hacha a dos manos, garrote a dos manos, arco, ballesta y bastón; en ellas cabe cualquier arma, y se muestra en cuanto empuñas un arma de ese tipo. Así, una espada en tu mano puede parecer un hacha.\n\nLas herramientas, como el pico, el cultivador o la caña de pescar, no tienen casilla, y la antorcha siempre se queda real.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.hide": {
+    "title": "Ocultar piezas",
+    "short": "El ojo junto a una casilla del armario oculta esa pieza: tu personaje no muestra nada ahí.",
+    "body": "Esto funciona con todas las casillas: en la armadura, tu personaje no muestra nada ahí; en las armas, un arma de ese tipo es invisible en tu mano y en tu espalda. Un clic derecho sobre la casilla hace lo mismo. Mientras una pieza está oculta, el ojo aparece tachado y la fila en gris; un segundo clic vuelve a mostrar la pieza. Los valores de la pieza puesta se mantienen, solo desaparece su aspecto.",
+    "see": [
+      "gc.outfit.wardrobe"
+    ]
+  },
+  "gc.outfit.sets": {
+    "title": "Conjuntos de equipo",
+    "short": "Cuatro conjuntos en el armario: armadura, barra rápida, ocho suministros y correas, con un clic. Ahora {gc_outfit_sets}.",
+    "body": "En el [[gc.outfit.wardrobe|armario]], las pestañas de arriba son **Estilo** (tu [[gc.outfit|atuendo]], solo aspecto) y cuatro **conjuntos**. Llevas uno de ellos: su pestaña (verde) muestra en directo lo que llevas encima, y lo que pones ahí va directamente a ti; la armadura y las armas te las pones al instante. Los demás se quedan en el armario. El primero se llama al principio “Diario” y los otros, “Conjunto 2” a “Conjunto 4”. Cada conjunto muestra su **equipo** en dos tablas (armadura: cabeza, pecho, piernas, capa; manos y accesorios: mano derecha e izquierda, cinturón, abalorio), debajo la **barra rápida** para armas, herramientas y suministros y los **suministros** (comida, pociones e hidromieles, munición; tantas casillas como tu barra de suministros, ocho por fila). La barra rápida es la primera fila de inventario de Valheim; los suministros son tu [[gc.vorratsleiste|barra de suministros]]. Las casillas vacías muestran una imagen tenue de lo que les corresponde.\n\n**Equipar** intercambia: lo que hay en tu barra rápida y en tu barra de suministros y lo que llevas puesto pasa a tu conjunto anterior; el elegido va a las mismas casillas y te lo pones. Lo que hay más abajo se queda contigo, igual que todo lo que no puede entrar en el conjunto en su lugar. Con la [[gc.tiere.leashbar|barra de correas]], cada conjunto tiene una tercera tabla con sus cinco casillas, solo para correas y silbatos; Equipar las intercambia con la barra. Una correa que está sujetando a un animal nunca entra en un conjunto y se queda contigo. Si no hay sitio suficiente, no ocurre nada. **Renombrar** da un nombre a un conjunto, como “Cuerpo a cuerpo” o “Mago”.\n\nLos conjuntos pertenecen a tu personaje igual que el atuendo: todos los armarios los muestran, no pesan nada y se quedan al morir. Los materiales, los minerales y los trofeos nunca entran; de lo contrario, cada armario sería un almacén sin peso disponible en cualquier otro armario. Si la [[gc.serverrules|regla del servidor]] está desactivada, solo puedes vaciar conjuntos.",
+    "aliases": [
+      "conjunto",
+      "conjuntos",
+      "conjunto de equipo"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit"
+    ]
+  }
+}

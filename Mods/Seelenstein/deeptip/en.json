@@ -1,0 +1,66 @@
+{
+  "$locale": "en",
+  "gc.seelenstein": {
+    "title": "Soul stone",
+    "short": "Takes in a tamed animal and summons it where you look; belongs to that animal forever.",
+    "body": "You craft the soul stone at the [[valheim.station.magetable|galdr table]]: from black core and refined eitr of the [[valheim.biome.mistlands|Mistlands]] and one boss item of each biome before (hard antler, swamp key, wishbone, dragon tear, torn spirit). In hand, a left click captures a [[valheim.tame.taming|tamed]] animal up to {gc_seelenstein_capturerange} away; from then on [[gc.seelenstein.binding|the stone belongs to that animal forever]].\n\nWith the animal in the stone, a left click summons it where you look, up to {gc_seelenstein_summonrange} away. If you look at an enemy, it appears next to it and attacks right away, otherwise it follows you. A left click on the animal or the right mouse button (up to {gc_seelenstein_recallrange}) calls it back. In the stone its time stands still: it does not starve, does not grow and stays pregnant as it was. With an animal inside, the stone may go through portals.\n\nIf the animal dies, [[gc.seelenstein.return|its soul returns to the stone]]. The mod belongs to GC Server, the server and all players need it.",
+    "aliases": [
+      "Soul stone",
+      "Soul stones"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Bond to one animal",
+    "short": "A soul stone only takes the animal it took in first, and an animal only belongs to one stone.",
+    "body": "The first animal an empty [[gc.seelenstein|soul stone]] takes in binds it forever: from then on it only takes that animal, and the animal cannot be captured with any other stone. Wild animals, animals someone is riding and animals in someone else's ward cannot be captured. In the stone everything about the animal is kept: level, stars, size, name, saddle and the values from breeding and experience; a leash comes off.\n\nStone and animal share one fate: if the stone is destroyed or sacrificed, the animal dies wherever it is. If you slaughter the animal with the butcher knife, the stone crumbles. Any other death sends [[gc.seelenstein.return|the soul back into the stone]]."
+  },
+  "gc.seelenstein.return": {
+    "title": "Return of the soul",
+    "short": "If a soul stone's animal dies, its soul returns and rests 10, 8, 6 or 5 minutes depending on the stone's level.",
+    "body": "If a summoned animal dies, it drops neither loot nor saddle: its soul returns to the [[gc.seelenstein|soul stone]], even if it is lying in a chest. There it rests, in a stone of [[valheim.item.quality|level]] 1 for {gc_seelenstein_rest1}, level 2 for {gc_seelenstein_rest2}, level 3 for {gc_seelenstein_rest3} and level 4 for {gc_seelenstein_rest4} of world time. The enchantment for a shorter soul rest cuts this by up to 80 %, but never below 60 seconds. After that the stone summons the animal again with full health, as it was at the last summoning; what it has learned since is lost. You upgrade the stone at the galdr table with a rune table (level 2) and unfading candles (levels 3 and 4)."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Soul stone",
+    "short": "Server rule: soul stones can be crafted and used.",
+    "body": "This [[gc.serverrules|server rule]] is set to {gc_seelenstein_enabled}. If it is off, [[gc.seelenstein|soul stones]] can neither be crafted nor used; animals stay in their stones, summoned animals stay where they are."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Rest time level 1",
+    "short": "Server rule: this long the soul rests after death in a level 1 stone.",
+    "body": "Currently {gc_seelenstein_rest1}. This long the [[gc.seelenstein.return|soul rests]] of an animal that died in a level 1 [[gc.seelenstein|soul stone]] before it can be summoned again. The setting is a [[gc.serverrules|server rule]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Rest time level 2",
+    "short": "Server rule: rest time after death in a level 2 stone (rune table).",
+    "body": "Currently {gc_seelenstein_rest2}. This long the [[gc.seelenstein.return|soul rests]] in a level 2 [[gc.seelenstein|soul stone]], upgraded at the galdr table with a rune table. The setting is a [[gc.serverrules|server rule]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Rest time level 3",
+    "short": "Server rule: rest time after death in a level 3 stone (unfading candles).",
+    "body": "Currently {gc_seelenstein_rest3}. This long the [[gc.seelenstein.return|soul rests]] in a level 3 [[gc.seelenstein|soul stone]], upgraded at the galdr table with unfading candles. The setting is a [[gc.serverrules|server rule]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Capture range",
+    "short": "Server rule: an animal may be this far away to capture or call it back with a left click.",
+    "body": "Currently {gc_seelenstein_capturerange}. Up to this distance a left click with the [[gc.seelenstein|soul stone]] captures the animal you look at, or calls its animal back. The setting is a [[gc.serverrules|server rule]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Summon range",
+    "short": "Server rule: the soul stone summons an animal this far to where you look.",
+    "body": "Currently {gc_seelenstein_summonrange}. Up to this distance the animal from the [[gc.seelenstein|soul stone]] appears where you look; summoned on an enemy, it attacks right away. The setting is a [[gc.serverrules|server rule]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Recall range",
+    "short": "Server rule: the right mouse button calls the soul stone's animal back from this far.",
+    "body": "Currently {gc_seelenstein_recallrange}. Up to this distance the right mouse button calls the [[gc.seelenstein|soul stone]]'s animal back, even without looking at it. The setting is a [[gc.serverrules|server rule]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "Rest time level 4",
+    "short": "Server rule: rest time after death in a level 4 stone.",
+    "body": "Currently {gc_seelenstein_rest4}. This long the [[gc.seelenstein.return|soul rests]] in a level 4 [[gc.seelenstein|soul stone]], with an enchantment never below 60 seconds. The setting is a [[gc.serverrules|server rule]]."
+  }
+}

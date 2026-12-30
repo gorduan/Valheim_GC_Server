@@ -1,0 +1,109 @@
+{
+  "$locale": "lv",
+  "gc.about": {
+    "title": "GC modifikācijas",
+    "short": "Gorduan Community modifikācijas: trīs pakotnes, katra funkcija ir sava modifikācija, viss iestatāms izvēlnē GC Option.",
+    "body": "GC modifikācijas ir Gorduan Community Valheim modifikācijas. Tās ir trīs pakotnēs: **GC Server**, **GC Client** un **ValheimPlusPlus**. Katra funkcija tajās ir sava neliela modifikācija ar [[gc.kern.stufe|pakāpi]] no Very vanilla līdz GC; katru var atsevišķi [[gc.modswitch|atslēgt]], un visām vajadzīgs [[gc.kern|GC kodols]].\n\nViss tiek iestatīts izvēlnē [[gc.option]]. Modifikācijas ir bezmaksas un ar MIT licenci: ikviens drīkst tās izmantot, mainīt un augšupielādēt no jauna.",
+    "aliases": [
+      "GC modifikācijas",
+      "GC modifikācija",
+      "Gorduan Community"
+    ],
+    "see": [
+      "gc.option",
+      "gc.kern"
+    ]
+  },
+  "gc.option": {
+    "title": "GC Option",
+    "short": "Visu GC modifikāciju kopīgā uzstādījumu izvēlne ar pogu pauzes izvēlnē un galvenajā izvēlnē.",
+    "body": "Pogu “GC Option” tu atradīsi pauzes izvēlnē un galvenajā izvēlnē tieši zem “Uzstādījumi”; ja vēlies, izvēlni atver arī [[gc.kern.menukey|savs taustiņš]]. Cilne **Uzstādījumi** rāda GC modifikācijas sakārtotas pēc [[gc.kern.stufe|pakāpes]], zem tām visu pārējo modifikāciju uzstādījumus, un meklēšanas lauks filtrē pēc nosaukuma, apraksta un modifikācijas. Cilnēs **Mods** un **Profili** tu [[gc.modswitch|atslēdz modifikācijas]].\n\nBez ķeksīša pie “Rādīt servera noteikumus” tu redzi tikai savus uzstādījumus, ar ķeksīti arī [[gc.serverrules|servera noteikumus]]. Izmaiņas stājas spēkā uzreiz, dažas modifikācijas tās pārņem tikai pēc restarta; visas vērtības ir arī `BepInEx/config`.",
+    "aliases": [
+      "GC Option"
+    ],
+    "see": [
+      "gc.serverrules",
+      "gc.modswitch"
+    ]
+  },
+  "gc.serverrules": {
+    "title": "Servera noteikumi",
+    "short": "Uzstādījumi, ko serveris nosaka visiem: vienmēr spēkā ir tā vērtība, un mainīt tos drīkst tikai administratori.",
+    "body": "Servera noteikums visiem spēlētājiem ir vienāds. Serveris savu vērtību nosūta ikvienam, kas pievienojas, un, kamēr tu tur spēlē, tā aizstāj vērtību no tava paša konfigurācijas faila. Izvēlnē [[gc.option]] servera noteikumi parādās tikai ar ķeksīti pie “Rādīt servera noteikumus”; pasaulē tos drīkst mainīt tikai servera administrators un tikai tad, ja serverī ir modifikācija.\n\nPasaulē, ko tu pats uztur, tu tos drīksti mainīt. Galvenajā izvēlnē tu maini savu konfigurāciju, kas stājas spēkā, tiklīdz tu pats uztur pasauli.",
+    "aliases": [
+      "servera noteikumi",
+      "servera noteikums"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.modswitch": {
+    "title": "Modifikāciju atslēgšana",
+    "short": "Katru modifikāciju var atslēgt atsevišķi: GC Option cilnē “Mods”, serverī ar failu aus.txt.",
+    "body": "Izvēlnes [[gc.option]] cilnē **Mods** katrai instalētajai modifikācijai ir ķeksītis; noņem to, un pēc nākamā restarta caur r2modman tā vairs neielādējas. Modifikācijas, kurām vajadzīga atslēgta modifikācija, atslēdzas līdzi, un tas, kas vajadzīgs pašai izvēlnei, piemēram, [[gc.kern|GC kodols]], paliek ieslēgts vienmēr.\n\nSaraksts atrodas `BepInEx/config/GC_Kern/aus.txt`, viens GUID rindā; serverī modifikācijas tur ieraksti ar roku. Pārslēgšanai vajadzīgs priekšielādētājs GC_ModSchalter mapē `BepInEx/patchers`; bez tā ķeksīši ir bloķēti. Sadaļā **Profili** tu iegaumē, kuras modifikācijas ir atslēgtas, un vēlāk šādus komplektus ielādē atkal.",
+    "aliases": [
+      "modifikāciju profils",
+      "modifikāciju profili"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.kern": {
+    "title": "GC kodols",
+    "short": "Visu GC modifikāciju kopīgais pamats: izvēlne GC Option, teksti, servera pakāpe un modifikāciju salīdzināšana.",
+    "body": "GC kodols (GC_Kern) ir pievienots katrai pakotnei, un katrai [[gc.about|GC modifikācijai]] tas ir vajadzīgs; tam pašam vajadzīgs Jötunn un [[deeptip.about|DeepTip]]. Tas nodrošina izvēlni [[gc.option]], visu GC modifikāciju tekstus vācu un angļu valodā un [[gc.modswitch|atsevišķu modifikāciju atslēgšanu]], kā arī reģistrē katras modifikācijas skaidrojumus DeepTip.\n\nTā paša uzstādījumi ir [[gc.kern.stufe|pakāpe spēlētāju modifikācijām]], [[gc.kern.bossscale|priekšnieku progresija]], [[gc.kern.modcheck|modifikāciju salīdzināšana]] un [[gc.kern.menukey|taustiņš GC Option]]. Tos tu atradīsi sadaļā “GC kodols” zem pakāpēm.",
+    "aliases": [
+      "GC kodols",
+      "GC_Kern"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.kern.stufe": {
+    "title": "Pakāpe",
+    "short": "Katrai GC modifikācijai ir pakāpe no 1 Very vanilla līdz 5 GC; serveris nosaka, līdz kurai pakāpei spēlētāju modifikācijas darbojas.",
+    "body": "Pakāpes ir 1 **Very vanilla**, 2 **Vanilla**, 3 **Vanilla+**, 4 **GC light** un 5 **GC**; tās norāda, cik tālu modifikācija atšķiras no parastās spēles, un sakārto izvēlni [[gc.option]].\n\nGC modifikācijas, kas darbojas pie spēlētāja, serverī atslēdzas, ja to pakāpe ir virs servera robežas; to rindā tad rakstīts “Šajā serverī atslēgts”. Robeža “Pakāpe spēlētāju modifikācijām” ir [[gc.serverrules|servera noteikums]], iestatīts ir {gc_kern_stufe}; 0 nozīmē automātiski, tātad augstākā GC modifikāciju pakāpe serverī. Pakāpe 1 darbojas vienmēr, tāpat kā katra modifikācija ar servera daļu, kas ir pašam serverim, un serveris bez [[gc.kern|GC kodola]] robežu nenosaka. Rinda izvēlnē rāda, kura pakāpe pašlaik ir spēkā.",
+    "aliases": [
+      "Pakāpe spēlētāju modifikācijām",
+      "Very vanilla",
+      "GC light"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.bossscale": {
+    "title": "Priekšnieku progresija",
+    "short": "Par katru uzvarēto galveno priekšnieku ienaidnieki kļūst stiprāki; cik daudz, atkarīgs no darbojošajām modifikācijām vai fiksētas vērtības.",
+    "body": "Par katru no astoņiem galvenajiem priekšniekiem no Eiktira līdz Kall Fimbulbringer, kuru esi uzvarējis, ienaidnieki un priekšnieki kļūst stiprāki par procentuālu daļu, summējot: tie sit tevi un tavus pieradinātos dzīvniekus stiprāk un saņem mazāk bojājuma, it kā tiem būtu vairāk dzīvību. Tiek ņemts vērā tavs paša progress, ar World Advancement Progression vai Guilds_Progress to stāvoklis, citādi pasaules; tas attiecas uz tavu pasauli un serveriem ar [[gc.kern|GC kodolu]].\n\nAutomātiskais režīms ir {gc_kern_bossscale}: tas ņem augstāko darbojošos GC modifikāciju kompensāciju, ar EpicLoot vismaz 10 %, bez atvieglojošām modifikācijām 0 % kā Valheim. Ja tas ir atslēgts, spēkā ir fiksēta vērtība, pašlaik {gc_kern_bossscale_percent} par katru priekšnieku; kamēr tas ir ieslēgts, šī vērtība ir bloķēta. Abi ir [[gc.serverrules|servera noteikums]], un rinda izvēlnē rāda, kas pašlaik ir spēkā.",
+    "aliases": [
+      "Priekšnieku progresija"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.modcheck": {
+    "title": "Modifikāciju salīdzināšana",
+    "short": "Pievienojoties salīdzina tavas modifikācijas ar servera modifikācijām un parāda, kā tev trūkst vai kas atšķiras.",
+    "body": "Serveris ar [[gc.kern|GC kodolu]] pievienošanās brīdī nosūta savu modifikāciju sarakstu. Ja savienojums neizdodas, galvenā izvēlne parāda logu ar modifikācijām, kuru tev trūkst, kurām ir cita versija un kas darbojas tikai pie tevis (parasti nekaitīgi); poga nokopē sarakstu, piemēram, Discord. Ja pēc pievienošanās tev trūkst servera modifikāciju, logs parādās vienreiz sesijā, un spēlē to atver konsoles komanda `modcheck`.\n\nAbus attēlojumus var atslēgt atsevišķi; salīdzināšana attiecas tikai uz tevi un pašlaik ir {gc_kern_modcheck}. Ja serveris to ir atslēdzis, loga nav.",
+    "aliases": [
+      "Modifikāciju salīdzināšana",
+      "Modifikāciju salīdzinājums"
+    ],
+    "see": [
+      "gc.modswitch"
+    ]
+  },
+  "gc.kern.menukey": {
+    "title": "Taustiņš GC Option",
+    "short": "Savs taustiņš atver un aizver izvēlni GC Option; bez piešķīruma tikai poga.",
+    "body": "Lai to piešķirtu, izvēlnē [[gc.option]] noklikšķini uz vērtības un nospied vēlamo taustiņu, arī kopā ar Shift, Ctrl vai Alt, vai kādu no peles pogām no 3 līdz 7; labais klikšķis notīra piešķīrumu, Esc atceļ. Taustiņš darbojas galvenajā izvēlnē un spēlē, bet ne sarakstē, konsolē vai citos teksta laukos. Vienspēlētāja režīmā spēle apstājas, kamēr izvēlne ir atvērta. Piešķīrums attiecas tikai uz tevi.",
+    "aliases": [
+      "Taustiņš GC Option"
+    ]
+  }
+}

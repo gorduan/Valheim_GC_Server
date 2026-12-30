@@ -1,0 +1,19 @@
+{
+  "$locale": "fi",
+  "gc.leiter": {
+    "title": "Tikkaat",
+    "short": "Pystysuuntaiset tikkaat rakennettavaksi: E vie ylä- tai alapäähän, ja useita osia voi pinota.",
+    "body": "Rakennat ne vasaralla Muuta-valikosta [[valheim.station.workbench|työpöydän]] ääressä; jokainen osa on 1 m korkea, ja päällekkäin asetetut osat lasketaan yhdeksi pitkiksi tikkaiksi. Kiipeäminen tapahtuu ilman animaatiota: E alemmilla askelmilla vie koko matkan ylös, ylemmillä koko matkan alas, Shift+E aina alas. Ylhäällä päädyt tikkaiden takana olevalle tasolle, alhaalla niiden eteen vapaalle puolelle, ilman putoamisvahinkoa ja koskaan muiden suojeluskiven alueelle.\n\nModi kuuluu GC Serveriin ([[gc.kern.stufe|taso]] 4 ”GC-kevyt”), ja palvelin sekä kaikki pelaajat tarvitsevat sen. Puun hinnan ja etäisyyden säätävät sen [[gc.leiter.ladder|asetukset]].",
+    "aliases": [
+      "pystysuuntaiset tikkaat"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Tikkaat",
+    "short": "Palvelimen sääntö: tikkaat voi rakentaa ja käyttää. Pois: ei voi rakentaa, rakennetut jäävät.",
+    "body": "Tämä [[gc.serverrules|palvelimen sääntö]] on {gc_leiter_ladder}. Kun se on pois päältä, [[gc.leiter|tikkaat]] katoavat vasarasta; rakennetut tikkaat jäävät paikoilleen mutta eivät vie sinua minnekään.\n\n- Puuta 2 m tikkaita kohti: {gc_leiter_ladder_cost}; 1 m osa maksaa puolet, pyöristettynä ylöspäin (palvelimen sääntö)\n- Etäisyys poistuttaessa: {gc_leiter_ladder_exit}, kuinka kauas tikkaiden eteen tai taakse päädyt (koskee vain sinua)"
+  }
+}

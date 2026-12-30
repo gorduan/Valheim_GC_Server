@@ -1078,11 +1078,12 @@ internal static class SaddleUniqueEffects
 	private static FieldInfo? itemField;
 	private static readonly ConditionalWeakTable<object, object> BearTables = new();
 	private static int rolling;
+	private static bool rollHooked;
 
 	/// <summary>
 	/// Bär- und Unbjørn-Sättel fallen nur, wenn Bären zähmbar sind (Einstellung vom Server, LeashMagic.SpeciesEnabled, zur
-	/// Laufzeit). EpicLoot 0.15.2 würfelt jede Tabelle für sich (LootRoller.RollLootTableInternal, private Fassung mit einer
-	/// Tabelle; Kreaturen, Kisten, Schatzkarten, Glücksspiel, Konsole) und überspringt dort Einträge seiner Sperrliste
+	/// Laufzeit). EpicLoot würfelt jede Tabelle für sich (LootRoller.RollLootTableInternal, private Fassung mit einer
+	/// Tabelle; Kreaturen, Kisten, Schatzkarten, Glücksspiel, Konsole; geprüft 0.15.2 bis 0.16.3) und überspringt dort Einträge seiner Sperrliste
 	/// (LootDenyList.IsDenied), bevor es Splitter, Material oder Items daraus macht. Zwei Haken:
 	///  * eigene Tabellen nur mit Bärensätteln (AppendSaddleLoot) gar nicht würfeln;
 	///  * während gewürfelt wird, stehen die Bärensättel auf der Sperrliste (falls sie über Item-Sets oder fremde Tabellen kommen).
@@ -1117,7 +1118,9 @@ internal static class SaddleUniqueEffects
 				foreach (MethodInfo method in roller.GetMethods(BindingFlags.Static | BindingFlags.Public | BindingFlags.NonPublic))
 				{
 					ParameterInfo[] parameters = method.GetParameters();
-					if (method.Name == "RollLootTableInternal" && parameters.Length == 5 && parameters[0].ParameterType == table)
+					// Die Fassung mit EINER Tabelle (erster Parameter LootTable, nicht IEnumerable<LootTable>): bis 0.15.6 fünf
+					// Parameter, seit 0.16.0 ein sechster (LootRollOptions options = null). Weitere Parameter am Ende stören nicht.
+					if (method.Name == "RollLootTableInternal" && parameters.Length > 0 && parameters[0].ParameterType == table)
 					{
 						rollOne = method;
 					}
@@ -1128,6 +1131,7 @@ internal static class SaddleUniqueEffects
 			bool denied = TryPatch(harmony, isDenied, postfix: nameof(DeniedPostfix));
 			bool rolled = rollOne != null && leveledField != null && levelLootField != null && itemField != null
 				&& TryPatch(harmony, rollOne, prefix: nameof(RollPrefix), finalizer: nameof(RollFinalizer));
+			rollHooked = rolled;
 			if (denied && rolled)
 			{
 				ServerPlugin.Log.LogInfo("Sättel: Bär- und Unbjørn-Sättel fallen nur, wenn Bären zähmbar sind (EpicLoot-Beute).");
@@ -1135,7 +1139,7 @@ internal static class SaddleUniqueEffects
 			}
 			else
 			{
-				ServerPlugin.Log.LogWarning($"Sättel: Beute-Sperre für Bärensättel nur teilweise angebunden (Sperrliste {denied}, Tabellen {rolled}); sie könnten fallen, obwohl Bären nicht zähmbar sind.");
+				ServerPlugin.Log.LogWarning($"Sättel: Beute-Sperre nur teilweise angebunden (Sperrliste {denied}, Tabellen {rolled}): Bärensättel könnten fallen, obwohl Bären nicht zähmbar sind; Leinen und Pfeifen bleiben in EpicLoots Waffenbeute und Glücksspiel.");
 			}
 		}
 		catch (Exception e)
@@ -1169,11 +1173,14 @@ internal static class SaddleUniqueEffects
 
 	private static bool IsBearSaddle(string? prefab) => prefab == Saddles.BearSaddle || prefab == Saddles.UnbjornSaddle;
 
-	/// <summary>Vor jeder Tabelle: mitzählen (Sperrliste gilt nur dabei); eine Tabelle nur mit Bärensätteln ohne zähmbare Bären auslassen.</summary>
-	private static bool RollPrefix(object lootTable)
+	/// <summary>
+	/// Vor jeder Tabelle: mitzählen (Sperrliste gilt nur dabei); eine Tabelle nur mit Bärensätteln ohne zähmbare Bären auslassen.
+	/// Die Tabelle kommt per Position (__0), damit ein umbenannter Parameter in EpicLoot den Haken nicht löst.
+	/// </summary>
+	private static bool RollPrefix(object __0)
 	{
 		rolling++;
-		return BearsTameable() || !OnlyBearSaddles(lootTable);
+		return BearsTameable() || !OnlyBearSaddles(__0);
 	}
 
 	private static void RollFinalizer()
@@ -1186,7 +1193,9 @@ internal static class SaddleUniqueEffects
 
 	private static void DeniedPostfix(string prefabName, ref bool __result)
 	{
-		if (!__result && (rolling > 0 ? IsBearSaddle(prefabName) && !BearsTameable() : IsLeashOrWhistle(prefabName)))
+		// Leinen und Pfeifen nur sperren, wenn der Tabellen-Haken steht: Sonst gälten sie auch beim Würfeln als gesperrt und
+		// fielen gar nicht mehr (so geschehen mit EpicLoot 0.16.0 bis 0.16.3, als die Methode einen Parameter mehr bekam).
+		if (!__result && (rolling > 0 ? IsBearSaddle(prefabName) && !BearsTameable() : rollHooked && IsLeashOrWhistle(prefabName)))
 		{
 			__result = true;
 		}

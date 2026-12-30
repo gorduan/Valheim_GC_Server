@@ -1,0 +1,22 @@
+{
+  "$locale": "zh",
+  "gc.felder": {
+    "title": "耕地钯的田地",
+    "short": "用耕地钯圈定一块田地：在田地内，预览会跳到下一个空位，按住E则逐行种植。",
+    "body": "在耕地钯的建造菜单中选择“标记田地”：鼠标左键点击设置角点，点击起点则封闭田地，鼠标右键点击撤回最后一个点，按Esc放弃绘制。之后你选择一种种子，田地内的预览会跳到下一个植物可以生长的空位，按平行于第一条边的行排列，并且尽可能紧密，达到Valheim允许的极限。按住E会一个接一个地种下去，甚至可以边走边种，使用的是Valheim自己的点击：消耗、[[valheim.stat.stamina|耐力]]和[[valheim.skill.farming|耕作]]照常计算。\n\n每个手持耕地钯的人都能看到田地；选中“标记田地”后，在田地上鼠标右键点击，确认后即可将其删除，植物会保留。该模组属于GC Server（[[gc.kern.stufe|等级]]3“原版+”），只有服务器也装有它时才生效；与PlantEasily同时使用时，不会自动种植。",
+    "aliases": [
+      "标记田地"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "开启和关闭田地",
+    "short": "两个开关：服务器规则决定服务器上是否允许田地，你自己的开关则决定是否为你显示并使用它们。",
+    "body": "“耕地钯的田地”是一条[[gc.serverrules|服务器规则]]：关闭时，所有人都不再有“标记田地”，田地既不显示也不会被种植。“田地：显示”下的“显示并种植田地”只对你自己生效，田地区域（{gc_felder_fields_fill}）和边缘（{gc_felder_fields_line}）的颜色与不透明度也是如此；夜间颜色会变暗。\n\n其余规则由服务器设定：\n- 谁可以删除田地：所有人、创建者和管理员、创建者及其公会会长和管理员，或仅管理员；没有公会模组时，公会会长不算数\n- 每块田地最多{gc_felder_fields_points}个角点，边长最长{gc_felder_fields_edge}（0 = 无限制）\n- 种植范围为你周围{gc_felder_fields_reach}，按住E时每隔{gc_felder_fields_interval}种一次\n- 没有自己生长规则的植物的间距：灌木{gc_felder_fields_bush}，蘑菇{gc_felder_fields_mushroom}，其他{gc_felder_fields_other}\n- 始终适用：边不能交叉，田地不能重叠，且没有角点离中心超过100米",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

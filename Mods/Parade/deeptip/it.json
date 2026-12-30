@@ -1,0 +1,16 @@
+{
+  "$locale": "it",
+  "gc.parade": {
+    "title": "Parata con rinvio",
+    "short": "Una parata perfetta rispedisce al lanciatore frecce, dardi e proiettili solidi come le rocce.",
+    "body": "Se [[valheim.combat.parry|pari]] un proiettile e il [[valheim.combat.block|blocco]] regge, un nuovo proiettile parte da te verso il punto in cui si trovava in quel momento chi lo ha lanciato. Non cerca il bersaglio: chi schiva non viene colpito. Tornano indietro frecce e dardi, anche frecce di fuoco, veleno e gelo (regolabile), e i proiettili solidi che infliggono solo danno fisico, come rocce e massi; le palle di fuoco e altra magia mai.\n\nLa mod fa parte di GC Server ([[gc.kern.stufe|livello]] 4 “GC leggero”) e servono al server e a tutti i giocatori. Finché è attiva, conta con il 2% per boss per la modalità automatica della [[gc.kern.bossscale|progressione dei boss]].",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "La parata rispedisce i proiettili",
+    "short": "Regola del server: le parate perfette rispediscono indietro i proiettili. Disattivo: le parate funzionano come in Valheim.",
+    "body": "Questa [[gc.serverrules|regola del server]] è {gc_parade_deflect}; come funziona il rinvio è spiegato in [[gc.parade]]. Anche i valori qui sotto sono stabiliti dal server:\n\n- Anche frecce e dardi: {gc_parade_deflect_arrows}. Se attivo, tornano sempre indietro, comprese le frecce di fuoco, veleno e gelo; se disattivo, contano come qualsiasi altro proiettile.\n- Fattore sul danno originale del proiettile: {gc_parade_deflect_damage}"
+  }
+}

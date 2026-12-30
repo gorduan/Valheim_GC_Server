@@ -1,0 +1,66 @@
+{
+  "$locale": "sv",
+  "gc.seelenstein": {
+    "title": "Själssten",
+    "short": "Tar in ett tämjt djur och åkallar det dit du tittar; tillhör detta djur för alltid.",
+    "body": "Själsstenen tillverkar du vid [[valheim.station.magetable|galderbordet]]: av svarthjärta och raffinerad eter från [[valheim.biome.mistlands|Dimmornas Dal]] och en bossdel från varje biom före det (hårt hjorthorn, träsknyckel, önskeben, draktår, plågad ande). I handen fångar ett vänsterklick ett [[valheim.tame.taming|tämjt]] djur upp till {gc_seelenstein_capturerange} bort; därefter [[gc.seelenstein.binding|tillhör stenen detta djur för alltid]].\n\nMed djuret i stenen åkallar ett vänsterklick det dit du tittar, upp till {gc_seelenstein_summonrange} bort. Pekar du på en fiende dyker det upp bredvid den och anfaller direkt, annars följer det efter dig. Ett vänsterklick på djuret eller höger musknapp (upp till {gc_seelenstein_recallrange}) kallar tillbaka det. I stenen står dess tid still: det blir inte hungrigt, växer inte och förblir dräktigt som det var. Med ett djur i sig får stenen färdas genom portaler.\n\nOm djuret dör [[gc.seelenstein.return|återvänder dess själ till stenen]]. Modden hör till GC Server, servern och alla spelare behöver den.",
+    "aliases": [
+      "Själssten",
+      "Själsstenar"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Band till ett djur",
+    "short": "En själssten tar bara det djur den tog in först, och ett djur hör bara till en sten.",
+    "body": "Det första djur som en tom [[gc.seelenstein|själssten]] tar in binder den för alltid: sedan tar den bara det djuret, och djuret kan inte fångas med någon annan sten. Vilda djur, djur som någon rider på och djur inom någon annans gårdsvakt kan inte fångas. I stenen bevaras allt om djuret: nivå, stjärnor, storlek, namn, sadel och värdena från avel och erfarenhet; ett koppel lossnar.\n\nSten och djur delar öde: om stenen förstörs eller offras dör djuret var det än är. Om du slaktar djuret med slaktkniven vittrar stenen sönder. All annan död skickar [[gc.seelenstein.return|själen tillbaka till stenen]]."
+  },
+  "gc.seelenstein.return": {
+    "title": "Själens återkomst",
+    "short": "Dör en själsstens djur återvänder själen och vilar 10, 8, 6 eller 5 minuter beroende på stenens nivå.",
+    "body": "Om ett åkallat djur dör tappar det varken byte eller sadel: själen återvänder till [[gc.seelenstein|själsstenen]], även om den ligger i en kista. Där vilar den, i en sten av [[valheim.item.quality|nivå]] 1 i {gc_seelenstein_rest1}, nivå 2 i {gc_seelenstein_rest2}, nivå 3 i {gc_seelenstein_rest3} och nivå 4 i {gc_seelenstein_rest4} världstid. Förtrollningen för kortare själavila kortar detta med upp till 80 %, men aldrig under 60 sekunder. Därefter åkallar stenen djuret igen med full hälsa, så som det var vid senaste åkallandet; det djuret har lärt sig sedan dess går förlorat. Du uppgraderar stenen vid galderbordet med ett runmakarbord (nivå 2) och evighetsljus (nivå 3 och 4)."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Själssten",
+    "short": "Serverregel: själsstenar kan tillverkas och användas.",
+    "body": "Den här [[gc.serverrules|serverregeln]] är satt till {gc_seelenstein_enabled}. Om den är av kan [[gc.seelenstein|själsstenar]] varken tillverkas eller användas; djur stannar i sina stenar, åkallade djur stannar där de är."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Vilotid nivå 1",
+    "short": "Serverregel: så länge vilar själen efter döden i en sten av nivå 1.",
+    "body": "För tillfället {gc_seelenstein_rest1}. Så länge [[gc.seelenstein.return|vilar själen]] hos ett djur som dött i en [[gc.seelenstein|själssten]] av nivå 1, innan det kan åkallas igen. Inställningen är en [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Vilotid nivå 2",
+    "short": "Serverregel: vilotid efter döden i en sten av nivå 2 (runmakarbord).",
+    "body": "För tillfället {gc_seelenstein_rest2}. Så länge [[gc.seelenstein.return|vilar själen]] i en [[gc.seelenstein|själssten]] av nivå 2, uppgraderad vid galderbordet med ett runmakarbord. Inställningen är en [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Vilotid nivå 3",
+    "short": "Serverregel: vilotid efter döden i en sten av nivå 3 (evighetsljus).",
+    "body": "För tillfället {gc_seelenstein_rest3}. Så länge [[gc.seelenstein.return|vilar själen]] i en [[gc.seelenstein|själssten]] av nivå 3, uppgraderad vid galderbordet med evighetsljus. Inställningen är en [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Räckvidd för infångning",
+    "short": "Serverregel: så långt bort får ett djur vara för att fångas in eller kallas tillbaka med vänsterklick.",
+    "body": "För tillfället {gc_seelenstein_capturerange}. Upp till detta avstånd fångar ett vänsterklick med [[gc.seelenstein|själsstenen]] det djur du tittar på, eller kallar tillbaka dess djur. Inställningen är en [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Räckvidd för åkallan",
+    "short": "Serverregel: så långt bort åkallar själsstenen ett djur dit du tittar.",
+    "body": "För tillfället {gc_seelenstein_summonrange}. Upp till detta avstånd dyker djuret från [[gc.seelenstein|själsstenen]] upp där du tittar; åkallat på en fiende anfaller det direkt. Inställningen är en [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Räckvidd för återkallelse",
+    "short": "Serverregel: så långt bort kallar höger musknapp tillbaka själsstenens djur.",
+    "body": "För tillfället {gc_seelenstein_recallrange}. Upp till detta avstånd kallar höger musknapp tillbaka [[gc.seelenstein|själsstenens]] djur, även utan att du tittar på det. Inställningen är en [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "Vilotid nivå 4",
+    "short": "Serverregel: vilotid efter döden i en sten av nivå 4.",
+    "body": "För tillfället {gc_seelenstein_rest4}. Så länge [[gc.seelenstein.return|vilar själen]] i en [[gc.seelenstein|själssten]] av nivå 4, med förtrollning aldrig under 60 sekunder. Inställningen är en [[gc.serverrules|serverregel]]."
+  }
+}

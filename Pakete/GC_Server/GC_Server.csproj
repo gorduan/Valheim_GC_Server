@@ -22,6 +22,7 @@
     <ProjectReference Include="..\..\Mods\Palisaden\GC_Palisaden.csproj" Private="false" />
     <ProjectReference Include="..\..\Mods\Vorratsleiste\GC_Vorratsleiste.csproj" Private="false" />
     <ProjectReference Include="..\..\Mods\Parade\GC_Parade.csproj" Private="false" />
+    <ProjectReference Include="..\..\Mods\Seelenstein\GC_Seelenstein.csproj" Private="false" />
     <ProjectReference Include="..\..\Mods\Portalnamen\GC_Portalnamen.csproj" Private="false" />
     <ProjectReference Include="..\..\Mods\Spitzhacke\GC_Spitzhacke.csproj" Private="false" />
     <ProjectReference Include="..\..\Mods\Tierarten\GC_Tierarten.csproj" Private="false" />

@@ -1,0 +1,66 @@
+{
+  "$locale": "ja",
+  "gc.seelenstein": {
+    "title": "魂の石",
+    "short": "馴らした動物を取り込み、視線の先へ召喚します。最初に取り込んだ動物と永遠に結び付きます。",
+    "body": "魂の石は[[valheim.station.magetable|ガルドルのテーブル]]で作成します。材料は[[valheim.biome.mistlands|霧の地]]の漆黒核と精製エイトル、そしてそれ以前の各バイオームのボスアイテムを1つずつ（固い鹿の角、霊廟のカギ、叉骨、ドラゴンの涙、引き裂かれた霊体）。手に持って左クリックすると、{gc_seelenstein_capturerange}以内にいる[[valheim.tame.taming|馴らした]]動物を捕らえます。以後、[[gc.seelenstein.binding|石は永遠にその動物のものになります]]。\n\n動物が石の中にいるときは、左クリックで視線の先、{gc_seelenstein_summonrange}以内に召喚します。敵を見ていればその隣に現れてすぐに攻撃し、そうでなければあなたに着いてきます。動物に向けて左クリックするか、右クリック（{gc_seelenstein_recallrange}以内）で呼び戻します。石の中では時間が止まり、空腹にならず、成長せず、妊娠していればそのままです。動物が入っている間は、石を持ったままポータルを通れます。\n\n動物が死ぬと、[[gc.seelenstein.return|その魂は石に戻ります]]。このMODはGC Serverの一部で、サーバーと全プレイヤーに必要です。",
+    "aliases": [
+      "魂の石",
+      "ソウルストーン"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "一体の動物との結び付き",
+    "short": "魂の石は最初に取り込んだ動物しか受け入れず、動物も1つの石にしか属さない。",
+    "body": "空の[[gc.seelenstein|魂の石]]が最初に取り込んだ動物は、その石と永遠に結び付く。以後、石はその動物しか受け入れず、その動物は他の石では捕獲できない。野生の動物、誰かが騎乗している動物、他人の守護石の範囲内にいる動物は捕獲できない。石の中では動物のすべてが保たれる：レベル、星、大きさ、名前、サドル、繁殖と経験による数値。リードは外れる。\n\n石と動物は運命を共にする。石が破壊されるか捧げられると、動物はどこにいても死ぬ。屠殺用ナイフで動物を屠ると、石は砕け散る。それ以外の死では、[[gc.seelenstein.return|魂は石に戻る]]。"
+  },
+  "gc.seelenstein.return": {
+    "title": "魂の帰還",
+    "short": "魂の石の動物が死ぬと魂が戻り、石のレベルに応じて10分、8分、6分、5分休息する。",
+    "body": "召喚した動物が死んでも、戦利品もサドルも落とさない。魂はチェストの中にある場合でも[[gc.seelenstein|魂の石]]に戻る。そこで休息する時間は、[[valheim.item.quality|レベル]]1の石で{gc_seelenstein_rest1}、レベル2で{gc_seelenstein_rest2}、レベル3で{gc_seelenstein_rest3}、レベル4で{gc_seelenstein_rest4}（ワールド時間）。魂の休息を短くするエンチャントで最大80%短縮できるが、60秒未満にはならない。その後、石は最後に召喚したときの状態の動物を体力満タンで再び召喚する。それ以降に覚えたことは失われる。石はガルドルのテーブルで、ルーンのテーブル（レベル2）と消えることなきロウソク（レベル3と4）を使ってアップグレードする。"
+  },
+  "gc.seelenstein.enabled": {
+    "title": "魂の石",
+    "short": "サーバールール：魂の石を作成・使用できます。",
+    "body": "この[[gc.serverrules|サーバールール]]は{gc_seelenstein_enabled}に設定されています。オフにすると[[gc.seelenstein|魂の石]]は作成も使用もできなくなります。動物は石の中に留まり、召喚された動物はその場に留まります。"
+  },
+  "gc.seelenstein.rest1": {
+    "title": "休息時間 レベル1",
+    "short": "サーバールール：レベル1の石で、死後に魂が休息する時間です。",
+    "body": "現在は{gc_seelenstein_rest1}。レベル1の[[gc.seelenstein|魂の石]]で、死んだ動物の[[gc.seelenstein.return|魂が休息する]]時間です。この時間が過ぎると再び召喚できます。この設定は[[gc.serverrules|サーバールール]]です。"
+  },
+  "gc.seelenstein.rest2": {
+    "title": "休息時間 レベル2",
+    "short": "サーバールール：レベル2の石（ルーンのテーブル）での死後の休息時間です。",
+    "body": "現在は{gc_seelenstein_rest2}。ガルドルのテーブルでルーンのテーブルを使ってアップグレードした、レベル2の[[gc.seelenstein|魂の石]]で[[gc.seelenstein.return|魂が休息する]]時間です。この設定は[[gc.serverrules|サーバールール]]です。"
+  },
+  "gc.seelenstein.rest3": {
+    "title": "休息時間 レベル3",
+    "short": "サーバールール：レベル3の石（消えることなきロウソク）での死後の休息時間です。",
+    "body": "現在は{gc_seelenstein_rest3}。ガルドルのテーブルで消えることなきロウソクを使ってアップグレードした、レベル3の[[gc.seelenstein|魂の石]]で[[gc.seelenstein.return|魂が休息する]]時間です。この設定は[[gc.serverrules|サーバールール]]です。"
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "捕獲範囲",
+    "short": "サーバールール：左クリックで動物を捕らえたり呼び戻したりできる距離です。",
+    "body": "現在は{gc_seelenstein_capturerange}。この距離まで、[[gc.seelenstein|魂の石]]を持って左クリックすると、見ている動物を捕らえるか、石の動物を呼び戻します。この設定は[[gc.serverrules|サーバールール]]です。"
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "召喚範囲",
+    "short": "サーバールール：魂の石が視線の先へ動物を召喚できる距離です。",
+    "body": "現在は{gc_seelenstein_summonrange}。この距離まで、[[gc.seelenstein|魂の石]]の動物が視線の先に現れます。敵に向けて召喚すると、すぐに攻撃します。この設定は[[gc.serverrules|サーバールール]]です。"
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "呼び戻し範囲",
+    "short": "サーバールール：右クリックで魂の石の動物を呼び戻せる距離です。",
+    "body": "現在は{gc_seelenstein_recallrange}。この距離まで、右クリックで[[gc.seelenstein|魂の石]]の動物を呼び戻します。動物を見ていなくても構いません。この設定は[[gc.serverrules|サーバールール]]です。"
+  },
+  "gc.seelenstein.rest4": {
+    "title": "休息時間 レベル4",
+    "short": "サーバールール：レベル4の石での死後の休息時間。",
+    "body": "現在は{gc_seelenstein_rest4}。この時間だけ、レベル4の[[gc.seelenstein|魂の石]]の中で[[gc.seelenstein.return|魂が休息する]]。エンチャントがあっても60秒未満にはならない。この設定は[[gc.serverrules|サーバールール]]だ。"
+  }
+}

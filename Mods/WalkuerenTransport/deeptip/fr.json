@@ -1,0 +1,62 @@
+{
+  "$locale": "fr",
+  "gc.walkuerentransport": {
+    "title": "Transport par valkyrie (mod)",
+    "short": "Mod GC : une valkyrie porte votre charrette chargée dans les airs, même une cargaison qui ne passe pas par les portails.",
+    "body": "Sifflez avec le [[gc.walkuerentransport.whistle|sifflet de valkyrie]] à côté d'une charrette : une valkyrie [[gc.walkuerentransport.pickup|vient la chercher]], et votre prochain coup de sifflet [[gc.walkuerentransport.delivery|l'appelle]] là où vous vous trouvez. Entre les deux survient un [[gc.walkuerentransport.courier_raid|raid]], et en option un [[gc.walkuerentransport.courier_easter|easter egg]].\n\nLe mod nécessite [[gc.tiere|GC_Tiere]], car le sifflet de valkyrie est l'un des sifflets pour animaux. Toutes les valeurs sont des [[gc.serverrules|règles du serveur]] ; [[gc.kern.stufe|niveau]] 5 « GC ».",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Transport par valkyrie",
+    "short": "Un sifflet près d'une charrette chargée : une valkyrie l'emporte, le prochain coup l'appelle. Actuellement {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Enlèvement]] : la charrette contient {gc_walkuerentransport_courier_meat} Viande de Lox et {gc_walkuerentransport_courier_ymir} Chair d'Ymir, et vous sifflez à 1 m au plus.\n- [[gc.walkuerentransport.courier_raid|Raid]] sur le lieu d'enlèvement : {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Livraison]] : votre prochain coup de sifflet largue la charrette là où vous vous trouvez à l'extérieur.\n\nAinsi, même une cargaison qui ne passe pas par les portails voyage ([[valheim.item.noteleport]]). Chaque joueur peut avoir une charrette dans les airs, et seul celui qui l'a envoyée peut l'appeler. Désactivé : aucun enlèvement, et le sifflet de valkyrie ne peut plus être fabriqué.",
+    "aliases": [
+      "transport par valkyrie"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Sifflet de valkyrie",
+    "short": "Le troisième des quatre sifflets pour animaux (Sombracier + Pierre de tonnerre, forge) ; il appelle aussi la valkyrie pour la charrette.",
+    "body": "Pour les animaux, il fonctionne comme un [[gc.tiere.whistle|sifflet pour animaux]] (pause entre ordres −35 %, +18 % de vitesse au coup de sifflet) ; en outre, les animaux obéissants infligent 5 % de [[valheim.damage.lightning|dégâts de foudre]] supplémentaires et 5 % de dégâts normaux en moins pendant 5 s. À 1 m au plus d'une charrette chargée, ou avec une charrette dans les airs, il appelle la valkyrie à la place des animaux ([[gc.walkuerentransport.courier]]). Il ne se brise pas pour autant ; il ne peut être fabriqué que tant que le transport par valkyrie est activé.",
+    "aliases": [
+      "sifflet de valkyrie",
+      "sifflets de valkyrie"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Enlèvement",
+    "short": "Sifflez à 1 m au plus de votre charrette contenant Viande de Lox et Chair d'Ymir : une valkyrie l'emporte.",
+    "body": "La charrette doit contenir {gc_walkuerentransport_courier_meat} Viande de Lox et {gc_walkuerentransport_courier_ymir} Chair d'Ymir ; la valkyrie prend les deux comme salaire, le reste de la cargaison arrive plus tard. La charrette ne doit pas être tirée ni ouverte, personne ne doit être assis dessus, et cela ne fonctionne pas dans la zone protégée d'un autre joueur. Il fait sombre un instant, un orage se lève, et après 3 s un éclair frappe la charrette et inflige des dégâts : éloignez-vous après avoir sifflé. Si la valkyrie est en train de chercher une autre charrette, la vôtre attend dans la file.\n\nEnsuite, un [[gc.walkuerentransport.courier_raid|raid]] commence sur le lieu d'enlèvement ; ce n'est qu'une fois terminé que vous pouvez faire [[gc.walkuerentransport.delivery|livrer]] la charrette.",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Livraison",
+    "short": "Votre prochain coup de sifflet de valkyrie appelle votre charrette : elle tombe du ciel et se fracasse, la cargaison tombe au sol.",
+    "body": "Cela fonctionne partout à l'extérieur, pas dans les donjons, et seulement une fois le [[gc.walkuerentransport.courier_raid|raid]] terminé après l'enlèvement. Après le coup de sifflet, un marquage au sol avertit, après 3 s la foudre frappe, puis la charrette tombe exactement là : l'impact inflige des [[valheim.damage.blunt|dégâts contondants]] égaux au poids de la charrette, réduits par l'armure, le [[valheim.combat.block|blocage]] et l'esquive. Écartez-vous donc après avoir sifflé. Les animaux apprivoisés et les bâtiments sont épargnés ; la valkyrie a gardé la Viande de Lox et la Chair d'Ymir.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Raid après l'enlèvement",
+    "short": "Après l'enlèvement, un raid possible commence à la charrette, même sans bâtiments. Actuellement {gc_walkuerentransport_courier_raid}.",
+    "body": "Quels raids sont possibles, Valheim le décide d'après les boss vaincus et le biome. Valheim ne connaît qu'un seul raid à la fois : si un raid est déjà en cours, celui-ci attend jusqu'à 10 minutes ; s'il ne reste personne près de la charrette, il est annulé. La charrette ne peut être [[gc.walkuerentransport.delivery|livrée]] qu'une fois le raid terminé. Avec l'[[gc.walkuerentransport.courier_easter|easter egg]], ce sont des cocottes de combat qui arrivent. Désactivé : pas de raid, la cargaison est libre aussitôt."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Easter egg",
+    "short": "Enlèvement démesuré : gardiens, mouette au lieu de la valkyrie, cocottes de combat. Actuellement {gc_walkuerentransport_courier_easter}.",
+    "body": "Huit scènes de bruit, d'éclairs, de secousses et de feu dans le ciel ; elles ont l'air dangereuses, mais comme d'habitude, seul l'unique éclair inflige des dégâts. Ensuite, trois gardiens avec des barres de boss se dressent : Naingris, Brute naingris et Chaman naingris, avec deux étoiles et le double de vie et de dégâts. Ce n'est que lorsque les trois sont tombés qu'une mouette emporte la charrette, et le raid qui suit se compose de cocottes de combat qui chargent comme des sangliers, n'attaquent que les joueurs et ne laissent aucun butin. La livraison reste la même.",
+    "aliases": [
+      "cocotte de combat",
+      "cocottes de combat"
+    ]
+  }
+}

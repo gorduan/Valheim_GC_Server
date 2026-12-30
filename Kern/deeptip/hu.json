@@ -1,0 +1,109 @@
+{
+  "$locale": "hu",
+  "gc.about": {
+    "title": "GC modok",
+    "short": "A Gorduan Community modjai: három csomag, minden funkció külön mod, mind a GC Option menüben állítható.",
+    "body": "A GC modok a Gorduan Community Valheim-modjai. Három csomagban érkeznek: **GC Server**, **GC Client** és **ValheimPlusPlus**. Minden bennük lévő funkció egy kis önálló mod, amelynek [[gc.kern.stufe|szintje]] a Nagyon vanillától a GC-ig terjed; mindegyik külön [[gc.modswitch|kikapcsolható]], és mindegyikhez kell a [[gc.kern]].\n\nMinden a [[gc.option]] menüben állítható. A modok ingyenesek és MIT licencűek: bárki használhatja, módosíthatja és újra feltöltheti őket.",
+    "aliases": [
+      "GC modok",
+      "GC mod",
+      "Gorduan Community"
+    ],
+    "see": [
+      "gc.option",
+      "gc.kern"
+    ]
+  },
+  "gc.option": {
+    "title": "GC Option",
+    "short": "Az összes GC mod közös beállítómenüje, gombbal a szünet menüben és a főmenüben.",
+    "body": "Megtalálod a „GC Option” gombot a szünet menüben és a főmenüben, közvetlenül a „Beállítások” alatt; ha szeretnéd, egy [[gc.kern.menukey|saját billentyű]] is megnyitja a menüt. A **Beállítások** lap a GC modokat [[gc.kern.stufe|szint]] szerint rendezve listázza, utána jön az összes többi mod beállítása, a keresőmező pedig név, leírás és mod szerint szűr. A **Modok** és a **Profilok** lapon [[gc.modswitch|kapcsolhatod ki a modokat]].\n\nHa nincs bepipálva a „Szerverszabályok mutatása”, csak a saját beállításaidat látod; bepipálva a [[gc.serverrules|szerverszabályokat]] is. A módosítások azonnal érvénybe lépnek, néhány mod csak újraindítás után veszi át őket; minden érték a `BepInEx/config` mappában is megtalálható.",
+    "aliases": [
+      "GC Option"
+    ],
+    "see": [
+      "gc.serverrules",
+      "gc.modswitch"
+    ]
+  },
+  "gc.serverrules": {
+    "title": "Szerverszabályok",
+    "short": "A szerver által mindenkinek megadott beállítások: mindig az ő értéke érvényes, és csak az adminok módosíthatják.",
+    "body": "A szerverszabály minden játékosnál ugyanaz. A szerver az értékét elküldi mindenkinek, aki csatlakozik, és amíg ott játszol, felülírja a saját konfigurációd értékét. A [[gc.option]] menüben a szerverszabályok csak akkor jelennek meg, ha be van pipálva a „Szerverszabályok mutatása”; egy világban csak a szerver adminja módosíthatja őket, és csak akkor, ha a szerveren van a mod.\n\nA saját magad indította világban módosíthatod őket. A főmenüben a saját konfigurációdat szerkeszted, ami akkor lép érvénybe, amint te magad indítasz egy világot.",
+    "aliases": [
+      "szerverszabályok",
+      "szerverszabály"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.modswitch": {
+    "title": "Modok kikapcsolása",
+    "short": "Minden mod külön kikapcsolható: a GC Option „Modok” lapján, szerveren az aus.txt fájllal.",
+    "body": "A [[gc.option]] menü **Modok** lapján minden telepített mod mellett van egy pipa; ha kiveszed, a következő, r2modmanből történő indítás után már nem töltődik be. Az a mod, amelynek szüksége van egy kikapcsolt modra, vele együtt kikapcsol, amire pedig maga a menü is rászorul, például a [[gc.kern]], az mindig bekapcsolva marad.\n\nA lista a `BepInEx/config/GC_Kern/aus.txt` fájlban található, soronként egy GUID; szerveren a modokat kézzel kell beírnod. A kapcsoláshoz a `BepInEx/patchers` mappában ott kell lennie a GC_ModSchalter előbetöltőnek; nélküle a pipák zárolva vannak. A **Profilok** alatt megjegyezheted, mely modok vannak kikapcsolva, és az ilyen készleteket később újra betöltheted.",
+    "aliases": [
+      "modprofil",
+      "modprofilok"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.kern": {
+    "title": "GC mag",
+    "short": "Az összes GC mod közös alapja: a GC Option menü, a szövegek, a szerver szintje és a modok ellenőrzése.",
+    "body": "A GC mag (GC_Kern) minden csomaggal együtt érkezik, és minden [[gc.about|GC modhoz]] szükséges; maga a Jötunnt és a [[deeptip.about|DeepTip]]et igényli. Ez adja a [[gc.option]] menüt, az összes GC mod német és angol szövegét és az [[gc.modswitch|egyes modok kikapcsolását]], és minden mod magyarázatát bejegyzi a DeepTipbe.\n\nSaját beállításai a [[gc.kern.stufe|szint a játékosmodokhoz]], a [[gc.kern.bossscale|boss-előrehaladás]], a [[gc.kern.modcheck|modok ellenőrzése]] és a [[gc.kern.menukey|GC Option billentyűje]]. Ezeket a „GC mag” szakaszban találod a szintek alatt.",
+    "aliases": [
+      "GC mag",
+      "GC_Kern"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.kern.stufe": {
+    "title": "Szint",
+    "short": "Minden GC modnak van szintje az 1. Nagyon vanillától az 5. GC-ig; a szerver dönti el, hányas szintig működnek a játékosmodok.",
+    "body": "A szintek: 1 **Nagyon vanilla**, 2 **Vanilla**, 3 **Vanilla+**, 4 **GC light** és 5 **GC**; megmutatják, mennyire tér el egy mod a normál játéktól, és ez rendezi a [[gc.option]] menüt.\n\nA játékosnál futó GC modok kikapcsolnak egy szerveren, ha a szintjük meghaladja annak korlátját; ilyenkor a soruk azt írja: „Ezen a szerveren ki”. A „Szint a játékosmodokhoz” korlát egy [[gc.serverrules|szerverszabály]], jelenleg {gc_kern_stufe} értékre állítva; a 0 automatikust jelent, vagyis a szerveren lévő GC modok legmagasabb szintjét. Az 1. szint mindig működik, és minden olyan mod is, amelynek van szerveroldali része, és maga a szerver is rendelkezik vele; a [[gc.kern|GC mag]] nélküli szerver nem állít be korlátot. A menü sora megmutatja, melyik szint érvényes éppen.",
+    "aliases": [
+      "Szint a játékosmodokhoz",
+      "Nagyon vanilla",
+      "GC light"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.bossscale": {
+    "title": "Boss-előrehaladás",
+    "short": "Az ellenségek minden legyőzött főbosszal erősebbek lesznek; mennyivel, az a futó modoktól vagy egy fix értéktől függ.",
+    "body": "Minden legyőzött főbossért – Eikthyrtől Kall Fimbulbringerig, összesen nyolcért – az ellenségek és a bossok százalékosan erősebbek lesznek, összeadódva: keményebben ütnek téged és a megszelídített állataidat, és kevesebb sebzést kapnak, mintha több életerejük lenne. A te előrehaladásod számít, a World Advancement Progression vagy a Guilds_Progress esetén azok állapota, egyébként a világé; ez a saját világodban és a [[gc.kern|GC maggal]] rendelkező szervereken érvényes.\n\nAz automatikus mód ({gc_kern_bossscale}) a futó GC modok legnagyobb kiegyenlítését veszi: legalább 10 %-ot EpicLoottal, 0 %-ot, mint a Valheim a könnyítő modok nélkül. Kikapcsolva egy fix érték érvényes, jelenleg bossonként {gc_kern_bossscale_percent}; bekapcsolt állapotban ez az érték zárolva marad. Mindkettő [[gc.serverrules|szerverszabály]], és a menü sora megmutatja, mi érvényes éppen.",
+    "aliases": [
+      "Boss-előrehaladás"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.modcheck": {
+    "title": "Modok ellenőrzése",
+    "short": "Csatlakozáskor összeveti a modjaidat a szerver modjaival, és megmutatja, mi hiányzik vagy mi tér el.",
+    "body": "A [[gc.kern|GC maggal]] rendelkező szerver csatlakozáskor elküldi a modlistáját. Ha a kapcsolat meghiúsul, a főmenüben egy ablak mutatja a hiányzó modokat, az eltérő verziójúakat és azokat, amelyek csak nálad futnak (ez általában ártalmatlan); egy gomb a listát a vágólapra másolja, például Discordhoz. Ha a csatlakozás után hiányzik néhány a szerver modjai közül, az ablak munkamenetenként egyszer jelenik meg, a játékban pedig a `modcheck` konzolparancs nyitja meg.\n\nMindkét megjelenítés külön kikapcsolható; az ellenőrzés csak rád vonatkozik, és jelenleg {gc_kern_modcheck}. Ha a szerver kikapcsolta, nincs ablak.",
+    "aliases": [
+      "Modok ellenőrzése",
+      "Modok összehasonlítása"
+    ],
+    "see": [
+      "gc.modswitch"
+    ]
+  },
+  "gc.kern.menukey": {
+    "title": "A GC Option billentyűje",
+    "short": "Egy saját billentyű nyitja és zárja a GC Option menüt; anélkül csak a gomb teszi.",
+    "body": "Beállításához kattints az értékre a [[gc.option]] menüben, és nyomd meg a kívánt billentyűt, akár Shifttel, Ctrllel vagy Alttal együtt, vagy a 3.–7. egérgomb egyikét; a jobb kattintás törli a kötést, az Esc megszakítja. A billentyű a főmenüben és a játékban működik, de a csevegésben, a konzolban és más szövegmezőkben nem. Egyjátékos módban a játék szünetel, amíg a menü nyitva van. A kötés csak rád vonatkozik.",
+    "aliases": [
+      "A GC Option billentyűje"
+    ]
+  }
+}

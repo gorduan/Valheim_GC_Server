@@ -1,0 +1,19 @@
+{
+  "$locale": "hu",
+  "gc.spitzhacke": {
+    "title": "Csákány fegyverként",
+    "short": "A középső egérgomb bármelyik csákányt buzogányként lendíti; a bal kattintás továbbra is bányászik.",
+    "body": "A középső egérgombbal minden csákány a bronzbuzogány fő támadását hajtja végre: ugyanaz a mozdulat, háromütéses kombó, hatótávolság és [[valheim.stat.stamina|kitartás]]. A sebzés a csákányodé, {gc_spitzhacke_pickaxe_enemy} az ellenségekkel és {gc_spitzhacke_pickaxe_ore} az érccel és sziklával szemben; az ércérték általában 100 % alatt marad, így a harci lendítés nem gyorsabb módja a bányászatnak. A bal kattintás marad a normál bányászó lendítés.\n\nA mod a GC Server része ([[gc.kern.stufe|szint]] 4 „GC light”), és a szervernek és minden játékosnak szüksége van rá. Amíg fut, bossonként 1 %-kal számol a [[gc.kern.bossscale|boss-előrehaladás]] automatikus módjában.",
+    "aliases": [
+      "buzogánylendítés"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Csákány: buzogánylendítés",
+    "short": "Szerverszabály: a csákány harci lendítése a középső egérgombon. Ki: a csákányoknak ismét nincs másodlagos támadásuk.",
+    "body": "Ez a [[gc.serverrules|szerverszabály]]: {gc_spitzhacke_pickaxe}; a lendítés működését a [[gc.spitzhacke]] magyarázza. A szerver az értékeket is megadja, így mindenki ugyanazokkal a számokkal játszik:\n\n- Sebzés ellenségekkel szemben: {gc_spitzhacke_pickaxe_enemy} a csákánysebzésből; a kombó utolsó ütése duplán számít, mint a buzogánynál\n- Sebzés érccel és sziklával szemben: {gc_spitzhacke_pickaxe_ore}, a kombó minden ütésénél ugyanaz"
+  }
+}

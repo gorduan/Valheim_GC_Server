@@ -1,0 +1,22 @@
+{
+  "$locale": "tr",
+  "gc.portalnamen": {
+    "title": "Geçit adları",
+    "short": "Bir geçidi yeniden adlandırdığında yanında kayıtlı adların listesi çıkar; bir tık geçidi yeniden adlandırır.",
+    "body": "Bir geçidi yeniden adlandırma penceresini açtığında ekranın sağ kenarında bir liste belirir: en üstte kendi adların, altında sunucuda mod varsa sunucu listesi. Bir ada tıklamak geçidi hemen yeniden adlandırır, “+ Alandaki adı kaydet” yazdığın adı saklar ve “×” bir girdiyi siler. Aynı ada sahip geçitler birbirine bağlandığı için bu sayede bir adı her zaman tam olarak tutturursun.\n\nKendi listen bilgisayarında kalır; sunucu listesi herkes için aynıdır ve onu kimin düzenleyebileceğine bir [[gc.serverrules|sunucu kuralı]] karar verir. Mod, GC Server'ın bir parçasıdır ([[gc.kern.stufe|seviye]] 1 “Çok vanilla”).",
+    "aliases": [
+      "geçit adları"
+    ],
+    "see": [
+      "gc.portalnamen.portalnames"
+    ]
+  },
+  "gc.portalnamen.portalnames": {
+    "title": "Geçit adlarını açma ve kapatma",
+    "short": "İki ayar: yeniden adlandırırken kendi ad listen ve ortak sunucu listesi.",
+    "body": "“Geçit adı listesi” yalnızca senin için geçerlidir ve listeyi pencerenin yanında gösterir. “Bir tık hemen yeniden adlandırır” kapalıyken (şu an {gc_portalnamen_portalnames_click}) bir tık adı yalnızca giriş alanına yazar; adların `BepInEx/config/gorduan.gc_client.portalnames.txt` içinde saklanır.\n\n“Geçit adları sunucu listesi” bir [[gc.serverrules|sunucu kuralıdır]]: her oyuncuya, dünya başına sunucuda saklanan en fazla 200 adlık aynı listeyi verir. Altında onu kimin düzenleyebileceğini bulursun: yalnızca yöneticiler veya herkes; herkes onu her zaman görebilir ve kullanabilir.",
+    "see": [
+      "gc.portalnamen"
+    ]
+  }
+}

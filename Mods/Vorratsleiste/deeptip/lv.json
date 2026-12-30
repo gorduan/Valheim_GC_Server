@@ -1,0 +1,34 @@
+{
+  "$locale": "lv",
+  "gc.vorratsleiste": {
+    "title": "Krājumu josla",
+    "short": "Zem inventāra {gc_vorratsleiste_slots} vietas tikai ēdienam, dzērieniem, medalum un munīcijai.",
+    "body": "Inventāra ekrānā zem tavām mugursomas vietām atrodas rinda **Krājumi:** ar {gc_vorratsleiste_slots} vietām (serveris iestata no 1 līdz 64, pa astoņām rindā, mugursomai un garderobei vienādi). Iekšā drīkst likt tikai ēdienu, dzērienus un medalu, bultas, šaujamstrēles un ēsmu; ne materiālus, bruņas vai ieročus. Labais klikšķis ēd vai dzer kā inventārā, un loki un arbaleti munīciju ņem arī no šejienes, ja inventārā nav piemērotas. Joslai nav savu taustiņu: kam cīņā jānotiek ātri, tas pieder ātrajā joslā.\n\nJosla tiek ieskaitīta tavā nestpējā un nāvē nonāk kapā; savācot visu, viss atgriežas savā vecajā vietā. Receptes neko neņem no joslas, lai uztaisītu, sastāvdaļas liec inventārā. Pie [[gc.outfit.wardrobe|garderobes]] [[gc.outfit.sets|ekipējuma komplekti]] savus krājumus apmaina ar šo joslu. Modifikācija pieder pie GC Server ([[gc.kern.stufe|pakāpe]] 1), un tā vajadzīga serverim un visiem spēlētājiem.\n\nZem vietām ir divas pogas. **Papildināt** papildina joslas kaudzes, vispirms no atvērtās kastes, tad no kastēm sasniedzamības rādiusā, tuvākā vispirms; tukšās vietas aizpilda tikai atvērtā kaste. **Noglabāt** liek krājumus uz atvērtās kastes atbilstošām kaudzēm, tad kastēs sasniedzamības rādiusā, kurās šī manta jau ir, pārējo atvērtajā kastē. Sasniedzamību un sargakmens pārbaudi nodrošina ValheimPlus (Papildināt kā *Craft from Chest*, Noglabāt kā *Auto Stack*, skat. [[gc.stackfix|automātiskās kaudzēšanas labojums]]); bez ValheimPlus tiek ņemta vērā tikai atvērtā kaste. Kaste, ko tobrīd kāds cits ir atvēris, tiek izlaista. [[gc.schloesser.itemlock|Fiksētās mantas]] paliek, kur ir, uz sarkani fiksētām kaudzēm nekas netiek pievienots, un [[gc.schloesser.chestlock|slēgtām kastēm]] neviens nepieskaras.",
+    "aliases": [
+      "krājumi",
+      "krājumu josla"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Krājumu josla",
+    "short": "Servera noteikums: krājumu josla pieņem krājumus. Atslēgts: to var tikai iztukšot.",
+    "body": "Šis [[gc.serverrules|servera noteikums]] ir {gc_vorratsleiste_enabled}. Ja tas ir atslēgts, [[gc.vorratsleiste|krājumu josla]] vairs neko nepieņem un neizdod munīciju; kas tajā ir, to var izņemt.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Papildināšana atstāj vienu kastē",
+    "short": "Servera noteikums: Papildināt no katras kastes paņem ne vairāk kā visu, izņemot vienu katra veida gabalu.",
+    "body": "Pašlaik {gc_vorratsleiste_keepone}. Papildinot [[gc.vorratsleiste|krājumu joslu]], no katra veida vienu gabalu paliek katrā kastē, arī atvērtajā. Tā kaste joprojām zina, kas tajā pieder, un Noglabāšana un kārtošana šo veidu liek atpakaļ turp. Fiksētās mantas skaitās kā šis gabals. Uzstādījums ir [[gc.serverrules|servera noteikums]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Redzamās krājumu rindas",
+    "short": "Cik krājumu joslas rindu inventārs rāda vienlaikus; pārējās var skatīt ar ritjoslu.",
+    "body": "Pašlaik {gc_vorratsleiste_visiblerows}. Inventārs vienlaikus rāda tik rindu no [[gc.vorratsleiste|krājumu joslas]]; pārējās tu sasniedz ar ritjoslu blakus vai peles ritenīti. Ja atvērta kaste citādi neietilptu ekrānā, tiek rādītas mazāk rindu, vismaz viena. Iestatījums attiecas tikai uz tevi."
+  }
+}

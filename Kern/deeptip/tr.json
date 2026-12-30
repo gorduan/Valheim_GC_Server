@@ -1,0 +1,109 @@
+{
+  "$locale": "tr",
+  "gc.about": {
+    "title": "GC modları",
+    "short": "Gorduan Community'nin modları: üç paket, her özellik kendi modu, hepsi GC Option menüsünden ayarlanır.",
+    "body": "GC modları, Gorduan Community'nin Valheim modlarıdır. Üç paket hâlinde gelir: **GC Server**, **GC Client** ve **ValheimPlusPlus**. İçlerindeki her özellik, “Çok vanilla”dan GC'ye uzanan bir [[gc.kern.stufe|seviyesi]] olan küçük bir moddur; her biri tek başına [[gc.modswitch|kapatılabilir]] ve hepsinin çalışması için [[gc.kern]] gerekir.\n\nHer şey [[gc.option]] menüsünden ayarlanır. Modlar ücretsizdir ve MIT lisanslıdır: herkes bunları kullanabilir, değiştirebilir ve yeniden yükleyebilir.",
+    "aliases": [
+      "GC modları",
+      "GC modu",
+      "Gorduan Community"
+    ],
+    "see": [
+      "gc.option",
+      "gc.kern"
+    ]
+  },
+  "gc.option": {
+    "title": "GC Option",
+    "short": "Tüm GC modlarının ortak ayar menüsü; duraklatma menüsünde ve ana menüde bir düğmesi var.",
+    "body": "“GC Option” düğmesini duraklatma menüsünde ve ana menüde “Ayarlar”ın hemen altında bulursun; istersen [[gc.kern.menukey|kendi seçeceğin bir tuş]] da menüyü açar. **Ayarlar** sekmesi GC modlarını [[gc.kern.stufe|seviyeye]] göre sıralı listeler, ardından diğer tüm modların ayarları gelir; arama alanı ada, açıklamaya ve moda göre süzer. **Modlar** ve **Profiller** sekmelerinde modları [[gc.modswitch|kapatırsın]].\n\n“Sunucu kurallarını göster” kutusu işaretli değilse yalnızca kendi ayarlarını görürsün; işaretliyse [[gc.serverrules|sunucu kurallarını]] da görürsün. Değişiklikler hemen uygulanır, bazı modlar ise bunları yalnızca yeniden başlatmadan sonra alır; tüm değerler ayrıca `BepInEx/config` içindedir.",
+    "aliases": [
+      "GC Option"
+    ],
+    "see": [
+      "gc.serverrules",
+      "gc.modswitch"
+    ]
+  },
+  "gc.serverrules": {
+    "title": "Sunucu kuralları",
+    "short": "Sunucunun herkes için belirlediği ayarlar: değeri her zaman geçerlidir ve yalnızca yöneticiler değiştirebilir.",
+    "body": "Bir sunucu kuralı her oyuncu için aynıdır. Sunucu, değerini bağlanan herkese gönderir ve orada oynarken kendi yapılandırmandaki değerin yerine geçer. [[gc.option]] menüsünde sunucu kuralları yalnızca “Sunucu kurallarını göster” kutusu işaretliyken görünür; bir dünyada bunları yalnızca sunucunun bir yöneticisi değiştirebilir, o da sunucuda mod varsa.\n\nKendi barındırdığın bir dünyada bunları değiştirebilirsin. Ana menüde kendi yapılandırmanı düzenlersin; bu, kendin bir dünya barındırdığın anda geçerli olur.",
+    "aliases": [
+      "sunucu kuralları",
+      "sunucu kuralı"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.modswitch": {
+    "title": "Modları kapatma",
+    "short": "Her mod tek başına kapatılabilir: GC Option'daki “Modlar” sekmesinden, sunucuda ise aus.txt dosyasıyla.",
+    "body": "[[gc.option]] menüsünün **Modlar** sekmesinde yüklü her modun bir onay kutusu vardır; işaretini kaldırırsan r2modman'dan yapılan bir sonraki yeniden başlatmadan sonra artık yüklenmez. Kapatılmış bir moda ihtiyaç duyan modlar onunla birlikte kapanır; menünün kendisinin ihtiyaç duyduğu şeyler, örneğin [[gc.kern]], her zaman açık kalır.\n\nListe `BepInEx/config/GC_Kern/aus.txt` içinde tutulur, her satırda bir GUID; bir sunucuda modları oraya elle yazarsın. Kapatma işlemi için `BepInEx/patchers` içinde ön yükleyici GC_ModSchalter gerekir; o olmadan kutular kilitlidir. **Profiller** altında hangi modların kapalı olduğunu kaydeder ve bu kümeleri sonra yeniden yüklersin.",
+    "aliases": [
+      "mod profili",
+      "mod profilleri"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.kern": {
+    "title": "GC çekirdeği",
+    "short": "Tüm GC modlarının ortak temeli: GC Option menüsü, metinler, sunucunun seviyesi ve mod kontrolü.",
+    "body": "GC çekirdeği (GC_Kern) her paketle birlikte gelir ve her [[gc.about|GC modu]] ona ihtiyaç duyar; kendisi Jötunn'a ve [[deeptip.about|DeepTip]]'e ihtiyaç duyar. [[gc.option]] menüsünü, tüm GC modlarının Almanca ve İngilizce metinlerini ve [[gc.modswitch|tek tek modları kapatma]] özelliğini sağlar; ayrıca her modun açıklamalarını DeepTip'e kaydeder.\n\nKendi ayarları şunlardır: [[gc.kern.stufe|oyuncu modları için seviye]], [[gc.kern.bossscale|boss ilerlemesi]], [[gc.kern.modcheck|mod kontrolü]] ve [[gc.kern.menukey|GC Option tuşu]]. Bunları seviyelerin altındaki “GC çekirdeği” bölümünde bulursun.",
+    "aliases": [
+      "GC çekirdeği",
+      "GC_Kern"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.kern.stufe": {
+    "title": "Seviye",
+    "short": "Her GC modunun 1 Çok vanilla ile 5 GC arasında bir seviyesi var; oyuncu modlarının hangi seviyeye kadar çalışacağını sunucu belirler.",
+    "body": "Seviyeler şunlardır: 1 **Çok vanilla**, 2 **Vanilla**, 3 **Vanilla+**, 4 **GC hafif** ve 5 **GC**; bir modun normal oyundan ne kadar ayrıldığını belirtirler ve [[gc.option]] menüsünü sıralarlar.\n\nOyuncuda çalışan GC modları, seviyeleri bir sunucunun sınırının üstündeyse o sunucuda kapanır; satırlarında o zaman “Bu sunucuda kapalı” yazar. “Oyuncu modları için seviye” sınırı bir [[gc.serverrules|sunucu kuralıdır]] ve şu an {gc_kern_stufe} olarak ayarlı; 0 otomatik demektir, yani sunucudaki GC modlarının en yüksek seviyesi. 1. seviye her zaman çalışır, sunucunun kendisinde bulunan sunucu kısmı olan her mod da öyle; [[gc.kern|GC çekirdeği]] olmayan bir sunucu sınır koymaz. Menüdeki satır, şu anda hangi seviyenin geçerli olduğunu gösterir.",
+    "aliases": [
+      "Oyuncu modları için seviye",
+      "Çok vanilla",
+      "GC hafif"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.bossscale": {
+    "title": "Boss ilerlemesi",
+    "short": "Yenilen her ana boss ile düşmanlar güçlenir; ne kadar olduğu çalışan modlara veya sabit bir değere bağlıdır.",
+    "body": "Eikthyr'den Kall Dehşetsaçan'a kadar sekiz ana bosstan yendiğin her biri için düşmanlar ve bosslar yüzde olarak güçlenir, bu artışlar toplanır: sana ve evcilleştirdiğin hayvanlara daha sert vurur ve daha az hasar alırlar, sanki daha fazla sağlıkları varmış gibi. Senin kendi ilerlemen sayılır; World Advancement Progression veya Guilds_Progress ile onların durumu, aksi hâlde dünyanın durumu; bu, kendi dünyanda ve [[gc.kern|GC çekirdeği]] olan sunucularda geçerlidir.\n\nOtomatik mod {gc_kern_bossscale}: çalışan GC modlarının en yüksek telafisini alır; EpicLoot ile en az %10, kolaylaştırıcı mod olmadan Valheim gibi %0. Kapalıyken sabit bir değer geçerlidir, şu an boss başına {gc_kern_bossscale_percent}; açıkken bu değer kilitli kalır. İkisi de bir [[gc.serverrules|sunucu kuralıdır]] ve menüdeki satır şu anda neyin geçerli olduğunu gösterir.",
+    "aliases": [
+      "Boss ilerlemesi"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.modcheck": {
+    "title": "Mod kontrolü",
+    "short": "Bağlanırken modlarını sunucununkilerle karşılaştırır ve eksik olanları veya farklı olanları gösterir.",
+    "body": "[[gc.kern|GC çekirdeği]] olan bir sunucu, bağlandığında mod listesini gönderir. Bağlantı başarısız olursa ana menüde; eksik olan, farklı sürümde olan ve yalnızca senin tarafında çalışan (genelde zararsız) modları gösteren bir pencere açılır; bir düğme listeyi örneğin Discord için kopyalar. Katıldıktan sonra sunucunun bazı modları sende yoksa pencere oturum başına bir kez görünür ve oyunda `modcheck` konsol komutu onu açar.\n\nHer iki gösterim ayrı ayrı kapatılabilir; kontrol yalnızca seni ilgilendirir ve şu an {gc_kern_modcheck}. Sunucu bunu kapatmışsa pencere gelmez.",
+    "aliases": [
+      "Mod kontrolü",
+      "Mod karşılaştırması"
+    ],
+    "see": [
+      "gc.modswitch"
+    ]
+  },
+  "gc.kern.menukey": {
+    "title": "GC Option tuşu",
+    "short": "Kendi seçeceğin bir tuş GC Option menüsünü açıp kapatır; tuş yoksa yalnızca düğme açar.",
+    "body": "Ayarlamak için [[gc.option]] menüsünde değere tıkla ve istediğin tuşa bas; Shift, Ctrl veya Alt ile birlikte ya da 3 ile 7 arası fare düğmelerinden biri de olabilir; sağ tık atamayı siler, Esc iptal eder. Tuş ana menüde ve oyunda çalışır, ancak sohbette, konsolda veya diğer metin alanlarında çalışmaz. Tek oyunculu modda menü açıkken oyun duraklar. Atama yalnızca senin için geçerlidir.",
+    "aliases": [
+      "GC Option tuşu"
+    ]
+  }
+}

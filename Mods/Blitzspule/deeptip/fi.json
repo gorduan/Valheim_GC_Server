@@ -1,0 +1,41 @@
+{
+  "$locale": "fi",
+  "gc.blitzspule": {
+    "title": "Salamakelat",
+    "short": "Jopa kolme kelaa Tuhoajan vieressä ohjaa sen salaman ja saa tuhotut esineet palauttamaan käsityömateriaaleja.",
+    "body": "Tuhoaja tuhoaa salamaniskulla kaiken, mitä sen sisällä on. Jos rakennat vasaralla Käsityöt-valikosta [[valheim.station.forge|ahjolla]] salamakeloja sen viereen, jokainen [[gc.blitzspule.chain|kelaketjun]] porras ottaa kolmanneksen salaman vahingosta, ja kaikilla kolmella se ei osu enää mihinkään. Samalla Tuhoaja [[gc.blitzspule.recycling|palauttaa]] osan käsityömateriaaleista, sitä enemmän mitä pidempi ketju, EpicLootin uhrituotteet mukaan lukien.\n\nKela I tarvitsee Moderin Lohikäärmeen kyyneleen ([[valheim.biome.mountain]]), kela II Kuningattarjutun ([[valheim.biome.mistlands]]) ja kela III Kall Fimbulbringerin uhriveren ([[valheim.biome.deepnorth]]). Modi kuuluu GC Serveriin ([[gc.kern.stufe|taso]] 4 ”GC-kevyt”), ja palvelin sekä kaikki pelaajat tarvitsevat sen.",
+    "aliases": [
+      "Salamakela",
+      "Salamakelat"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Salamakelat",
+    "short": "Palvelimen sääntö: salamakelat voi rakentaa ja ne toimivat. Pois: ei voi rakentaa, rakennetut jäävät mutta eivät toimi.",
+    "body": "Tämä [[gc.serverrules|palvelimen sääntö]] on {gc_blitzspule_enabled}; mitä kelat tekevät, selitetään kohdassa [[gc.blitzspule]]. Myös alla olevat arvot määrää palvelin:\n\n- Kantama: {gc_blitzspule_range}, näin lähellä Tuhoajaa kelan täytyy olla\n- Palautus kelalla I, keloilla I ja II sekä kaikilla kolmella: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} ja {gc_blitzspule_rate3} käsityömateriaaleista\n- EpicLoot vähintään ja enintään: {gc_blitzspule_epicmin} ja {gc_blitzspule_epicmax} uhrituotteista; nämä rivit näkyvät vain EpicLootin kanssa",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Kelaketju",
+    "short": "Vain katkeamaton ketju kelasta I alkaen toimii: I, I+II tai I+II+III; sen korkein porras määrää vaikutuksen.",
+    "body": "Kela kuuluu Tuhoajalle, kun se on enintään {gc_blitzspule_range} päässä siitä. Kelan II voi rakentaa vain sinne, missä kela I jo on, kelan III vain kelojen I ja II kanssa, eikä samaa porrasta voi rakentaa kahta. Jos puramme kelan, sen yläpuoliset kelat lakkaavat toimimasta, kunnes aukko on taas suljettu.\n\nJokainen ketjun porras ottaa kolmanneksen salaman vahingosta, ja korkein porras määrää [[gc.blitzspule.recycling|palautuksen]]. Kelat itse eivät ota salama- tai tulivahinkoa.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Palautus Tuhoajalla",
+    "short": "Salamakeloilla Tuhoaja palauttaa osan käsityömateriaaleista, EpicLootin kanssa myös uhrituotteita.",
+    "body": "Takaisin tulevat reseptien ainesosat, myös parannusten ainesosat korkeimpaan normaaliin laatuun asti, pinoille suhteellisesti: {gc_blitzspule_rate1} kelalla I, {gc_blitzspule_rate2} keloilla I ja II, {gc_blitzspule_rate3} kaikilla kolmella, pyöristettynä alaspäin lajeittain koko erän yli. EpicLoot-esineet palauttavat lisäksi satunnaisesti {gc_blitzspule_epicmin}–{gc_blitzspule_epicmax} uhrituotteistaan; kela II nostaa alarajan puoliväliin, vivun luona olevan pelaajan [[valheim.skill.crafting|Käsityöt]]-taito tekee saman suhteellisesti, ja kaikilla kolmella kelalla tai Käsityöt-taidolla 100 pätee aina enimmäisarvo. Palautus päätyy Tuhoajaan, mikä ei mahdu sinne, putoaa sen eteen, ja vivun luona oleva pelaaja saa ilmoituksen.\n\nKäsityömateriaaleja ei palaudu resepteistä, jotka vaativat yhden usean ainesosan joukosta (kuten Raakaa kalaa), parannuksista normaalin laadun yli eikä maailmoissa ilman käsityökustannuksia.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

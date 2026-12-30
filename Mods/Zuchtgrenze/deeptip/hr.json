@@ -1,0 +1,22 @@
+{
+  "$locale": "hr",
+  "gc.zuchtgrenze": {
+    "title": "Granica uzgoja (Mod)",
+    "short": "GC mod: više životinja po području prije nego što uzgoj stane; životinje na uzici broje se manje.",
+    "body": "Valheim zaustavlja [[valheim.tame.breeding|uzgoj]] čim se previše životinja iste vrste nađe na okupu. Ovaj mod podiže granicu ([[gc.zuchtgrenze.breed]]); s [[gc.tiere|GC_Tiere]] životinje na uzici ili uz stup broje se samo djelomično.\n\nSve vrijednosti su [[gc.serverrules|pravila poslužitelja]]. [[gc.kern.stufe|Nivo]] 4 „GC lagano“; dok je uključen, mod pridonosi 1 % po bossu [[gc.kern.bossscale|napretku bossova]].",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Granica uzgoja",
+    "short": "Koliko životinja iste vrste smije stajati u blizini prije nego što nijedna više ne ostane steona. Sada {gc_zuchtgrenze_breed}.",
+    "body": "Valheim u blizini broji odrasle i mlade iste vrste, pa i divlje, i potomke dopušta samo ispod granice po vrsti, npr. 4 vuka unutar 10 m. Ovdje vrijedi:\n\n- Granica: {gc_zuchtgrenze_breed_factor} Valheimove vrijednosti, domet: {gc_zuchtgrenze_breed_radius} Valheimove vrijednosti\n- Životinja na uzici ili uz stup broji se kao {gc_zuchtgrenze_breed_leashed} (uz GC_Tiere).\n- Kod kokoši broje se kokoši i snesena jaja, ne pilići, s vlastitim vrijednostima: granica {gc_zuchtgrenze_breed_chicken_factor} i domet {gc_zuchtgrenze_breed_chicken_radius} Valheimove vrijednosti, kokoš na uzici broji se kao {gc_zuchtgrenze_breed_chicken_leashed}.\n\nIsključeno: točno kao u Valheimu. Granice po vrsti zapisuju se u dnevnik poslužitelja pri pokretanju.",
+    "aliases": [
+      "granica uzgoja"
+    ]
+  }
+}

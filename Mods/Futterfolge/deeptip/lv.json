@@ -1,0 +1,34 @@
+{
+  "$locale": "lv",
+  "gc.futterfolge": {
+    "title": "Barošanas secība (modifikācija)",
+    "short": "GC modifikācija: pieradināti dzīvnieki ierauga barību tālāk, un dzīvnieks ar augstāko pakāpi ēd pirmais.",
+    "body": "Modifikācija nodrošina, ka, barībai esot trūcīgai, labākie dzīvnieki tiek paēdināti un pārojas ([[gc.futterfolge.enabled]]). Ar [[gc.tiere|GC_Tiere]] tiek ņemta vērā [[gc.tiere.breedlevel|vaislas pakāpe]], citādi Valheim zvaigznes; ar GC_Tiere vaislā tiek ņemts vērā arī [[gc.futterfolge.partner|labākais partneris]].\n\nVisas vērtības, izņemot ranga attēlojumu, ir [[gc.serverrules|servera noteikumi]]. [[gc.kern.stufe|Pakāpe]] 4 “GC light”; kamēr modifikācija ir ieslēgta, tā [[gc.kern.bossscale|priekšnieku progresijai]] pieskaita 1 % par katru priekšnieku.",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Barošanas secība",
+    "short": "Pieradināti dzīvnieki ierauga barību {gc_futterfolge_range} tik tālu kā Valheim, ja uz turieni ved ceļš; augstākā pakāpe ēd pirmā.",
+    "body": "Izsalkuši pieradināti viena veida dzīvnieki nostājas rindā pēc pakāpes un tad pēc zvaigznēm. Mazuļi ir atsevišķs veids; paēduši dzīvnieki un dzīvnieki cīņā vai zem jātnieka rindā nestājas. Pēc kārtas katrs dzīvnieks paņem gabalu no tuvākās barības, ko var sasniegt. Augstākā ranga dzīvniekiem dzīvnieks dod priekšroku ne ilgāk kā {gc_futterfolge_wait}, tad tas tik un tā ēd.\n\n- Grūtie pēdējie: {gc_futterfolge_pregnant}\n- Savvaļas dzīvnieki pieradināšanas laikā ierauga barību tikpat tālu, bez secības: {gc_futterfolge_wild}\n- Dzīvnieki pavadā vai pie staba tiek ņemti vērā tikai barībai, ko tie tur var sasniegt.\n\nPašlaik {gc_futterfolge_enabled}. Atslēgts: kā Valheim.",
+    "aliases": [
+      "barošanas secība",
+      "barošanas rangs"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Labākais partneris",
+    "short": "Ar GC_Tiere mazuļa pakāpei tiek ņemts labākais paēdušais partneris apaugļošanās brīdī. Pašlaik {gc_futterfolge_partner}.",
+    "body": "Kad dzīvnieks kļūst grūts, tas atceras augstāko [[gc.tiere.breedlevel|vaislas pakāpi]] starp sava veida paēdušajiem partneriem pārošanās rādiusā, nevis dzimšanas brīdī ņem tuvāko dzīvnieku. No tās un savas pakāpes GC_Tiere izmet mazuļa pakāpi. Grūtajam dzīvniekam norāde rāda “Partneris: Lvl X”. Bez GC_Tiere vaislas pakāpju nav, un uzstādījums netiek rādīts."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Rādīt barošanas rangu",
+    "short": "Izsalkušam pieradinātam dzīvniekam rāda, kurā vietā tas ir barošanas secībā; tavs paša uzstādījums, pašlaik {gc_futterfolge_rank}.",
+    "body": "Norāde ir līdzīga “Barošanas rangs 2 no 5”, kā arī “Dod priekšroku augstāka ranga dzīvniekiem”, kamēr dzīvnieks gaida. Šis uzstādījums attiecas tikai uz tevi, nevis uz serveri. Pati secība: [[gc.futterfolge.enabled]]."
+  }
+}

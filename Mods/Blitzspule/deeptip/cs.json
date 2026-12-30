@@ -1,0 +1,41 @@
+{
+  "$locale": "cs",
+  "gc.blitzspule": {
+    "title": "Bleskové cívky",
+    "short": "Až tři cívky vedle Thórova likvidátoru odvedou jeho blesk a zničené předměty vrátí materiály k výrobě.",
+    "body": "Thórův likvidátor bleskem zničí všechno, co leží uvnitř. Když vedle něj postavíš kladivem v kategorii Výroba u [[valheim.station.forge|kovárny]] bleskové cívky, každý stupeň [[gc.blitzspule.chain|řetězu cívek]] zachytí třetinu poškození bleskem a se všemi třemi už nezasáhne nic. Zároveň Thórův likvidátor [[gc.blitzspule.recycling|vrací]] část materiálů k výrobě, čím delší řetěz, tím víc, s EpicLoot i obětní produkty.\n\nCívka I potřebuje Dračí slzu od Modera ([[valheim.biome.mountain]]), cívka II Královnin předmět ([[valheim.biome.mistlands]]) a cívka III Obětní krev od Kall Fimbulbringer ([[valheim.biome.deepnorth]]). Mod je součástí GC Server ([[gc.kern.stufe|úroveň]] 4 „GC lehká“) a potřebují ho server i všichni hráči.",
+    "aliases": [
+      "Bleskové cívky",
+      "Blesková cívka"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Bleskové cívky",
+    "short": "Pravidlo serveru: bleskové cívky lze stavět a fungují. Vypnuto: nelze je stavět, postavené cívky zůstanou stát, ale nic nedělají.",
+    "body": "Toto [[gc.serverrules|pravidlo serveru]] je nastaveno na {gc_blitzspule_enabled}; co cívky dělají, vysvětluje [[gc.blitzspule]]. Hodnoty níže určuje rovněž server:\n\n- Dosah: {gc_blitzspule_range}, tak blízko musí cívka stát u Thórova likvidátoru\n- Vrácení s cívkou I, s I a II a se všemi třemi: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} a {gc_blitzspule_rate3} materiálů k výrobě\n- EpicLoot nejméně a nejvíce: {gc_blitzspule_epicmin} a {gc_blitzspule_epicmax} obětních produktů; tyto řádky se zobrazují jen s EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Řetěz cívek",
+    "short": "Funguje jen nepřerušený řetěz od cívky I: I, I+II nebo I+II+III; účinek určuje jeho nejvyšší stupeň.",
+    "body": "Cívka patří k Thórovu likvidátoru, pokud stojí nejvýše {gc_blitzspule_range} od něj. Cívku II lze postavit jen tam, kde už stojí cívka I, cívku III jen s I a II a druhou cívku téhož stupně vůbec ne. Když cívku zbouráš, cívky nad ní přestanou fungovat, dokud se mezera znovu nezaplní.\n\nKaždý stupeň řetězu zachytí třetinu poškození bleskem a ten nejvyšší určuje [[gc.blitzspule.recycling|vrácení]]. Samotné cívky neberou žádné poškození bleskem ani ohněm.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Vrácení u Thórova likvidátoru",
+    "short": "S bleskovými cívkami vrací Thórův likvidátor část materiálů k výrobě, s EpicLoot i obětní produkty.",
+    "body": "Vrátí se suroviny z receptů, včetně těch z vylepšení až do nejvyšší běžné kvality, u stohů poměrně: {gc_blitzspule_rate1} s cívkou I, {gc_blitzspule_rate2} s I a II, {gc_blitzspule_rate3} se všemi třemi, u každého druhu zaokrouhleno dolů přes celý náklad. Předměty z EpicLoot k tomu vrátí náhodně {gc_blitzspule_epicmin} až {gc_blitzspule_epicmax} svých obětních produktů; cívka II zvedne spodní hranici na polovinu, dovednost [[valheim.skill.crafting|Výroba]] hráče u páky ji zvedá poměrně a se všemi třemi cívkami nebo s Výrobou 100 platí vždy maximum. Vrácené věci skončí v Thórově likvidátoru, co se nevejde, spadne před něj a hráč u páky dostane zprávu.\n\nŽádné materiály k výrobě se nevrací u receptů, které berou jednu z několika surovin (například Syrová ryba), u vylepšení nad běžnou kvalitu a ve světech bez nákladů na výrobu.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

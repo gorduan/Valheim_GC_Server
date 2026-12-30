@@ -4,7 +4,7 @@ gcsv_t_species_tame_hare_desc: "Hares eat Jotun Puffs and carrots from the groun
 
 gcsv_t_species_star2_desc: "Percent chance that a young animal or egg with one star gets two. The breeder gets a message."
 gcsv_t_species_star3_name: "Three stars from breeding"
-gcsv_t_species_star3_desc: "Percent chance of a young with three stars when both parents have three stars (Gorduan: 5 %). Each parent with one star less multiplies by 0.22, with two less by 0.02: two parents with two stars 0.25 %, three and two stars 1.1 %, three and one star 0.1 %. At most two stars are inherited for sure."
+gcsv_t_species_star3_desc: "Percent chance of a young with three stars when both parents have three stars. If a parent lacks one star, it drops to a fifth; if it lacks two, to a fiftieth. At most two stars are inherited for sure."
 gcsv_t_species_star4_name: "Four stars from breeding"
 gcsv_t_species_star4_desc: "Percent chance of a young with four stars when both parents have four stars (1 %). Two parents with three stars: 0.05 %."
 gcsv_t_species_star5_name: "Five stars from breeding"
@@ -18,7 +18,7 @@ gcs_star_egg3: "A special egg: $1 with three stars!"
 gcs_star_egg4: "A special egg: $1 with four stars!"
 gcs_star_egg5: "A special egg: $1 with five stars!"
 gcsv_t_species_star_skill_name: "Animal care and stars"
-gcsv_t_species_star_skill_desc: "The breeder's animal care multiplies all star chances from breeding up to this factor at level 100 (Gorduan: 10 times); slowly at first, steep towards 100 (level 50: 1.8 times, 75: 4.3 times, 90: 7.2 times). The breeder is whoever's food the mother ate last."
+gcsv_t_species_star_skill_desc: "From animal care 50 all star chances from breeding double, from 75 this factor applies. The breeder counts, i.e. whoever's food the mother ate last."
 
 gcs_unbjorn_died: "$1 did not survive the rotten meat."
 gcsv_t_species_unbjorn_death_name: "Bear dies of rotten meat"

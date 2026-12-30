@@ -1,0 +1,41 @@
+{
+  "$locale": "sv",
+  "gc.blitzspule": {
+    "title": "Blixtspolar",
+    "short": "Upp till tre spolar bredvid Transmutatorn avleder dess blixtar och gör att utplånade föremål ger tillbaka tillverkningsmaterial.",
+    "body": "Transmutatorn förstör allt som ligger i den med ett blixtnedslag. Bygger du blixtspolar bredvid den med hammaren under Tillverkning vid [[valheim.station.forge|smedjan]] tar varje steg i [[gc.blitzspule.chain|spolkedjan]] en tredjedel av blixtskadan, och med alla tre träffar den ingenting längre. Samtidigt [[gc.blitzspule.recycling|ger]] Transmutatorn tillbaka en del av tillverkningsmaterialet, ju längre kedja desto mer, även offerprodukter från EpicLoot.\n\nSpole I behöver en Draktår från Moder ([[valheim.biome.mountain]]), spole II en Del av drottningen ([[valheim.biome.mistlands]]) och spole III Offerblod från Kall Fimbulbringer ([[valheim.biome.deepnorth]]). Modden ingår i GC Server ([[gc.kern.stufe|nivå]] 4 ”GC lätt”), och servern och alla spelare behöver den.",
+    "aliases": [
+      "Blixtspole",
+      "Blixtspolar"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Blixtspolar",
+    "short": "Serverregel: blixtspolar kan byggas och fungerar. Av: de kan inte längre byggas, och byggda spolar finns kvar men gör ingenting.",
+    "body": "Den här [[gc.serverrules|serverregeln]] är {gc_blitzspule_enabled}; vad spolarna gör förklaras under [[gc.blitzspule]]. Servern bestämmer också värdena nedan:\n\n- Räckvidd: {gc_blitzspule_range}, en spole måste stå så här nära Transmutatorn\n- Återvinning med spole I, med I och II och med alla tre: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} och {gc_blitzspule_rate3} av tillverkningsmaterialet\n- EpicLoot minst och högst: {gc_blitzspule_epicmin} och {gc_blitzspule_epicmax} av offerprodukterna; de här raderna visas bara med EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Spolkedja",
+    "short": "Bara den obrutna kedjan från spole I fungerar: I, I+II eller I+II+III; dess högsta steg avgör effekten.",
+    "body": "En spole hör till en Transmutator när den står högst {gc_blitzspule_range} från den. Spole II kan bara byggas där spole I redan står, spole III bara med I och II, och en andra spole av samma steg alls inte. Om du river en spole slutar spolarna ovanför den att fungera tills luckan är sluten igen.\n\nVarje steg i kedjan tar en tredjedel av blixtskadan, och det högsta avgör [[gc.blitzspule.recycling|återvinningen]]. Spolarna själva tar ingen blixt- eller eldskada.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Återvinning vid Transmutatorn",
+    "short": "Med blixtspolar ger Transmutatorn tillbaka en del av tillverkningsmaterialet, även offerprodukter från EpicLoot.",
+    "body": "Du får tillbaka ingredienserna i recepten, även de för uppgraderingar upp till högsta normala kvalitet, proportionellt för staplar: {gc_blitzspule_rate1} med spole I, {gc_blitzspule_rate2} med I och II, {gc_blitzspule_rate3} med alla tre, avrundat nedåt per sort över hela lasten. EpicLoot-föremål ger också tillbaka slumpmässigt {gc_blitzspule_epicmin} till {gc_blitzspule_epicmax} av sina offerprodukter; spole II höjer den nedre gränsen till mitten, spelarens färdighet i [[valheim.skill.crafting|Tillverkning]] vid spaken gör det proportionellt, och med alla tre spolarna eller Tillverkning 100 gäller alltid maximum. Återvinningen hamnar i Transmutatorn, det som inte ryms faller framför den, och spelaren vid spaken får ett meddelande.\n\nInget tillverkningsmaterial kommer tillbaka för recept som godtar en av flera ingredienser (som Rå fisk), för uppgraderingar utöver normal kvalitet, eller i världar utan tillverkningskostnader.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

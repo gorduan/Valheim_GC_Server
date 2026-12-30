@@ -1,0 +1,24 @@
+{
+  "$locale": "cs",
+  "gc.palisaden": {
+    "title": "Velké palisády",
+    "short": "Velká palisáda a brána z jádrového dřeva: dvakrát vyšší a širší než originály z Valheimu, čtyřikrát odolnější.",
+    "body": "**Velká palisáda z jádrového dřeva** je palisáda z Valheimu ve dvojnásobné výšce a šířce: 4 m široká, téměř 7 m vysoká, výdrž 4000 místo 1000, za 12 místo 4 jádrového dřeva. **Velká brána z jádrového dřeva** je dřevěná brána z Valheimu ve dvojnásobné velikosti: jedno křídlo téměř 3,4 m široké a 6 m vysoké, výdrž 1600 místo 400, za 36 jádrového dřeva. Stejně jako ve Valheimu je brána slabší než zeď. Obě vypadají jako originály, jen jsou tmavší, a kůly jsou dvakrát tlustší.\n\nExistuje také **poloviční palisáda z jádrového dřeva** (poloviční výška a šířka oproti velké, tedy velikost z Valheimu, výdrž 2000, 6 jádrového dřeva) a **brána z jádrového dřeva** (stejně široká jako dřevěná brána z Valheimu, stejně vysoká jako poloviční palisáda, výdrž 800, 18 jádrového dřeva), obě stejně tmavé. Brána z jádrového dřeva s poloviční palisádou nad sebou je stejně vysoká jako velká zeď. Všechny čtyři mají na každé hraně body přichycení na začátku, uprostřed a na konci, takže dva poloviční kusy přesně navazují na jeden velký.\n\nStavíš je kladivem u [[valheim.station.workbench|pracovního stolu]], ve stejné kategorii jako originály. Mod je součástí GC Server ([[gc.kern.stufe|úroveň]] 3 „Vanilla+“) a potřebují ho server i všichni hráči.",
+    "aliases": [
+      "velká palisáda",
+      "palisáda z jádrového dřeva",
+      "brána z jádrového dřeva"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Velká palisáda a velká brána",
+    "short": "Pravidlo serveru: velkou palisádu a bránu lze stavět. Vypnuto: nelze je stavět, postavené kusy zůstanou.",
+    "body": "Toto [[gc.serverrules|pravidlo serveru]] je nastaveno na {gc_palisaden_enabled}. Když je vypnuté, obě [[gc.palisaden|velké palisády]] zmizí z kladiva; co už stojí, zůstane stát a lze to opravit.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

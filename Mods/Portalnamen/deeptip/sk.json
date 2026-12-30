@@ -1,0 +1,22 @@
+{
+  "$locale": "sk",
+  "gc.portalnamen": {
+    "title": "Názvy portálov",
+    "short": "Pri premenovaní portálu sa vedľa neho objaví zoznam uložených mien; klik portál premenuje.",
+    "body": "Keď otvoríš dialóg na premenovanie portálu, na pravom okraji obrazovky sa objaví zoznam: hore tvoje vlastné mená, pod nimi zoznam servera, ak server mod má. Klik na meno portál hneď premenuje, „+ Uložiť meno z poľa“ prevezme napísané meno a „×“ zmaže záznam. Keďže portály s rovnakým označením sú navzájom prepojené, takto vždy trafíš meno presne.\n\nTvoj vlastný zoznam zostáva len na tvojom PC; zoznam servera je pre všetkých rovnaký a kto ho smie upravovať, určuje [[gc.serverrules|pravidlo servera]]. Mod je súčasťou GC Server ([[gc.kern.stufe|úroveň]] 1 „Veľmi vanilla“).",
+    "aliases": [
+      "názvy portálov"
+    ],
+    "see": [
+      "gc.portalnamen.portalnames"
+    ]
+  },
+  "gc.portalnamen.portalnames": {
+    "title": "Zapnutie a vypnutie názvov portálov",
+    "short": "Dva vypínače: tvoj vlastný zoznam mien pri premenovaní a spoločný zoznam servera.",
+    "body": "„Zoznam názvov portálov“ platí len pre teba a ukazuje zoznam vedľa dialógu. Ak je „Klik premenuje hneď“ vypnuté (práve {gc_portalnamen_portalnames_click}), klik len zapíše meno do vstupného poľa; tvoje mená sú v `BepInEx/config/gorduan.gc_client.portalnames.txt`.\n\n„Zoznam názvov portálov na serveri“ je [[gc.serverrules|pravidlo servera]]: dáva všetkým hráčom rovnaký zoznam až s 200 menami, uložený na serveri pre každý svet zvlášť. Pod ním je, kto ho smie upravovať, len admini alebo všetci; vidieť a používať ho môžu vždy všetci.",
+    "see": [
+      "gc.portalnamen"
+    ]
+  }
+}

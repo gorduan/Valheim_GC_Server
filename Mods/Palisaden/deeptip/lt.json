@@ -1,0 +1,24 @@
+{
+  "$locale": "lt",
+  "gc.palisaden": {
+    "title": "Didelės palisadės",
+    "short": "Didelė šerdies medienos kuolų siena ir vartai: dvigubai aukštesni ir platesni nei originalūs Valheim, keturis kartus tvirtesni.",
+    "body": "**Didelė šerdies medienos kuolų siena** yra Valheim kuolų siena dvigubo aukščio ir pločio: 4 m pločio, beveik 7 m aukščio, 4000 patvarumo vietoje 1000, už 12 vietoje 4 šerdies medienos. **Dideli šerdies medienos vartai** yra Valheim mediniai vartai dvigubo dydžio: vienas sparnas beveik 3,4 m pločio ir 6 m aukščio, 1600 patvarumo vietoje 400, už 36 šerdies medienos. Kaip ir Valheim, vartai silpnesni už sieną. Abu atrodo kaip originalai, tik tamsesni, o kuolai dvigubai storesni.\n\nTaip pat yra **pusinė šerdies medienos kuolų siena** (perpus žemesnė ir siauresnė už didžiąją, t. y. Valheim dydžio, 2000 patvarumo, 6 šerdies medienos) ir **šerdies medienos vartai** (tokio pločio kaip Valheim mediniai vartai, tokio aukščio kaip pusinė kuolų siena, 800 patvarumo, 18 šerdies medienos), abu tokie pat tamsūs. Šerdies medienos vartai su pusine kuolų siena ant viršaus yra tokio aukščio kaip didžioji siena. Visi keturi turi prijungimo taškus kiekvieno krašto pradžioje, viduryje ir gale, todėl dvi pusinės dalys tiksliai prisijungia prie didelės.\n\nJuos statote plaktuku prie [[valheim.station.workbench|darbo stalo]], toje pačioje kategorijoje kaip ir originalus. Modifikacija priklauso GC Server ([[gc.kern.stufe|lygis]] 3 „Vanilla+“), jos reikia serveriui ir visiems žaidėjams.",
+    "aliases": [
+      "didelė kuolų siena",
+      "šerdies medienos kuolų siena",
+      "šerdies medienos vartai"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Didelė kuolų siena ir vartai",
+    "short": "Serverio taisyklė: didelę kuolų sieną ir vartus galima statyti. Išjungta: nebegalima statyti, pastatyta lieka.",
+    "body": "Ši [[gc.serverrules|serverio taisyklė]] nustatyta į {gc_palisaden_enabled}. Kai ji išjungta, abi [[gc.palisaden|didelės palisadės]] dingsta iš plaktuko; tai, kas jau stovi, lieka stovėti ir gali būti taisoma.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$locale": "pt-br",
+  "gc.felder": {
+    "title": "Campos para o cultivador",
+    "short": "Demarque um campo com o cultivador: dentro dele a prévia salta para o próximo ponto livre, e segurar E planta fileira por fileira.",
+    "body": "Escolha “Marcar campo” no menu de construção do cultivador: o clique esquerdo define pontos de canto, um clique no ponto inicial fecha o campo, o clique direito desfaz o último ponto, e Esc descarta o desenho. Ao escolher uma semente, a prévia dentro do campo salta para o próximo ponto livre onde a planta pode crescer, em fileiras paralelas à primeira borda e tão densas quanto Valheim permite. Segurar E planta um ponto após o outro, até andando, com o clique do próprio Valheim: custos, [[valheim.stat.stamina|vigor]] e [[valheim.skill.farming|Cultivo]] contam como de costume.\n\nTodos que seguram um cultivador veem os campos; com “Marcar campo” selecionado, um clique direito em um campo o remove após uma confirmação, e as plantas permanecem. O mod faz parte do GC Server ([[gc.kern.stufe|nível]] 3 “Vanilla+”) e só funciona se o servidor também o tiver; com o PlantEasily ele não planta automaticamente.",
+    "aliases": [
+      "Marcar campo"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Ligar e desligar campos",
+    "short": "Dois interruptores: a regra do servidor permite campos no servidor, e o seu interruptor os mostra e usa para você.",
+    "body": "“Campos para o cultivador” é a [[gc.serverrules|regra do servidor]]: quando está desligada, “Marcar campo” some para todos, e os campos não são mostrados nem plantados. “Mostrar e plantar campos”, em “Campos: exibição”, vale só para você, assim como a cor e a opacidade da área ({gc_felder_fields_fill}) e da borda ({gc_felder_fields_line}); à noite a cor é escurecida.\n\nO servidor define as demais regras:\n- Quem pode remover campos: todos, criador e administradores, criador com os líderes de sua guilda e administradores, ou só administradores; sem um mod de guildas, os líderes de guilda não contam\n- no máximo {gc_felder_fields_points} pontos de canto por campo e bordas de até {gc_felder_fields_edge} (0 = ilimitado)\n- o plantio alcança {gc_felder_fields_reach} ao seu redor, a cada {gc_felder_fields_interval} enquanto você segura E\n- espaçamento para plantas sem regra de crescimento própria: arbustos {gc_felder_fields_bush}, cogumelos {gc_felder_fields_mushroom}, outras {gc_felder_fields_other}\n- sempre: as bordas não podem se cruzar, os campos não podem se sobrepor, e nenhum canto fica a mais de 100 m do centro",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

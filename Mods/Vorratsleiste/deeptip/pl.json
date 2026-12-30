@@ -1,0 +1,34 @@
+{
+  "$locale": "pl",
+  "gc.vorratsleiste": {
+    "title": "Pasek zapasów",
+    "short": "Pod ekwipunkiem {gc_vorratsleiste_slots} miejsc tylko na jedzenie, mikstury, miody pitne i amunicję.",
+    "body": "Na ekranie ekwipunku pod miejscami w plecaku znajduje się wiersz **Zapasy:** z {gc_vorratsleiste_slots} miejscami (serwer ustawia od 1 do 64, po osiem w rzędzie, tak samo dla plecaka i garderoby). Wchodzą tylko jedzenie, mikstury i miody pitne, strzały, bełty i przynęty; nie materiały, pancerz ani broń. Kliknięcie prawym przyciskiem je lub pije jak w ekwipunku, a łuki i kusze biorą amunicję także stąd, gdy w ekwipunku nie ma pasującej. Pasek nie ma własnych klawiszy: to, co ma działać szybko w walce, należy do paska szybkiego wyboru.\n\nPasek wlicza się do twojego udźwigu i trafia do grobu, gdy umierasz; po zebraniu wszystko wraca na swoje dawne miejsce. Wytwarzanie nic nie bierze z paska; aby coś wytworzyć, połóż składniki w ekwipunku. Przy [[gc.outfit.wardrobe|garderobie]] [[gc.outfit.sets|zestawy wyposażenia]] wymieniają swoje zapasy z tym paskiem. Mod jest częścią GC Server ([[gc.kern.stufe|poziom]] 1), a potrzebują go serwer i wszyscy gracze.\n\nPod miejscami są dwa przyciski. **Uzupełnij** dopełnia stosy paska, najpierw z otwartej skrzyni, potem ze skrzyń w zasięgu, najbliższa pierwsza; puste miejsca wypełnia tylko otwarta skrzynia. **Odłóż** kładzie zapasy na takie same stosy w otwartej skrzyni, potem do skrzyń w zasięgu, które już mają dany przedmiot, resztę do otwartej skrzyni. Zasięg i sprawdzanie kamienia strażniczego pochodzą z ValheimPlus (Uzupełnij jak *Craft from Chest*, Odłóż jak *Auto Stack*, zob. [[gc.stackfix|naprawa auto-stacku]]); bez ValheimPlus liczy się tylko otwarta skrzynia. Skrzynia, którą ktoś właśnie ma otwartą, jest pomijana. [[gc.schloesser.itemlock|Zablokowane przedmioty]] zostają tam, gdzie są, na stosy zablokowane na czerwono nic nie dochodzi, a [[gc.schloesser.chestlock|zablokowanych skrzyń]] nikt nie rusza.",
+    "aliases": [
+      "zapasy",
+      "pasek zapasów"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Pasek zapasów",
+    "short": "Reguła serwera: pasek zapasów przyjmuje zapasy. Wył.: można go tylko opróżniać.",
+    "body": "Ta [[gc.serverrules|reguła serwera]] jest ustawiona na {gc_vorratsleiste_enabled}. Gdy jest wyłączona, [[gc.vorratsleiste|pasek zapasów]] niczego już nie przyjmuje i nie wydaje amunicji; to, co w nim leży, można wyjąć.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Uzupełnianie zostawia jedną sztukę w skrzyni",
+    "short": "Reguła serwera: Uzupełnij bierze z każdej skrzyni z każdego rodzaju najwyżej wszystko oprócz jednej sztuki.",
+    "body": "Obecnie {gc_vorratsleiste_keepone}. Przy uzupełnianiu [[gc.vorratsleiste|paska zapasów]] z każdego rodzaju zostaje jedna sztuka w każdej skrzyni, także w otwartej. Dzięki temu skrzynia nadal wie, co do niej należy, a Odłóż i sortowanie wkładają ten rodzaj z powrotem tam. Zablokowane przedmioty liczą się jako ta jedna sztuka. To ustawienie jest [[gc.serverrules|regułą serwera]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Widoczne rzędy zapasów",
+    "short": "Ile rzędów paska zapasów ekwipunek pokazuje naraz; resztę przewijasz suwakiem.",
+    "body": "Obecnie {gc_vorratsleiste_visiblerows}. Tyle rzędów [[gc.vorratsleiste|paska zapasów]] ekwipunek pokazuje naraz; do pozostałych dotrzesz suwakiem obok albo kółkiem myszy. Jeśli otwarta skrzynia inaczej nie zmieściłaby się na ekranie, rzędów jest mniej, co najmniej jeden. Ustawienie dotyczy tylko ciebie."
+  }
+}

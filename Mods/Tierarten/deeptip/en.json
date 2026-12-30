@@ -31,12 +31,12 @@
   "gc.tierarten.stars": {
     "title": "Stars at birth",
     "short": "Young inherit up to two of the mother's stars; three to five stars take a lot of luck and strong parents.",
-    "body": "Valheim gives the young its mother's stars, but at most two are inherited for sure. If she has none, the young gets one with a {gc_tierarten_species_star1} chance; if she has one, it gets two with a {gc_tierarten_species_star2} chance.\n\n**Three to five stars** are very rare, and both parents count: the mother and the partner with the most stars that was close by when she got pregnant. If both have three stars, a young is born with three at a {gc_tierarten_species_star3} chance; otherwise with two. Each parent with one star less multiplies the chance by 0.22, with two less by 0.02: two parents with two stars have 0.25 %, three and two stars 1.1 %, three and one star only 0.1 %. Four stars come from two parents with four at a {gc_tierarten_species_star4} chance, from two with three only at 0.05 %; five stars from two parents with five at {gc_tierarten_species_star5}, from two with four at 0.01 %.\n\nThe breeder's [[gc.tiere.care|animal care]] multiplies all these chances (the breeder is whoever's food the mother ate last): up to {gc_tierarten_species_star_skill} times at level 100, slowly at first and steep towards 100 (level 50: 1.8 times, 75: 4.3 times, 90: 7.2 times). The young's GC level at birth counts too ([[gc.tiere.breedlevel|breeding level]]): Lvl 50 1.33 times, 100 twice, 150 three times, 200 4.33 times, 300 eight times (1 + Lvl/300 + Lvl²/15000). Both are multiplied, no chance goes above 100 %. For eggs the roll happens when they are laid. If a young has more stars than expected, the breeder gets a message, otherwise the nearest player within 30 m. Three to five stars can appear in the world too: [[gc.tierarten.species_wild_stars]]. What stars do: [[valheim.tame.breeding]].\n\nStars make an animal of these species bigger, measured against its own size, wild or tamed and as a young animal too: one star 5 %, two 15 %, three 30 %, four 50 %, five 75 %; its colour changes along. The colour follows a fixed path with the stars: every star makes the coat richer, from two stars on it turns redder and redder, with five it is fully red and menacing. On all other creatures one and two stars stay as in Valheim, from three on the same path to red applies. By command there are up to 15 stars: from six a large bar at the top shows the health like a boss's, the colour runs from yellow through green, turquoise and blue to pink, and with 15 the animal is twice as large as with five. Health and damage keep rising with every level. All stars show above the health bar."
+    "body": "Valheim gives the young its mother's stars, but at most two are inherited for sure. If she has none, the young gets one with a {gc_tierarten_species_star1} chance; if she has one, it gets two with a {gc_tierarten_species_star2} chance.\n\n**Three to five stars** are very rare, and both parents count: the mother and the partner with the most stars that was close by when she got pregnant. If both already have as many stars as the young is to get, the chance is {gc_tierarten_species_star3} for three, {gc_tierarten_species_star4} for four and {gc_tierarten_species_star5} for five stars; otherwise it gets fewer. For each parent that lacks one star the chance drops to a fifth; if it lacks two, to a fiftieth.\n\nAll these chances rise with the breeder's [[gc.tiere.care|animal care]] (the breeder is whoever's food the mother ate last): double from level 50, {gc_tierarten_species_star_skill} times from level 75. They also double for every 100 levels the young has at birth ([[gc.tiere.breedlevel|breeding level]]). Both are multiplied, no chance goes above 100 %. For eggs the roll happens when they are laid. If a young has more stars than expected, the breeder gets a message, otherwise the nearest player within 30 m. Three to five stars can appear in the world too: [[gc.tierarten.species_wild_stars]]. What stars do: [[valheim.tame.breeding]].\n\nStars make an animal of these species bigger, measured against its own size, wild or tamed and as a young animal too: one star 5 %, two 15 %, three 30 %, four 50 %, five 75 %; its colour changes along. The colour follows a fixed path with the stars: every star makes the coat richer, from two stars on it turns redder and redder, with five it is fully red and menacing. On all other creatures one and two stars stay as in Valheim, from three on the same path to red applies. By command there are up to 15 stars: from six a large bar at the top shows the health like a boss's, the colour runs from yellow through green, turquoise and blue to pink, and with 15 the animal is twice as large as with five. Health and damage keep rising with every level. All stars show above the health bar."
   },
   "gc.tierarten.loot": {
     "title": "More loot by level",
-    "short": "An animal with a breeding level has a 50 % chance to drop more loot when it dies; the higher the level, the more.",
-    "body": "The maximum is 1 + level ÷ 50: at [[gc.tiere.breedlevel|breeding level]] 50 double, at 100 up to triple, at 300 up to seven times. The factor is rolled between double (for low levels the maximum) and the maximum, and remainders are rounded at random. Valheim's stars add as usual; at most 100 items drop per loot entry."
+    "short": "An animal from breeding level 50 has a 50 % chance to drop double loot when it dies, from level 300 triple.",
+    "body": "The [[gc.tiere.breedlevel|breeding level]] counts. Valheim's stars add as usual; at most 100 items drop per loot entry."
   },
   "gc.tierarten.species_young_fight": {
     "title": "Young animals fight",
@@ -136,7 +136,7 @@
   "gc.tierarten.species_star3": {
     "title": "Three stars from breeding",
     "short": "Chance of a young with three stars when both parents have three; currently {gc_tierarten_species_star3}.",
-    "body": "Each parent with one star less multiplies by 0.22, with two less by 0.02. More: [[gc.tierarten.stars]]."
+    "body": "If a parent lacks one star, the chance drops to a fifth; if it lacks two, to a fiftieth. More: [[gc.tierarten.stars]]."
   },
   "gc.tierarten.species_star4": {
     "title": "Four stars from breeding",
@@ -155,13 +155,18 @@
   },
   "gc.tierarten.species_star_skill": {
     "title": "Animal care and stars",
-    "short": "Animal care 100 multiplies all star chances from breeding by {gc_tierarten_species_star_skill}.",
-    "body": "From 1 times at animal care 0 up to this factor at 100, slowly at first and steep towards 100 (level 50: 1.8 times, 75: 4.3 times, 90: 7.2 times), for every star chance from breeding (0 → 1, 1 → 2 and three to five stars), at most 100 %. The breeder counts, i.e. whoever's food the mother ate last. More: [[gc.tierarten.stars]]."
+    "short": "Animal care 75 multiplies all star chances from breeding by {gc_tierarten_species_star_skill}.",
+    "body": "From animal care 50 all star chances from breeding double, from 75 this factor applies; no chance goes above 100 %. The breeder counts, i.e. whoever's food the mother ate last. More: [[gc.tierarten.stars]]."
   },
   "gc.tierarten.peace": {
     "title": "Peace with their own kind",
     "short": "Tamed animals leave wild ones of their kind alone until those attack a player or a tamed animal, or you order an attack.",
     "body": "A tamed animal does not attack wild animals of its own kind on its own, and the wild ones leave it alone too. This applies to every tamed animal, wolves and bears included; young count as their kind.\n\nIf a wild animal attacks a player or a tamed animal, it is an enemy for 30 seconds: tamed animals of its kind within 20 m go after it. With the order “attack” through the [[gc.tiere.leash|leash]] or the [[gc.tiere.whistle|whistle]] they attack at any time. Wild animals of other kinds stay enemies as in Valheim.",
     "see": ["gc.tierarten", "gc.tiere.commands"]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Skeletons and training dummies",
+    "short": "Server rule: summoned skeletons attack training dummies when no enemy is near.",
+    "body": "Currently {gc_tierarten_species_skeleton_dummy}. Summoned skeletons attack training dummies up to 15 m away when no enemy is near; their hits train your [[valheim.skill.bloodmagic|blood magic]]. In return the dummy hits them twice as hard, and after each hit by the dummy they do not heal for 10 seconds. The setting is a [[gc.serverrules|server rule]]."
   }
 }

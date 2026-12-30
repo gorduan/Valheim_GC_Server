@@ -79,7 +79,7 @@ gccm_t_massharvest_hold_name: "Nur beim Gedrückthalten"
 gccm_t_massharvest_hold_desc: "Ein einzelner Druck erntet wie Vanilla nur eine Pflanze."
 
 gccm_t_autodoor_name: "Automatische Türen"
-gccm_t_autodoor_desc: "Türen öffnen und schließen sich von selbst, außer bei Gegnern in der Nähe oder einem Raid. Krypta-Türen und fremde Wards nie."
+gccm_t_autodoor_desc: "Türen öffnen und schließen sich von selbst, außer bei Gegnern in der Nähe oder einem Raid. Nie Krypta-Türen und nie Türen im Wächterstein eines anderen Spielers."
 gccm_t_autodoor_open_name: "Öffnen ab Abstand"
 gccm_t_autodoor_open_desc: "Die Tür öffnet sich, wenn du näher kommst."
 gccm_t_autodoor_close_name: "Schließen ab Abstand"

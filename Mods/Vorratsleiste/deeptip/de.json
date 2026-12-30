@@ -17,5 +17,10 @@
     "title": "Auffüllen lässt eins in der Kiste",
     "short": "Server-Regel: Auffüllen nimmt von jeder Sorte höchstens alles bis auf ein Stück aus jeder Kiste.",
     "body": "Zurzeit {gc_vorratsleiste_keepone}. Beim Auffüllen der [[gc.vorratsleiste|Vorratsleiste]] bleibt von jeder Sorte ein Stück in jeder Kiste, auch in der offenen. So weiß die Kiste weiter, was in sie gehört, und Einlagern und Sortieren legen die Sorte wieder dorthin. Fixierte Items zählen als dieses Stück. Die Einstellung ist eine [[gc.serverrules|Server-Regel]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Sichtbare Vorratsreihen",
+    "short": "Wie viele Reihen der Vorratsleiste das Inventar auf einmal zeigt; die übrigen per Scrollbalken.",
+    "body": "Zurzeit {gc_vorratsleiste_visiblerows}. So viele Reihen der [[gc.vorratsleiste|Vorratsleiste]] zeigt das Inventar auf einmal, die übrigen erreichst du mit dem Scrollbalken rechts daneben oder dem Mausrad. Ist eine Kiste offen, die sonst nicht ganz auf den Bildschirm passen würde, werden es weniger, mindestens eine Reihe. Die Einstellung gilt nur für dich."
   }
 }

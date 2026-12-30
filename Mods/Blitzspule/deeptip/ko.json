@@ -1,0 +1,40 @@
+{
+  "$locale": "ko",
+  "gc.blitzspule": {
+    "title": "번개 코일",
+    "short": "소각기 옆에 코일을 최대 세 개 두면 소각기의 번개를 분산시키고, 소각된 아이템에서 제작 재료를 돌려받습니다.",
+    "body": "소각기는 안에 있는 모든 것을 번개 일격으로 파괴합니다. 망치의 제작 항목([[valheim.station.forge|대장간]]이 있는 항목)에서 번개 코일을 골라 소각기 옆에 건설하면, [[gc.blitzspule.chain|코일 연쇄]]의 각 단계가 번개 피해의 3분의 1씩 받아내고, 세 개를 모두 세우면 아무것도 맞지 않습니다. 동시에 소각기가 제작 재료 일부를 [[gc.blitzspule.recycling|돌려줍니다]]. 연쇄가 길수록 더 많이 돌려주며, EpicLoot의 희생 산출물도 포함됩니다.\n\n코일 I에는 모더의 드래곤의 눈물([[valheim.biome.mountain]]), 코일 II에는 여왕 드롭 아이템([[valheim.biome.mistlands]]), 코일 III에는 칼 핌불브링거의 희생의 피([[valheim.biome.deepnorth]])가 필요합니다. 이 모드는 GC Server([[gc.kern.stufe|레벨]] 4 “GC 라이트”)에 속하며, 서버와 모든 플레이어에게 필요합니다.",
+    "aliases": [
+      "번개 코일"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "번개 코일",
+    "short": "서버 규칙: 번개 코일을 건설할 수 있고 효과가 작동합니다. 꺼짐: 더 이상 건설할 수 없고, 이미 지은 코일은 남지만 작동하지 않습니다.",
+    "body": "이 [[gc.serverrules|서버 규칙]]은 현재 {gc_blitzspule_enabled} 상태입니다. 코일이 하는 일은 [[gc.blitzspule]]에서 설명합니다. 아래 값도 서버가 정합니다.\n\n- 범위: {gc_blitzspule_range}, 코일은 소각기에서 이 거리 안에 있어야 합니다\n- 코일 I, I+II, 세 개 모두일 때의 반환량: 제작 재료의 {gc_blitzspule_rate1}, {gc_blitzspule_rate2}, {gc_blitzspule_rate3}\n- EpicLoot 최소와 최대: 희생 산출물의 {gc_blitzspule_epicmin}과 {gc_blitzspule_epicmax}. 이 항목은 EpicLoot가 있을 때만 나타납니다",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "코일 연쇄",
+    "short": "코일 I부터 끊김 없이 이어진 연쇄만 작동합니다: I, I+II, I+II+III. 가장 높은 단계가 효과를 정합니다.",
+    "body": "코일이 소각기에서 {gc_blitzspule_range} 이내에 있으면 그 소각기에 속합니다. 코일 II는 코일 I이 이미 있는 곳에만, 코일 III은 I과 II가 있어야만 건설할 수 있고, 같은 단계의 코일을 하나 더 세우는 것은 불가능합니다. 코일을 하나 철거하면, 빈 자리가 다시 채워질 때까지 그 위 단계의 코일은 작동하지 않습니다.\n\n연쇄의 각 단계는 번개 피해의 3분의 1씩 받아내며, 가장 높은 단계가 [[gc.blitzspule.recycling|반환량]]을 정합니다. 코일 자체는 번개 피해도 불 피해도 받지 않습니다.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "소각기에서의 반환",
+    "short": "번개 코일이 있으면 소각기가 제작 재료 일부를 돌려주며, EpicLoot가 있으면 희생 산출물도 돌려줍니다.",
+    "body": "제작법의 재료가 돌아오며, 일반 최고 품질까지의 업그레이드 재료도 포함됩니다. 스택은 비율대로 계산합니다. 코일 I은 {gc_blitzspule_rate1}, I+II는 {gc_blitzspule_rate2}, 세 개 모두는 {gc_blitzspule_rate3}이며, 종류별로 전체 투입량 기준으로 내림합니다. EpicLoot 아이템은 추가로 희생 산출물의 {gc_blitzspule_epicmin}에서 {gc_blitzspule_epicmax} 사이를 무작위로 돌려줍니다. 코일 II는 하한을 중간값까지 올리고, 레버를 당기는 플레이어의 [[valheim.skill.crafting|제작]] 기술도 비례해서 올립니다. 코일 세 개를 모두 세웠거나 제작 기술이 100이면 항상 최댓값이 적용됩니다. 반환된 재료는 소각기 안에 들어가고, 들어가지 못한 것은 소각기 앞에 떨어지며, 레버를 당긴 플레이어에게 메시지가 표시됩니다.\n\n여러 재료 중 하나를 쓰는 제작법(예: 날생선), 일반 품질을 넘는 업그레이드, 제작 비용이 없는 월드에서는 제작 재료가 돌아오지 않습니다.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

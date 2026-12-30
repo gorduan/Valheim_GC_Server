@@ -1,0 +1,65 @@
+{
+  "$locale": "ko",
+  "gc.seelenstein": {
+    "title": "영혼석",
+    "short": "길들인 동물을 담아 두었다가 바라보는 곳에 소환합니다. 처음 담은 동물에게 영원히 속합니다.",
+    "body": "영혼석은 [[valheim.station.magetable|갈드르 테이블]]에서 제작합니다. [[valheim.biome.mistlands|안개 지대]]의 검은 핵과 정제된 에이트르, 그리고 그 이전 바이옴마다 보스 아이템이 하나씩(사슴의 단단한 뿔, 늪지대 열쇠, 위시본, 드래곤의 눈물, 찢어진 영혼) 필요합니다. 손에 들고 왼쪽 클릭하면 {gc_seelenstein_capturerange} 이내의 [[valheim.tame.taming|길들인]] 동물을 포획합니다. 그때부터 [[gc.seelenstein.binding|영혼석은 영원히 그 동물에게 속합니다]].\n\n동물이 영혼석 안에 있을 때 왼쪽 클릭하면 최대 {gc_seelenstein_summonrange} 거리에서 바라보는 곳에 소환합니다. 적을 바라보고 있으면 적 옆에 나타나 곧바로 공격하고, 그렇지 않으면 당신을 따릅니다. 동물에게 왼쪽 클릭하거나 마우스 오른쪽 버튼을 누르면(최대 {gc_seelenstein_recallrange}) 다시 불러들입니다. 영혼석 안에서는 동물의 시간이 멈춥니다. 굶주리지 않고, 자라지 않으며, 임신한 상태도 그대로 유지됩니다. 동물이 안에 있으면 영혼석을 가지고 포탈을 통과할 수 있습니다.\n\n동물이 죽으면 [[gc.seelenstein.return|그 영혼이 영혼석으로 돌아옵니다]]. 이 모드는 GC Server에 속하며, 서버와 모든 플레이어에게 필요합니다.",
+    "aliases": [
+      "영혼석"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "한 동물과의 결속",
+    "short": "영혼석은 처음 담은 동물만 받아들이며, 한 동물은 하나의 영혼석에만 속합니다.",
+    "body": "빈 [[gc.seelenstein|영혼석]]이 처음 담는 동물은 영혼석과 영원히 결속됩니다. 그 뒤로 영혼석은 그 동물만 받아들이며, 그 동물은 다른 영혼석으로 포획할 수 없습니다. 야생 동물, 누군가 타고 있는 동물, 다른 사람의 경비석 범위 안에 있는 동물은 포획할 수 없습니다. 영혼석 안에서는 레벨, 별, 크기, 이름, 안장, 번식과 경험으로 얻은 수치까지 동물의 모든 것이 유지되며, 목줄은 풀립니다.\n\n영혼석과 동물은 운명을 함께합니다. 영혼석이 파괴되거나 제물로 바쳐지면 동물은 어디에 있든 죽습니다. 육류용 칼로 동물을 도살하면 영혼석이 부서집니다. 그 밖의 죽음은 [[gc.seelenstein.return|영혼을 영혼석으로]] 돌려보냅니다."
+  },
+  "gc.seelenstein.return": {
+    "title": "영혼의 귀환",
+    "short": "영혼석의 동물이 죽으면 영혼이 돌아와 영혼석 레벨에 따라 10, 8, 6, 5분 동안 쉽니다.",
+    "body": "소환한 동물이 죽으면 전리품도 안장도 떨어뜨리지 않습니다. 영혼석이 상자 안에 있더라도 영혼은 [[gc.seelenstein|영혼석]]으로 돌아옵니다. 그곳에서 [[valheim.item.quality|레벨]] 1 영혼석은 {gc_seelenstein_rest1}, 레벨 2는 {gc_seelenstein_rest2}, 레벨 3은 {gc_seelenstein_rest3}, 레벨 4는 {gc_seelenstein_rest4}의 월드 시간 동안 쉽니다. 영혼 휴식 시간을 줄이는 인챈트는 최대 80%까지 줄여 주지만, 60초 미만으로는 내려가지 않습니다. 그 후 영혼석은 마지막으로 소환했을 때 상태의 동물을 체력이 가득 찬 채로 다시 소환하며, 그 이후에 배운 것은 사라집니다. 영혼석은 갈드르 테이블에서 룬 테이블(레벨 2)과 꺼지지 않는 양초(레벨 3과 4)로 업그레이드합니다."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "영혼석",
+    "short": "서버 규칙: 영혼석을 제작하고 사용할 수 있습니다.",
+    "body": "이 [[gc.serverrules|서버 규칙]]은 현재 {gc_seelenstein_enabled} 상태입니다. 꺼져 있으면 [[gc.seelenstein|영혼석]]을 제작할 수도 사용할 수도 없습니다. 동물은 영혼석 안에 남고, 소환된 동물은 있던 자리에 그대로 머뭅니다."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "휴식 시간 레벨 1",
+    "short": "서버 규칙: 레벨 1 영혼석에서 동물이 죽은 뒤 영혼이 쉬는 시간입니다.",
+    "body": "현재 {gc_seelenstein_rest1}. 레벨 1 [[gc.seelenstein|영혼석]]에서 죽은 동물의 [[gc.seelenstein.return|영혼이 쉬는]] 시간이며, 이 시간이 지나야 다시 소환할 수 있습니다. 이 설정은 [[gc.serverrules|서버 규칙]]입니다."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "휴식 시간 레벨 2",
+    "short": "서버 규칙: 레벨 2 영혼석(룬 테이블)에서 죽은 뒤의 휴식 시간입니다.",
+    "body": "현재 {gc_seelenstein_rest2}. 갈드르 테이블에서 룬 테이블로 업그레이드한 레벨 2 [[gc.seelenstein|영혼석]]에서 [[gc.seelenstein.return|영혼이 쉬는]] 시간입니다. 이 설정은 [[gc.serverrules|서버 규칙]]입니다."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "휴식 시간 레벨 3",
+    "short": "서버 규칙: 레벨 3 영혼석(꺼지지 않는 양초)에서 죽은 뒤의 휴식 시간입니다.",
+    "body": "현재 {gc_seelenstein_rest3}. 갈드르 테이블에서 꺼지지 않는 양초로 업그레이드한 레벨 3 [[gc.seelenstein|영혼석]]에서 [[gc.seelenstein.return|영혼이 쉬는]] 시간입니다. 이 설정은 [[gc.serverrules|서버 규칙]]입니다."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "포획 범위",
+    "short": "서버 규칙: 왼쪽 클릭으로 동물을 포획하거나 불러들일 수 있는 최대 거리입니다.",
+    "body": "현재 {gc_seelenstein_capturerange}. 이 거리 안에서 [[gc.seelenstein|영혼석]]으로 왼쪽 클릭하면 바라보는 동물을 포획하거나 영혼석의 동물을 불러들입니다. 이 설정은 [[gc.serverrules|서버 규칙]]입니다."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "소환 범위",
+    "short": "서버 규칙: 영혼석이 바라보는 곳으로 동물을 소환할 수 있는 최대 거리입니다.",
+    "body": "현재 {gc_seelenstein_summonrange}. 이 거리 안에서 [[gc.seelenstein|영혼석]]의 동물이 바라보는 곳에 나타납니다. 적에게 소환하면 곧바로 공격합니다. 이 설정은 [[gc.serverrules|서버 규칙]]입니다."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "회수 범위",
+    "short": "서버 규칙: 마우스 오른쪽 버튼으로 영혼석의 동물을 불러들일 수 있는 최대 거리입니다.",
+    "body": "현재 {gc_seelenstein_recallrange}. 이 거리 안에서는 마우스 오른쪽 버튼으로 [[gc.seelenstein|영혼석]]의 동물을 바라보지 않아도 불러들입니다. 이 설정은 [[gc.serverrules|서버 규칙]]입니다."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "휴식 시간 레벨 4",
+    "short": "서버 규칙: 레벨 4 영혼석에서 죽은 뒤의 휴식 시간입니다.",
+    "body": "현재 {gc_seelenstein_rest4}입니다. 레벨 4 [[gc.seelenstein|영혼석]]에서 [[gc.seelenstein.return|영혼이 쉬는]] 시간이며, 인챈트가 있어도 60초 미만으로는 내려가지 않습니다. 이 설정은 [[gc.serverrules|서버 규칙]]입니다."
+  }
+}

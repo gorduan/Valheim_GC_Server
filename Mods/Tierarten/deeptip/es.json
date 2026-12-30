@@ -1,0 +1,198 @@
+{
+  "$locale": "es",
+  "gc.tierarten": {
+    "title": "Especies de animales y sillas de montar",
+    "short": "Mod GC: nivel máximo por especie, estrellas al nacer, más botín, más animales domables, crías de bjorn, Vil y sillas de bjorn.",
+    "body": "El mod amplía [[gc.tiere|GC_Tiere]] y lo necesita. Cada especie recibe su propio [[gc.tierarten.maxlevel|nivel máximo]], las crías tienen una pequeña probabilidad de [[gc.tierarten.stars|una estrella más]], y los animales con nivel sueltan [[gc.tierarten.loot|más botín]]. Opcionalmente puedes domar al [[gc.tierarten.species_tame_bjorn|bjorn]], la [[gc.tierarten.species_tame_neck|nixe]], el [[gc.tierarten.species_tame_deer|ciervo]], la [[gc.tierarten.species_tame_hare|liebre]] y la [[gc.tierarten.species_tame_seal|foca]], cada uno con sus propias crías ([[gc.tierarten.bearcub|cría de bjorn]] y [[gc.tierarten.young|más]]); con el bjorn se añaden el [[gc.tierarten.unbjorn|Vil]] y las [[gc.tierarten.bearsaddle|sillas de montar]]. Además, las [[gc.tierarten.species_young_fight|crías pueden luchar]], y los animales domados mantienen la [[gc.tierarten.peace|paz con los de su propia especie]].\n\nTodos los valores son [[gc.serverrules|reglas del servidor]]. [[gc.kern.stufe|Nivel]] 5 “GC”; mientras las correas o el Cuidado de animales están activados, el mod suma un 5 % por jefe al [[gc.kern.bossscale|progreso de jefes]].",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "Nivel máximo por especie",
+    "short": "Hasta este nivel sube un animal mediante cría y experiencia: luey y Vil 300, lobo y bjorn 200, el resto 150.",
+    "body": "El límite se aplica al [[gc.tiere.breedlevel|nivel de cría]] al nacer y en los huevos, a la subida de nivel mediante la [[gc.tiere.animalxp|experiencia animal]] y al comando de prueba `gc_tierstufe`; las crías cuentan como su especie. Los niveles más altos hacen más fuerte a un animal, pero solo despacio; consulta [[gc.tierarten.species_cap]]. Valores actuales:\n\n- Lobo {gc_tierarten_species_max_wolf}, luey {gc_tierarten_species_max_lox}, jabalí {gc_tierarten_species_max_boar}, gallina {gc_tierarten_species_max_hen}\n- Cenicerdo {gc_tierarten_species_max_asksvin}, alce {gc_tierarten_species_max_moose}, bjorn {gc_tierarten_species_max_bjorn}, Vil {gc_tierarten_species_max_unbjorn}\n- Nixe {gc_tierarten_species_max_neck}, ciervo {gc_tierarten_species_max_deer}, liebre {gc_tierarten_species_max_hare}, foca {gc_tierarten_species_max_seal}, otros animales {gc_tierarten_species_max_other}",
+    "aliases": [
+      "nivel máximo"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "Límite del nivel propio + cuidador",
+    "short": "Hasta este límite cuentan juntos medio nivel del animal y el Cuidado de animales del cuidador; ahora {gc_tierarten_species_cap}.",
+    "body": "El cuidador es quien sostiene a un animal con correa; si no, el jugador con mayor [[gc.tiere.care|Cuidado de animales]] cercano. Cuanto mayor es el [[gc.tiere.breedlevel|nivel de cría]] propio del animal, menos aporta el cuidador: con un límite de 150 y un nivel de animal de 300, no aporta nada. Todas las bonificaciones de nivel se calculan con 5/12 para que los niveles altos no resulten demasiado poderosos; la [[gc.tiere.leashbonus|bonificación de correa]] se suma además, independientemente."
+  },
+  "gc.tierarten.species_star1": {
+    "title": "Probabilidad de estrella 0 → 1",
+    "short": "Probabilidad de que una cría o un huevo sin estrella consiga una de todos modos; ahora {gc_tierarten_species_star1}.",
+    "body": "Se sortea en cada nacimiento y cuando se pone un huevo. El criador lo sabe por un mensaje. Más información: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star2": {
+    "title": "Probabilidad de estrella 1 → 2",
+    "short": "Probabilidad de que una cría o un huevo con una estrella consiga dos; ahora {gc_tierarten_species_star2}.",
+    "body": "Se aplica a las crías de madres con una estrella, también a los huevos al ponerlos. El criador recibe un mensaje. Más información: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.stars": {
+    "title": "Estrellas al nacer",
+    "short": "Las crías heredan hasta dos estrellas de la madre; de tres a cinco estrellas requieren mucha suerte y padres fuertes.",
+    "body": "Valheim da a la cría las estrellas de su madre, pero con seguridad se heredan como máximo dos. Si ella no tiene ninguna, la cría consigue una con una probabilidad de {gc_tierarten_species_star1}; si tiene una, consigue dos con una probabilidad de {gc_tierarten_species_star2}.\n\n**De tres a cinco estrellas** son muy raras, y para ellas cuentan ambos progenitores: la madre y la pareja con más estrellas que estaba cerca cuando ella quedó preñada. Si ambos ya tienen tantas estrellas como las que ha de recibir la cría, la probabilidad es de {gc_tierarten_species_star3} para tres, {gc_tierarten_species_star4} para cuatro y {gc_tierarten_species_star5} para cinco estrellas; si no, recibe menos. Por cada progenitor al que le falta una estrella, la probabilidad baja a un quinto; si le faltan dos, a un cincuentavo.\n\nTodas estas probabilidades suben con el [[gc.tiere.care|cuidado de animales]] del criador (el criador es aquel cuya comida comió la madre por última vez): el doble desde el nivel 50, {gc_tierarten_species_star_skill} veces desde el nivel 75. También se duplican por cada 100 niveles que tiene la cría al nacer ([[gc.tiere.breedlevel|nivel de cría]]). Ambos se multiplican; ninguna probabilidad supera el 100 %. En los huevos se sortea al ponerlos. Si nace una cría con más estrellas de las esperadas, el criador recibe un mensaje; si no, el jugador más cercano en un radio de 30 m. También en el mundo son posibles de tres a cinco estrellas: [[gc.tierarten.species_wild_stars]]. Qué aportan las estrellas: [[valheim.tame.breeding]].\n\nLas estrellas hacen más grande a un animal de estas especies, en relación con su propio tamaño, salvaje o domado y también de cría: una estrella, un 5 %; dos, un 15 %; tres, un 30 %; cuatro, un 50 %; cinco, un 75 %; el color cambia con ellas. El color sigue un camino fijo con las estrellas: cada estrella hace el pelaje más intenso, a partir de dos estrellas se vuelve cada vez más rojo, y con cinco es totalmente rojo y amenazante. En todas las demás criaturas, una y dos estrellas se quedan como en Valheim; a partir de tres rige el mismo camino hacia el rojo. Por comando hay hasta 15 estrellas: a partir de seis, una barra grande arriba muestra la salud como la de un jefe, el color va del amarillo al verde, el turquesa y el azul hasta el rosa, y con 15 el animal es el doble de grande que con cinco. La salud y el daño siguen subiendo con cada nivel. Todas las estrellas se muestran sobre la barra de salud."
+  },
+  "gc.tierarten.loot": {
+    "title": "Más botín según el nivel",
+    "short": "Un animal desde nivel de cría 50 tiene un 50 % de probabilidad de soltar el doble de botín al morir; desde el nivel 300, el triple.",
+    "body": "Cuenta el [[gc.tiere.breedlevel|nivel de cría]]. Las estrellas de Valheim se suman como siempre; por cada entrada de botín caen como máximo 100 unidades."
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "Las crías luchan",
+    "short": "Las crías domadas atacan como los adultos, también por orden de correa o silbato. Ahora {gc_tierarten_species_young_fight}.",
+    "body": "Se aplica a Cerdito, Lobo Cachorrillo, Cría de luey, Cría de cenicerdo, Cervatillo de alce y [[gc.tierarten.bearcub|cría de bjorn]], no a los polluelos. Infligen {gc_tierarten_species_young_damage} del daño de un adulto del mismo nivel, pero conservan la salud y la velocidad de la cría. Nunca atacan a jugadores ni a animales domados. Desactivado: no buscan enemigos y rechazan las órdenes de ataque.",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "Nivel máximo del lobo",
+    "short": "Hasta este nivel suben los lobos y los cachorros de lobo mediante cría y experiencia; ahora {gc_tierarten_species_max_wolf}.",
+    "body": "Predeterminado: 200, más que la mayoría de los animales. Qué aporta un nivel más alto: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "Nivel máximo del luey",
+    "short": "Hasta este nivel suben los luey y las crías de luey mediante cría y experiencia; ahora {gc_tierarten_species_max_lox}.",
+    "body": "Predeterminado: 300, el límite más alto junto con el Vil. Qué aporta un nivel más alto: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "Nivel máximo del jabalí",
+    "short": "Hasta este nivel suben los jabalíes y los cerditos mediante cría y experiencia; ahora {gc_tierarten_species_max_boar}.",
+    "body": "Predeterminado: 150. Qué aporta un nivel más alto: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "Nivel máximo de la gallina",
+    "short": "Hasta este nivel suben las gallinas y los polluelos mediante cría y experiencia; ahora {gc_tierarten_species_max_hen}.",
+    "body": "Predeterminado: 150. El nivel de un huevo ya se limita a este valor cuando se pone. Qué aporta un nivel más alto: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "Nivel máximo del cenicerdo",
+    "short": "Hasta este nivel suben los cenicerdos y sus crías mediante cría y experiencia; ahora {gc_tierarten_species_max_asksvin}.",
+    "body": "Predeterminado: 150. Qué aporta un nivel más alto: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "Nivel máximo del alce",
+    "short": "Hasta este nivel suben los alces y los cervatillos de alce mediante cría y experiencia; ahora {gc_tierarten_species_max_moose}.",
+    "body": "Predeterminado: 150. Qué aporta un nivel más alto: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "Nivel máximo del Vil",
+    "short": "Hasta este nivel sube un Vil mediante experiencia; ahora {gc_tierarten_species_max_unbjorn}.",
+    "body": "Predeterminado: 300. Un [[gc.tierarten.unbjorn|Vil]] solo surge de un bjorn, conserva su nivel y sigue subiendo con los combates; no tiene crías. Qué aporta un nivel más alto: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "Nivel máximo de otros animales",
+    "short": "Hasta este nivel suben todos los demás animales domados, también los de otros mods; ahora {gc_tierarten_species_max_other}.",
+    "body": "Predeterminado: 150. Qué aporta un nivel más alto: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "Bjorns domables",
+    "short": "Los bjorn se pueden domar, atar con correa y montar, tienen crías y pueden convertirse en Vil. Ahora {gc_tierarten_species_tame_bjorn}.",
+    "body": "Los bjorn comen miel y todo tipo de carne cruda, ninguna baya. Como al [[valheim.tame.taming|domar]] en Valheim, necesitan 30 minutos saciados y sin miedo, menos con [[gc.tiere.care|Cuidado de animales]]. También cuenta la última comida que tomaron: la miel doma el doble de rápido (15 minutos) y la carne de luey una vez y media más rápido (20 minutos); la carne de luey ayuda así a todos los carnívoros, también al lobo. Los bjorn domados mantienen la [[gc.tierarten.peace|paz]] con los bjorn salvajes hasta que estos atacan o tú lo ordenas. Nivel máximo {gc_tierarten_species_max_bjorn}.\n\n- [[gc.tierarten.bearcub|Crías de bjorn]] al criar\n- La carne podrida convierte a un bjorn en un [[gc.tierarten.unbjorn|Vil]]\n- [[gc.tierarten.bearsaddle|Sillas de montar de bjorn y de Vil]] en la forja\n\nDesactivado (predeterminado): los bjorn se comportan como en Valheim y las sillas de montar no se pueden elaborar."
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "Nixes domables",
+    "short": "Las nixes comen pescado crudo y se pueden domar en 30 minutos, atar con correa y criar. Ahora {gc_tierarten_species_tame_neck}.",
+    "body": "Lanza pescado crudo cerca de una nixe (a 10 m como máximo): mientras tenga hambre y haya pescado allí, no huye de ti ni teme al fuego, y va a comer. Después vuelve a ser huidiza, pero el proceso de domar continúa mientras huye. No te acerques a menos de 6 m, o ataca y el proceso se detiene. Saciada, queda domada en 30 minutos, más rápido con [[gc.tiere.care|Cuidado de animales]]; una vez domada, no vuelve a huir. Las nixes domadas tienen [[gc.tierarten.young|crías]] (nixes jóvenes) y se pueden atar con correa como cualquier animal domado. Nivel máximo {gc_tierarten_species_max_neck}. Desactivado (predeterminado): como en Valheim."
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "Ciervos domables",
+    "short": "Los ciervos comen bayas y setas del suelo y se pueden domar, atar con correa y criar. Ahora {gc_tierarten_species_tame_deer}.",
+    "body": "Comida: frambuesas, arándanos y seta. Los ciervos huyen de ti: deja la comida y mantén la distancia, y entonces la comen en un radio de 10 m y quedan domados en 30 minutos, más rápido con [[gc.tiere.care|Cuidado de animales]]. Una vez domados, ya no huyen, buscan comida por sí mismos cuando tienen hambre y tienen [[gc.tierarten.young|cervatillos]]. No pueden atacar y rechazan las órdenes de ataque. Nivel máximo {gc_tierarten_species_max_deer}. Desactivado (predeterminado): como en Valheim."
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "Liebres domables",
+    "short": "Las liebres comen soplos de Jotun y zanahorias; se pueden domar, atar con correa y criar. Ahora {gc_tierarten_species_tame_hare}.",
+    "body": "Comida: soplos de Jotun y zanahorias, tanto para domar como para criar. Las liebres viven en las [[valheim.biome.mistlands|Tierras Nubladas]] y huyen de ti: deja la comida y mantén la distancia, y entonces la comen en un radio de 10 m y quedan domadas, en 30 minutos con soplos de Jotun, a la mitad de velocidad, en 60, con zanahorias, y más rápido con [[gc.tiere.care|Cuidado de animales]]. Una vez domadas, ya no huyen y tienen [[gc.tierarten.young|lebratos]]; no pueden atacar. Nivel máximo {gc_tierarten_species_max_hare}. Desactivado (predeterminado): como en Valheim."
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "Focas domables",
+    "short": "Las focas del Norte profundo comen pescado crudo; se pueden domar, atar con correa y criar. Ahora {gc_tierarten_species_tame_seal}.",
+    "body": "Las focas viven en el [[valheim.biome.deepnorth|Norte profundo]] y huyen de ti: deja el pescado y mantén la distancia, y entonces lo comen en un radio de 10 m y quedan domadas en 30 minutos, más rápido con [[gc.tiere.care|Cuidado de animales]]. Una vez domadas, ya no huyen y tienen [[gc.tierarten.young|crías de foca]]; no pueden atacar. Nivel máximo {gc_tierarten_species_max_seal}. Desactivado (predeterminado): como en Valheim."
+  },
+  "gc.tierarten.bearcub": {
+    "title": "Cría de bjorn",
+    "short": "La cría de los bjorn domados: un tercio del tamaño y con un tercio de la salud; a los 100 minutos es un bjorn.",
+    "body": "Los bjorn domados y saciados tienen crías como el luey mientras los [[gc.tierarten.species_tame_bjorn|bjorn sean domables]]. La cría hereda su [[gc.tiere.breedlevel|nivel de cría]] como cualquier animal, se puede atar con correa y, mientras [[gc.tierarten.species_young_fight|Las crías luchan]] esté activado, lucha con {gc_tierarten_species_young_damage} del daño de un bjorn. Cuando crece, se conservan el nivel, el nombre y la correa.",
+    "aliases": [
+      "cría de bjorn",
+      "crías de bjorn"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "Vil (Unbjørn)",
+    "short": "Si un bjorn come carne podrida, suele morir 30 minutos después; si no, se convierte en Vil, domado o salvaje.",
+    "body": "Esto solo ocurre mientras los [[gc.tierarten.species_tame_bjorn|bjorn sean domables]]. Con una probabilidad de {gc_tierarten_species_unbjorn_death}, el bjorn no sobrevive a la carne: muere como en combate y suelta su botín. Si no, se transforma: el nivel, las estrellas, el nombre, la correa, el poste y el estado de domado se conservan; una silla de montar de bjorn se cae, y los jugadores en un radio de 40 m reciben un mensaje. Si no hay nadie cerca, el bjorn se transforma en cuanto su zona vuelve a cargarse. Un Vil domado ataca por sí solo todo lo salvaje, pero nunca a jugadores ni a animales domados. Los Vil comen miel y carne como los bjorn, no se pueden domar y no tienen crías; su nivel máximo es {gc_tierarten_species_max_unbjorn}, y se montan con la [[gc.tierarten.bearsaddle|silla de montar de Vil]].",
+    "aliases": [
+      "Unbjørn",
+      "Unbjorn"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "Silla de montar de bjorn",
+    "short": "Sillas de montar para bjorn y Vil domados, se elaboran en la forja solo mientras los bjorn son domables; se montan como un luey.",
+    "body": "- Silla de montar de bjorn: 5 Piel de Bjorn, 10 Bronce\n- Silla de montar de Vil: 5 Caja torácica vil, 5 Piel de Bjorn, 20 Metal negro\n\nPon la silla a un bjorn o a un Vil domado; después E monta al animal aunque mires su cuerpo en lugar de la silla. Con una correa en la mano, E se queda con la correa. Si un bjorn ensillado se convierte en Vil, la silla se cae. Con EpicLoot, ambas se pueden encantar como todas las [[gc.tiere.saddle|sillas de montar]].",
+    "aliases": [
+      "Silla de montar de bjorn",
+      "Silla de montar de Vil"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "Crías de las nuevas especies",
+    "short": "Los ciervos, liebres, focas y nixes domados tienen crías: cervatillo, lebrato, cría de foca y nixe joven.",
+    "body": "Las crías tienen la mitad del tamaño y la mitad de la salud y crecen hasta ser el animal en 50 minutos, el lebrato en 25; son domadas como sus padres. Solo se crían mientras la especie es domable, y heredan el [[gc.tiere.breedlevel|nivel de cría]] como cualquier animal. Se pueden atar con correa como todas las [[gc.tiere.young|crías]].",
+    "aliases": [
+      "Cervatillo",
+      "Lebrato",
+      "Cría de foca",
+      "Nixe joven"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "Tres estrellas por cría",
+    "short": "Probabilidad de una cría con tres estrellas cuando ambos progenitores tienen tres; ahora {gc_tierarten_species_star3}.",
+    "body": "Si a un progenitor le falta una estrella, la probabilidad baja a un quinto; si le faltan dos, a un cincuentavo. Más información: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star4": {
+    "title": "Cuatro estrellas por cría",
+    "short": "Probabilidad de una cría con cuatro estrellas cuando ambos progenitores tienen cuatro; ahora {gc_tierarten_species_star4}.",
+    "body": "Dos progenitores con tres estrellas obtienen una veinteava parte. Más información: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star5": {
+    "title": "Cinco estrellas por cría",
+    "short": "Probabilidad de una cría con cinco estrellas cuando ambos progenitores tienen cinco; ahora {gc_tierarten_species_star5}.",
+    "body": "Dos progenitores con cuatro estrellas obtienen una veinteava parte. Más información: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "De tres a cinco estrellas en el mundo",
+    "short": "Quien aparece en el mundo con dos estrellas tiene tres con una probabilidad de {gc_tierarten_species_wild_stars}.",
+    "body": "Se aplica a todos los animales y enemigos salvo los jefes, cuando aparecen en el mundo (no al criar). De los que tienen tres estrellas, uno de cada diez tiene cuatro, y de estos, uno de cada diez tiene cinco. Valheim calcula con las estrellas: salud por estrellas más uno, daño más un 50 % por estrella, botín por estrellas más uno; un enemigo con cinco estrellas tiene, por tanto, seis veces la salud, tres veces y media el daño y seis veces el botín. Más información: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "Cuidado de animales y estrellas",
+    "short": "Cuidado de animales 75 multiplica por {gc_tierarten_species_star_skill} todas las probabilidades de estrella de la cría.",
+    "body": "Desde Cuidado de animales 50 se duplican todas las probabilidades de estrella de la cría, y desde 75 se aplica este factor; ninguna probabilidad supera el 100 %. Cuenta el criador, es decir, aquel cuya comida comió la madre por última vez. Más información: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.peace": {
+    "title": "Paz con los de su propia especie",
+    "short": "Los animales domados no atacan a los salvajes de su especie hasta que estos agreden a un jugador o a un animal domado, o tú lo ordenas.",
+    "body": "Un animal domado no ataca por sí solo a los animales salvajes de su propia especie, y los salvajes tampoco lo atacan a él. Esto se aplica a todos los animales domados, lobos y bjorn incluidos; las crías cuentan como su especie.\n\nSi un animal salvaje ataca a un jugador o a un animal domado, es un enemigo durante 30 segundos: los animales domados de su especie que estén a 20 m como máximo van a por él. Con la orden “Atacar” mediante la [[gc.tiere.leash|correa]] o el [[gc.tiere.whistle|silbato]], atacan en cualquier momento. Los animales salvajes de otras especies siguen siendo enemigos, como en Valheim.",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Esqueletos y muñecos de entrenamiento",
+    "short": "Regla del servidor: los esqueletos invocados atacan muñecos de entrenamiento si no hay enemigos cerca.",
+    "body": "Actualmente {gc_tierarten_species_skeleton_dummy}. Los esqueletos invocados atacan muñecos de entrenamiento a una distancia de hasta 15 m cuando no hay enemigos cerca; sus golpes entrenan tu [[valheim.skill.bloodmagic|magia de sangre]]. A cambio, el muñeco les golpea el doble de fuerte, y tras cada golpe del muñeco no se curan durante 10 segundos. El ajuste es una [[gc.serverrules|regla del servidor]]."
+  }
+}

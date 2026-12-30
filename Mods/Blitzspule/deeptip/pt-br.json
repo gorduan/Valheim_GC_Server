@@ -1,0 +1,41 @@
+{
+  "$locale": "pt-br",
+  "gc.blitzspule": {
+    "title": "Bobinas de relâmpago",
+    "short": "Até três bobinas ao lado do Obliterador desviam o raio dele e fazem os itens obliterados devolverem materiais de produção.",
+    "body": "O Obliterador destrói com um raio tudo o que estiver dentro dele. Se você construir bobinas de relâmpago ao lado dele com o martelo, em Produção, na [[valheim.station.forge|forja]], cada etapa da [[gc.blitzspule.chain|corrente de bobinas]] absorve um terço do dano do relâmpago, e com as três ele não acerta mais nada. Ao mesmo tempo, o Obliterador [[gc.blitzspule.recycling|devolve]] parte dos materiais de produção, e quanto maior a corrente, mais, inclusive os produtos de sacrifício do EpicLoot.\n\nA bobina I precisa de uma Lágrima de dragão de Moder ([[valheim.biome.mountain]]), a bobina II de um Item da rainha ([[valheim.biome.mistlands]]) e a bobina III de Sangue sacrificial de Kall Fimbulbringer ([[valheim.biome.deepnorth]]). O mod faz parte do GC Server ([[gc.kern.stufe|nível]] 4 “GC leve”), e o servidor e todos os jogadores precisam dele.",
+    "aliases": [
+      "Bobina de relâmpago",
+      "Bobinas de relâmpago"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Bobinas de relâmpago",
+    "short": "Regra do servidor: bobinas podem ser construídas e funcionam. Desligado: não se constroem mais, e as já feitas ficam paradas.",
+    "body": "Esta [[gc.serverrules|regra do servidor]] está {gc_blitzspule_enabled}; o que as bobinas fazem é explicado em [[gc.blitzspule]]. Os valores abaixo também são definidos pelo servidor:\n\n- Alcance: {gc_blitzspule_range}, uma bobina precisa ficar tão perto do Obliterador\n- Devolução com a bobina I, com I e II e com as três: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} e {gc_blitzspule_rate3} dos materiais de produção\n- EpicLoot no mínimo e no máximo: {gc_blitzspule_epicmin} e {gc_blitzspule_epicmax} dos produtos de sacrifício; essas linhas só aparecem com o EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Corrente de bobinas",
+    "short": "Só a corrente sem lacunas a partir da bobina I funciona: I, I+II ou I+II+III; a etapa mais alta define o efeito.",
+    "body": "Uma bobina pertence a um Obliterador quando está a no máximo {gc_blitzspule_range} dele. A bobina II só pode ser construída onde a bobina I já está, a bobina III só com I e II, e uma segunda bobina da mesma etapa de forma alguma. Se você desmontar uma bobina, as bobinas acima dela param de funcionar até a lacuna ser fechada de novo.\n\nCada etapa da corrente absorve um terço do dano do relâmpago, e a mais alta define a [[gc.blitzspule.recycling|devolução]]. As próprias bobinas não sofrem dano de relâmpago nem de fogo.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Devolução no Obliterador",
+    "short": "Com bobinas de relâmpago, o Obliterador devolve parte dos materiais de produção, com EpicLoot também produtos de sacrifício.",
+    "body": "Você recebe de volta os ingredientes das receitas, inclusive os dos aprimoramentos até a maior qualidade normal, proporcionalmente para pilhas: {gc_blitzspule_rate1} com a bobina I, {gc_blitzspule_rate2} com I e II, {gc_blitzspule_rate3} com as três, arredondado para baixo por tipo sobre a carga inteira. Itens do EpicLoot também devolvem, de forma aleatória, de {gc_blitzspule_epicmin} a {gc_blitzspule_epicmax} dos seus produtos de sacrifício; a bobina II eleva o limite inferior até o meio, a habilidade de [[valheim.skill.crafting|Produção]] do jogador na alavanca faz isso proporcionalmente, e com as três bobinas ou Produção 100 vale sempre o valor máximo. A devolução vai para o Obliterador, o que não couber cai na frente dele, e o jogador na alavanca recebe uma mensagem.\n\nNão voltam materiais de produção para receitas que usam um entre vários ingredientes (como Peixe cru), para aprimoramentos além da qualidade normal, nem em mundos sem custos de produção.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "$locale": "da",
+  "gc.tierarten": {
+    "title": "Dyrearter og sadler",
+    "short": "GC-mod: maks. niveau pr. art, stjerner ved fødslen, mere bytte, flere tæmmelige dyr, bjørneunger, Fæl og bjørnesadler.",
+    "body": "Modden udvider [[gc.tiere|GC_Tiere]] og kræver den. Hver art får sit eget [[gc.tierarten.maxlevel|maksimale niveau]], unge dyr har en lille chance for [[gc.tierarten.stars|en stjerne mere]], og dyr med et niveau taber [[gc.tierarten.loot|mere bytte]]. Valgfrit kan du tæmme [[gc.tierarten.species_tame_bjorn|bjørnen]], [[gc.tierarten.species_tame_neck|nøkken]], [[gc.tierarten.species_tame_deer|hjorten]], [[gc.tierarten.species_tame_hare|haren]] og [[gc.tierarten.species_tame_seal|sælen]], hver med sit eget afkom ([[gc.tierarten.bearcub|bjørneunge]] og [[gc.tierarten.young|flere]]); bjørne tilføjer [[gc.tierarten.unbjorn|Fæl]] og [[gc.tierarten.bearsaddle|sadler]]. [[gc.tierarten.species_young_fight|Unge dyr]] kan også kæmpe, og tamme dyr holder [[gc.tierarten.peace|fred med deres egen art]].\n\nAlle værdier er [[gc.serverrules|serverregler]]. [[gc.kern.stufe|Niveau]] 5 “GC”; mens snore eller Dyrepleje er slået til, lægger modden 5 % pr. boss til [[gc.kern.bossscale|boss-fremskridt]].",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "Maksimalt niveau pr. art",
+    "short": "Op til dette niveau stiger et dyr gennem avl og erfaring: lox og Fæl 300, ulv og bjørn 200, andre 150.",
+    "body": "Grænsen gælder for [[gc.tiere.breedlevel|avlsniveauet]] ved fødslen og i æg, for niveaustigning gennem [[gc.tiere.animalxp|dyreerfaring]] og for testkommandoen `gc_tierstufe`; unge dyr tæller som deres art. Højere niveauer gør et dyr stærkere, men kun langsomt, se [[gc.tierarten.species_cap]]. Nuværende værdier:\n\n- Ulv {gc_tierarten_species_max_wolf}, lox {gc_tierarten_species_max_lox}, vildsvin {gc_tierarten_species_max_boar}, høne {gc_tierarten_species_max_hen}\n- Askesvin {gc_tierarten_species_max_asksvin}, elg {gc_tierarten_species_max_moose}, bjørn {gc_tierarten_species_max_bjorn}, Fæl {gc_tierarten_species_max_unbjorn}\n- Nøkke {gc_tierarten_species_max_neck}, hjort {gc_tierarten_species_max_deer}, hare {gc_tierarten_species_max_hare}, sæl {gc_tierarten_species_max_seal}, andre dyr {gc_tierarten_species_max_other}",
+    "aliases": [
+      "maksimalt niveau"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "Loft for eget niveau + plejer",
+    "short": "For bonusserne tæller halvdelen af dyrets niveau og plejerens Dyrepleje sammen op til dette; lige nu {gc_tierarten_species_cap}.",
+    "body": "Plejeren er holderen af et dyr i snor, ellers spilleren med den højeste [[gc.tiere.care|Dyrepleje]] i nærheden. Jo højere dyrets eget [[gc.tiere.breedlevel|avlsniveau]], jo mindre lægger plejeren til: Med et loft på 150 og dyreniveau 300 lægger vedkommende intet til. Alle niveaubonusser skaleres med 5/12, så høje niveauer ikke bliver overmægtige; [[gc.tiere.leashbonus|snorebonussen]] kommer oveni uanset."
+  },
+  "gc.tierarten.species_star1": {
+    "title": "Stjernechance 0 → 1",
+    "short": "Chance for, at en unge eller et æg uden stjerne alligevel får en; lige nu {gc_tierarten_species_star1}.",
+    "body": "Slås ved hver fødsel og når et æg lægges. Opdrætteren får det at vide med en besked. Mere: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star2": {
+    "title": "Stjernechance 1 → 2",
+    "short": "Chance for, at et ungt dyr eller et æg med én stjerne får to; lige nu {gc_tierarten_species_star2}.",
+    "body": "Gælder unger af mødre med én stjerne, æg medregnet, når de lægges. Opdrætteren får en besked. Mere: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.stars": {
+    "title": "Stjerner ved fødslen",
+    "short": "Unger arver op til to af moderens stjerner; tre til fem stjerner kræver meget held og stærke forældre.",
+    "body": "Valheim giver ungen moderens stjerner, men højst to arves med sikkerhed. Har hun ingen, får ungen én med en chance på {gc_tierarten_species_star1}; har hun én, får den to med en chance på {gc_tierarten_species_star2}.\n\n**Tre til fem stjerner** er meget sjældne, og begge forældre tæller: moderen og den partner med flest stjerner, som var i nærheden, da hun blev drægtig. Har begge allerede så mange stjerner, som ungen skal have, er chancen {gc_tierarten_species_star3} for tre, {gc_tierarten_species_star4} for fire og {gc_tierarten_species_star5} for fem stjerner; ellers får den færre. For hver forælder, der mangler én stjerne, falder chancen til en femtedel; mangler der to, til en halvtredsindstyvendedel.\n\nAlle disse chancer stiger med opdrætterens [[gc.tiere.care|dyrepleje]] (opdrætteren er den, hvis mad moderen sidst spiste): dobbelt fra niveau 50, {gc_tierarten_species_star_skill} gange fra niveau 75. De fordobles også for hver 100 niveauer, ungen har ved fødslen ([[gc.tiere.breedlevel|avlsniveau]]). Begge ganges, ingen chance går over 100 %. For æg sker slaget, når de lægges. Har en unge flere stjerner end ventet, får opdrætteren en besked, ellers den nærmeste spiller inden for 30 m. Tre til fem stjerner kan også optræde i verden: [[gc.tierarten.species_wild_stars]]. Hvad stjerner gør: [[valheim.tame.breeding]].\n\nStjerner gør et dyr af disse arter større, målt mod dets egen størrelse, vildt eller tamt og som ungt dyr også: én stjerne 5 %, to 15 %, tre 30 %, fire 50 %, fem 75 %; dets farve ændrer sig med. Farven følger en fast sti med stjernerne: Hver stjerne gør pelsen rigere, fra to stjerner bliver den mere og mere rød, med fem er den helt rød og truende. På alle andre skabninger forbliver én og to stjerner som i Valheim, fra tre gælder den samme sti mod rød. Med kommando findes der op til 15 stjerner: Fra seks viser en stor bjælke øverst helbredet som hos en boss, farven løber fra gul over grøn, turkis og blå til pink, og med 15 er dyret dobbelt så stort som med fem. Helbred og skade stiger videre med hvert niveau. Alle stjerner vises over helbredsbjælken."
+  },
+  "gc.tierarten.loot": {
+    "title": "Mere bytte efter niveau",
+    "short": "Et dyr fra avlsniveau 50 har 50 % chance for at tabe dobbelt bytte, når det dør, fra niveau 300 tredobbelt.",
+    "body": "Det er [[gc.tiere.breedlevel|avlsniveauet]], der tæller. Valheims stjerner lægges til som sædvanlig; højst 100 genstande falder pr. byttepost."
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "Unge dyr kæmper",
+    "short": "Tamme unge dyr angriber fjender som tamme voksne, også ved snore- og fløjteordrer. Lige nu {gc_tierarten_species_young_fight}.",
+    "body": "Gælder Grisling, Ulvehvalp, Loxkalv, Askesvin unge, Elgkalv og [[gc.tierarten.bearcub|bjørneunge]], ikke kyllinger. De gør {gc_tierarten_species_young_damage} af skaden fra et voksent dyr af samme niveau, men beholder det unge dyrs helbred og hastighed. De angriber aldrig spillere eller tamme dyr. Fra: De leder ikke efter fjender og afviser angrebsordrer.",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "Maks. niveau ulv",
+    "short": "Op til dette niveau stiger ulve og ulvehvalpe gennem avl og erfaring; lige nu {gc_tierarten_species_max_wolf}.",
+    "body": "Standard 200, mere end de fleste dyr. Hvad et højere niveau giver: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "Maks. niveau lox",
+    "short": "Op til dette niveau stiger lox og loxkalve gennem avl og erfaring; lige nu {gc_tierarten_species_max_lox}.",
+    "body": "Standard 300, den højeste grænse sammen med Fæl. Hvad et højere niveau giver: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "Maks. niveau vildsvin",
+    "short": "Op til dette niveau stiger vildsvin og grislinger gennem avl og erfaring; lige nu {gc_tierarten_species_max_boar}.",
+    "body": "Standard 150. Hvad et højere niveau giver: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "Maks. niveau høne",
+    "short": "Op til dette niveau stiger høner og kyllinger gennem avl og erfaring; lige nu {gc_tierarten_species_max_hen}.",
+    "body": "Standard 150. Et ægs niveau er allerede begrænset til denne værdi, når det lægges. Hvad et højere niveau giver: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "Maks. niveau askesvin",
+    "short": "Op til dette niveau stiger askesvin og deres unger gennem avl og erfaring; lige nu {gc_tierarten_species_max_asksvin}.",
+    "body": "Standard 150. Hvad et højere niveau giver: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "Maks. niveau elg",
+    "short": "Op til dette niveau stiger elge og elgkalve gennem avl og erfaring; lige nu {gc_tierarten_species_max_moose}.",
+    "body": "Standard 150. Hvad et højere niveau giver: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "Maks. niveau Fæl",
+    "short": "Op til dette niveau stiger en Fæl gennem erfaring; lige nu {gc_tierarten_species_max_unbjorn}.",
+    "body": "Standard 300. En [[gc.tierarten.unbjorn|Fæl]] kommer kun fra en bjørn, beholder sit niveau og bliver ved med at stige gennem kampe; den har ingen unger. Hvad et højere niveau giver: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "Maks. niveau andre dyr",
+    "short": "Op til dette niveau stiger alle andre tamme dyr, også dem fra andre mods; lige nu {gc_tierarten_species_max_other}.",
+    "body": "Standard 150. Hvad et højere niveau giver: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "Bjørne kan tæmmes",
+    "short": "Bjørne kan tæmmes, sættes i snor og rides, får unger og kan blive til en Fæl. Lige nu {gc_tierarten_species_tame_bjorn}.",
+    "body": "Bjørne spiser Honning og alle slags råt kød, ingen bær. Som ved [[valheim.tame.taming|tæmning]] i Valheim har de brug for 30 minutter, fodret og uden frygt, mindre med [[gc.tiere.care|Dyrepleje]]. Den mad, de spiste sidst, tæller også: Honning tæmmer dobbelt så hurtigt (15 minutter), Loxkød halvanden gang så hurtigt (20 minutter); Loxkød hjælper på den måde hver kødæder, ulven også. Tamme bjørne holder [[gc.tierarten.peace|freden]] med vilde bjørne, indtil disse angriber, eller du beordrer det. Maks. niveau {gc_tierarten_species_max_bjorn}.\n\n- [[gc.tierarten.bearcub|Bjørneunger]] fra avl\n- Råddent kød forvandler en bjørn til en [[gc.tierarten.unbjorn|Fæl]]\n- [[gc.tierarten.bearsaddle|Bjørne- og Fæl-sadler]] ved smedjen\n\nFra (standard): Bjørne opfører sig som i Valheim, og sadlerne kan ikke fremstilles."
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "Nøkker kan tæmmes",
+    "short": "Nøkker spiser Rå fisk og kan tæmmes på 30 minutter, sættes i snor og avles. Lige nu {gc_tierarten_species_tame_neck}.",
+    "body": "Kast Rå fisk i nærheden af en nøkke (inden for 10 m): Mens den er sulten, og der ligger fisk, flygter den ikke fra dig og er ikke bange for ild, den går hen og spiser. Bagefter er den genert igen, men tæmningen fortsætter, mens den flygter. Kom ikke tættere på end 6 m, ellers angriber den, og tæmningen holder pause. Fodret bliver den tam på 30 minutter, hurtigere med [[gc.tiere.care|Dyrepleje]]; når den først er tam, flygter den aldrig mere. Tamme nøkker får [[gc.tierarten.young|unger]] (unge nøkker) og kan sættes i snor som ethvert tamt dyr. Maks. niveau {gc_tierarten_species_max_neck}. Fra (standard): som i Valheim."
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "Hjorte kan tæmmes",
+    "short": "Hjorte spiser bær og svampe fra jorden og kan tæmmes, sættes i snor og avles. Lige nu {gc_tierarten_species_tame_deer}.",
+    "body": "Mad: Hindbær, Blåbær og Svamp. Hjorte flygter fra dig: Læg maden ned og hold afstand, så spiser de den inden for 10 m og bliver tamme på 30 minutter, hurtigere med [[gc.tiere.care|Dyrepleje]]. Tamme flygter de ikke længere, leder selv efter mad, når de er sultne, og får [[gc.tierarten.young|hjortekalve]]. De kan ikke angribe og afviser angrebsordrer. Maks. niveau {gc_tierarten_species_max_deer}. Fra (standard): som i Valheim."
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "Harer kan tæmmes",
+    "short": "Harer spiser Jættesvampe og gulerødder fra jorden og kan tæmmes, sættes i snor og avles. Lige nu {gc_tierarten_species_tame_hare}.",
+    "body": "Mad: Jættesvampe og gulerødder, både til tæmning og avl. Harer lever i [[valheim.biome.mistlands|Tågelandene]] og flygter fra dig: Læg maden ned og hold afstand, så spiser de den inden for 10 m og bliver tamme, på 30 minutter med Jættesvampe, halvt så hurtigt på 60 med gulerødder, hurtigere med [[gc.tiere.care|Dyrepleje]]. Tamme flygter de ikke længere og får [[gc.tierarten.young|hareunger]]; de kan ikke angribe. Maks. niveau {gc_tierarten_species_max_hare}. Fra (standard): som i Valheim."
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "Sæler kan tæmmes",
+    "short": "Sæler i Dybe Nord spiser Rå fisk fra jorden og kan tæmmes, sættes i snor og avles. Lige nu {gc_tierarten_species_tame_seal}.",
+    "body": "Sæler lever i [[valheim.biome.deepnorth|Dybe Nord]] og flygter fra dig: Læg fisken ned og hold afstand, så spiser de den inden for 10 m og bliver tamme på 30 minutter, hurtigere med [[gc.tiere.care|Dyrepleje]]. Tamme flygter de ikke længere og får [[gc.tierarten.young|sælunger]]; de kan ikke angribe. Maks. niveau {gc_tierarten_species_max_seal}. Fra (standard): som i Valheim."
+  },
+  "gc.tierarten.bearcub": {
+    "title": "Bjørneunge",
+    "short": "Tamme bjørnes unge: en tredjedel af størrelsen med en tredjedel af helbredet; efter 100 minutter er den en bjørn.",
+    "body": "Tamme, fodrede bjørne får unger som loxen, mens [[gc.tierarten.species_tame_bjorn|bjørne kan tæmmes]]. Ungen arver sit [[gc.tiere.breedlevel|avlsniveau]] som ethvert dyr, kan sættes i snor og kæmper, mens [[gc.tierarten.species_young_fight|Unge dyr kæmper]] er slået til, med {gc_tierarten_species_young_damage} af en bjørns skade. Når den vokser op, bliver niveau, navn og snor.",
+    "aliases": [
+      "bjørneunge",
+      "bjørneunger"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "Fæl (Unbjørn)",
+    "short": "Spiser en bjørn Råddent kød, dør den som regel af det 30 minutter senere; kun ellers bliver den til en Fæl, tam eller vild.",
+    "body": "Det sker kun, mens [[gc.tierarten.species_tame_bjorn|bjørne kan tæmmes]]. Med en chance på {gc_tierarten_species_unbjorn_death} overlever bjørnen ikke kødet: Den dør som i en kamp og taber sit bytte. Ellers forandres den: niveau, stjerner, navn, snor, pæl og tam tilstand bliver; en bjørnesadel falder af, og spillere inden for 40 m får en besked. Er ingen i nærheden, forandres bjørnen, så snart dens område indlæses igen. En tam Fæl angriber alt vildt på egen hånd, men aldrig spillere eller tamme dyr. Fæle spiser Honning og kød som bjørne, kan ikke tæmmes og har ingen unger; deres maks. niveau er {gc_tierarten_species_max_unbjorn}, og du rider dem med [[gc.tierarten.bearsaddle|Fæl-sadlen]].",
+    "aliases": [
+      "Unbjørn",
+      "Unbjorn"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "Bjørnesadel",
+    "short": "Sadler til tamme bjørne og Fæle, fremstillet ved smedjen kun mens bjørne kan tæmmes; du rider dem som en lox.",
+    "body": "- Bjørnesadel: 5 Bjørneskind, 10 Bronze\n- Fæl-sadel: 5 Fæl brystkasse, 5 Bjørneskind, 20 Sortmetal\n\nLæg sadlen på en tam bjørn eller Fæl; så rider E dyret, selv om du ser på dets krop i stedet for sadlen. Med en snor i hånden bliver E ved snoren. Bliver en sadlet bjørn til en Fæl, falder sadlen af. Med EpicLoot kan begge fortrylles som alle [[gc.tiere.saddle|sadler]].",
+    "aliases": [
+      "Bjørnesadel",
+      "Fæl-sadel"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "Unger af de nye arter",
+    "short": "Tamme hjorte, harer, sæler og nøkker får unger: hjortekalv, hareunge, sælunge og ung nøkke.",
+    "body": "Ungerne er halv størrelse med halvt helbred og vokser op til dyret på 50 minutter, hareungen på 25; de er tamme som deres forældre. De avles kun, mens arten kan tæmmes, og de arver [[gc.tiere.breedlevel|avlsniveauet]] som ethvert dyr. De kan sættes i snor som alle [[gc.tiere.young|unge dyr]].",
+    "aliases": [
+      "Hjortekalv",
+      "Hareunge",
+      "Sælunge",
+      "Ung nøkke"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "Tre stjerner fra avl",
+    "short": "Chance for en unge med tre stjerner, når begge forældre har tre; lige nu {gc_tierarten_species_star3}.",
+    "body": "Mangler en forælder én stjerne, falder chancen til en femtedel; mangler der to, til en halvtredsindstyvendedel. Mere: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star4": {
+    "title": "Fire stjerner fra avl",
+    "short": "Chance for en unge med fire stjerner, når begge forældre har fire; lige nu {gc_tierarten_species_star4}.",
+    "body": "To forældre med tre stjerner får en tyvendedel af den. Mere: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star5": {
+    "title": "Fem stjerner fra avl",
+    "short": "Chance for en unge med fem stjerner, når begge forældre har fem; lige nu {gc_tierarten_species_star5}.",
+    "body": "To forældre med fire stjerner får en tyvendedel af den. Mere: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "Tre til fem stjerner i verden",
+    "short": "Den, der dukker op i verden med to stjerner, har tre med en chance på {gc_tierarten_species_wild_stars}.",
+    "body": "Gælder alle dyr og fjender undtagen bosser, når de dukker op i verden (ikke ved avl). Én ud af ti af dem med tre stjerner har fire, én ud af ti af dem fem. Valheim skalerer med stjernerne: helbred gange stjerner plus én, skade plus 50 % pr. stjerne, bytte gange stjerner plus én; en fjende med fem stjerner har seks gange helbredet, tre en halv gang skaden og seks gange byttet. Mere: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "Dyrepleje og stjerner",
+    "short": "Dyrepleje 75 ganger alle stjernechancer fra avl med {gc_tierarten_species_star_skill}.",
+    "body": "Fra dyrepleje 50 fordobles alle stjernechancer fra avl, fra 75 gælder denne faktor; ingen chance går over 100 %. Opdrætteren tæller, altså den, hvis mad moderen sidst spiste. Mere: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.peace": {
+    "title": "Fred med deres egen art",
+    "short": "Tamme dyr lader vilde af deres art være, til disse angriber en spiller eller et tamt dyr, eller du beordrer et angreb.",
+    "body": "Et tamt dyr angriber ikke selv vilde dyr af sin egen art, og de vilde lader det også være. Det gælder hvert tamt dyr, ulve og bjørne inklusive; unger tæller som deres art.\n\nAngriber et vildt dyr en spiller eller et tamt dyr, er det en fjende i 30 sekunder: Tamme dyr af dets art inden for 20 m går efter det. Med ordren “angrib” gennem [[gc.tiere.leash|snoren]] eller [[gc.tiere.whistle|fløjten]] angriber de når som helst. Vilde dyr af andre arter forbliver fjender som i Valheim.",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Skeletter og træningsdukker",
+    "short": "Serverregel: fremmanede skeletter angriber træningsdukker, når der ingen fjender er i nærheden.",
+    "body": "I øjeblikket {gc_tierarten_species_skeleton_dummy}. Fremmanede skeletter angriber træningsdukker op til 15 m væk, når der ingen fjender er i nærheden; deres træf træner din [[valheim.skill.bloodmagic|blodmagi]]. Til gengæld rammer dukken dem dobbelt så hårdt, og efter hvert træf fra dukken heler de ikke i 10 sekunder. Indstillingen er en [[gc.serverrules|serverregel]]."
+  }
+}

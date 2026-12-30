@@ -1,0 +1,22 @@
+{
+  "$locale": "sr",
+  "gc.zuchtgrenze": {
+    "title": "Granica razmnožavanja (mod)",
+    "short": "GC mod: više životinja po okolini pre nego što se razmnožavanje zaustavi; životinje na povocima se računaju manje.",
+    "body": "Valheim zaustavlja [[valheim.tame.breeding|razmnožavanje]] čim se previše životinja iste vrste nađe zajedno. Ovaj mod podiže granicu ([[gc.zuchtgrenze.breed]]); uz [[gc.tiere|GC_Tiere]] životinje na povocu ili kod stuba računaju se samo delimično.\n\nSve vrednosti su [[gc.serverrules|pravila servera]]. [[gc.kern.stufe|Nivo]] 4 „GC light“; dok je uključen, mod dodaje 1 % po bossu u [[gc.kern.bossscale|napredak bossova]].",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Granica razmnožavanja",
+    "short": "Koliko životinja iste vrste sme da stoji u blizini pre nego što nijedna više ne ostane steona. Trenutno {gc_zuchtgrenze_breed}.",
+    "body": "Valheim broji odrasle i mlade iste vrste u blizini, i divlje takođe, i dozvoljava potomstvo samo ispod granice po vrsti, na primer 4 vuka u krugu od 10 m. Ovde važi:\n\n- Granica: {gc_zuchtgrenze_breed_factor} Valheimove vrednosti, domet: {gc_zuchtgrenze_breed_radius} Valheimove vrednosti\n- Životinja na povocu ili kod stuba računa se kao {gc_zuchtgrenze_breed_leashed} (uz GC_Tiere).\n- Kod kokošaka se računaju kokoške i snesena jaja, ne pilići, sa sopstvenim vrednostima: granica {gc_zuchtgrenze_breed_chicken_factor} i domet {gc_zuchtgrenze_breed_chicken_radius} Valheimove vrednosti, kokoška na povocu računa se kao {gc_zuchtgrenze_breed_chicken_leashed}.\n\nIsključeno: tačno kao u Valheimu. Granice po vrsti upisuju se u dnevnik servera pri pokretanju.",
+    "aliases": [
+      "granica razmnožavanja"
+    ]
+  }
+}

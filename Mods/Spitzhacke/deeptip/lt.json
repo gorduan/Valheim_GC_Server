@@ -1,0 +1,19 @@
+{
+  "$locale": "lt",
+  "gc.spitzhacke": {
+    "title": "Kirtiklis kaip ginklas",
+    "short": "Vidurinis pelės klavišas moja bet kuriuo kirtikliu kaip kuoka; kairysis spustelėjimas vis dar kasa.",
+    "body": "Su vidiniu pelės klavišu kiekvienas kirtiklis atlieka bronzinės kuokos pagrindinę ataką: tas pats judesys, trijų smūgių kombinacija, pasiekiamumas ir [[valheim.stat.stamina|ištvermė]]. Žala yra jūsų kirtiklio: {gc_spitzhacke_pickaxe_enemy} prieš priešus ir {gc_spitzhacke_pickaxe_ore} prieš rūdą ir uolą; vertė prieš rūdą paprastai yra žemesnė nei 100 %, kad kovinis smūgis nekastų greičiau. Kairysis spustelėjimas lieka įprastu kasimo smūgiu.\n\nModifikacija priklauso GC Server ([[gc.kern.stufe|lygis]] 4 „GC lengvas“), jos reikia serveriui ir visiems žaidėjams. Kol ji veikia, [[gc.kern.bossscale|bosų progreso]] automatiniame režime ji skaičiuojama po 1 % už kiekvieną bosą.",
+    "aliases": [
+      "kuokos smūgis"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Kirtiklis: kuokos smūgis",
+    "short": "Serverio taisyklė: kirtiklio kovinis smūgis vidiniu pelės klavišu. Išjungta: kirtikliai vėl neturi antrinės atakos.",
+    "body": "Ši [[gc.serverrules|serverio taisyklė]] yra {gc_spitzhacke_pickaxe}; kaip veikia smūgis, paaiškinta skiltyje [[gc.spitzhacke]]. Vertes taip pat nustato serveris, kad visi žaistų su tais pačiais skaičiais:\n\n- Žala priešams: {gc_spitzhacke_pickaxe_enemy} kirtiklio žalos; paskutinis kombinacijos smūgis, kaip ir su kuoka, skaičiuojamas dvigubai\n- Žala rūdai ir uolai: {gc_spitzhacke_pickaxe_ore}, vienoda kiekvienam kombinacijos smūgiui"
+  }
+}

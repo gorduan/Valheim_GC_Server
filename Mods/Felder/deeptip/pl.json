@@ -1,0 +1,22 @@
+{
+  "$locale": "pl",
+  "gc.felder": {
+    "title": "Pola dla grabi",
+    "short": "Wytycz pole grabiami: w jego obrębie podgląd przeskakuje na następne wolne miejsce, a przytrzymanie E sadzi rząd po rzędzie.",
+    "body": "Wybierz „Oznacz pole” w menu budowania grabi: lewy przycisk myszy ustawia punkty narożne, kliknięcie punktu początkowego zamyka pole, prawy przycisk cofa ostatni punkt, a Esc odrzuca rysunek. Gdy potem wybierzesz nasiono, podgląd wewnątrz pola przeskakuje na następne wolne miejsce, na którym roślina może rosnąć, w rzędach równoległych do pierwszej krawędzi i tak gęsto, jak pozwala Valheim. Przytrzymanie E sadzi miejsce po miejscu, nawet w marszu, własnym kliknięciem Valheima: koszty, [[valheim.stat.stamina|kondycja]] i [[valheim.skill.farming|Rolnictwo]] liczą się jak zwykle.\n\nPola widzi każdy, kto trzyma grabie; przy wybranym „Oznacz pole” kliknięcie prawym przyciskiem na polu usuwa je po potwierdzeniu, a rośliny zostają. Mod jest częścią GC Server ([[gc.kern.stufe|poziom]] 3 „Vanilla+”) i działa tylko wtedy, gdy ma go także serwer; z PlantEasily nie sadzi automatycznie.",
+    "aliases": [
+      "Oznacz pole"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Włączanie i wyłączanie pól",
+    "short": "Dwa przełączniki: reguła serwera dopuszcza pola na serwerze, a twój własny przełącznik pokazuje je i używa u ciebie.",
+    "body": "„Pola dla grabi” to [[gc.serverrules|reguła serwera]]: gdy jest wyłączona, „Oznacz pole” znika u wszystkich, a pola nie są ani pokazywane, ani obsadzane. „Pokaż i obsadzaj pola” w sekcji „Pola: wyświetlanie” dotyczy tylko ciebie, tak samo jak kolor i krycie powierzchni ({gc_felder_fields_fill}) i krawędzi ({gc_felder_fields_line}); w nocy kolor jest przygaszony.\n\nPozostałe reguły narzuca serwer:\n- Kto może usuwać pola: wszyscy, twórca i administratorzy, twórca wraz z przywódcami gildii i administratorami albo tylko administratorzy; bez moda gildii przywódcy gildii się nie liczą\n- najwyżej {gc_felder_fields_points} punktów narożnych na pole i krawędzie do {gc_felder_fields_edge} (0 = nieograniczone)\n- sadzenie sięga {gc_felder_fields_reach} wokół ciebie, przy przytrzymaniu E co {gc_felder_fields_interval}\n- odstęp dla roślin bez własnej reguły wzrostu: krzewy {gc_felder_fields_bush}, grzyby {gc_felder_fields_mushroom}, pozostałe {gc_felder_fields_other}\n- zawsze: krawędzie nie mogą się przecinać, pola nie mogą na siebie zachodzić, a żaden róg nie leży dalej niż 100 m od środka",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

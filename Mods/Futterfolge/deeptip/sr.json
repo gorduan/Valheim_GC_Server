@@ -1,0 +1,34 @@
+{
+  "$locale": "sr",
+  "gc.futterfolge": {
+    "title": "Redosled hranjenja (mod)",
+    "short": "GC mod: pitome životinje vide hranu dalje, a životinja sa najvišim nivoom jede prva.",
+    "body": "Mod se stara da se pri oskudnoj hrani najbolje životinje najedu i pare ([[gc.futterfolge.enabled]]). Uz [[gc.tiere|GC_Tiere]] računa se [[gc.tiere.breedlevel|nivo uzgoja]], inače Valheimove zvezde; uz GC_Tiere pri uzgoju se računa i [[gc.futterfolge.partner|najbolji partner]].\n\nSve vrednosti osim prikaza ranga su [[gc.serverrules|pravila servera]]. [[gc.kern.stufe|Nivo]] 4 „GC light“; dok je uključen, mod dodaje 1 % po bossu u [[gc.kern.bossscale|napredak bossova]].",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Redosled hranjenja",
+    "short": "Pitome životinje vide hranu {gc_futterfolge_range} dalje nego u Valheimu ako put vodi tamo; najviši nivo jede prvi.",
+    "body": "Gladne pitome životinje iste vrste staju u red, po nivou a zatim po zvezdama. Mladunci su posebna vrsta; site životinje i životinje u borbi ili pod jahačem ne staju u red. Redom svaka životinja uzima po jedan komad najbliže hrane do koje može da stigne. Životinja najviše {gc_futterfolge_wait} propušta više rangirane, a zatim ipak jede.\n\n- Steone poslednje: {gc_futterfolge_pregnant}\n- Divlje životinje koje se pripitomljavaju vide hranu isto toliko daleko, bez redosleda: {gc_futterfolge_wild}\n- Životinje na povocu ili kod stuba računaju se samo za hranu do koje tamo mogu da stignu.\n\nTrenutno {gc_futterfolge_enabled}. Isključeno: kao u Valheimu.",
+    "aliases": [
+      "redosled hranjenja",
+      "rang hranjenja"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Najbolji partner",
+    "short": "Uz GC_Tiere, za nivo mladunca računa se najbolji sit partner pri začeću. Trenutno {gc_futterfolge_partner}.",
+    "body": "Kad životinja ostane steona, pamti najviši [[gc.tiere.breedlevel|nivo uzgoja]] među sitim partnerima svoje vrste u dometu parenja, umesto da pri porođaju uzme najbližu životinju. Iz toga i iz sopstvenog nivoa GC_Tiere baca nivo mladunca. Na steonoj životinji savet prikazuje „Partner: Lvl X“. Bez GC_Tiere nema nivoa uzgoja i podešavanje se ne prikazuje."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Prikaži rang hranjenja",
+    "short": "Na gladnoj pitomoj životinji prikazuje gde stoji u redosledu hranjenja; tvoje sopstveno podešavanje, trenutno {gc_futterfolge_rank}.",
+    "body": "Savet glasi otprilike „Rang hranjenja 2 od 5“, plus „Propušta više rangirane životinje“ dok životinja čeka. Ovo podešavanje važi samo za tebe, ne za server. Sam redosled: [[gc.futterfolge.enabled]]."
+  }
+}

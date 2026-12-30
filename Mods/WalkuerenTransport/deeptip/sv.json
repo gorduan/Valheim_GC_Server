@@ -1,0 +1,62 @@
+{
+  "$locale": "sv",
+  "gc.walkuerentransport": {
+    "title": "Valkyrietransport (mod)",
+    "short": "GC-mod: en valkyria bär din lastade vagn genom luften, även last som inte kan passera genom portaler.",
+    "body": "Vissla med [[gc.walkuerentransport.whistle|valkyriavisslan]] bredvid en vagn: en valkyria [[gc.walkuerentransport.pickup|hämtar den]], och din nästa vissling [[gc.walkuerentransport.delivery|kallar den]] dit du står. Däremellan kommer en [[gc.walkuerentransport.courier_raid|räd]], och eventuellt ett [[gc.walkuerentransport.courier_easter|påskägg]].\n\nModden kräver [[gc.tiere|GC_Tiere]], eftersom valkyriavisslan är en av djurvisslorna. Alla värden är [[gc.serverrules|serverregler]]; [[gc.kern.stufe|nivå]] 5 ”GC”.",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Valkyrietransport",
+    "short": "Valkyriavissla vid en lastad vagn: en valkyria hämtar den, din nästa vissling kallar den till dig. Just nu {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Hämtning]]: vagnen innehåller {gc_walkuerentransport_courier_meat} Oxödlekött och {gc_walkuerentransport_courier_ymir} Kött ifrån Ymer, och du visslar högst 1 m bort.\n- [[gc.walkuerentransport.courier_raid|Räd]] vid hämtningsplatsen: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Leverans]]: din nästa vissling släpper vagnen där du står utomhus.\n\nSå kan även last som inte kan passera genom portaler resa ([[valheim.item.noteleport]]). Varje spelare kan ha en vagn i luften, och bara den som skickade den kan kalla den. Av: inga hämtningar, och valkyriavisslan kan inte längre tillverkas.",
+    "aliases": [
+      "Valkyrietransport"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Valkyriavissla",
+    "short": "Den tredje av de fyra djurvisslorna (Svartmetall + Åskvigg, smedja); den kallar också valkyrian till din vagn.",
+    "body": "För djur fungerar den som en [[gc.tiere.whistle|djurvissla]] (kommandopaus −35 %, +18 % hastighet vid visslandet); dessutom ger lydiga djur 5 % extra [[valheim.damage.lightning|blixtskada]] och 5 % mindre normal skada i 5 s. Högst 1 m från en lastad vagn, eller med en vagn i luften, kallar den valkyrian i stället för djuren ([[gc.walkuerentransport.courier]]). Den går inte sönder av det; den kan bara tillverkas medan valkyrietransporten är på.",
+    "aliases": [
+      "valkyriavissla",
+      "valkyriavisslor"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Hämtning",
+    "short": "Vissla högst 1 m från din vagn med Oxödlekött och Kött ifrån Ymer i: en valkyria bär bort den.",
+    "body": "Vagnen måste innehålla {gc_walkuerentransport_courier_meat} Oxödlekött och {gc_walkuerentransport_courier_ymir} Kött ifrån Ymer; valkyrian tar båda som sin avgift, resten av lasten kommer senare. Vagnen får inte dras eller vara öppen, ingen får sitta på den, och det fungerar inte inom någon annans gårdsvaktsområde. Det mörknar med ett åskväder, och efter 3 s slår en blixt ner i vagnen och ger skada: kliv undan efter att du har visslat. Om valkyrian hämtar en annan vagn väntar din i kön.\n\nEfteråt startar en [[gc.walkuerentransport.courier_raid|räd]] vid hämtningsplatsen; först när den är över kan du låta [[gc.walkuerentransport.delivery|leverera]] vagnen.",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Leverans",
+    "short": "Din nästa vissling med en valkyriavissla kallar din vagn: den faller från himlen där och krossas, och lasten landar på marken.",
+    "body": "Det fungerar överallt utomhus, inte i kryptor, och först när [[gc.walkuerentransport.courier_raid|rädden]] efter hämtningen är över. Efter visslingen markerar en markering på marken platsen, efter 3 s slår blixten ner, sedan faller vagnen exakt där: nedslaget ger [[valheim.damage.blunt|trubbig skada]] lika med vagnens vikt, minskad av skydd, [[valheim.combat.block|blockering]] och undvikande. Kliv alltså undan efter visslingen. Tamdjur och byggnader skonas; valkyrian behåller Oxödlekött och Kött ifrån Ymer.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Räd efter hämtning",
+    "short": "Efter hämtningen startar en för tillfället möjlig räd vid vagnen, även utan byggnader. Just nu {gc_walkuerentransport_courier_raid}.",
+    "body": "Vilka räder som är möjliga avgör Valheim utifrån besegrade bossar och biom. Valheim känner bara till en räd åt gången: om en pågår väntar den här i upp till 10 minuter; om ingen finns kvar vid vagnen avbryts den. Vagnen kan först [[gc.walkuerentransport.delivery|levereras]] när rädden är över. Med [[gc.walkuerentransport.courier_easter|påskägget]] kommer stridshöns. Av: ingen räd, och lasten är fri direkt."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Påskägg",
+    "short": "Överdriven hämtning: väktare, en mås i stället för valkyrian och stridshöns. Just nu {gc_walkuerentransport_courier_easter}.",
+    "body": "Åtta scener med oväsen, blixtar, skakningar och eld på himlen; de ser farliga ut, men som vanligt är det bara det enda blixtnedslaget som ger skada. Sedan reser sig tre väktare med bossfält: Grådvärg, Grådvärgskämpe och Grådvärgsschaman, med två stjärnor och dubbel hälsa och skada. Först när alla tre har fallit bär en mås bort vagnen, och rädden efteråt består av stridshöns som slår som vildsvin, bara attackerar spelare och inte lämnar något byte. Leveransen förblir densamma.",
+    "aliases": [
+      "stridshöna",
+      "stridshöns"
+    ]
+  }
+}

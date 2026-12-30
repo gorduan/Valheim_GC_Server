@@ -1,0 +1,198 @@
+{
+  "$locale": "pt-br",
+  "gc.tierarten": {
+    "title": "Espécies de animais e selas",
+    "short": "Mod GC: nível máximo por espécie, estrelas ao nascer, mais espólio, mais animais domáveis, filhotes de urso, Zomburso e selas de urso.",
+    "body": "O mod amplia o [[gc.tiere|GC_Tiere]] e precisa dele. Cada espécie de animal ganha o seu próprio [[gc.tierarten.maxlevel|nível máximo]], filhotes têm uma pequena chance de [[gc.tierarten.stars|mais uma estrela]], e animais com nível largam [[gc.tierarten.loot|mais espólio]]. Opcionalmente, você pode domar o [[gc.tierarten.species_tame_bjorn|urso]], o [[gc.tierarten.species_tame_neck|lagarto]], o [[gc.tierarten.species_tame_deer|cervo]], a [[gc.tierarten.species_tame_hare|lebre]] e a [[gc.tierarten.species_tame_seal|foca]], cada um com seus próprios filhotes ([[gc.tierarten.bearcub|filhote de urso]] e [[gc.tierarten.young|outros]]); com o urso vêm o [[gc.tierarten.unbjorn|Zomburso]] e as [[gc.tierarten.bearsaddle|selas]]. [[gc.tierarten.species_young_fight|Filhotes]] também podem lutar, e animais domesticados mantêm a [[gc.tierarten.peace|paz com a própria espécie]].\n\nTodos os valores são [[gc.serverrules|regras do servidor]]. [[gc.kern.stufe|Nível]] 5 “GC”; enquanto as guias ou o Cuidado com animais estiverem ligados, o mod soma 5% por chefe à [[gc.kern.bossscale|progressão dos chefes]].",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "Nível máximo por espécie",
+    "short": "Até este nível um animal sobe com criação e experiência: Lox e Zomburso 300, lobo e urso 200, os demais 150.",
+    "body": "O limite vale para o [[gc.tiere.breedlevel|nível de criação]] ao nascer e nos ovos, para a subida de nível por [[gc.tiere.animalxp|experiência do animal]] e para o comando de teste `gc_tierstufe`; filhotes contam como a espécie deles. Níveis mais altos tornam um animal mais forte, mas só aos poucos, veja [[gc.tierarten.species_cap]]. Valores atuais:\n\n- Lobo {gc_tierarten_species_max_wolf}, Lox {gc_tierarten_species_max_lox}, javali {gc_tierarten_species_max_boar}, galinha {gc_tierarten_species_max_hen}\n- Asksvin {gc_tierarten_species_max_asksvin}, alce {gc_tierarten_species_max_moose}, urso {gc_tierarten_species_max_bjorn}, Zomburso {gc_tierarten_species_max_unbjorn}\n- Lagarto {gc_tierarten_species_max_neck}, cervo {gc_tierarten_species_max_deer}, lebre {gc_tierarten_species_max_hare}, foca {gc_tierarten_species_max_seal}, outros animais {gc_tierarten_species_max_other}",
+    "aliases": [
+      "nível máximo"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "Limite do nível próprio + cuidador",
+    "short": "Nos bônus, metade do nível do animal e o Cuidado com animais do cuidador contam juntos até aqui; atualmente {gc_tierarten_species_cap}.",
+    "body": "O cuidador é quem segura um animal na guia; caso contrário, é o jogador com o maior [[gc.tiere.care|Cuidado com animais]] por perto. Quanto mais alto o próprio [[gc.tiere.breedlevel|nível de criação]] do animal, menos o cuidador acrescenta: com o limite 150 e o animal no nível 300, ele não acrescenta nada. Todos os bônus de nível são calculados com 5/12 para que níveis altos não fiquem poderosos demais; o [[gc.tiere.leashbonus|bônus de guia]] vem somado, independentemente disso."
+  },
+  "gc.tierarten.species_star1": {
+    "title": "Chance de estrela 0 → 1",
+    "short": "Chance de um filhote ou ovo sem estrela receber uma mesmo assim; atualmente {gc_tierarten_species_star1}.",
+    "body": "Sorteada a cada nascimento e quando um ovo é posto. O criador fica sabendo por uma mensagem. Mais: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star2": {
+    "title": "Chance de estrela 1 → 2",
+    "short": "Chance de um filhote ou ovo com uma estrela receber duas; atualmente {gc_tierarten_species_star2}.",
+    "body": "Vale para filhotes de mães com uma estrela, inclusive ovos quando são postos. O criador recebe uma mensagem. Mais: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.stars": {
+    "title": "Estrelas ao nascer",
+    "short": "Filhotes herdam até duas estrelas da mãe; de três a cinco estrelas exigem muita sorte e pais fortes.",
+    "body": "Valheim dá ao filhote as estrelas da mãe, mas no máximo duas são herdadas com certeza. Se ela não tem nenhuma, o filhote recebe uma com {gc_tierarten_species_star1} de chance; se ela tem uma, ele recebe duas com {gc_tierarten_species_star2} de chance.\n\n**De três a cinco estrelas** são muito raras, e para isso contam os dois pais: a mãe e o parceiro com mais estrelas que estava por perto quando ela engravidou. Se ambos já têm tantas estrelas quantas o filhote deve receber, a chance é de {gc_tierarten_species_star3} para três, {gc_tierarten_species_star4} para quatro e {gc_tierarten_species_star5} para cinco estrelas; caso contrário, ele recebe menos. Para cada pai a quem falta uma estrela, a chance cai para um quinto; se faltam duas, para um quinquagésimo.\n\nTodas essas chances aumentam com o [[gc.tiere.care|Cuidado com animais]] do criador (o criador é quem deu a comida que a mãe comeu por último): o dobro a partir do nível 50, {gc_tierarten_species_star_skill} vezes a partir do nível 75. Elas também dobram a cada 100 níveis que o filhote tem ao nascer ([[gc.tiere.breedlevel|nível de criação]]). Os dois são multiplicados, nenhuma chance passa de 100%. Para ovos, o sorteio acontece quando são postos. Se um filhote nasce com mais estrelas do que o esperado, o criador recebe uma mensagem; caso contrário, o jogador mais próximo dentro de 30 m. De três a cinco estrelas também podem aparecer no mundo: [[gc.tierarten.species_wild_stars]]. O que as estrelas fazem: [[valheim.tame.breeding]].\n\nAs estrelas deixam um animal dessas espécies maior, medido em relação ao seu próprio tamanho, selvagem ou domesticado e também como filhote: uma estrela 5%, duas 15%, três 30%, quatro 50%, cinco 75%; a cor muda junto. A cor segue um caminho fixo com as estrelas: cada estrela deixa a pelagem mais intensa, a partir de duas estrelas ela fica cada vez mais vermelha, com cinco é totalmente vermelha e ameaçadora. Em todas as outras criaturas, uma e duas estrelas continuam como em Valheim, a partir de três vale o mesmo caminho até o vermelho. Por comando há até 15 estrelas: a partir de seis, uma barra grande no topo mostra a vida como a de um chefe, a cor vai de amarelo, passando por verde, turquesa e azul, até rosa, e com 15 o animal é duas vezes maior do que com cinco. Vida e dano continuam subindo a cada nível. Todas as estrelas aparecem acima da barra de vida."
+  },
+  "gc.tierarten.loot": {
+    "title": "Mais espólio por nível",
+    "short": "Um animal a partir do nível de criação 50 tem 50% de chance de largar o dobro de espólio ao morrer, a partir do nível 300 o triplo.",
+    "body": "Conta o [[gc.tiere.breedlevel|nível de criação]]. As estrelas de Valheim somam como sempre; por entrada de espólio caem no máximo 100 itens."
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "Filhotes lutam",
+    "short": "Filhotes domesticados atacam como adultos, também por ordens de guia e apito. Atualmente {gc_tierarten_species_young_fight}.",
+    "body": "Vale para Porco, Filhote de lobo, Filhote de Lox, Filhote de asksvin, Filhote de alce e [[gc.tierarten.bearcub|filhote de urso]], não para pintinhos. Eles causam {gc_tierarten_species_young_damage} do dano de um adulto do mesmo nível, mas mantêm a vida e a velocidade do filhote. Nunca atacam jogadores nem animais domesticados. Desligado: não procuram inimigos e recusam ordens de ataque.",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "Nível máximo do lobo",
+    "short": "Até este nível lobos e filhotes de lobo sobem com criação e experiência; atualmente {gc_tierarten_species_max_wolf}.",
+    "body": "Padrão 200, mais do que a maioria dos animais. O que um nível mais alto traz: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "Nível máximo do Lox",
+    "short": "Até este nível Lox e filhotes de Lox sobem com criação e experiência; atualmente {gc_tierarten_species_max_lox}.",
+    "body": "Padrão 300, o limite mais alto junto com o Zomburso. O que um nível mais alto traz: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "Nível máximo do javali",
+    "short": "Até este nível javalis e porcos sobem com criação e experiência; atualmente {gc_tierarten_species_max_boar}.",
+    "body": "Padrão 150. O que um nível mais alto traz: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "Nível máximo da galinha",
+    "short": "Até este nível galinhas e pintinhos sobem com criação e experiência; atualmente {gc_tierarten_species_max_hen}.",
+    "body": "Padrão 150. O nível de um ovo já é limitado a este valor quando ele é posto. O que um nível mais alto traz: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "Nível máximo do asksvin",
+    "short": "Até este nível asksvins e seus filhotes sobem com criação e experiência; atualmente {gc_tierarten_species_max_asksvin}.",
+    "body": "Padrão 150. O que um nível mais alto traz: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "Nível máximo do alce",
+    "short": "Até este nível alces e filhotes de alce sobem com criação e experiência; atualmente {gc_tierarten_species_max_moose}.",
+    "body": "Padrão 150. O que um nível mais alto traz: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "Nível máximo do Zomburso",
+    "short": "Até este nível um Zomburso sobe com experiência; atualmente {gc_tierarten_species_max_unbjorn}.",
+    "body": "Padrão 300. Um [[gc.tierarten.unbjorn|Zomburso]] só surge de um urso, mantém o nível dele e continua subindo com lutas; ele não tem filhotes. O que um nível mais alto traz: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "Nível máximo de outros animais",
+    "short": "Até este nível sobem todos os outros animais domesticados, inclusive os de outros mods; atualmente {gc_tierarten_species_max_other}.",
+    "body": "Padrão 150. O que um nível mais alto traz: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "Ursos domáveis",
+    "short": "Ursos podem ser domados, presos à guia e montados, têm filhotes e podem virar Zomburso. Atualmente {gc_tierarten_species_tame_bjorn}.",
+    "body": "Ursos comem Mel e todo tipo de carne crua, nem frutas silvestres. Como na [[valheim.tame.taming|domesticação]] em Valheim, eles precisam de 30 minutos alimentados e sem medo, menos com [[gc.tiere.care|Cuidado com animais]]. A comida que comeram por último também conta: Mel doma duas vezes mais rápido (15 minutos), Filé de Lox uma vez e meia mais rápido (20 minutos); o Filé de Lox ajuda assim todo carnívoro, o lobo também. Ursos domesticados mantêm a [[gc.tierarten.peace|paz]] com ursos selvagens até que estes ataquem ou você ordene. Nível máximo {gc_tierarten_species_max_bjorn}.\n\n- [[gc.tierarten.bearcub|Filhotes de urso]] da criação\n- Carne podre transforma um urso em um [[gc.tierarten.unbjorn|Zomburso]]\n- [[gc.tierarten.bearsaddle|Selas de urso e de Zomburso]] na forja\n\nDesligado (padrão): os ursos se comportam como em Valheim, e as selas não podem ser produzidas."
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "Lagartos domáveis",
+    "short": "Lagartos comem Peixe cru e podem ser domados em 30 minutos, presos à guia e criados. Atualmente {gc_tierarten_species_tame_neck}.",
+    "body": "Jogue Peixe cru perto de um lagarto (a até 10 m): enquanto ele estiver com fome e houver peixe ali, ele não foge de você nem teme o fogo, e vai comer. Depois, volta a ser arisco, mas a domesticação continua mesmo enquanto ele foge. Não chegue mais perto que 6 m, ou ele ataca e a domesticação pausa. Alimentado, ele fica manso em 30 minutos, mais rápido com [[gc.tiere.care|Cuidado com animais]]; depois de manso, nunca mais foge. Lagartos domesticados têm [[gc.tierarten.young|filhotes]] (lagartos jovens) e podem ser presos à guia como qualquer animal domesticado. Nível máximo {gc_tierarten_species_max_neck}. Desligado (padrão): como em Valheim."
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "Cervos domáveis",
+    "short": "Cervos comem frutinhas e cogumelos do chão; podem ser domados, presos à guia e criados. Atualmente {gc_tierarten_species_tame_deer}.",
+    "body": "Comida: Framboesa, Mirtilos e Cogumelo. Cervos fogem de você: coloque a comida no chão e mantenha distância, então eles a comem a até 10 m e ficam mansos em 30 minutos, mais rápido com [[gc.tiere.care|Cuidado com animais]]. Domesticados, eles não fogem mais, procuram comida sozinhos quando têm fome e têm [[gc.tierarten.young|filhotes de cervo]]. Não podem atacar e recusam ordens de ataque. Nível máximo {gc_tierarten_species_max_deer}. Desligado (padrão): como em Valheim."
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "Lebres domáveis",
+    "short": "Lebres comem Sopro de Jotun e cenouras do chão; podem ser domadas, presas à guia e criadas. Atualmente {gc_tierarten_species_tame_hare}.",
+    "body": "Comida: Sopro de Jotun e cenouras, tanto para domar quanto para criar. Lebres vivem nas [[valheim.biome.mistlands|Terras nevoadas]] e fogem de você: coloque a comida no chão e mantenha distância, então elas a comem a até 10 m e ficam mansas, em 30 minutos com Sopro de Jotun, na metade da velocidade, em 60, com cenouras, mais rápido com [[gc.tiere.care|Cuidado com animais]]. Domesticadas, elas não fogem mais e têm [[gc.tierarten.young|filhotes de lebre]]; não podem atacar. Nível máximo {gc_tierarten_species_max_hare}. Desligado (padrão): como em Valheim."
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "Focas domáveis",
+    "short": "Focas do Norte profundo comem Peixe cru e podem ser domadas, presas à guia e criadas. Atualmente {gc_tierarten_species_tame_seal}.",
+    "body": "As focas vivem no [[valheim.biome.deepnorth|Norte profundo]] e fogem de você: coloque o peixe no chão e mantenha distância, então elas o comem a até 10 m e ficam mansas em 30 minutos, mais rápido com [[gc.tiere.care|Cuidado com animais]]. Domesticadas, elas não fogem mais e têm [[gc.tierarten.young|filhotes de foca]]; não podem atacar. Nível máximo {gc_tierarten_species_max_seal}. Desligado (padrão): como em Valheim."
+  },
+  "gc.tierarten.bearcub": {
+    "title": "Filhote de urso",
+    "short": "O filhote de ursos domesticados: um terço do tamanho, com um terço da vida; após 100 minutos vira um urso.",
+    "body": "Ursos domesticados e alimentados têm filhotes como o Lox enquanto os [[gc.tierarten.species_tame_bjorn|ursos forem domáveis]]. O filhote herda seu [[gc.tiere.breedlevel|nível de criação]] como qualquer animal, pode ser preso à guia e, enquanto [[gc.tierarten.species_young_fight|Filhotes lutam]] estiver ligado, luta com {gc_tierarten_species_young_damage} do dano de um urso. Quando cresce, nível, nome e guia permanecem.",
+    "aliases": [
+      "filhote de urso",
+      "filhotes de urso"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "Zomburso (Unbjørn)",
+    "short": "Se um urso come Carne podre, em geral morre 30 minutos depois; só caso contrário vira um Zomburso, domado ou selvagem.",
+    "body": "Isso só acontece enquanto os [[gc.tierarten.species_tame_bjorn|ursos forem domáveis]]. Com {gc_tierarten_species_unbjorn_death} de chance, o urso não sobrevive à carne: ele morre como em uma luta e larga seu espólio. Caso contrário, ele se transforma: nível, estrelas, nome, guia, poste e estado de domesticado permanecem; uma sela de urso cai, e jogadores a até 40 m recebem uma mensagem. Se não houver ninguém por perto, o urso se transforma assim que a área dele for carregada de novo. Um Zomburso domesticado ataca sozinho tudo o que é selvagem, mas nunca jogadores nem animais domesticados. Zombursos comem Mel e carne como os ursos, não podem ser domados e não têm filhotes; o nível máximo deles é {gc_tierarten_species_max_unbjorn}, e você os monta com a [[gc.tierarten.bearsaddle|sela de Zomburso]].",
+    "aliases": [
+      "Zomburso",
+      "Unbjørn"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "Sela de urso",
+    "short": "Selas para ursos e Zombursos domesticados, feitas na forja só enquanto os ursos forem domáveis; você os monta como um Lox.",
+    "body": "- Sela de urso: 5 Pele de urso, 10 Bronze\n- Sela de Zomburso: 5 Costela de zomburso, 5 Pele de urso, 20 Metal negro\n\nColoque a sela em um urso ou Zomburso domesticado; depois, E monta o animal, mesmo que você olhe para o corpo em vez da sela. Com uma guia na mão, E fica com a guia. Se um urso selado se transforma em Zomburso, a sela cai. Com o EpicLoot, ambas podem ser encantadas como todas as [[gc.tiere.saddle|selas]].",
+    "aliases": [
+      "Sela de urso",
+      "Sela de Zomburso"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "Filhotes das novas espécies",
+    "short": "Cervos, lebres, focas e lagartos domesticados têm filhotes: filhote de cervo, de lebre, de foca e lagarto jovem.",
+    "body": "Os filhotes têm metade do tamanho e metade da vida e crescem até virar o animal em 50 minutos, o filhote de lebre em 25; são domesticados como os pais. Só são criados enquanto a espécie for domável, e herdam o [[gc.tiere.breedlevel|nível de criação]] como qualquer animal. Podem ser presos à guia como todos os [[gc.tiere.young|filhotes]].",
+    "aliases": [
+      "Filhote de cervo",
+      "Filhote de lebre",
+      "Filhote de foca",
+      "Lagarto jovem"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "Três estrelas na criação",
+    "short": "Chance de um filhote com três estrelas quando ambos os pais têm três; atualmente {gc_tierarten_species_star3}.",
+    "body": "Se falta uma estrela a um pai, a chance cai para um quinto; se faltam duas, para um quinquagésimo. Mais: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star4": {
+    "title": "Quatro estrelas na criação",
+    "short": "Chance de um filhote com quatro estrelas quando ambos os pais têm quatro; atualmente {gc_tierarten_species_star4}.",
+    "body": "Dois pais com três estrelas chegam a um vigésimo disso. Mais: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star5": {
+    "title": "Cinco estrelas na criação",
+    "short": "Chance de um filhote com cinco estrelas quando ambos os pais têm cinco; atualmente {gc_tierarten_species_star5}.",
+    "body": "Dois pais com quatro estrelas chegam a um vigésimo disso. Mais: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "Três a cinco estrelas no mundo",
+    "short": "Quem aparece no mundo com duas estrelas tem três com {gc_tierarten_species_wild_stars} de chance.",
+    "body": "Vale para todos os animais e inimigos, exceto chefes, quando aparecem no mundo (não quando criados). De cada dez com três estrelas, um tem quatro, e de cada dez desses, um tem cinco. Valheim calcula com as estrelas: vida vezes estrelas mais um, dano mais 50% por estrela, espólio vezes estrelas mais um; um inimigo com cinco estrelas tem, portanto, seis vezes a vida, três vezes e meia o dano e seis vezes o espólio. Mais: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "Cuidado com animais e estrelas",
+    "short": "Cuidado com animais 75 multiplica por {gc_tierarten_species_star_skill} todas as chances de estrela da criação.",
+    "body": "A partir do Cuidado com animais 50, todas as chances de estrela da criação dobram; a partir do 75 vale este fator; nenhuma chance passa de 100%. Conta o criador, ou seja, quem deu a comida que a mãe comeu por último. Mais: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.peace": {
+    "title": "Paz com a própria espécie",
+    "short": "Animais domesticados poupam os selvagens da sua espécie, a menos que estes ataquem ou você ordene um ataque.",
+    "body": "Um animal domesticado não ataca por conta própria animais selvagens da sua própria espécie, e os selvagens também o deixam em paz. Isso vale para todo animal domesticado, lobos e ursos inclusive; filhotes contam como a espécie deles.\n\nSe um animal selvagem ataca um jogador ou um animal domesticado, ele é um inimigo por 30 segundos: animais domesticados da espécie dele a até 20 m vão atrás dele. Com a ordem “atacar” pela [[gc.tiere.leash|guia]] ou pelo [[gc.tiere.whistle|apito]], eles atacam a qualquer momento. Animais selvagens de outras espécies continuam inimigos como em Valheim.",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Esqueletos e bonecos de treino",
+    "short": "Regra do servidor: esqueletos invocados atacam bonecos de treino quando não há inimigos por perto.",
+    "body": "Atualmente {gc_tierarten_species_skeleton_dummy}. Esqueletos invocados atacam bonecos de treino a até 15 m quando não há inimigos por perto; os golpes deles treinam sua [[valheim.skill.bloodmagic|magia sanguínea]]. Em troca, o boneco os atinge com o dobro da força, e depois de cada golpe do boneco eles não se curam por 10 segundos. A configuração é uma [[gc.serverrules|regra do servidor]]."
+  }
+}

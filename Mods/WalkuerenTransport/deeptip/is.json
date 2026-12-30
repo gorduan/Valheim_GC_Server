@@ -1,0 +1,62 @@
+{
+  "$locale": "is",
+  "gc.walkuerentransport": {
+    "title": "Valkyrjuflutningur (Mod)",
+    "short": "GC mod: valkyrja ber hlaðna kerruna þína um loftið, jafnvel farm sem kemst ekki í gegnum gáttir.",
+    "body": "Blístraðu með [[gc.walkuerentransport.whistle|valkyrjuflautunni]] við hlið kerru: valkyrja [[gc.walkuerentransport.pickup|tekur hana upp]], og næsta blístur þitt [[gc.walkuerentransport.delivery|kallar hana]] þangað sem þú stendur. Þar á milli er [[gc.walkuerentransport.courier_raid|áhlaup]], og valfrjálst [[gc.walkuerentransport.courier_easter|páskaegg]].\n\nModið þarf [[gc.tiere|GC_Tiere]], þar sem valkyrjuflautan er ein af dýraflautunum. Öll gildi eru [[gc.serverrules|netþjónareglur]]; [[gc.kern.stufe|stig]] 5 „GC“.",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Valkyrjuflutningur",
+    "short": "Valkyrjuflauta við hlaðna kerru: valkyrja tekur hana upp, næsta blístur kallar hana til þín. Núna {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Upptaka]]: kerran geymir {gc_walkuerentransport_courier_meat} Luxakjöt og {gc_walkuerentransport_courier_ymir} Hold Ýmis, og þú blístrar ekki meira en 1 m í burtu.\n- [[gc.walkuerentransport.courier_raid|Áhlaup]] á upptökustaðnum: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Afhending]]: næsta blístur þitt sleppir kerrunni hvar sem þú stendur utandyra.\n\nÞannig ferðast jafnvel farmur sem kemst ekki í gegnum gáttir ([[valheim.item.noteleport]]). Hver spilari getur haft eina kerru í loftinu, og aðeins sá sem sendi hana getur kallað hana. Slökkt: engar upptökur, og ekki er lengur hægt að smíða valkyrjuflautuna.",
+    "aliases": [
+      "Valkyrjuflutningur"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Valkyrjuflauta",
+    "short": "Þriðja af fjórum dýraflautum (Svartmálmur + Þrumusteinn, smiðja); hún kallar líka á valkyrjuna fyrir kerruna þína.",
+    "body": "Fyrir dýr virkar hún eins og [[gc.tiere.whistle|dýraflauta]] (skipanahlé −35 %, +18 % hraði þegar blístrað er); að auki valda hlýðin dýr 5 % aukalega [[valheim.damage.lightning|eldingarskaða]] og 5 % minna venjulegum skaða í 5 s. Ekki meira en 1 m frá hlaðinni kerru, eða með kerru í loftinu, kallar hún á valkyrjuna í stað dýranna ([[gc.walkuerentransport.courier]]). Hún brotnar ekki við það; aðeins er hægt að smíða hana meðan valkyrjuflutningur er kveiktur.",
+    "aliases": [
+      "valkyrjuflauta",
+      "valkyrjuflautur"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Upptaka",
+    "short": "Blístraðu ekki meira en 1 m frá kerrunni þinni með Luxakjöti og Holdi Ýmis í: valkyrja ber hana burt.",
+    "body": "Kerran verður að geyma {gc_walkuerentransport_courier_meat} Luxakjöt og {gc_walkuerentransport_courier_ymir} Hold Ýmis; valkyrjan tekur hvort tveggja sem gjald sitt, restin af farminum kemur síðar. Kerran má ekki vera dregin eða opin, enginn má sitja á henni, og þetta virkar ekki á varðveittu svæði annars. Það dimmir með þrumuveðri, og eftir 3 s slær elding í kerruna og veldur skaða: stígðu frá eftir að þú blístrar. Ef valkyrjan er að sækja aðra kerru bíður þín í röð.\n\nEftir það hefst [[gc.walkuerentransport.courier_raid|áhlaup]] á upptökustaðnum; aðeins þegar því er lokið geturðu látið [[gc.walkuerentransport.delivery|afhenda]] kerruna.",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Afhending",
+    "short": "Næsta blístur þitt með valkyrjuflautu kallar kerruna þína: hún fellur af himni þar og mölvast, og farmurinn lendir á jörðinni.",
+    "body": "Þetta virkar hvar sem er utandyra, ekki í dýflissum, og aðeins þegar [[gc.walkuerentransport.courier_raid|áhlaupinu]] eftir upptökuna er lokið. Eftir blístrið merkir skilti jörðina, eftir 3 s slær elding, svo fellur kerran nákvæmlega þar: höggið veldur [[valheim.damage.blunt|höggskaða]] sem jafngildir þyngd kerrunnar, minnkuðum af brynvörn, [[valheim.combat.block|vörn]] og undanbrögðum. Stígðu því úr vegi eftir að þú blístrar. Tamin dýr og byggingar eru hlíft; valkyrjan heldur Luxakjötinu og Holdi Ýmis.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Áhlaup eftir upptöku",
+    "short": "Eftir upptökuna hefst áhlaup sem er mögulegt núna við kerruna, jafnvel án bygginga. Núna {gc_walkuerentransport_courier_raid}.",
+    "body": "Hvaða áhlaup eru möguleg ræðst af Valheim út frá sigruðum yfirmönnum og lífvæðinu. Valheim þekkir aðeins eitt áhlaup í einu: ef eitt er í gangi bíður þetta allt að 10 mínútur; ef enginn er eftir við kerruna er því sleppt. Kerruna er aðeins hægt að [[gc.walkuerentransport.delivery|afhenda]] þegar áhlaupinu er lokið. Með [[gc.walkuerentransport.courier_easter|páskaegginu]] koma bardagahænur. Slökkt: ekkert áhlaup, og farmurinn er laus strax."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Páskaegg",
+    "short": "Ýkt upptaka: verðir, máfur í stað valkyrju og bardagahænur. Núna {gc_walkuerentransport_courier_easter}.",
+    "body": "Átta atriði með hávaða, eldingum, jarðskjálftum og eldi á himni; þau líta hættulega út, en eins og venjulega veldur aðeins eldingin ein skaða. Þá rísa þrír verðir með yfirmannastikum: Grádvergur, Grádvergsskepna og Grádvergssjaman, með tvær stjörnur og tvöfaldan lífskraft og skaða. Aðeins þegar allir þrír hafa fallið ber máfur kerruna burt, og áhlaupið á eftir samanstendur af bardagahænum sem ráðast eins og villisvín, ráðast aðeins á spilara og skilja ekkert eftir sig. Afhendingin er óbreytt.",
+    "aliases": [
+      "bardagahæna",
+      "bardagahænur"
+    ]
+  }
+}

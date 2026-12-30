@@ -1,0 +1,62 @@
+{
+  "$locale": "tr",
+  "gc.walkuerentransport": {
+    "title": "Valkür taşımacılığı (Mod)",
+    "short": "GC modu: bir Valkür yüklü el arabanı havadan taşır, geçitlerden geçemeyen kargoyu bile.",
+    "body": "[[gc.walkuerentransport.whistle|Valkür düdüğü]] ile bir el arabasının yanında düdük çal: bir Valkür [[gc.walkuerentransport.pickup|onu alır]] ve bir sonraki düdüğün onu bulunduğun yere [[gc.walkuerentransport.delivery|çağırır]]. Arada bir [[gc.walkuerentransport.courier_raid|baskın]] ve isteğe bağlı bir [[gc.walkuerentransport.courier_easter|Easter egg]] vardır.\n\nMod [[gc.tiere|GC_Tiere]] gerektirir, çünkü Valkür düdüğü hayvan düdüklerinden biridir. Tüm değerler [[gc.serverrules|sunucu kurallarıdır]]; [[gc.kern.stufe|seviye]] 5 “GC”.",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Valkür taşımacılığı",
+    "short": "Yüklü bir el arabasında Valkür düdüğü: bir Valkür onu alır, sonraki düdüğün onu sana çağırır. Şu an {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Alma]]: el arabasında {gc_walkuerentransport_courier_meat} Lox eti ve {gc_walkuerentransport_courier_ymir} Ymir Eti var ve en fazla 1 m uzaktan düdük çalarsın.\n- Alma noktasında [[gc.walkuerentransport.courier_raid|baskın]]: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Teslimat]]: bir sonraki düdüğün el arabasını açık havada nerede duruyorsan oraya bırakır.\n\nBöylece geçitlerden geçemeyen kargo bile yolculuk eder ([[valheim.item.noteleport]]). Her oyuncunun havada bir el arabası olabilir ve onu yalnızca gönderen çağırabilir. Kapalı: alma yok ve Valkür düdüğü artık üretilemez.",
+    "aliases": [
+      "Valkür taşımacılığı"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Valkür düdüğü",
+    "short": "Dört hayvan düdüğünün üçüncüsü (Karademir + Şimşek taşı, ocak); ayrıca el araban için Valkür'ü çağırır.",
+    "body": "Hayvanlar için bir [[gc.tiere.whistle|hayvan düdüğü]] gibi çalışır (komut molası −%35, düdük çalarken +%18 hız); ayrıca dinleyen hayvanlar 5 sn boyunca %5 fazladan [[valheim.damage.lightning|yıldırım hasarı]] verir ve %5 daha az normal hasar verir. Yüklü bir el arabasından en fazla 1 m uzaktayken ya da havada bir el arabası varken hayvanlar yerine Valkür'ü çağırır ([[gc.walkuerentransport.courier]]). Bunu yaparken kırılmaz; yalnızca Valkür taşımacılığı açıkken üretilebilir.",
+    "aliases": [
+      "Valkür düdüğü",
+      "Valkür düdükleri"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Alma",
+    "short": "İçinde Lox eti ve Ymir Eti olan el arabanın en fazla 1 m yanında düdük çal: bir Valkür onu götürür.",
+    "body": "El arabasında {gc_walkuerentransport_courier_meat} Lox eti ve {gc_walkuerentransport_courier_ymir} Ymir Eti olmalıdır; Valkür ikisini de ücreti olarak alır, kargonun geri kalanı sonra gelir. El arabası çekilmemeli ya da açık olmamalı, üzerinde kimse oturmamalı ve başkasının nazarlıklı alanında çalışmaz. Bir fırtınayla kararır ve 3 sn sonra el arabasına bir yıldırım çarpar ve hasar verir: düdükten sonra uzaklaş. Valkür başka bir el arabası getiriyorsa seninki sırada bekler.\n\nArdından alma noktasında bir [[gc.walkuerentransport.courier_raid|baskın]] başlar; ancak o bittiğinde el arabasını [[gc.walkuerentransport.delivery|teslim ettirebilirsin]].",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Teslimat",
+    "short": "Valkür düdüğüyle bir sonraki düdüğün el arabanı çağırır: orada gökten düşer ve parçalanır, kargo yere iner.",
+    "body": "Bu açık havada her yerde çalışır, zindanlarda değil ve yalnızca almadan sonraki [[gc.walkuerentransport.courier_raid|baskın]] bittikten sonra. Düdükten sonra yerde bir işaret belirir, 3 sn sonra yıldırım çarpar, sonra el arabası tam oraya düşer: çarpma, el arabasının ağırlığına eşit [[valheim.damage.blunt|künt hasar]] verir, zırh, [[valheim.combat.block|bloklama]] ve kaçınmayla azaltılır. Bu yüzden düdükten sonra yoldan çekil. Evcil hayvanlar ve yapılar korunur; Valkür Lox etini ve Ymir Etini alıkoyar.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Almadan sonra baskın",
+    "short": "Almadan sonra, binası olmasa bile, o an mümkün olan bir baskın el arabasında başlar. Şu an {gc_walkuerentransport_courier_raid}.",
+    "body": "Hangi baskınların mümkün olduğuna Valheim, yenilen bosslardan ve biyomdan karar verir. Valheim aynı anda yalnızca tek bir baskın bilir: biri sürüyorsa bu, en fazla 10 dakika bekler; el arabasında kimse kalmamışsa bırakılır. El arabası ancak baskın bittikten sonra [[gc.walkuerentransport.delivery|teslim edilebilir]]. [[gc.walkuerentransport.courier_easter|Easter egg]] ile savaş tavukları gelir. Kapalı: baskın yok ve kargo hemen serbest."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Easter egg",
+    "short": "Abartılı bir alma: muhafızlar, Valkür yerine bir martı ve savaş tavukları. Şu an {gc_walkuerentransport_courier_easter}.",
+    "body": "Gürültü, yıldırım, depremler ve gökyüzünde ateşten sekiz sahne; tehlikeli görünürler, ama her zamanki gibi yalnızca tek yıldırım hasar verir. Sonra boss çubuklu üç muhafız yükselir: Bozcüce, Bozcüce azmanı ve Bozcüce şamanı, iki yıldızlı ve iki kat sağlık ve hasarla. Ancak üçü de düştüğünde bir martı el arabasını götürür ve sonraki baskın, yaban domuzları gibi vuran, yalnızca oyunculara saldıran ve ganimet bırakmayan savaş tavuklarından oluşur. Teslimat aynı kalır.",
+    "aliases": [
+      "savaş tavuğu",
+      "savaş tavukları"
+    ]
+  }
+}

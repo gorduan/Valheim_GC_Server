@@ -1,0 +1,22 @@
+{
+  "$locale": "da",
+  "gc.zuchtgrenze": {
+    "title": "Avlsgrænse (mod)",
+    "short": "GC-mod: flere dyr pr. område, før avlen stopper; dyr i snor tæller mindre.",
+    "body": "Valheim stopper [[valheim.tame.breeding|avl]], så snart for mange dyr af en art står sammen. Denne mod hæver grænsen ([[gc.zuchtgrenze.breed]]); med [[gc.tiere|GC_Tiere]] tæller dyr i snor eller ved en pæl kun delvist.\n\nAlle værdier er [[gc.serverrules|serverregler]]. [[gc.kern.stufe|Niveau]] 4 “GC let”; mens den er slået til, lægger modden 1 % pr. boss til [[gc.kern.bossscale|boss-fremskridt]].",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Avlsgrænse",
+    "short": "Hvor mange dyr af en art der må stå i nærheden, før ingen af dem længere bliver drægtige. Lige nu {gc_zuchtgrenze_breed}.",
+    "body": "Valheim tæller voksne dyr og unger af samme art i nærheden, også vilde, og tillader kun afkom under en grænse pr. art, f.eks. 4 ulve inden for 10 m. Her:\n\n- Grænse: {gc_zuchtgrenze_breed_factor} Valheims værdi, rækkevidde: {gc_zuchtgrenze_breed_radius} Valheims værdi\n- Et dyr i snor eller ved en pæl tæller {gc_zuchtgrenze_breed_leashed} (med GC_Tiere).\n- Høns tæller høner og lagte æg, ikke kyllinger, med egne værdier: grænse {gc_zuchtgrenze_breed_chicken_factor} og rækkevidde {gc_zuchtgrenze_breed_chicken_radius} Valheims værdi, en høne i snor tæller {gc_zuchtgrenze_breed_chicken_leashed}.\n\nFra: præcis som i Valheim. Grænserne pr. art skrives til serverloggen ved start.",
+    "aliases": [
+      "avlsgrænse"
+    ]
+  }
+}

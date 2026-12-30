@@ -1,0 +1,66 @@
+{
+  "$locale": "it",
+  "gc.seelenstein": {
+    "title": "Pietra dell'anima",
+    "short": "Accoglie un animale addomesticato e lo evoca dove guardi; appartiene a quell'animale per sempre.",
+    "body": "Realizzi la pietra dell'anima al [[valheim.station.magetable|tavolo galdr]]: con nucleo nero ed Eitr raffinato delle [[valheim.biome.mistlands|Lande Nebbiose]] e un trofeo di boss per ciascun bioma precedente (corna dure, chiave della cripta, forcula, lacrima del drago, spirito tormentato). In mano, un clic sinistro cattura un animale [[valheim.tame.taming|addomesticato]] fino a {gc_seelenstein_capturerange} di distanza; da quel momento [[gc.seelenstein.binding|la pietra appartiene a quell'animale per sempre]].\n\nCon l'animale nella pietra, un clic sinistro lo evoca dove guardi, fino a {gc_seelenstein_summonrange} di distanza. Se miri a un nemico, compare accanto a lui e lo attacca subito, altrimenti ti segue. Un clic sinistro sull'animale o il tasto destro del mouse (fino a {gc_seelenstein_recallrange}) lo richiama. Nella pietra il suo tempo si ferma: non ha fame, non cresce e resta gravido com'era. Con un animale dentro, la pietra può attraversare i portali.\n\nSe l'animale muore, [[gc.seelenstein.return|la sua anima torna nella pietra]]. La mod fa parte di GC Server: servono sia al server sia a tutti i giocatori.",
+    "aliases": [
+      "Pietra dell'anima",
+      "Pietre dell'anima"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Legame con un animale",
+    "short": "Una pietra dell'anima accoglie solo l'animale preso per primo, e un animale appartiene a una sola pietra.",
+    "body": "Il primo animale che una [[gc.seelenstein|pietra dell'anima]] vuota accoglie la lega per sempre: da allora prende solo quell'animale, e l'animale non può essere catturato con nessun'altra pietra. Non si possono catturare gli animali selvatici, quelli che qualcuno sta cavalcando e quelli nell'area della pietra guardiana di un altro. Nella pietra si conserva tutto dell'animale: livello, stelle, taglia, nome, sella e i valori di riproduzione ed esperienza; il guinzaglio invece si stacca.\n\nPietra e animale condividono la stessa sorte: se la pietra viene distrutta o sacrificata, l'animale muore ovunque si trovi. Se macelli l'animale con il coltello da macellaio, la pietra si sgretola. Ogni altra morte rimanda [[gc.seelenstein.return|l'anima nella pietra]]."
+  },
+  "gc.seelenstein.return": {
+    "title": "Ritorno dell'anima",
+    "short": "Se muore l'animale di una pietra dell'anima, l'anima torna e riposa 10, 8, 6 o 5 minuti secondo il livello della pietra.",
+    "body": "Se un animale evocato muore, non lascia né bottino né sella: la sua anima torna nella [[gc.seelenstein|pietra dell'anima]], anche se questa si trova in uno scrigno. Lì riposa, in tempo del mondo, per {gc_seelenstein_rest1} in una pietra di [[valheim.item.quality|livello]] 1, {gc_seelenstein_rest2} al livello 2, {gc_seelenstein_rest3} al livello 3 e {gc_seelenstein_rest4} al livello 4. L'incantamento per un riposo dell'anima più breve riduce questo tempo fino all'80%, ma mai sotto i 60 secondi. Poi la pietra evoca di nuovo l'animale con tutta la salute, com'era all'ultima evocazione; ciò che ha imparato da allora va perso. La pietra si potenzia al tavolo galdr con un tavolo runico (livello 2) e candele infinite (livelli 3 e 4)."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Pietra dell'anima",
+    "short": "Regola del server: le pietre dell'anima si possono realizzare e usare.",
+    "body": "Questa [[gc.serverrules|regola del server]] è impostata su {gc_seelenstein_enabled}. Se è disattivata, le [[gc.seelenstein|pietre dell'anima]] non si possono né realizzare né usare; gli animali restano nelle loro pietre, quelli evocati restano dove sono."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Tempo di riposo Livello 1",
+    "short": "Regola del server: per tanto tempo l'anima riposa dopo la morte in una pietra di Livello 1.",
+    "body": "Attualmente {gc_seelenstein_rest1}. Per tanto tempo [[gc.seelenstein.return|l'anima riposa]] di un animale morto in una [[gc.seelenstein|pietra dell'anima]] di Livello 1, prima di poter essere evocato di nuovo. L'impostazione è una [[gc.serverrules|regola del server]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Tempo di riposo Livello 2",
+    "short": "Regola del server: tempo di riposo dopo la morte in una pietra di Livello 2 (tavolo runico).",
+    "body": "Attualmente {gc_seelenstein_rest2}. Per tanto tempo [[gc.seelenstein.return|l'anima riposa]] in una [[gc.seelenstein|pietra dell'anima]] di Livello 2, potenziata al tavolo galdr con un tavolo runico. L'impostazione è una [[gc.serverrules|regola del server]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Tempo di riposo Livello 3",
+    "short": "Regola del server: tempo di riposo dopo la morte in una pietra di Livello 3 (candele infinite).",
+    "body": "Attualmente {gc_seelenstein_rest3}. Per tanto tempo [[gc.seelenstein.return|l'anima riposa]] in una [[gc.seelenstein|pietra dell'anima]] di Livello 3, potenziata al tavolo galdr con candele infinite. L'impostazione è una [[gc.serverrules|regola del server]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Raggio di cattura",
+    "short": "Regola del server: distanza massima di un animale per catturarlo o richiamarlo con il clic sinistro.",
+    "body": "Attualmente {gc_seelenstein_capturerange}. Fino a questa distanza un clic sinistro con la [[gc.seelenstein|pietra dell'anima]] cattura l'animale che guardi o richiama il suo animale. L'impostazione è una [[gc.serverrules|regola del server]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Raggio di evocazione",
+    "short": "Regola del server: fino a questa distanza la pietra dell'anima evoca un animale dove guardi.",
+    "body": "Attualmente {gc_seelenstein_summonrange}. Fino a questa distanza l'animale della [[gc.seelenstein|pietra dell'anima]] compare dove guardi; evocato su un nemico, lo attacca subito. L'impostazione è una [[gc.serverrules|regola del server]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Raggio di richiamo",
+    "short": "Regola del server: fino a questa distanza il tasto destro richiama l'animale della pietra dell'anima.",
+    "body": "Attualmente {gc_seelenstein_recallrange}. Fino a questa distanza il tasto destro del mouse richiama l'animale della [[gc.seelenstein|pietra dell'anima]], anche senza guardarlo. L'impostazione è una [[gc.serverrules|regola del server]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "Tempo di riposo livello 4",
+    "short": "Regola del server: tempo di riposo dopo la morte in una pietra di livello 4.",
+    "body": "Attualmente {gc_seelenstein_rest4}. Per questo tempo [[gc.seelenstein.return|l'anima riposa]] in una [[gc.seelenstein|pietra dell'anima]] di livello 4, con un incantamento mai meno di 60 secondi. L'impostazione è una [[gc.serverrules|regola del server]]."
+  }
+}

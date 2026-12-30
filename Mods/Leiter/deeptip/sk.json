@@ -1,0 +1,19 @@
+{
+  "$locale": "sk",
+  "gc.leiter": {
+    "title": "Rebrík",
+    "short": "Zvislý rebrík na stavanie: E ťa prenesie na jeho horný alebo dolný koniec, viac kusov sa dá stohovať.",
+    "body": "Staviaš ho kladivom v kategórii Ostatné pri [[valheim.station.workbench|pracovnom stole]]; každý kus je vysoký 1 m a kusy položené na sebe sa počítajú ako jeden dlhý rebrík. Šplhá sa bez animácie: E na dolných priečkach ťa prenesie celkom hore, na horných celkom dole, Shift+E vždy dole. Hore pristaneš na plošine za rebríkom, dole pred ním na voľnej strane, bez poškodenia pádom a nikdy v oblasti cudzieho strážneho kameňa.\n\nMod je súčasťou GC Server ([[gc.kern.stufe|úroveň]] 4 „GC light“) a potrebuje ho server aj všetci hráči. Cenu dreva a vzdialenosť určujú jeho [[gc.leiter.ladder|nastavenia]].",
+    "aliases": [
+      "zvislý rebrík"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Rebrík",
+    "short": "Pravidlo servera: rebrík sa dá stavať a používať. Vyp.: nedá sa stavať, postavené rebríky zostanú.",
+    "body": "Toto [[gc.serverrules|pravidlo servera]] je nastavené na {gc_leiter_ladder}. Keď je vypnuté, [[gc.leiter|rebrík]] zmizne z kladiva; postavené rebríky zostanú stáť, ale nikam ťa neprenesú.\n\n- Drevo na 2 m rebríka: {gc_leiter_ladder_cost}; kus s 1 m stojí polovicu, zaokrúhlenú nahor (pravidlo servera)\n- Vzdialenosť pri zliezaní: {gc_leiter_ladder_exit}, ako ďaleko pred rebríkom alebo za ním pristaneš (platí len pre teba)"
+  }
+}

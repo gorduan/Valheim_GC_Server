@@ -1,0 +1,198 @@
+{
+  "$locale": "fr",
+  "gc.tierarten": {
+    "title": "Espèces animales et selles",
+    "short": "Mod GC : niveau max. par espèce, étoiles à la naissance, plus de butin, plus d'animaux apprivoisables, Ours maudit, selles d'ours.",
+    "body": "Le mod étend [[gc.tiere|GC_Tiere]] et en a besoin. Chaque espèce reçoit son propre [[gc.tierarten.maxlevel|niveau maximal]], les petits ont une petite chance d'avoir [[gc.tierarten.stars|une étoile de plus]], et les animaux dotés d'un niveau laissent [[gc.tierarten.loot|plus de butin]]. En option, vous pouvez apprivoiser l'[[gc.tierarten.species_tame_bjorn|ours]], la [[gc.tierarten.species_tame_neck|Nixe]], le [[gc.tierarten.species_tame_deer|cerf]], le [[gc.tierarten.species_tame_hare|lièvre]] et le [[gc.tierarten.species_tame_seal|phoque]], chacun avec ses propres petits ([[gc.tierarten.bearcub|petit d'ours]] et [[gc.tierarten.young|autres]]) ; pour l'ours s'y ajoutent l'[[gc.tierarten.unbjorn|Ours maudit]] et les [[gc.tierarten.bearsaddle|selles]]. De plus, les [[gc.tierarten.species_young_fight|jeunes animaux peuvent se battre]], et les animaux apprivoisés font la [[gc.tierarten.peace|paix avec leur propre espèce]].\n\nToutes les valeurs sont des [[gc.serverrules|règles du serveur]]. [[gc.kern.stufe|Niveau]] 5 « GC » ; tant que les laisses ou le Soin des animaux sont activés, le mod ajoute 5 % par boss à la [[gc.kern.bossscale|progression des boss]].",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "Niveau maximal par espèce",
+    "short": "Un animal monte jusqu'à ce niveau par reproduction et expérience : Lox et Ours maudit 300, loup et ours 200, les autres 150.",
+    "body": "La limite s'applique au [[gc.tiere.breedlevel|niveau de reproduction]] à la naissance et dans les œufs, à la montée de niveau par l'[[gc.tiere.animalxp|expérience des animaux]] et à la commande de test `gc_tierstufe` ; les jeunes animaux comptent comme leur espèce. Des niveaux plus élevés renforcent un animal, mais seulement lentement, voir [[gc.tierarten.species_cap]]. Valeurs actuelles :\n\n- Loup {gc_tierarten_species_max_wolf}, Lox {gc_tierarten_species_max_lox}, sanglier {gc_tierarten_species_max_boar}, cocotte {gc_tierarten_species_max_hen}\n- Asksvin {gc_tierarten_species_max_asksvin}, élan {gc_tierarten_species_max_moose}, ours {gc_tierarten_species_max_bjorn}, Ours maudit {gc_tierarten_species_max_unbjorn}\n- Nixe {gc_tierarten_species_max_neck}, cerf {gc_tierarten_species_max_deer}, lièvre {gc_tierarten_species_max_hare}, phoque {gc_tierarten_species_max_seal}, autres animaux {gc_tierarten_species_max_other}",
+    "aliases": [
+      "niveau maximal"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "Plafond niveau propre + soigneur",
+    "short": "Pour les bonus, la moitié du niveau de l'animal plus le Soin du soigneur comptent jusqu'ici ; actuellement {gc_tierarten_species_cap}.",
+    "body": "Le soigneur est le porteur d'un animal en laisse, sinon le joueur ayant le plus de [[gc.tiere.care|Soin des animaux]] à proximité. Plus le [[gc.tiere.breedlevel|niveau de reproduction]] propre de l'animal est élevé, moins le soigneur apporte : avec un plafond de 150 et un niveau d'animal de 300, il n'apporte plus rien. Tous les bonus de niveau sont calculés avec 5/12 pour que les hauts niveaux ne deviennent pas surpuissants ; le [[gc.tiere.leashbonus|bonus de laisse]] s'ajoute indépendamment."
+  },
+  "gc.tierarten.species_star1": {
+    "title": "Chance d'étoile 0 → 1",
+    "short": "Chance qu'un petit ou un œuf sans étoile en reçoive quand même une ; actuellement {gc_tierarten_species_star1}.",
+    "body": "Le tirage a lieu à chaque naissance et à la ponte d'un œuf. L'éleveur en est informé par un message. Plus : [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star2": {
+    "title": "Chance d'étoile 1 → 2",
+    "short": "Chance qu'un petit ou un œuf avec une étoile en reçoive deux ; actuellement {gc_tierarten_species_star2}.",
+    "body": "S'applique aux petits de mères à une étoile, aussi aux œufs à la ponte. L'éleveur reçoit un message. Plus : [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.stars": {
+    "title": "Étoiles à la naissance",
+    "short": "Les petits héritent jusqu'à deux étoiles de la mère ; trois à cinq étoiles demandent beaucoup de chance et des parents forts.",
+    "body": "Valheim donne au petit les étoiles de sa mère, mais au plus deux sont transmises à coup sûr. Si elle n'en a aucune, le petit en reçoit une avec une chance de {gc_tierarten_species_star1} ; si elle en a une, il en reçoit deux avec une chance de {gc_tierarten_species_star2}.\n\n**De trois à cinq étoiles** sont très rares, et les deux parents comptent : la mère et le partenaire ayant le plus d'étoiles qui se trouvait à proximité lorsqu'elle est devenue gestante. Si les deux ont déjà autant d'étoiles que le petit doit en recevoir, la chance est de {gc_tierarten_species_star3} pour trois, {gc_tierarten_species_star4} pour quatre et {gc_tierarten_species_star5} pour cinq étoiles ; sinon il en reçoit moins. Pour chaque parent auquel il manque une étoile, la chance tombe à un cinquième ; s'il lui en manque deux, à un cinquantième.\n\nToutes ces chances augmentent avec le [[gc.tiere.care|Soin des animaux]] de l'éleveur (l'éleveur est celui dont la nourriture a été mangée en dernier par la mère) : doublées à partir du niveau 50, multipliées par {gc_tierarten_species_star_skill} à partir du niveau 75. Elles doublent aussi tous les 100 niveaux que le petit a à la naissance ([[gc.tiere.breedlevel|niveau de reproduction]]). Les deux se multiplient, aucune chance ne dépasse 100 %. Pour les œufs, le tirage a lieu à la ponte. Si un petit naît avec plus d'étoiles que prévu, l'éleveur reçoit un message, sinon le joueur le plus proche dans un rayon de 30 m. De trois à cinq étoiles peuvent aussi apparaître dans le monde : [[gc.tierarten.species_wild_stars]]. Ce que les étoiles apportent : [[valheim.tame.breeding]].\n\nLes étoiles rendent un animal de ces espèces plus grand, par rapport à sa propre taille, sauvage comme apprivoisé et aussi en tant que petit : une étoile 5 %, deux 15 %, trois 30 %, quatre 50 %, cinq 75 % ; la couleur change en conséquence. La couleur suit un chemin fixe avec les étoiles : chaque étoile rend le pelage plus riche, à partir de deux étoiles il devient de plus en plus rouge, avec cinq il est entièrement rouge et menaçant. Chez toutes les autres créatures, une et deux étoiles restent comme dans Valheim, à partir de trois le même chemin vers le rouge s'applique. Par commande, il y a jusqu'à 15 étoiles : à partir de six, une grande barre en haut affiche la vie comme pour un boss, la couleur va du jaune au rose en passant par le vert, le turquoise et le bleu, et avec 15 l'animal est deux fois plus grand qu'avec cinq. La vie et les dégâts continuent d'augmenter à chaque niveau. Toutes les étoiles s'affichent au-dessus de la barre de vie."
+  },
+  "gc.tierarten.loot": {
+    "title": "Plus de butin selon le niveau",
+    "short": "Un animal à partir du niveau de reproduction 50 a 50 % de chances de laisser un double butin à sa mort, à partir du niveau 300 un triple.",
+    "body": "C'est le [[gc.tiere.breedlevel|niveau de reproduction]] qui compte. Les étoiles de Valheim s'ajoutent comme d'habitude ; au plus 100 objets tombent par entrée de butin."
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "Les jeunes animaux se battent",
+    "short": "Les jeunes apprivoisés attaquent comme les adultes, aussi sur ordre de laisse ou sifflet. Actuellement {gc_tierarten_species_young_fight}.",
+    "body": "S'applique au Marcassin, au Louveteau, au Petit de Lox, au Jeune asksvin, au Faon d'élan et au [[gc.tierarten.bearcub|petit d'ours]], pas aux poussins. Ils infligent {gc_tierarten_species_young_damage} des dégâts d'un adulte du même niveau, mais gardent la vie et la vitesse du jeune animal. Ils n'attaquent jamais les joueurs ni les animaux apprivoisés. Désactivé : ils ne cherchent pas d'ennemis et refusent les ordres d'attaque.",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "Niveau max. loup",
+    "short": "Les loups et louveteaux montent jusqu'à ce niveau par reproduction et expérience ; actuellement {gc_tierarten_species_max_wolf}.",
+    "body": "Par défaut 200, plus que pour la plupart des animaux. Ce qu'apporte un niveau plus élevé : [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "Niveau max. Lox",
+    "short": "Les Lox et petits de Lox montent jusqu'à ce niveau par reproduction et expérience ; actuellement {gc_tierarten_species_max_lox}.",
+    "body": "Par défaut 300, avec l'Ours maudit la limite la plus haute. Ce qu'apporte un niveau plus élevé : [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "Niveau max. sanglier",
+    "short": "Les sangliers et marcassins montent jusqu'à ce niveau par reproduction et expérience ; actuellement {gc_tierarten_species_max_boar}.",
+    "body": "Par défaut 150. Ce qu'apporte un niveau plus élevé : [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "Niveau max. poulet",
+    "short": "Les cocottes et poussins montent jusqu'à ce niveau par reproduction et expérience ; actuellement {gc_tierarten_species_max_hen}.",
+    "body": "Par défaut 150. Le niveau d'un œuf est déjà plafonné à cette valeur lors de la ponte. Ce qu'apporte un niveau plus élevé : [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "Niveau max. asksvin",
+    "short": "Les asksvin et leurs petits montent jusqu'à ce niveau par reproduction et expérience ; actuellement {gc_tierarten_species_max_asksvin}.",
+    "body": "Par défaut 150. Ce qu'apporte un niveau plus élevé : [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "Niveau max. élan",
+    "short": "Les élans et faons d'élan montent jusqu'à ce niveau par reproduction et expérience ; actuellement {gc_tierarten_species_max_moose}.",
+    "body": "Par défaut 150. Ce qu'apporte un niveau plus élevé : [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "Niveau max. Ours maudit",
+    "short": "Un Ours maudit monte jusqu'à ce niveau par expérience ; actuellement {gc_tierarten_species_max_unbjorn}.",
+    "body": "Par défaut 300. Un [[gc.tierarten.unbjorn|Ours maudit]] ne vient que d'un ours, garde son niveau et continue de monter en combattant ; il n'a pas de petits. Ce qu'apporte un niveau plus élevé : [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "Niveau max. autres animaux",
+    "short": "Tous les autres animaux apprivoisés montent jusqu'à ce niveau, aussi ceux d'autres mods ; actuellement {gc_tierarten_species_max_other}.",
+    "body": "Par défaut 150. Ce qu'apporte un niveau plus élevé : [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "Ours apprivoisables",
+    "short": "Les ours peuvent être apprivoisés, montés, avoir des petits et devenir Ours maudit. Actuellement {gc_tierarten_species_tame_bjorn}.",
+    "body": "Les ours mangent du Miel et toutes les sortes de viande crue, pas de baies. Comme pour l'[[valheim.tame.taming|apprivoisement]] dans Valheim, il leur faut 30 minutes nourris et sans peur, moins avec le [[gc.tiere.care|Soin des animaux]]. La nourriture mangée en dernier compte aussi : le Miel apprivoise deux fois plus vite (15 minutes), la Viande de Lox une fois et demie plus vite (20 minutes) ; la Viande de Lox aide ainsi tous les carnivores, le loup aussi. Les ours apprivoisés font la [[gc.tierarten.peace|paix]] avec les ours sauvages jusqu'à ce que ceux-ci attaquent ou que vous l'ordonniez. Niveau max. {gc_tierarten_species_max_bjorn}.\n\n- [[gc.tierarten.bearcub|Petits d'ours]] issus de la reproduction\n- La Viande avariée transforme un ours en [[gc.tierarten.unbjorn|Ours maudit]]\n- [[gc.tierarten.bearsaddle|Selles d'ours et d'Ours maudit]] à la forge\n\nDésactivé (par défaut) : les ours se comportent comme dans Valheim, et les selles ne peuvent pas être fabriquées."
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "Nixes apprivoisables",
+    "short": "Les Nixes mangent du Poisson cru ; apprivoisement en 30 minutes, laisse, reproduction. Actuellement {gc_tierarten_species_tame_neck}.",
+    "body": "Jetez du Poisson cru près d'une Nixe (à 10 m au plus) : tant qu'elle a faim et qu'il y a du poisson, elle ne vous fuit pas et ne craint pas le feu, elle va manger. Ensuite, elle redevient craintive, mais l'apprivoisement continue même pendant qu'elle fuit. Ne vous approchez pas à moins de 6 m, sinon elle attaque et l'apprivoisement s'arrête. Nourrie, elle devient apprivoisée en 30 minutes, plus vite avec le [[gc.tiere.care|Soin des animaux]] ; une fois apprivoisée, elle ne fuit plus jamais. Les Nixes apprivoisées ont des [[gc.tierarten.young|petits]] (jeunes Nixes) et peuvent être mises en laisse comme tout animal apprivoisé. Niveau max. {gc_tierarten_species_max_neck}. Désactivé (par défaut) : comme dans Valheim."
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "Cerfs apprivoisables",
+    "short": "Les cerfs mangent baies et champignons au sol ; apprivoisement, laisse, reproduction. Actuellement {gc_tierarten_species_tame_deer}.",
+    "body": "Nourriture : Framboises, Myrtilles et Champignon. Les cerfs vous fuient : posez la nourriture et gardez vos distances, alors ils la mangent dans un rayon de 10 m et deviennent apprivoisés en 30 minutes, plus vite avec le [[gc.tiere.care|Soin des animaux]]. Apprivoisés, ils ne fuient plus, cherchent eux-mêmes de la nourriture quand ils ont faim et ont des [[gc.tierarten.young|faons]]. Ils ne peuvent pas attaquer et refusent les ordres d'attaque. Niveau max. {gc_tierarten_species_max_deer}. Désactivé (par défaut) : comme dans Valheim."
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "Lièvres apprivoisables",
+    "short": "Les lièvres mangent globes jötnars et carottes ; apprivoisement, laisse, reproduction. Actuellement {gc_tierarten_species_tame_hare}.",
+    "body": "Nourriture : Globes jötnars et carottes, pour l'apprivoisement comme pour la reproduction. Les lièvres vivent dans les [[valheim.biome.mistlands|Terres brumeuses]] et vous fuient : posez la nourriture et gardez vos distances, alors ils la mangent dans un rayon de 10 m et deviennent apprivoisés, en 30 minutes avec les Globes jötnars, moitié moins vite en 60 avec les carottes, plus vite avec le [[gc.tiere.care|Soin des animaux]]. Apprivoisés, ils ne fuient plus et ont des [[gc.tierarten.young|levrauts]] ; ils ne peuvent pas attaquer. Niveau max. {gc_tierarten_species_max_hare}. Désactivé (par défaut) : comme dans Valheim."
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "Phoques apprivoisables",
+    "short": "Les phoques du Grand nord mangent du Poisson cru ; apprivoisement, laisse, reproduction. Actuellement {gc_tierarten_species_tame_seal}.",
+    "body": "Les phoques vivent dans le [[valheim.biome.deepnorth|Grand nord]] et vous fuient : posez le poisson et gardez vos distances, alors ils le mangent dans un rayon de 10 m et deviennent apprivoisés en 30 minutes, plus vite avec le [[gc.tiere.care|Soin des animaux]]. Apprivoisés, ils ne fuient plus et ont des [[gc.tierarten.young|bébés phoques]] ; ils ne peuvent pas attaquer. Niveau max. {gc_tierarten_species_max_seal}. Désactivé (par défaut) : comme dans Valheim."
+  },
+  "gc.tierarten.bearcub": {
+    "title": "Petit d'ours",
+    "short": "Le petit des ours apprivoisés : un tiers de la taille, avec un tiers de la vie ; après 100 minutes, c'est un ours.",
+    "body": "Les ours apprivoisés et nourris ont des petits comme le Lox tant que les [[gc.tierarten.species_tame_bjorn|ours sont apprivoisables]]. Le petit hérite de son [[gc.tiere.breedlevel|niveau de reproduction]] comme tout animal, peut être mis en laisse et, tant que [[gc.tierarten.species_young_fight|Les jeunes animaux se battent]] est activé, combat avec {gc_tierarten_species_young_damage} des dégâts d'un ours. Quand il grandit, le niveau, le nom et la laisse restent.",
+    "aliases": [
+      "petit d'ours",
+      "petits d'ours"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "Ours maudit (Unbjørn)",
+    "short": "Un ours qui mange de la Viande avariée en meurt le plus souvent 30 minutes après ; sinon il devient un Ours maudit.",
+    "body": "Cela n'arrive que tant que les [[gc.tierarten.species_tame_bjorn|ours sont apprivoisables]]. Avec une chance de {gc_tierarten_species_unbjorn_death}, l'ours ne survit pas à la viande : il meurt comme au combat et laisse son butin. Sinon, il se transforme : niveau, étoiles, nom, laisse, poteau et état apprivoisé restent ; une selle d'ours tombe, et les joueurs dans un rayon de 40 m reçoivent un message. Si personne n'est à proximité, l'ours se transforme dès que sa zone est de nouveau chargée. Un Ours maudit apprivoisé attaque de lui-même tout ce qui est sauvage, mais jamais les joueurs ni les animaux apprivoisés. Les Ours maudits mangent du Miel et de la viande comme les ours, ne peuvent pas être apprivoisés et n'ont pas de petits ; leur niveau max. est {gc_tierarten_species_max_unbjorn}, et on les monte avec la [[gc.tierarten.bearsaddle|selle d'Ours maudit]].",
+    "aliases": [
+      "Unbjørn",
+      "Unbjorn"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "Selle d'ours",
+    "short": "Selles d'ours et d'Ours maudit, à la forge tant que les ours sont apprivoisables ; on les monte comme un Lox.",
+    "body": "- Selle d'ours : 5 Peau d'ours, 10 Bronze\n- Selle d'Ours maudit : 5 Cage thoracique d'ours maudit, 5 Peau d'ours, 20 Sombracier\n\nPlacez la selle sur un ours ou un Ours maudit apprivoisé ; ensuite E monte l'animal même si vous regardez son corps plutôt que la selle. Avec une laisse en main, E reste sur la laisse. Si un ours sellé se transforme en Ours maudit, la selle tombe. Avec EpicLoot, les deux peuvent être enchantées comme toutes les [[gc.tiere.saddle|selles]].",
+    "aliases": [
+      "selle d'ours",
+      "selle d'Ours maudit"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "Petits des nouvelles espèces",
+    "short": "Les cerfs, lièvres, phoques et Nixes apprivoisés ont des petits : faon, levraut, bébé phoque et jeune Nixe.",
+    "body": "Les petits ont la moitié de la taille et de la vie et grandissent en 50 minutes pour devenir l'animal, le levraut en 25 ; ils sont apprivoisés comme leurs parents. On ne les élève que tant que l'espèce est apprivoisable, et ils héritent du [[gc.tiere.breedlevel|niveau de reproduction]] comme tout animal. On peut les mettre en laisse comme tous les [[gc.tiere.young|jeunes animaux]].",
+    "aliases": [
+      "Faon",
+      "Levraut",
+      "Bébé phoque",
+      "Jeune Nixe"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "Trois étoiles par la reproduction",
+    "short": "Chance d'un petit à trois étoiles quand les deux parents en ont trois ; actuellement {gc_tierarten_species_star3}.",
+    "body": "S'il manque une étoile à un parent, la chance tombe à un cinquième ; s'il lui en manque deux, à un cinquantième. Plus : [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star4": {
+    "title": "Quatre étoiles par la reproduction",
+    "short": "Chance d'un petit à quatre étoiles quand les deux parents en ont quatre ; actuellement {gc_tierarten_species_star4}.",
+    "body": "Deux parents à trois étoiles obtiennent un vingtième de cela. Plus : [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star5": {
+    "title": "Cinq étoiles par la reproduction",
+    "short": "Chance d'un petit à cinq étoiles quand les deux parents en ont cinq ; actuellement {gc_tierarten_species_star5}.",
+    "body": "Deux parents à quatre étoiles obtiennent un vingtième de cela. Plus : [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "Trois à cinq étoiles dans le monde",
+    "short": "Qui apparaît dans le monde avec deux étoiles en a trois avec une chance de {gc_tierarten_species_wild_stars}.",
+    "body": "S'applique à tous les animaux et ennemis sauf les boss, lorsqu'ils apparaissent dans le monde (pas lors de la reproduction). Parmi ceux à trois étoiles, un sur dix en a quatre, et parmi ceux-là un sur dix en a cinq. Valheim calcule avec les étoiles : vie multipliée par étoiles plus un, dégâts plus 50 % par étoile, butin multiplié par étoiles plus un ; un ennemi à cinq étoiles a donc six fois la vie, trois fois et demie les dégâts et six fois le butin. Plus : [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "Soin des animaux et étoiles",
+    "short": "Le Soin des animaux 75 multiplie par {gc_tierarten_species_star_skill} toutes les chances d'étoiles de la reproduction.",
+    "body": "À partir de 50 de Soin des animaux, toutes les chances d'étoiles de la reproduction sont doublées, à partir de 75 ce facteur s'applique ; aucune chance ne dépasse 100 %. L'éleveur compte, c'est-à-dire celui dont la nourriture a été mangée en dernier par la mère. Plus : [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.peace": {
+    "title": "Paix avec leur propre espèce",
+    "short": "Les animaux apprivoisés épargnent les sauvages de leur espèce, sauf s'ils attaquent un joueur ou un apprivoisé, ou sur ordre.",
+    "body": "Un animal apprivoisé n'attaque pas de lui-même les animaux sauvages de sa propre espèce, et les sauvages le laissent aussi en paix. Cela vaut pour tous les animaux apprivoisés, loup et ours compris ; les petits comptent comme leur espèce.\n\nSi un animal sauvage attaque un joueur ou un animal apprivoisé, il est un ennemi pendant 30 secondes : les animaux apprivoisés de son espèce situés à 20 m au plus se jettent sur lui. Avec l'ordre « Attaquer » via la [[gc.tiere.leash|laisse]] ou le [[gc.tiere.whistle|sifflet]], ils attaquent à tout moment. Les animaux sauvages d'autres espèces restent des ennemis comme dans Valheim.",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Squelettes et mannequins d'entraînement",
+    "short": "Règle du serveur : les squelettes invoqués attaquent les mannequins d'entraînement si aucun ennemi n'est proche.",
+    "body": "Actuellement {gc_tierarten_species_skeleton_dummy}. Les squelettes invoqués attaquent les mannequins d'entraînement jusqu'à 15 m quand aucun ennemi n'est proche ; leurs coups entraînent votre [[valheim.skill.bloodmagic|magie du sang]]. En contrepartie, le mannequin les frappe deux fois plus fort, et après chaque coup du mannequin ils ne se soignent pas pendant 10 secondes. Ce réglage est une [[gc.serverrules|règle du serveur]]."
+  }
+}

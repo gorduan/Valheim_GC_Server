@@ -1,0 +1,34 @@
+{
+  "$locale": "cs",
+  "gc.futterfolge": {
+    "title": "Pořadí krmení (mod)",
+    "short": "GC mod: ochočená zvířata vidí jídlo dál a zvíře s nejvyšší úrovní jí první.",
+    "body": "Mod zajišťuje, že když je jídla málo, nasytí se a spáří ta nejlepší zvířata ([[gc.futterfolge.enabled]]). S [[gc.tiere|GC_Tiere]] se přitom počítá [[gc.tiere.breedlevel|úroveň chovu]], jinak hvězdy z Valheimu; s GC_Tiere se při chovu počítá navíc [[gc.futterfolge.partner|nejlepší partner]].\n\nVšechny hodnoty kromě zobrazení pořadí jsou [[gc.serverrules|pravidla serveru]]. [[gc.kern.stufe|Úroveň]] 4 „GC lehká“; když je zapnutý, přičítá mod k [[gc.kern.bossscale|postupu bossů]] 1 % za bosse.",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Pořadí krmení",
+    "short": "Ochočená zvířata vidí jídlo {gc_futterfolge_range} tak daleko jako ve Valheimu, pokud k němu vede cesta; nejvyšší úroveň jí první.",
+    "body": "Hladová ochočená zvířata téhož druhu se řadí do fronty, podle úrovně a pak podle hvězd. Mláďata jsou samostatný druh; sytá zvířata a zvířata v boji nebo pod jezdcem se do fronty nestaví. Postupně si každé zvíře vezme kus nejbližšího jídla, které dosáhne. Zvíře nechá výše postavené jíst první nejvýše {gc_futterfolge_wait}, pak se přesto nají.\n\n- Březí naposled: {gc_futterfolge_pregnant}\n- Divoká zvířata vidí jídlo při ochočování stejně daleko, bez pořadí: {gc_futterfolge_wild}\n- Zvířata na vodítku nebo u kůlu se počítají jen pro jídlo, které tam dosáhnou.\n\nNyní {gc_futterfolge_enabled}. Vypnuto: jako ve Valheimu.",
+    "aliases": [
+      "pořadí krmení",
+      "krmné pořadí"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Nejlepší partner",
+    "short": "S GC_Tiere se pro úroveň mláděte bere nejlepší sytý partner při početí. Nyní {gc_futterfolge_partner}.",
+    "body": "Když zvíře zabřezne, zapamatuje si nejvyšší [[gc.tiere.breedlevel|úroveň chovu]] mezi sytými partnery svého druhu v dosahu páření, místo aby se při porodu vzalo nejbližší zvíře. Z ní a z vlastní úrovně pak GC_Tiere vylosuje úroveň mláděte. U březího zvířete ukazuje nápověda „Partner: úr. X“. Bez GC_Tiere žádné úrovně chovu nejsou a nastavení se nezobrazuje."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Zobrazit pořadí krmení",
+    "short": "Na hladovém ochočeném zvířeti ukáže, kolikátý je v pořadí krmení; tvé vlastní nastavení, nyní {gc_futterfolge_rank}.",
+    "body": "Nápověda zní třeba „Pořadí krmení 2 z 5“ a navíc „Nechává výše postavené jíst první“, dokud zvíře čeká. Nastavení platí jen pro tebe, ne pro server. Samotné pořadí: [[gc.futterfolge.enabled]]."
+  }
+}

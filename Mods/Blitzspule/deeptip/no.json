@@ -1,0 +1,41 @@
+{
+  "$locale": "no",
+  "gc.blitzspule": {
+    "title": "Lynspoler",
+    "short": "Opptil tre spoler ved Tilintetgjøreren leder bort lynet og gir tilbake håndverksmaterialer fra tilintetgjorte gjenstander.",
+    "body": "Tilintetgjøreren ødelegger alt som ligger i den med et lynnedslag. Bygger du lynspoler ved siden av den med hammeren under Håndverk ved [[valheim.station.forge|smia]], tar hvert trinn i [[gc.blitzspule.chain|spolekjeden]] en tredjedel av lynskaden, og med alle tre treffer det ingenting lenger. Samtidig [[gc.blitzspule.recycling|gir]] Tilintetgjøreren tilbake en del av håndverksmaterialene, jo lengre kjede, desto mer, også offerprodukter fra EpicLoot.\n\nSpole I trenger en Dragetåre fra Moder ([[valheim.biome.mountain]]), spole II en Dronningas sak ([[valheim.biome.mistlands]]) og spole III Offerblod fra Kall Fimbulbringer ([[valheim.biome.deepnorth]]). Modden er en del av GC Server ([[gc.kern.stufe|nivå]] 4 «GC lett»), og serveren og alle spillere trenger den.",
+    "aliases": [
+      "Lynspole",
+      "Lynspoler"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Lynspoler",
+    "short": "Serverregel: lynspoler kan bygges og virker. Av: de kan ikke lenger bygges, og bygde spoler blir stående men gjør ingenting.",
+    "body": "Denne [[gc.serverrules|serverregelen]] er {gc_blitzspule_enabled}; hva spolene gjør, er forklart under [[gc.blitzspule]]. Serveren setter også verdiene nedenfor:\n\n- Rekkevidde: {gc_blitzspule_range}, en spole må stå så nær Tilintetgjøreren\n- Retur med spole I, med I og II og med alle tre: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} og {gc_blitzspule_rate3} av håndverksmaterialene\n- EpicLoot minst og høyst: {gc_blitzspule_epicmin} og {gc_blitzspule_epicmax} av offerproduktene; disse radene vises bare med EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Spolekjede",
+    "short": "Bare den ubrutte kjeden fra spole I virker: I, I+II eller I+II+III; det høyeste trinnet bestemmer effekten.",
+    "body": "En spole hører til en Tilintetgjører når den står høyst {gc_blitzspule_range} unna den. Spole II kan bare bygges der spole I allerede står, spole III bare med I og II, og en andre spole av samme trinn ikke i det hele tatt. Rives en spole, slutter spolene over den å virke til gapet er lukket igjen.\n\nHvert trinn i kjeden tar en tredjedel av lynskaden, og det høyeste setter [[gc.blitzspule.recycling|returen]]. Spolene selv tar ingen lyn- eller brannskade.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Retur ved Tilintetgjøreren",
+    "short": "Med lynspoler gir Tilintetgjøreren tilbake en del av håndverksmaterialene, også offerprodukter fra EpicLoot.",
+    "body": "Du får tilbake ingrediensene fra oppskriftene, inkludert de fra oppgraderinger opp til høyeste normale kvalitet, forholdsmessig for stabler: {gc_blitzspule_rate1} med spole I, {gc_blitzspule_rate2} med I og II, {gc_blitzspule_rate3} med alle tre, rundet ned per sort over hele lasten. EpicLoot-gjenstander gir også tilbake en tilfeldig del på {gc_blitzspule_epicmin} til {gc_blitzspule_epicmax} av offerproduktene sine; spole II hever den nedre grensen til midten, ferdigheten [[valheim.skill.crafting|Håndverk]] til spilleren ved spaken gjør det forholdsmessig, og med alle tre spolene eller Håndverk 100 gjelder alltid maksimum. Returen havner i Tilintetgjøreren, det som ikke får plass, faller foran den, og spilleren ved spaken får en melding.\n\nIngen håndverksmaterialer kommer tilbake for oppskrifter som tar én av flere ingredienser (som Rå fisk), for oppgraderinger utover normal kvalitet, eller i verdener uten håndverkskostnader.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "$locale": "hr",
+  "gc.about": {
+    "title": "GC modovi",
+    "short": "Modovi Gorduan zajednice: tri paketa, svaka funkcija zaseban mod, sve se postavlja u izborniku GC Option.",
+    "body": "GC modovi su Valheim modovi Gorduan zajednice. Dolaze u tri paketa: **GC Server**, **GC Client** i **ValheimPlusPlus**. Svaka funkcija u njima je zaseban mali mod s [[gc.kern.stufe|nivoom]] od Vrlo Vanilla do GC; svaki se može pojedinačno [[gc.modswitch|isključiti]], a svi trebaju [[gc.kern|GC jezgru]].\n\nSve se postavlja u izborniku [[gc.option]]. Modovi su besplatni i pod MIT licencom: svatko ih smije koristiti, mijenjati i ponovno objaviti.",
+    "aliases": [
+      "GC modovi",
+      "GC mod",
+      "Gorduan zajednica"
+    ],
+    "see": [
+      "gc.option",
+      "gc.kern"
+    ]
+  },
+  "gc.option": {
+    "title": "GC Option",
+    "short": "Zajednički izbornik postavki svih GC modova, s gumbom u izborniku pauze i u glavnom izborniku.",
+    "body": "Gumb „GC Option“ nalaziš u izborniku pauze i u glavnom izborniku odmah ispod „Postavke“; po želji izbornik otvara i [[gc.kern.menukey|vlastita tipka]]. Kartica **Postavke** prikazuje GC modove poredane po [[gc.kern.stufe|nivoima]], a ispod njih postavke svih ostalih modova, dok polje za pretragu filtrira po imenu, opisu i modu. U karticama **Modovi** i **Profili** [[gc.modswitch|isključuješ modove]].\n\nBez kvačice kod „Prikaži pravila poslužitelja“ vidiš samo svoje postavke; s kvačicom vidiš i [[gc.serverrules|pravila poslužitelja]]. Promjene vrijede odmah, neki modovi ih preuzimaju tek nakon ponovnog pokretanja; sve vrijednosti nalaze se i u `BepInEx/config`.",
+    "aliases": [
+      "GC Option"
+    ],
+    "see": [
+      "gc.serverrules",
+      "gc.modswitch"
+    ]
+  },
+  "gc.serverrules": {
+    "title": "Pravila poslužitelja",
+    "short": "Postavke koje poslužitelj zadaje svima: uvijek vrijedi njegova vrijednost, a mijenjati ih smiju samo admini.",
+    "body": "Pravilo poslužitelja jednako je za sve igrače. Poslužitelj šalje svoju vrijednost svakome tko se spoji, a dok tamo igraš, ona zamjenjuje vrijednost iz tvoje vlastite konfiguracije. U izborniku [[gc.option]] pravila poslužitelja pojavljuju se tek s kvačicom kod „Prikaži pravila poslužitelja“; u svijetu ih smije mijenjati samo admin poslužitelja, i to samo ako poslužitelj ima mod.\n\nU svijetu koji sam hostaš smiješ ih mijenjati. U glavnom izborniku uređuješ vlastitu konfiguraciju, koja vrijedi čim sam hostaš svijet.",
+    "aliases": [
+      "pravila poslužitelja",
+      "pravilo poslužitelja"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.modswitch": {
+    "title": "Isključivanje modova",
+    "short": "Svaki mod može se zasebno isključiti: u kartici „Modovi“ u GC Option, na poslužitelju preko datoteke aus.txt.",
+    "body": "U kartici **Modovi** izbornika [[gc.option]] svaki instalirani mod ima kvačicu; makneš li je, više se ne učitava nakon sljedećeg ponovnog pokretanja preko r2modman. Modovi koji trebaju isključeni mod isključuju se s njim, a što izbornik sam treba, npr. [[gc.kern|GC jezgra]], uvijek ostaje uključeno.\n\nPopis se nalazi u `BepInEx/config/GC_Kern/aus.txt`, jedan GUID po retku; na poslužitelju modove tamo upisuješ ručno. Za prebacivanje treba predučitavač GC_ModSchalter u `BepInEx/patchers`; bez njega su kvačice zaključane. Pod **Profili** pamtiš koji su modovi isključeni i kasnije ponovno učitavaš takve kombinacije.",
+    "aliases": [
+      "profil moda",
+      "profili modova"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.kern": {
+    "title": "GC jezgra",
+    "short": "Zajednička osnova svih GC modova: izbornik GC Option, tekstovi, nivo poslužitelja i usporedba modova.",
+    "body": "GC jezgra (GC_Kern) dolazi uz svaki paket, a svaki [[gc.about|GC mod]] treba je; ona sama treba Jötunn i [[deeptip.about|DeepTip]]. Donosi izbornik [[gc.option]], tekstove svih GC modova na njemačkom i engleskom te [[gc.modswitch|isključivanje pojedinih modova]], a objašnjenja svakog moda prijavljuje kod DeepTipa.\n\nNjezine vlastite postavke su [[gc.kern.stufe|nivo za modove igrača]], [[gc.kern.bossscale|napredak bossova]], [[gc.kern.modcheck|usporedba modova]] i [[gc.kern.menukey|tipka za GC Option]]. Nalaziš ih u odjeljku „GC jezgra“ ispod nivoa.",
+    "aliases": [
+      "GC jezgra",
+      "GC_Kern"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.kern.stufe": {
+    "title": "Nivo",
+    "short": "Svaki GC mod ima nivo od 1 Vrlo Vanilla do 5 GC; poslužitelj određuje do kojeg nivoa modovi igrača djeluju.",
+    "body": "Nivoi se zovu 1 **Vrlo Vanilla**, 2 **Vanilla**, 3 **Vanilla+**, 4 **GC lagano** i 5 **GC**; govore koliko se mod udaljava od normalne igre i uređuju izbornik [[gc.option]].\n\nGC modovi koji rade kod igrača isključuju se na poslužitelju ako je njihov nivo iznad njegove granice; u njihovu retku tada piše „Isključeno na ovom poslužitelju“. Granica „Nivo za modove igrača“ je [[gc.serverrules|pravilo poslužitelja]], postavljena na {gc_kern_stufe}; 0 znači automatski, dakle najviši nivo GC modova na poslužitelju. Nivo 1 uvijek radi, kao i svaki mod sa serverskim dijelom koji poslužitelj sam ima, a poslužitelj bez [[gc.kern|GC jezgre]] ne postavlja granicu. Redak u izborniku pokazuje koji nivo trenutno vrijedi.",
+    "aliases": [
+      "Nivo za modove igrača",
+      "Vrlo Vanilla",
+      "GC lagano"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.bossscale": {
+    "title": "Napredak bossova",
+    "short": "Neprijatelji jačaju sa svakim pobijeđenim glavnim bossom; koliko, ovisi o pokrenutim modovima ili o fiksnoj vrijednosti.",
+    "body": "Za svakog od osam glavnih bossova od Eikthyra do Kalla Fimbulbringera kojeg si pobijedio neprijatelji i bossovi postaju jači za postotak, zbrojeno: jače udaraju tebe i tvoje pripitomljene životinje i primaju manje štete, kao da imaju više zdravlja. Računa se tvoj vlastiti napredak, uz World Advancement Progression ili Guilds_Progress njihovo stanje, inače stanje svijeta; to vrijedi u tvom vlastitom svijetu i na poslužiteljima s [[gc.kern|GC jezgrom]].\n\nAutomatika je {gc_kern_bossscale}: uzima najvišu kompenzaciju pokrenutih GC modova, uz EpicLoot najmanje 10 %, bez modova koji olakšavaju 0 % kao u Valheimu. Kad je isključena, vrijedi fiksna vrijednost, trenutno {gc_kern_bossscale_percent} po bossu; dok je uključena, ta vrijednost ostaje zaključana. Oboje je [[gc.serverrules|pravilo poslužitelja]], a redak u izborniku pokazuje što trenutno vrijedi.",
+    "aliases": [
+      "Napredak bossova"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.modcheck": {
+    "title": "Usporedba modova",
+    "short": "Pri spajanju uspoređuje tvoje modove s modovima poslužitelja i pokazuje što ti nedostaje ili se razlikuje.",
+    "body": "Poslužitelj s [[gc.kern|GC jezgrom]] pri spajanju šalje svoj popis modova. Ako spajanje ne uspije, glavni izbornik prikazuje prozor s modovima koji ti nedostaju, onima s drugom verzijom i onima koji rade samo kod tebe (obično bezopasno); gumb kopira popis, npr. za Discord. Ako ti nakon pridruživanja nedostaju modovi poslužitelja, prozor se pojavljuje jednom po sesiji, a u igri ga otvara konzolna naredba `modcheck`.\n\nOba prikaza mogu se zasebno isključiti; usporedba vrijedi samo za tebe i trenutno je {gc_kern_modcheck}. Ako ju je poslužitelj isključio, nema prozora.",
+    "aliases": [
+      "Usporedba modova",
+      "Provjera modova"
+    ],
+    "see": [
+      "gc.modswitch"
+    ]
+  },
+  "gc.kern.menukey": {
+    "title": "Tipka za GC Option",
+    "short": "Vlastita tipka otvara i zatvara izbornik GC Option; bez dodjele radi samo gumb.",
+    "body": "Za dodjelu klikni vrijednost u izborniku [[gc.option]] i pritisni željenu tipku, i zajedno sa Shiftom, Ctrlom ili Altom, ili jednu od tipki miša 3 do 7; desni klik uklanja dodjelu, Esc prekida. Tipka radi u glavnom izborniku i u igri, ali ne u chatu, konzoli ili drugim tekstualnim poljima. U igri za jednog igrača igra se zaustavlja dok je izbornik otvoren. Dodjela vrijedi samo za tebe.",
+    "aliases": [
+      "Tipka za GC Option"
+    ]
+  }
+}

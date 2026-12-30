@@ -1,0 +1,12 @@
+# texte.Slovak.yml - Slovak. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+gck_mod_palisaden: "Veľké palisády"
+gcpa_wall: "Veľká palisáda (Guľatina drevo)"
+gcpa_wall_desc: "Dvakrát vyššia a širšia ako palisáda a štyrikrát odolnejšia."
+gcpa_gate: "Veľká brána (Guľatina drevo)"
+gcpa_gate_desc: "Dvakrát vyššia a širšia ako drevená brána a štyrikrát odolnejšia. Samostatne alebo ako pár."
+gcpa_t_enabled_name: "Palisády a brány z Guľatina drevo"
+gcpa_t_enabled_desc: "Veľká palisáda (12 Guľatina drevo, 4000 životnosť, 4 m široká, takmer 7 m vysoká), veľká brána (36 Guľatina drevo, 1600), polovičná palisáda (6 Guľatina drevo, 2000) a brána (18 Guľatina drevo, 800) sa dajú postaviť kladivom pri pracovnom stole. Vypnuté: už sa nedajú stavať, postavené diely zostanú."
+gcpa_wall_half: "Polovičná palisáda (Guľatina drevo)"
+gcpa_wall_half_desc: "Polovičná na výšku aj šírku oproti veľkej palisáde, rovnako tmavá. Zmestí sa nad bránu (Guľatina drevo)."
+gcpa_gate_dark: "Brána (Guľatina drevo)"
+gcpa_gate_dark_desc: "Taká široká ako drevená brána, taká vysoká ako polovičná palisáda. S polovičnou palisádou nad ňou taká vysoká ako veľká stena."

@@ -1,0 +1,66 @@
+{
+  "$locale": "fi",
+  "gc.seelenstein": {
+    "title": "Sielukivi",
+    "short": "Ottaa kesytetyn eläimen sisäänsä ja kutsuu sen sinne, minne katsot; kuuluu ikuisesti tälle eläimelle.",
+    "body": "Sielukiven valmistat [[valheim.station.magetable|Galdr-pöydällä]]: [[valheim.biome.mistlands|Usvamaiden]] mustaytimestä ja jalostetusta eitristä sekä yhdestä aiempien biomien pomoesineestä (kova sarvi, suoavain, toivomusluu, lohikäärmeen kyynel, revitty henki). Kädessä pidettynä vasen hiiren painike vangitsee [[valheim.tame.taming|kesytetyn]] eläimen enintään {gc_seelenstein_capturerange} päästä; siitä lähtien [[gc.seelenstein.binding|kivi kuuluu ikuisesti tälle eläimelle]].\n\nKun eläin on kivessä, vasen hiiren painike kutsuu sen sinne, minne katsot, enintään {gc_seelenstein_summonrange} päähän. Jos katsot vihollista, eläin ilmestyy sen viereen ja hyökkää heti, muuten se seuraa sinua. Vasen painike eläimeen tai oikea hiiren painike (enintään {gc_seelenstein_recallrange}) kutsuu sen takaisin. Kivessä sen aika pysähtyy: se ei näänny nälkään, ei kasva ja pysyy tiineenä entisellään. Jos kivessä on eläin, sen voi viedä portaalien läpi.\n\nJos eläin kuolee, [[gc.seelenstein.return|sen sielu palaa kiveen]]. Modi on osa GC Serveriä: palvelin ja kaikki pelaajat tarvitsevat sitä.",
+    "aliases": [
+      "Sielukivi",
+      "Sielukivet"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Sidos yhteen eläimeen",
+    "short": "Sielukivi ottaa vain ensimmäiseksi ottamansa eläimen, ja eläin kuuluu vain yhteen kiveen.",
+    "body": "Ensimmäinen eläin, jonka tyhjä [[gc.seelenstein|sielukivi]] ottaa sisäänsä, sitoo sen ikuisesti: siitä lähtien kivi ottaa vain tuon eläimen, eikä eläintä voi vangita millään muulla kivellä. Villejä eläimiä, eläimiä joilla joku ratsastaa ja toisen suojeluskiven alueella olevia eläimiä ei voi vangita. Kivessä säilyy kaikki eläimestä: taso, tähdet, koko, nimi, satula sekä jalostuksen ja kokemuksen arvot; hihna irtoaa.\n\nKivi ja eläin jakavat saman kohtalon: jos kivi tuhotaan tai uhrataan, eläin kuolee, olipa se missä tahansa. Jos teurastat eläimen teurastusveitsellä, kivi murenee. Mikä tahansa muu kuolema lähettää [[gc.seelenstein.return|sielun takaisin kiveen]]."
+  },
+  "gc.seelenstein.return": {
+    "title": "Sielun paluu",
+    "short": "Jos sielukiven eläin kuolee, sielu palaa ja lepää kiven tason mukaan 10, 8, 6 tai 5 minuuttia.",
+    "body": "Jos kutsuttu eläin kuolee, se ei pudota saalista eikä satulaa: sielu palaa [[gc.seelenstein|sielukiveen]], vaikka kivi olisi arkussa. Siellä se lepää, [[valheim.item.quality|tason]] 1 kivessä {gc_seelenstein_rest1}, tason 2 kivessä {gc_seelenstein_rest2}, tason 3 kivessä {gc_seelenstein_rest3} ja tason 4 kivessä {gc_seelenstein_rest4} maailman aikaa. Sielun lepoaikaa lyhentävä lumous lyhentää tätä jopa 80 %, mutta ei koskaan alle 60 sekunnin. Sen jälkeen kivi kutsuu eläimen uudelleen täysissä elämissä, sellaisena kuin se oli viimeksi kutsuttaessa; sen jälkeen opittu on menetetty. Parannat kiveä Galdr-pöydällä riimupöydän (taso 2) ja hiipumattomien kynttilöiden (tasot 3 ja 4) avulla."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Sielukivi",
+    "short": "Palvelimen sääntö: sielukiviä voi valmistaa ja käyttää.",
+    "body": "Tämän [[gc.serverrules|palvelimen säännön]] arvo on {gc_seelenstein_enabled}. Jos se on pois päältä, [[gc.seelenstein|sielukiviä]] ei voi valmistaa eikä käyttää; eläimet pysyvät kivissään ja kutsutut eläimet pysyvät paikoillaan."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Lepoaika, taso 1",
+    "short": "Palvelimen sääntö: näin kauan sielu lepää kuoleman jälkeen tason 1 kivessä.",
+    "body": "Tällä hetkellä {gc_seelenstein_rest1}. Näin kauan kuolleen eläimen [[gc.seelenstein.return|sielu lepää]] tason 1 [[gc.seelenstein|sielukivessä]], ennen kuin sen voi kutsua uudelleen. Asetus on [[gc.serverrules|palvelimen sääntö]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Lepoaika, taso 2",
+    "short": "Palvelimen sääntö: lepoaika kuoleman jälkeen tason 2 kivessä (riimupöytä).",
+    "body": "Tällä hetkellä {gc_seelenstein_rest2}. Näin kauan [[gc.seelenstein.return|sielu lepää]] tason 2 [[gc.seelenstein|sielukivessä]], joka on parannettu Galdr-pöydällä riimupöydän avulla. Asetus on [[gc.serverrules|palvelimen sääntö]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Lepoaika, taso 3",
+    "short": "Palvelimen sääntö: lepoaika kuoleman jälkeen tason 3 kivessä (hiipumattomat kynttilät).",
+    "body": "Tällä hetkellä {gc_seelenstein_rest3}. Näin kauan [[gc.seelenstein.return|sielu lepää]] tason 3 [[gc.seelenstein|sielukivessä]], joka on parannettu Galdr-pöydällä hiipumattomien kynttilöiden avulla. Asetus on [[gc.serverrules|palvelimen sääntö]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Vangitsemisetäisyys",
+    "short": "Palvelimen sääntö: näin kaukana eläin saa olla, jotta sen voi vangita tai kutsua takaisin vasemmalla painikkeella.",
+    "body": "Tällä hetkellä {gc_seelenstein_capturerange}. Näin kauas asti vasen painike [[gc.seelenstein|sielukivellä]] vangitsee eläimen, jota katsot, tai kutsuu kiven eläimen takaisin. Asetus on [[gc.serverrules|palvelimen sääntö]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Kutsuetäisyys",
+    "short": "Palvelimen sääntö: sielukivi kutsuu eläimen näin kauas sinne, minne katsot.",
+    "body": "Tällä hetkellä {gc_seelenstein_summonrange}. Näin kauas asti [[gc.seelenstein|sielukiven]] eläin ilmestyy sinne, minne katsot; vihollisen kohdalle kutsuttuna se hyökkää heti. Asetus on [[gc.serverrules|palvelimen sääntö]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Paluukutsun etäisyys",
+    "short": "Palvelimen sääntö: oikea hiiren painike kutsuu sielukiven eläimen takaisin näin kaukaa.",
+    "body": "Tällä hetkellä {gc_seelenstein_recallrange}. Näin kauas asti oikea hiiren painike kutsuu [[gc.seelenstein|sielukiven]] eläimen takaisin, vaikket katsoisi sitä. Asetus on [[gc.serverrules|palvelimen sääntö]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "Lepoaika, taso 4",
+    "short": "Palvelimen sääntö: lepoaika kuoleman jälkeen tason 4 kivessä.",
+    "body": "Tällä hetkellä {gc_seelenstein_rest4}. Näin kauan [[gc.seelenstein.return|sielu lepää]] tason 4 [[gc.seelenstein|sielukivessä]], lumouksella ei koskaan alle 60 sekuntia. Asetus on [[gc.serverrules|palvelimen sääntö]]."
+  }
+}

@@ -33,6 +33,9 @@
   <Folder Name="/Mods/Portalnamen/">
     <Project Path="Mods/Portalnamen/GC_Portalnamen.csproj" />
   </Folder>
+  <Folder Name="/Mods/Seelenstein/">
+    <Project Path="Mods/Seelenstein/GC_Seelenstein.csproj" />
+  </Folder>
   <Folder Name="/Mods/Spitzhacke/">
     <Project Path="Mods/Spitzhacke/GC_Spitzhacke.csproj" />
   </Folder>

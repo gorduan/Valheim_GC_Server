@@ -1,0 +1,16 @@
+{
+  "$locale": "cs",
+  "gc.parade": {
+    "title": "Odražení se zpětným hodem",
+    "short": "Dokonalé odražení hodí šípy, šipky a pevné střely, například kameny, zpět na vrhače.",
+    "body": "Když [[valheim.combat.parry|odrazíš]] střelu a [[valheim.combat.block|blokování]] vydrží, vyletí od tebe nová střela tam, kde vrhač v tu chvíli stál. Nenavádí se: kdo uhne, není zasažen. Zpět letí šípy a šipky, také ohnivé, jedovaté a mrazové šípy (lze nastavit), a pevné střely, které způsobují jen fyzické poškození, například kameny a balvany; ohnivé koule a jiná magie nikdy.\n\nMod je součástí GC Server ([[gc.kern.stufe|úroveň]] 4 „GC lehká“) a potřebují ho server i všichni hráči. Dokud běží, počítá se s 2 % za bosse do automatiky [[gc.kern.bossscale|postupu bossů]].",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "Odražení hází střely zpět",
+    "short": "Pravidlo serveru: dokonalá odražení hází střely zpět. Vypnuto: odražení fungují jako ve Valheimu.",
+    "body": "Toto [[gc.serverrules|pravidlo serveru]] je {gc_parade_deflect}; jak vracení střel funguje, vysvětluje [[gc.parade]]. Hodnoty níže určuje rovněž server:\n\n- I šípy a šipky: {gc_parade_deflect_arrows}. Zapnuto: vždy letí zpět, včetně ohnivých, jedovatých a mrazových šípů; vypnuto: počítají se jako každá jiná střela.\n- Násobitel původního poškození střely: {gc_parade_deflect_damage}"
+  }
+}

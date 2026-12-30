@@ -1,0 +1,60 @@
+{
+  "$locale": "ko",
+  "gc.walkuerentransport": {
+    "title": "발키리 수송 (모드)",
+    "short": "GC 모드: 발키리가 짐을 실은 수레를 공중으로 옮겨 줍니다. 포탈을 통과할 수 없는 화물도 가능합니다.",
+    "body": "수레 옆에서 [[gc.walkuerentransport.whistle|발키리 호루라기]]를 불면 발키리가 수레를 [[gc.walkuerentransport.pickup|가져가고]], 다음에 호루라기를 불면 수레를 내가 서 있는 곳으로 [[gc.walkuerentransport.delivery|불러옵니다]]. 그 사이에는 [[gc.walkuerentransport.courier_raid|습격]]이 있고, 원하면 [[gc.walkuerentransport.courier_easter|이스터 에그]]도 있습니다.\n\n발키리 호루라기가 동물 호루라기의 하나이므로 이 모드에는 [[gc.tiere|GC_Tiere]]가 필요합니다. 모든 값은 [[gc.serverrules|서버 규칙]]입니다. [[gc.kern.stufe|레벨]] 5 “GC”.",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "발키리 수송",
+    "short": "짐을 실은 수레 옆에서 발키리 호루라기를 불면 발키리가 수레를 가져가고, 다음에 불면 수레를 내게 불러옵니다. 현재 {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|수거]]: 수레에 록스 고기 {gc_walkuerentransport_courier_meat}개와 이미르의 살점 {gc_walkuerentransport_courier_ymir}개가 들어 있고, 수레에서 1 m 이내에서 호루라기를 불어야 합니다.\n- 수거 지점의 [[gc.walkuerentransport.courier_raid|습격]]: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|배달]]: 다음에 호루라기를 불면 내가 야외 어디에 서 있든 그곳에 수레를 내려놓습니다.\n\n이렇게 하면 포탈을 통과할 수 없는 화물([[valheim.item.noteleport]])도 옮길 수 있습니다. 플레이어마다 공중에 수레를 하나만 띄울 수 있으며, 수레를 부를 수 있는 사람은 보낸 사람뿐입니다. 꺼짐: 수송이 이루어지지 않으며 발키리 호루라기도 더 이상 제작할 수 없습니다.",
+    "aliases": [
+      "발키리 수송"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "발키리 호루라기",
+    "short": "동물 호루라기 네 가지 중 세 번째(흑철 + 뇌석, 대장간)로, 수레를 위한 발키리도 부릅니다.",
+    "body": "동물에게는 [[gc.tiere.whistle|동물 호루라기]]처럼 작동하며(명령 대기 시간 −35 %, 불면 속도 +18 %), 추가로 명령에 따르는 동물은 5초 동안 [[valheim.damage.lightning|번개 피해]]를 5 % 더 주고 일반 피해는 5 % 덜 줍니다. 짐을 실은 수레에서 1 m 이내이거나 수레가 공중에 있을 때 불면 동물 대신 발키리를 부릅니다([[gc.walkuerentransport.courier]]). 이때 호루라기는 부서지지 않으며, 발키리 수송이 켜져 있는 동안에만 제작할 수 있습니다.",
+    "aliases": [
+      "발키리 호루라기"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "수거",
+    "short": "록스 고기와 이미르의 살점이 든 수레에서 1 m 이내에서 호루라기를 불면 발키리가 수레를 가져갑니다.",
+    "body": "수레에는 록스 고기 {gc_walkuerentransport_courier_meat}개와 이미르의 살점 {gc_walkuerentransport_courier_ymir}개가 있어야 합니다. 발키리는 이 둘을 삯으로 가져가고, 나머지 화물은 나중에 도착합니다. 수레를 끌고 있거나 열려 있으면 안 되고, 위에 앉은 사람이 없어야 하며, 다른 사람의 보호 구역에서는 작동하지 않습니다. 잠시 어두워지며 뇌우가 일고, 3초 뒤 번개가 수레에 내리쳐 피해를 줍니다. 호루라기를 분 뒤에는 자리를 피하세요. 발키리가 다른 수레를 가지러 가는 중이면 내 수레는 줄을 서서 기다립니다.\n\n그 뒤 수거 지점에서 [[gc.walkuerentransport.courier_raid|습격]]이 시작되며, 습격이 끝나야만 수레를 [[gc.walkuerentransport.delivery|배달]]시킬 수 있습니다.",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "배달",
+    "short": "발키리 호루라기를 다음에 불면 수레를 부릅니다. 수레가 하늘에서 떨어져 산산조각 나고 화물이 바닥에 흩어집니다.",
+    "body": "던전을 제외한 야외 어디서든 가능하며, 수거 후의 [[gc.walkuerentransport.courier_raid|습격]]이 끝난 뒤에만 쓸 수 있습니다. 호루라기를 불면 바닥에 표시가 나타나고, 3초 뒤 번개가 내리친 다음 바로 그 자리에 수레가 떨어집니다. 충돌은 수레 무게만큼의 [[valheim.damage.blunt|타격 피해]]를 주며, 방어력, [[valheim.combat.block|가드]], 회피로 줄일 수 있습니다. 그러니 호루라기를 분 뒤에는 자리를 피하세요. 길들인 동물과 건물은 피해를 입지 않으며, 록스 고기와 이미르의 살점은 발키리가 가져갑니다.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "수거 후 습격",
+    "short": "수거 후 수레가 있던 곳에서 지금 가능한 습격이 시작되며, 건물이 없어도 시작됩니다. 현재 {gc_walkuerentransport_courier_raid}.",
+    "body": "어떤 습격이 가능한지는 Valheim이 쓰러뜨린 보스와 바이옴에 따라 정합니다. Valheim은 한 번에 습격 하나만 알고 있습니다. 이미 습격이 진행 중이면 이 습격은 최대 10분 기다리고, 수레 곁에 아무도 남아 있지 않으면 취소됩니다. 습격이 끝나야만 수레를 [[gc.walkuerentransport.delivery|배달]]할 수 있습니다. [[gc.walkuerentransport.courier_easter|이스터 에그]]가 있으면 전투 닭이 나옵니다. 꺼짐: 습격이 없고 화물이 즉시 풀려납니다."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "이스터 에그",
+    "short": "수거할 때 과하게 연출된 소동: 수호자, 발키리 대신 갈매기, 전투 닭. 현재 {gc_walkuerentransport_courier_easter}.",
+    "body": "소음, 번개, 지진, 하늘의 불꽃이 어우러진 장면이 여덟 개 나옵니다. 위험해 보이지만 피해를 주는 것은 평소처럼 번개 한 번뿐입니다. 그다음 보스 체력 바를 가진 수호자 셋이 일어납니다. 회색 난쟁이, 회색 난쟁이 투사, 회색 난쟁이 주술사이며, 별 두 개에 체력과 피해가 두 배입니다. 셋이 모두 쓰러져야 갈매기가 수레를 가져가며, 그 뒤의 습격은 멧돼지처럼 들이받는 전투 닭으로 이루어집니다. 전투 닭은 플레이어만 공격하고 드롭 아이템을 남기지 않습니다. 배달은 그대로입니다.",
+    "aliases": [
+      "전투 닭"
+    ]
+  }
+}

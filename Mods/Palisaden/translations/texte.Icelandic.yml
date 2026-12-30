@@ -1,0 +1,12 @@
+# texte.Icelandic.yml - Icelandic. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+gck_mod_palisaden: "Stórir viðartrumbaveggir"
+gcpa_wall: "Stór viðartrumbaveggur úr kjarnaviði"
+gcpa_wall_desc: "Tvöfalt hærri og breiðari en viðartrumbaveggurinn og fjórum sinnum sterkari."
+gcpa_gate: "Stórt hlið úr kjarnaviði"
+gcpa_gate_desc: "Tvöfalt hærra og breiðara en viðarhliðið og fjórum sinnum sterkara. Eitt og sér eða sem par."
+gcpa_t_enabled_name: "Viðartrumbaveggir og hlið úr kjarnaviði"
+gcpa_t_enabled_desc: "Stór viðartrumbaveggur úr kjarnaviði (12 kjarnaviður, 4000 ending, 4 m breiður, tæpir 7 m hár), stórt hlið úr kjarnaviði (36 kjarnaviður, 1600), hálfur viðartrumbaveggur úr kjarnaviði (6 kjarnaviður, 2000) og hlið úr kjarnaviði (18 kjarnaviður, 800) er hægt að byggja með hamrinum við vinnustöð. Slökkt: ekki lengur hægt að byggja, byggðir hlutir standa áfram."
+gcpa_wall_half: "Hálfur viðartrumbaveggur úr kjarnaviði"
+gcpa_wall_half_desc: "Hálfu lægri og mjórri en stóri viðartrumbaveggurinn, jafn dökkur. Passar ofan á hlið úr kjarnaviði."
+gcpa_gate_dark: "Hlið úr kjarnaviði"
+gcpa_gate_dark_desc: "Jafn breitt og viðarhliðið, jafn hátt og hálfi viðartrumbaveggurinn. Með hálfan viðartrumbavegg ofan á jafn hátt og stóri veggurinn."

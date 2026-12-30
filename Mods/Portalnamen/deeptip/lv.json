@@ -1,0 +1,22 @@
+{
+  "$locale": "lv",
+  "gc.portalnamen": {
+    "title": "Vārteju nosaukumi",
+    "short": "Pārsaucot vārteju, blakus parādās saglabāto nosaukumu saraksts; klikšķis pārsauc vārteju.",
+    "body": "Kad tu atver vārtejas pārsaukšanas dialogu, ekrāna labajā malā parādās saraksts: augšā tavi paša nosaukumi, zem tiem servera saraksts, ja serverī ir šī modifikācija. Klikšķis uz nosaukuma uzreiz pārsauc vārteju, “+ Saglabāt nosaukumu no lauka” paturēs tevis ierakstīto nosaukumu, un “×” dzēš ierakstu. Tā kā vārtejas ar vienādu nosaukumu ir savienotas savā starpā, šādi tu vienmēr trāpi nosaukumam precīzi.\n\nTavs paša saraksts paliek tikai tavā datorā; servera saraksts visiem ir vienāds, un to, kas drīkst to rediģēt, nosaka [[gc.serverrules|servera noteikums]]. Modifikācija pieder pie GC Server ([[gc.kern.stufe|pakāpe]] 1 “Very vanilla”).",
+    "aliases": [
+      "vārteju nosaukumi"
+    ],
+    "see": [
+      "gc.portalnamen.portalnames"
+    ]
+  },
+  "gc.portalnamen.portalnames": {
+    "title": "Vārteju nosaukumu ieslēgšana un atslēgšana",
+    "short": "Divi slēdži: tavs paša nosaukumu saraksts pārsaucot un kopīgais servera saraksts.",
+    "body": "“Vārteju nosaukumu saraksts” attiecas tikai uz tevi un parāda sarakstu blakus dialogam. Ja “Klikšķis pārsauc uzreiz” ir atslēgts (pašlaik {gc_portalnamen_portalnames_click}), klikšķis nosaukumu tikai ieraksta ievades laukā; tavi nosaukumi tiek glabāti `BepInEx/config/gorduan.gc_client.portalnames.txt`.\n\n“Vārteju nosaukumu servera saraksts” ir [[gc.serverrules|servera noteikums]]: tas visiem spēlētājiem dod vienu un to pašu sarakstu ar līdz 200 nosaukumiem, kas serverī tiek glabāts katrai pasaulei atsevišķi. Zem tā redzams, kas to drīkst rediģēt, tikai administratori vai visi; skatīt un izmantot to vienmēr var visi.",
+    "see": [
+      "gc.portalnamen"
+    ]
+  }
+}

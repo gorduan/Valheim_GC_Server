@@ -1,0 +1,16 @@
+{
+  "$locale": "pt-br",
+  "gc.parade": {
+    "title": "Aparo com deflexão",
+    "short": "Um aparo perfeito devolve flechas, virotes e projéteis sólidos, como pedras, de volta a quem os lançou.",
+    "body": "Se você [[valheim.combat.parry|apara]] um projétil e o [[valheim.combat.block|bloqueio]] resiste, um novo projétil voa de você até onde o lançador estava naquele momento. Ele não persegue: quem se esquivar não é atingido. Flechas e virotes voltam, inclusive flechas de fogo, veneno e gelo (ajustável), assim como projéteis sólidos que causam apenas dano físico, como pedras e rochas; bolas de fogo e outras magias nunca.\n\nO mod faz parte do GC Server ([[gc.kern.stufe|nível]] 4 “GC leve”), e o servidor e todos os jogadores precisam dele. Enquanto está ativo, ele conta com 2% por chefe para o modo automático da [[gc.kern.bossscale|progressão dos chefes]].",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "O aparo devolve projéteis",
+    "short": "Regra do servidor: aparos perfeitos devolvem projéteis. Desligado: os aparos funcionam como em Valheim.",
+    "body": "Esta [[gc.serverrules|regra do servidor]] está {gc_parade_deflect}; como a deflexão funciona é explicado em [[gc.parade]]. Os valores abaixo também são definidos pelo servidor:\n\n- Flechas e virotes também: {gc_parade_deflect_arrows}. Ligado, eles sempre voltam, inclusive flechas de fogo, veneno e gelo; desligado, contam como qualquer outro projétil.\n- Fator sobre o dano original do projétil: {gc_parade_deflect_damage}"
+  }
+}

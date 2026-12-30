@@ -1,0 +1,64 @@
+{
+  "$locale": "fr",
+  "gc.outfit": {
+    "title": "Tenue",
+    "short": "Portez l'apparence d'un autre équipement : le personnage montre la tenue, mais valeurs et attaques restent celles des vraies pièces.",
+    "body": "À la [[gc.outfit.wardrobe|penderie]], vous placez armures et armes dans votre tenue. Si vous portez une pièce dont l'[[gc.outfit.slots|emplacement]] dans la tenue est occupé, votre personnage montre la pièce de la tenue ; les valeurs, les attaques et les effets restent ceux de la vraie pièce. Un emplacement vide montre la vraie pièce, un emplacement sans pièce portée ne montre rien, et vous pouvez [[gc.outfit.hide|masquer]] entièrement l'armure.\n\nLes pièces de la tenue ne sont pas dans votre inventaire : elles n'ajoutent pas au [[valheim.stat.carryweight|poids]], restent avec vous à votre mort et ne peuvent être changées qu'à la penderie. Tous les autres joueurs voient votre tenue, même sans le mod, car Valheim transmet l'apparence comme un équipement normal ; le mod fait partie de GC Server ([[gc.kern.stufe|niveau]] 1 « Très vanilla »).",
+    "aliases": [
+      "tenue"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit.enabled"
+    ]
+  },
+  "gc.outfit.enabled": {
+    "title": "Tenues et penderie",
+    "short": "Règle du serveur pour les tenues. Désactivé : tout le monde voit l'équipement réel, et la penderie ne peut pas être construite.",
+    "body": "Cette [[gc.serverrules|règle du serveur]] est réglée sur {gc_outfit_enabled}. Lorsqu'elle est désactivée, tout le monde voit l'équipement réel, la [[gc.outfit.wardrobe|penderie]] disparaît du marteau, et sur une penderie existante, vous ne pouvez plus que retirer des pièces ; la fenêtre s'appelle alors « Tenue (désactivée sur ce serveur) ». Votre [[gc.outfit|tenue]] reste enregistrée et s'affiche de nouveau dès que la règle est activée.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.wardrobe": {
+    "title": "Penderie",
+    "short": "Meuble où vous changez votre tenue ; construit au marteau, à la table de fabrication, avec 10 bois précieux et 10 clous en bronze.",
+    "body": "Vous la construisez avec le marteau, dans Meuble, à la [[valheim.station.workbench|table de fabrication]]. E sur la penderie ouvre ses portes et votre inventaire ; là où se trouverait un coffre, vous voyez les 18 [[gc.outfit.slots|emplacements]] de votre tenue dans trois tableaux : armure, armes à une main, armes à deux mains et à distance. Le glisser-déposer fonctionne comme avec un coffre, Maj+clic déplace une pièce vers son emplacement ou de nouveau dans l'inventaire, et une pièce qui s'y trouvait déjà est échangée avec elle. L'œil à côté d'un emplacement ou un clic droit dessus [[gc.outfit.hide|le masque]].\n\nLa penderie elle-même ne contient rien, elle ne s'ouvre pas dans la zone d'une balise appartenant à quelqu'un d'autre, et si vous vous éloignez de plus de 4 m, la fenêtre se ferme. Vous pouvez faire glisser le panneau de la penderie par son bord et il y reste ; un double-clic sur le bord le replace à côté de l'inventaire.",
+    "aliases": [
+      "penderie"
+    ],
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.slots": {
+    "title": "Emplacements de la tenue",
+    "short": "18 emplacements : six pour les pièces d'armure, du casque à la ceinture, douze pour les types d'armes. Pas d'outils.",
+    "body": "Les six emplacements d'armure n'acceptent que des pièces de leur type. Les douze emplacements d'armes représentent l'épée, la hache, la massue, le couteau, la lance, l'arme d'hast (atgeir), l'épée à deux mains, la hache à deux mains, la massue à deux mains, l'arc, l'arbalète et le bâton ; n'importe quelle arme y entre, et elle s'affiche dès que vous tenez une arme de ce type. Ainsi, une épée dans votre main peut ressembler à une hache.\n\nLes outils comme la pioche, le cultivateur ou la canne à pêche n'ont pas d'emplacement, et la torche reste toujours réelle.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.hide": {
+    "title": "Masquer des pièces",
+    "short": "L'œil à côté d'un emplacement de la penderie masque la pièce : votre personnage n'y montre rien.",
+    "body": "Cela fonctionne pour chaque emplacement : pour l'armure, votre personnage n'y montre rien, pour les armes, une arme de ce type est invisible dans votre main et dans votre dos. Un clic droit sur l'emplacement fait la même chose. Tant qu'une pièce est masquée, l'œil est barré et la ligne est grise ; un second clic montre de nouveau la pièce. Les valeurs de la pièce portée restent, seule son apparence disparaît.",
+    "see": [
+      "gc.outfit.wardrobe"
+    ]
+  },
+  "gc.outfit.sets": {
+    "title": "Sets d'équipement",
+    "short": "Quatre sets à la penderie : armure, raccourcis, huit provisions et barre de laisses, changés d'un clic. Actuellement {gc_outfit_sets}.",
+    "body": "À la [[gc.outfit.wardrobe|penderie]], les onglets en haut sont **Style** (votre [[gc.outfit|tenue]], apparence seulement) et quatre **sets**. Vous en portez un : son onglet (vert) montre en direct ce que vous avez sur vous, et tout ce que vous y placez va directement chez vous, armures et armes sont enfilées aussitôt. Les autres restent dans la penderie. Le premier s'appelle d'abord « Quotidien », les autres « Set 2 » à « Set 4 ». Chaque set montre son **équipement** dans deux tableaux (armure : tête, torse, jambes, cape ; mains et accessoires : main droite et main gauche, ceinture, bibelot), en dessous les **raccourcis** pour armes, outils et provisions et les **provisions** (nourriture, potions et hydromels, munitions ; autant d'emplacements que votre barre de provisions, huit par rangée). Les raccourcis sont la première rangée d'inventaire de Valheim, les provisions sont votre [[gc.vorratsleiste|barre de provisions]]. Les emplacements vides montrent une image pâle de ce qui leur revient.\n\n**Équiper** échange : ce qui se trouve dans vos raccourcis et votre barre de provisions et ce que vous portez va dans votre set précédent, le set choisi prend les mêmes emplacements et est enfilé. Ce qui se trouve plus bas reste avec vous, tout comme ce qui n'a pas le droit d'aller dans le set à sa place. Avec la [[gc.tiere.leashbar|barre de laisses]], chaque set possède un troisième tableau avec ses cinq emplacements, pour laisses et sifflets seulement ; Équiper les échange avec la barre. Une laisse qui retient un animal n'entre dans aucun set et reste avec vous. S'il n'y a pas assez de place, rien ne se passe. **Renommer** donne un nom à un set, par exemple « Mêlée » ou « Mage ».\n\nLes sets appartiennent à votre personnage comme la tenue : chaque penderie les montre, ils ne pèsent rien et restent à votre mort. Matériaux, minerai et trophées n'y entrent jamais, sinon chaque penderie serait un entrepôt sans poids disponible à chaque autre penderie. Si la [[gc.serverrules|règle du serveur]] est désactivée, vous ne pouvez plus que vider les sets.",
+    "aliases": [
+      "set",
+      "sets",
+      "set d'équipement"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit"
+    ]
+  }
+}

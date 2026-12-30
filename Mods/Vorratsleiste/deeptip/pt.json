@@ -1,0 +1,34 @@
+{
+  "$locale": "pt",
+  "gc.vorratsleiste": {
+    "title": "Barra de provisões",
+    "short": "Por baixo do inventário, {gc_vorratsleiste_slots} espaços só para comida, poções, hidromeis e munições.",
+    "body": "No ecrã do inventário, por baixo dos espaços da tua mochila, está a linha **Provisões:** com {gc_vorratsleiste_slots} espaços (o servidor define de 1 a 64, oito por fila, para a mochila e o guarda-roupa por igual). Só entram comida, poções e hidromeis, flechas, virotes e iscas; não materiais, armaduras nem armas. Um clique direito come ou bebe como no inventário, e arcos e bestas tiram munições também daqui quando não há nenhuma adequada no inventário. A barra não tem teclas próprias: o que tem de ser rápido num combate pertence à barra rápida.\n\nA barra conta para o teu peso de carga e vai para a sepultura quando morres; quando a recolhes, tudo volta ao seu antigo espaço. As receitas não tiram nada da barra, para fabricar põe os ingredientes no inventário. No [[gc.outfit.wardrobe|guarda-roupa]], os [[gc.outfit.sets|conjuntos de equipamento]] trocam as suas provisões com esta barra. A mod faz parte do GC Server ([[gc.kern.stufe|nível]] 1), e o servidor e todos os jogadores precisam dela.\n\nPor baixo dos espaços há dois botões. **Encher** completa as pilhas da barra, primeiro a partir do baú aberto, depois de baús ao alcance, o mais próximo primeiro; os espaços vazios só são preenchidos a partir do baú aberto. **Guardar** coloca as provisões em pilhas correspondentes do baú aberto, depois em baús ao alcance que já tenham o objeto, e o resto no baú aberto. O alcance e a verificação de sentinela vêm do ValheimPlus (Encher como *Craft from Chest*, Guardar como *Auto Stack*, ver [[gc.stackfix|correção de empilhamento automático]]); sem ValheimPlus, só conta o baú aberto. Um baú que outra pessoa tenha aberto no momento fica de fora. Os [[gc.schloesser.itemlock|objetos bloqueados]] ficam onde estão, as pilhas com cadeado vermelho não recebem mais nada, e os [[gc.schloesser.chestlock|baús bloqueados]] nunca são tocados.",
+    "aliases": [
+      "provisões",
+      "barra de provisões"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Barra de provisões",
+    "short": "Regra do servidor: a barra de provisões aceita provisões. Desligado: só pode ser esvaziada.",
+    "body": "Esta [[gc.serverrules|regra do servidor]] está definida como {gc_vorratsleiste_enabled}. Quando está desligada, a [[gc.vorratsleiste|barra de provisões]] deixa de aceitar o que quer que seja e não fornece munições; o que está nela pode ser retirado.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Encher deixa um no baú",
+    "short": "Regra do servidor: Encher leva de cada baú, no máximo, tudo menos uma unidade de cada tipo.",
+    "body": "Atualmente {gc_vorratsleiste_keepone}. Ao encher a [[gc.vorratsleiste|barra de provisões]], fica uma unidade de cada tipo em cada baú, também no aberto. Assim o baú continua a saber o que lhe pertence, e Guardar e ordenar devolvem o tipo para lá. Os objetos bloqueados contam como essa unidade. A definição é uma [[gc.serverrules|regra do servidor]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Linhas de provisões visíveis",
+    "short": "Quantas linhas da barra de provisões o inventário mostra de uma vez; as restantes pela barra de deslocação.",
+    "body": "De momento {gc_vorratsleiste_visiblerows}. O inventário mostra este número de linhas da [[gc.vorratsleiste|barra de provisões]] de uma vez; chegas às outras com a barra de deslocação ao lado ou com a roda do rato. Se um baú aberto não coubesse de outra forma no ecrã, são mostradas menos, no mínimo uma linha. A definição só vale para ti."
+  }
+}

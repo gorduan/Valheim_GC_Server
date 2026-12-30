@@ -1,0 +1,64 @@
+{
+  "$locale": "pl",
+  "gc.outfit": {
+    "title": "Strój",
+    "short": "Noś wygląd innego wyposażenia: twoja postać pokazuje strój, a statystyki i ataki pozostają te prawdziwych elementów.",
+    "body": "Przy [[gc.outfit.wardrobe|garderobie]] wkładasz pancerz i broń do swojego stroju. Jeśli nosisz element, którego [[gc.outfit.slots|miejsce]] w stroju jest zajęte, twoja postać pokazuje element ze stroju; statystyki, ataki i efekty pozostają te prawdziwego elementu. Puste miejsce pokazuje prawdziwy element, miejsce bez noszonego elementu nie pokazuje nic, a pancerz możesz całkowicie [[gc.outfit.hide|ukryć]].\n\nElementy w stroju nie leżą w ekwipunku: nie wliczają się do [[valheim.stat.carryweight|ciężaru]], zostają przy tobie po śmierci i można je zmieniać tylko w garderobie. Wszyscy inni gracze widzą twój strój, nawet bez moda, ponieważ Valheim przesyła wygląd jak zwykłe wyposażenie; mod jest częścią GC Server ([[gc.kern.stufe|poziom]] 1 „Bardzo vanilla”).",
+    "aliases": [
+      "Strój"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit.enabled"
+    ]
+  },
+  "gc.outfit.enabled": {
+    "title": "Stroje i garderoba",
+    "short": "Reguła serwera dla strojów. Wył.: wszyscy widzą prawdziwe wyposażenie, a garderoby nie da się zbudować.",
+    "body": "Ta [[gc.serverrules|reguła serwera]] jest ustawiona na {gc_outfit_enabled}. Gdy jest wyłączona, wszyscy widzą prawdziwe wyposażenie, [[gc.outfit.wardrobe|garderoba]] znika z młota, a przy istniejącej garderobie możesz tylko wyjmować elementy; okno nazywa się wtedy „Strój (wył. na tym serwerze)”. Twój [[gc.outfit|strój]] pozostaje zapisany i pojawia się znowu, gdy tylko reguła zostanie włączona.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.wardrobe": {
+    "title": "Garderoba",
+    "short": "Mebel do zmiany stroju; budowany młotem przy warsztacie z 10 szlachetnego drewna i 10 gwoździ z brązu.",
+    "body": "Budujesz ją młotem w kategorii Meble przy [[valheim.station.workbench|warsztacie]]. E przy garderobie otwiera jej drzwi i twój ekwipunek; tam, gdzie zwykle stoi skrzynia, widzisz 18 [[gc.outfit.slots|miejsc]] swojego stroju w trzech tabelach: pancerz, broń jednoręczna oraz dwuręczna i dystansowa. Przeciąganie i odkładanie działa jak przy skrzyni, Shift+kliknięcie przenosi element na jego miejsce lub z powrotem do ekwipunku, a element, który już tam leżał, zamienia się z nim. Oko obok miejsca lub kliknięcie na nim prawym przyciskiem [[gc.outfit.hide|ukrywa je]].\n\nSama garderoba niczego nie przechowuje, nie otwiera się w zasięgu cudzego kamienia strażniczego, a jeśli oddalisz się o więcej niż 4 m, okno się zamyka. Panel garderoby można przeciągnąć za krawędź i zostaje tam, gdzie go zostawisz; dwukrotne kliknięcie krawędzi ustawia go z powrotem obok ekwipunku.",
+    "aliases": [
+      "Garderoba"
+    ],
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.slots": {
+    "title": "Miejsca stroju",
+    "short": "18 miejsc: sześć na elementy pancerza od hełmu po pas, dwanaście na rodzaje broni. Narzędzia nie wchodzą.",
+    "body": "Sześć miejsc na pancerz przyjmuje tylko elementy swojego rodzaju. Dwanaście miejsc na broń oznacza miecz, topór, maczugę, nóż, włócznię, broń drzewcową (atgeir), miecz dwuręczny, topór dwuręczny, maczugę dwuręczną, łuk, kuszę i kostur; pasuje do nich każda broń i pokazuje się, gdy tylko trzymasz broń tego rodzaju. Dzięki temu miecz w twojej ręce może wyglądać jak topór.\n\nNarzędzia, takie jak kilof, grabie czy wędka, nie mają miejsca, a pochodnia zawsze pozostaje prawdziwa.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.hide": {
+    "title": "Ukrywanie elementów",
+    "short": "Oko obok miejsca w garderobie ukrywa dany element: twoja postać nic tam nie pokazuje.",
+    "body": "Działa to dla każdego miejsca: przy pancerzu twoja postać nic tam nie pokazuje, przy broni broń tego rodzaju jest niewidoczna w ręce i na plecach. Kliknięcie miejsca prawym przyciskiem działa tak samo. Gdy element jest ukryty, oko jest przekreślone, a wiersz szary; drugie kliknięcie pokazuje element ponownie. Statystyki noszonego elementu zostają, znika tylko jego wygląd.",
+    "see": [
+      "gc.outfit.wardrobe"
+    ]
+  },
+  "gc.outfit.sets": {
+    "title": "Zestawy wyposażenia",
+    "short": "Cztery zestawy w garderobie: pancerz, pasek szybkiego wyboru, osiem zapasów i smycze, zmieniane kliknięciem. Obecnie {gc_outfit_sets}.",
+    "body": "W [[gc.outfit.wardrobe|garderobie]] u góry znajdują się zakładki **Styl** (twój [[gc.outfit|strój]], tylko dla wyglądu) i cztery **zestawy**. Jeden z nich nosisz: jego zakładka (zielona) pokazuje na żywo to, co masz przy sobie, a wszystko, co tam włożysz, trafia od razu do ciebie, pancerz i broń zakładasz natychmiast. Pozostałe leżą w garderobie. Pierwszy nazywa się na początku „Codzienny”, pozostałe „Zestaw 2” do „Zestaw 4”. Każdy zestaw pokazuje swoje **wyposażenie** w dwóch tabelach (pancerz: głowa, tors, nogi, peleryna; ręce i akcesoria: prawa i lewa ręka, pas, błyskotka), pod nimi **pasek szybkiego wyboru** na broń, narzędzia i zapasy oraz **zapasy** (jedzenie, mikstury i miody pitne, amunicja; tyle miejsc, ile ma twój pasek zapasów, po osiem w rzędzie). Pasek szybkiego wyboru to pierwszy rząd ekwipunku Valheima, zapasy to twój [[gc.vorratsleiste|pasek zapasów]]. Puste miejsca pokazują blady obraz tego, co do nich należy.\n\n**Załóż** zamienia: to, co leży na twoim pasku szybkiego wyboru i pasku zapasów oraz to, co nosisz, trafia do twojego dotychczasowego zestawu, a wybrany wchodzi na te same miejsca i zostaje założony. To, co leży niżej, zostaje przy tobie, tak samo jak wszystko, co nie może trafić do zestawu na swoje miejsce. Dzięki [[gc.tiere.leashbar|paskowi smyczy]] każdy zestaw ma trzecią tabelę z jego pięcioma miejscami, tylko na smycze i gwizdki; Załóż zamienia je z paskiem. Smycz, która właśnie trzyma zwierzę, nie trafia do żadnego zestawu i zostaje przy tobie. Jeśli brakuje miejsca, nic się nie dzieje. **Zmień nazwę** nadaje zestawowi nazwę, na przykład „Walka wręcz” lub „Mag”.\n\nZestawy należą do twojej postaci tak jak strój: każda garderoba je pokazuje, nic nie ważą i zostają po śmierci. Materiały, ruda i trofea nigdy do nich nie trafiają, inaczej każda garderoba byłaby magazynem bez ciężaru, dostępnym w każdej innej garderobie. Jeśli [[gc.serverrules|reguła serwera]] jest wyłączona, zestawy możesz tylko opróżniać.",
+    "aliases": [
+      "zestaw",
+      "zestawy",
+      "zestaw wyposażenia"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit"
+    ]
+  }
+}

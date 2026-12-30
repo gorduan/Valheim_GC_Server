@@ -1,0 +1,16 @@
+{
+  "$locale": "pl",
+  "gc.parade": {
+    "title": "Parowanie z odbiciem",
+    "short": "Idealne sparowanie odrzuca strzały, bełty i twarde pociski, takie jak kamienie, z powrotem w rzucającego.",
+    "body": "Jeśli [[valheim.combat.parry|sparujesz]] pocisk, a [[valheim.combat.block|blok]] wytrzyma, od ciebie leci nowy pocisk w miejsce, gdzie w tej chwili stał rzucający. Nie naprowadza się: kto uskoczy, nie zostanie trafiony. Wracają strzały i bełty, także ogniste, trujące i mroźne (do ustawienia), oraz twarde pociski zadające wyłącznie obrażenia fizyczne, takie jak kamienie i głazy; kule ognia i inna magia nigdy.\n\nMod jest częścią GC Server ([[gc.kern.stufe|poziom]] 4 „GC lekki”), a potrzebują go serwer i wszyscy gracze. Gdy działa, wlicza się po 2 % za bossa do trybu automatycznego [[gc.kern.bossscale|postępu bossów]].",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "Parowanie odrzuca pociski",
+    "short": "Reguła serwera: idealne sparowanie odrzuca pociski. Wył.: parowanie działa jak w Valheimie.",
+    "body": "Ta [[gc.serverrules|reguła serwera]] jest ustawiona na {gc_parade_deflect}; jak działa odrzucanie, wyjaśnia: [[gc.parade]]. Wartości poniżej również narzuca serwer:\n\n- Także strzały i bełty: {gc_parade_deflect_arrows}. Włączone: zawsze lecą z powrotem, także strzały ogniste, trujące i mroźne; wyłączone: liczą się jak każdy inny pocisk.\n- Mnożnik oryginalnych obrażeń pocisku: {gc_parade_deflect_damage}"
+  }
+}

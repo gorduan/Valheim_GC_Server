@@ -1,0 +1,16 @@
+{
+  "$locale": "lt",
+  "gc.parade": {
+    "title": "Atmušimas su grąžinimu",
+    "short": "Tobulas atrėmimas sviedžia strėles, arbaleto strėles ir kietus sviedinius, pvz., akmenis, atgal į metikį.",
+    "body": "Jei [[valheim.combat.parry|atremiate]] sviedinį ir [[valheim.combat.block|gynyba]] išlaiko, naujas sviedinys skrenda nuo jūsų ten, kur tuo metu stovėjo metikas. Jis neieško taikinio: kas išsisuka, nėra pataikomas. Atgal skrieja strėlės ir arbaleto strėlės, taip pat ugnies, nuodų ir šalčio strėlės (reguliuojama), ir kieti sviediniai su vien fizine žala, pavyzdžiui, akmenys ir riedulai; ugnies kamuoliai ir kita magija – niekada.\n\nModifikacija priklauso GC Server ([[gc.kern.stufe|lygis]] 4 „GC lengvas“), jos reikia serveriui ir visiems žaidėjams. Kol ji veikia, [[gc.kern.bossscale|bosų progreso]] automatiniame režime ji skaičiuojama po 2 % už kiekvieną bosą.",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "Atrėmimas sviedžia sviedinius atgal",
+    "short": "Serverio taisyklė: tobuli atrėmimai sviedžia sviedinius atgal. Išjungta: atrėmimai veikia kaip Valheim.",
+    "body": "Ši [[gc.serverrules|serverio taisyklė]] yra {gc_parade_deflect}; kaip veikia atmušimas atgal, paaiškinta skiltyje [[gc.parade]]. Žemiau esančias vertes taip pat nustato serveris:\n\n- Taip pat strėlės ir arbaleto strėlės: {gc_parade_deflect_arrows}. Įjungta – jos visada skrenda atgal, įskaitant ugnies, nuodų ir šalčio strėles; išjungta – jos skaičiuojamos kaip bet kuris kitas sviedinys.\n- Sviedinio pradinės žalos daugiklis: {gc_parade_deflect_damage}"
+  }
+}

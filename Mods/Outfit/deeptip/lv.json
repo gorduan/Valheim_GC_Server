@@ -1,0 +1,64 @@
+{
+  "$locale": "lv",
+  "gc.outfit": {
+    "title": "Tērps",
+    "short": "Valkā citu ekipējumu izskatu: varonis rāda tērpu, bet rādītāji un uzbrukumi paliek īsto daļu.",
+    "body": "Pie [[gc.outfit.wardrobe|garderobes]] tu liec bruņas un ieročus savā tērpā. Ja tu valkā daļu, kuras [[gc.outfit.slots|vieta]] tērpā ir aizpildīta, tavs varonis rāda tērpa daļu; rādītāji, uzbrukumi un efekti paliek īstās daļas. Tukša vieta rāda īsto daļu, vieta bez valkātas daļas neko nerāda, un bruņas tu vari pilnībā [[gc.outfit.hide|paslēpt]].\n\nTērpā esošās daļas nav tavā inventārā: tās nepievieno [[valheim.stat.carryweight|svaru]], nāvē paliek pie tevis un tās var mainīt tikai pie garderobes. Visi pārējie spēlētāji redz tavu tērpu, pat bez modifikācijas, jo Valheim izskatu pārraida kā parastu ekipējumu; modifikācija pieder pie GC Server ([[gc.kern.stufe|pakāpe]] 1 “Very vanilla”).",
+    "aliases": [
+      "Tērps"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit.enabled"
+    ]
+  },
+  "gc.outfit.enabled": {
+    "title": "Tērpi un garderobe",
+    "short": "Servera noteikums tērpiem. Atslēgts: visi redz īsto ekipējumu, un garderobi nevar uzbūvēt.",
+    "body": "Šis [[gc.serverrules|servera noteikums]] ir {gc_outfit_enabled}. Ja tas ir atslēgts, ikviens redz īsto ekipējumu, [[gc.outfit.wardrobe|garderobe]] pazūd no āmura, un pie esošas garderobes daļas var tikai izņemt; logs tad saucas “Tērps (šajā serverī atslēgts)”. Tavs [[gc.outfit|tērps]] paliek saglabāts un atkal parādās, tiklīdz noteikums ir ieslēgts.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.wardrobe": {
+    "title": "Garderobe",
+    "short": "Mēbele, kurā maini savu tērpu; uzbūvē ar āmuru pie darba galda no 10 laba koka un 10 bronzas nagļiem.",
+    "body": "Tu to uzbūvē ar āmuru sadaļā Mēbeles pie [[valheim.station.workbench|darba galda]]. E pie garderobes atver tās durvis un tavu inventāru; kur citkārt būtu kaste, tu redzi sava tērpa 18 [[gc.outfit.slots|vietas]] trijās tabulās: bruņas, vienrokas ieroči, divroku un tālcīņas ieroči. Vilkšana un nolikšana darbojas kā ar kasti, Shift+klikšķis pārvieto daļu uz tās vietu vai atpakaļ inventārā, un daļa, kas tur jau bija, ar to apmainās. Acs blakus vietai vai labais klikšķis uz tās to [[gc.outfit.hide|paslēpj]].\n\nPati garderobe neko neglabā, cita sargakmens zonā tā neatveras, un, ja attālinies vairāk par 4 m, logs aizveras. Garderobes paneli var vilkt aiz malas, un tas tur paliek; dubultklikšķis uz malas to atkal novieto blakus inventāram.",
+    "aliases": [
+      "Garderobe"
+    ],
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.slots": {
+    "title": "Tērpa vietas",
+    "short": "18 vietas: sešas bruņu daļām no ķiveres līdz jostai, divpadsmit ieroču veidiem. Rīki iekšā neiet.",
+    "body": "Sešas bruņu vietas ņem tikai sava veida daļas. Divpadsmit ieroču vietas apzīmē zobenu, cirvi, vāli, nazi, šķēpu, kāta ieroci (atgeirs), divroku zobenu, divroku cirvi, divroku vāli, loku, arbaletu un spieķi; tajās der jebkurš ierocis, un tas parādās, tiklīdz tu tur šāda veida ieroci. Tā zobens tavā rokā var izskatīties kā cirvis.\n\nRīkiem, piemēram, cērtei, irdinātājam vai makšķerei, vietas nav, un lāpa vienmēr paliek īsta.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.hide": {
+    "title": "Daļu paslēpšana",
+    "short": "Acs blakus vietai pie garderobes paslēpj šo daļu: tavs varonis tur neko nerāda.",
+    "body": "Tas darbojas katrai vietai: bruņām tavs varonis tur neko nerāda, ierocim šāda veida ierocis rokā un mugurā ir neredzams. Labais klikšķis uz vietas dara to pašu. Kamēr daļa ir paslēpta, acs ir pārsvītrota un rinda ir pelēka; otrs klikšķis daļu atkal parāda. Valkātās daļas rādītāji paliek, pazūd tikai tās izskats.",
+    "see": [
+      "gc.outfit.wardrobe"
+    ]
+  },
+  "gc.outfit.sets": {
+    "title": "Ekipējuma komplekti",
+    "short": "Četri komplekti pie garderobes: bruņas, ātrā josla, astoņi krājumi un pavadu josla, maina ar vienu klikšķi. Pašlaik {gc_outfit_sets}.",
+    "body": "Pie [[gc.outfit.wardrobe|garderobes]] augšā ir cilnes **Izskats** (tavs [[gc.outfit|tērps]], tikai izskatam) un četri **komplekti**. Vienu no tiem tu valkā: tā cilne (zaļa) tiešraidē rāda, kas tev šobrīd ir, un viss, ko tur ieliec, nonāk tieši pie tevis, bruņas un ieročus uzvelc uzreiz. Pārējie paliek garderobē. Pirmais sākumā saucas “Ikdiena”, pārējie “Komplekts 2” līdz “Komplekts 4”. Katrs komplekts rāda savu **ekipējumu** divās tabulās (bruņas: galva, krūtis, kājas, apmetnis; rokas un piederumi: labā un kreisā roka, josta, rotaslieta), zem tām **ātro joslu** ieročiem, rīkiem un krājumiem un **krājumus** (ēdiens, dzērieni un medalus, munīcija; tik vietu, cik tavā krājumu joslā, astoņas rindā). Ātrā josla ir Valheim pirmā inventāra rinda, krājumi ir tava [[gc.vorratsleiste|krājumu josla]]. Tukšās vietas rāda blāvu tam paredzētā attēlu.\n\n**Uzvilkt** apmaina: kas atrodas tavā ātrajā joslā un krājumu joslā un ko tu valkā, nonāk tavā līdzšinējā komplektā, izvēlētais nāk uz tām pašām vietām un tiek uzvilkts. Kas atrodas zemāk, paliek pie tevis, tāpat kā viss, kas savā vietā komplektā nedrīkst iet. Ar [[gc.tiere.leashbar|pavadu joslu]] katram komplektam ir trešā tabula ar tās piecām vietām, tikai pavadām un svilpēm; Uzvilkt tās apmaina ar joslu. Pavada, kas pašlaik tur dzīvnieku, neietilpst nevienā komplektā un paliek pie tevis. Ja vietas nepietiek, nekas nenotiek. Ar **Pārsaukt** komplektam dod nosaukumu, piemēram, “Tuvcīņa” vai “Burvis”.\n\nKomplekti pieder tavam varonim kā tērps: katra garderobe tos rāda, tie nesver un nāvē paliek. Materiāli, rūda un trofejas nekad neiet iekšā, citādi katra garderobe būtu bezsvara noliktava, kas pieejama pie katras citas garderobes. Ja [[gc.serverrules|servera noteikums]] ir atslēgts, komplektus vari tikai iztukšot.",
+    "aliases": [
+      "komplekts",
+      "komplekti",
+      "ekipējuma komplekts"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit"
+    ]
+  }
+}

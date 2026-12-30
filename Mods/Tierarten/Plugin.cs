@@ -24,6 +24,7 @@ public partial class Plugin : BaseUnityPlugin
 		Harmony harmony = new(GcMod.Guid);
 		Leash.Species.Init(Config);
 		Leash.YoungFighters.Init(Config); // vor GcMod.PatchAll: Die Patches der Jungtiere lesen seine Einstellungen (Review 27.10.2026)
+		Leash.SkeletonTraining.Init(Config); // Skelette an Trainingspuppen (Gorduan, 30.12.2026)
 		Leash.BearSaddles.Init(Config); // nach Species: Bär und Unbjørn haben dann ihr Tameable, das Junge ist schon geklont
 		Module.TakeOverOldSettings();
 		Module.IsOn = () => Leash.Plugin.On || Leash.Care.Enabled.Value; // wie GC_Tiere (Boss-Fortschritt)
@@ -43,6 +44,10 @@ public partial class Plugin : BaseUnityPlugin
 			return kind.Optional ? GcTaming.SimpleAI : GcTaming.Normal;
 		};
 		Leash.SpeciesLink.FoodTamingOf = Leash.Species.FoodTaming; // Zähm-Countdown mit dem Zähmbonus des Futters
+		// Verbindungen zu GC_Tiere (Futtertröge): eigenes Futter der Arten, Hirsch, Hase und Robbe fressen auch aus Trögen
+		GcHooks.SpeciesFoods = Leash.Species.AllFoodNames;
+		GcHooks.GrazeFoods = Leash.Species.GrazeFoods;
+		GcHooks.GrazeTarget = Leash.Species.HasGrazeTarget;
 		GcMod.PatchAll(harmony); // nur die Patches dieser Mod (alle Mods des Pakets in einer DLL)
 
 		GcMenuGroup species = Module.MenuGroup(key => GcLoc.Get("gcsv_" + key))
@@ -56,7 +61,8 @@ public partial class Plugin : BaseUnityPlugin
 			.Main("species_wild_stars", Leash.Species.WildChance, step: 0.1, unit: " %")
 			.Main("species_unbjorn_death", Leash.Species.TransformDeath, step: 5, unit: " %") // Gorduan, 03.11.2026: Bär stirbt am Fleisch
 			.Main("species_young_fight", Leash.YoungFighters.Enabled) // Gorduan, 27.10.2026: Jungtiere kämpfen mit
-			.Sub("species_young_damage", Leash.YoungFighters.DamagePercent, 5, " %");
+			.Sub("species_young_damage", Leash.YoungFighters.DamagePercent, 5, " %")
+			.Main("species_skeleton_dummy", Leash.SkeletonTraining.Enabled);
 		foreach (Leash.Species.Kind kind in Leash.Species.All)
 		{
 			string key = kind.Key.ToLowerInvariant();

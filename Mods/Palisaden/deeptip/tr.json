@@ -1,0 +1,24 @@
+{
+  "$locale": "tr",
+  "gc.palisaden": {
+    "title": "Büyük kazık duvarlar",
+    "short": "Büyük ağaç kütüğü kazık duvar ve kapı: Valheim'dekilerden iki kat yüksek ve geniş, dört kat sağlam.",
+    "body": "**Büyük ağaç kütüğü kazık duvar**, Valheim'in kazık duvarının iki kat yükseklik ve genişlikteki hâlidir: 4 m genişlik, neredeyse 7 m yükseklik, 1000 yerine 4000 sağlamlık, 4 yerine 12 ağaç kütüğüyle. **Büyük ağaç kütüğü kapı**, Valheim'in ahşap kapısının iki kat büyüklüğündeki hâlidir: bir kanat neredeyse 3,4 m genişlikte ve 6 m yükseklikte, 400 yerine 1600 sağlamlık, 36 ağaç kütüğüyle. Valheim'de olduğu gibi kapı duvardan zayıftır. İkisi de orijinallerine benzer, yalnızca daha koyu ve kazıklar iki kat kalındır.\n\nBir de **yarım ağaç kütüğü kazık duvar** (büyüğün yarısı kadar yüksek ve geniş, yani Valheim'in boyutu, 2000 sağlamlık, 6 ağaç kütüğü) ve **ağaç kütüğü kapı** (Valheim'in ahşap kapısı kadar geniş, yarım kazık duvar kadar yüksek, 800 sağlamlık, 18 ağaç kütüğü) vardır; ikisi de aynı derecede koyudur. Üstüne yarım kazık duvar konan bir ağaç kütüğü kapı, büyük duvar kadar yüksektir. Dördünün de her kenarın başında, ortasında ve sonunda yapışma noktaları vardır, böylece iki yarım parça büyük bir parçayla tam hizalanır.\n\nBunları çekiçle [[valheim.station.workbench|tezgâhta]], orijinalleriyle aynı kategoride inşa edersin. Mod, GC Server'ın bir parçasıdır ([[gc.kern.stufe|seviye]] 3 “Vanilla+”) ve sunucunun ve tüm oyuncuların buna ihtiyacı vardır.",
+    "aliases": [
+      "büyük kazık duvar",
+      "ağaç kütüğü kazık duvar",
+      "ağaç kütüğü kapı"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Büyük kazık duvar ve kapı",
+    "short": "Sunucu kuralı: büyük kazık duvar ve kapı inşa edilebilir. Kapalı: artık inşa edilemez, inşa edilmiş parçalar kalır.",
+    "body": "Bu [[gc.serverrules|sunucu kuralı]] {gc_palisaden_enabled} olarak ayarlı. Kapalıyken her iki [[gc.palisaden|büyük kazık duvar]] çekiçten kaybolur; zaten dikili olanlar kalır ve onarılabilir.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

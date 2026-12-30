@@ -1,0 +1,64 @@
+{
+  "$locale": "hu",
+  "gc.outfit": {
+    "title": "Öltözék",
+    "short": "Viseld más felszerelés kinézetét: a karaktered az öltözéket mutatja, az értékek és támadások a valódi darabokéi maradnak.",
+    "body": "A [[gc.outfit.wardrobe|szekrénynél]] páncélt és fegyvereket tehetsz az öltözékedbe. Ha viselsz egy darabot, amelynek [[gc.outfit.slots|helye]] az öltözékben ki van töltve, a karaktered az öltözék darabját mutatja; az értékek, támadások és hatások a valódi darabéi maradnak. Egy üres hely a valódi darabot mutatja, a viselt darab nélküli hely semmit, és a páncélt teljesen [[gc.outfit.hide|elrejtheted]].\n\nAz öltözékben lévő tárgyak nincsenek a leltáradban: nem adnak hozzá [[valheim.stat.carryweight|súlyt]], haláloskor nálad maradnak, és csak a szekrénynél módosíthatók. Minden más játékos látja az öltözékedet, a mod nélkül is, mert a Valheim a kinézetet normál felszerelésként küldi el; a mod a GC Server része ([[gc.kern.stufe|szint]] 1 „Nagyon vanilla”).",
+    "aliases": [
+      "Öltözék"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit.enabled"
+    ]
+  },
+  "gc.outfit.enabled": {
+    "title": "Öltözék és szekrény",
+    "short": "Szerverszabály az öltözékhez. Ki: mindenki a valódi felszerelést látja, és a szekrény nem építhető.",
+    "body": "Ez a [[gc.serverrules|szerverszabály]]: {gc_outfit_enabled}. Ha ki van kapcsolva, mindenki a valódi felszerelést látja, a [[gc.outfit.wardrobe|szekrény]] eltűnik a kalapácsból, egy meglévő szekrénynél pedig csak kivenni lehet tárgyakat; az ablak ilyenkor „Öltözék (ezen a szerveren ki)” nevet visel. Az [[gc.outfit|öltözéked]] mentve marad, és újra megjelenik, amint a szabály be van kapcsolva.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.wardrobe": {
+    "title": "Szekrény",
+    "short": "Bútor, ahol az öltözékedet váltod; kalapáccsal építhető a munkaasztalnál 10 remek fából és 10 bronzszögből.",
+    "body": "A kalapáccsal építed a Bútor alatt a [[valheim.station.workbench|munkaasztalnál]]. Az E a szekrényen kinyitja az ajtajait és a leltáradat; ahol egy ládánál lenne, ott az öltözékedet 18 [[gc.outfit.slots|helyét]] látod három táblában: páncél, egykezes fegyverek, kétkezes és távolsági fegyverek. A fogd és vidd úgy működik, mint a ládánál, a Shift-kattintás egy darabot a helyére vagy vissza a leltárba mozgat, és az már ott lévő darabbal cserél. A hely melletti szem vagy a jobb kattintás rajta [[gc.outfit.hide|elrejti]].\n\nMaga a szekrény nem tárol semmit, valaki más védőkövének területén belül nem nyílik ki, és ha 4 m-nél messzebb mész, az ablak bezárul. A szekrény paneljét az élénél fogva elhúzhatod, és ott marad; az élre duplán kattintva visszakerül a leltár mellé.",
+    "aliases": [
+      "Szekrény"
+    ],
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.slots": {
+    "title": "Öltözékhelyek",
+    "short": "18 hely: hat páncéldarabnak a sisaktól az övig, tizenkettő fegyverfajtáknak. Eszközök nem kerülnek bele.",
+    "body": "A hat páncélhely csak a saját fajtájú darabot fogadja. A tizenkét fegyverhely a kardot, fejszét, buzogányt, kést, lándzsát, szálfegyvert (atgeir), kétkezes kardot, kétkezes fejszét, kétkezes bunkót, íjat, számszeríjat és botot jelenti; bármilyen fegyver belefér, és akkor látszik, amint ilyen fajtájú fegyvert tartasz. Így egy kard a kezedben fejszének látszhat.\n\nAz olyan eszközöknek, mint a csákány, a gereblye vagy a horgászbot, nincs helye, a fáklya pedig mindig valódi marad.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.hide": {
+    "title": "Darabok elrejtése",
+    "short": "A szekrénynél a hely melletti szem elrejti az adott darabot: a karaktered ott semmit sem mutat.",
+    "body": "Ez minden helynél működik: páncélnál a karaktered ott semmit sem mutat, fegyvernél az ilyen fajtájú fegyver láthatatlan a kezedben és a hátadon. A helyen a jobb kattintás ugyanezt teszi. Amíg egy darab el van rejtve, a szem át van húzva, és a sor szürke; a második kattintás újra megmutatja a darabot. A viselt darab értékei megmaradnak, csak a kinézete tűnik el.",
+    "see": [
+      "gc.outfit.wardrobe"
+    ]
+  },
+  "gc.outfit.sets": {
+    "title": "Felszerelés-szettek",
+    "short": "Négy szett a szekrénynél: páncél, gyorssáv, nyolc készlet és pórázsáv, egy kattintással cserélve. Jelenleg {gc_outfit_sets}.",
+    "body": "A [[gc.outfit.wardrobe|szekrénynél]] a felső lapok a **Stílus** (az [[gc.outfit|öltözéked]], csak a kinézet) és négy **szett**. Egyiket viseled: a lapja (zöld) élőben mutatja, mi van nálad, és amit oda teszel, egyből hozzád kerül, a páncélt és a fegyvereket azonnal felveszed. A többi a szekrényben marad. Az első eleinte „Hétköznapi” nevű, a többi „2. szett”–„4. szett”. Minden szett két táblában mutatja a **felszerelését** (páncél: fej, mellkas, láb, köpeny; kéz és kiegészítők: jobb és bal kéz, öv, csecsebecse), alattuk a **gyorssávot** fegyvereknek, eszközöknek és készleteknek, valamint a **készleteket** (étel, italok és mézsörök, lőszer; annyi hely, amennyi a készletsávodon van, soronként nyolc). A gyorssáv a Valheim első leltársora, a készletek a [[gc.vorratsleiste|készletsávod]]. Az üres helyeken halvány kép mutatja, mi tartozik oda.\n\nA **Felszerel** cserél: ami a gyorssávodban és a készletsávodban van, és amit viselsz, az az előző szettedbe kerül, a kiválasztott ugyanazokra a helyekre jön, és felvételre kerül. Ami lejjebb fekszik, az nálad marad, ahogy az is, ami nem kerülhet a szettbe azon a helyen. A [[gc.tiere.leashbar|pórázsávval]] minden szettnek van egy harmadik táblája az öt helyével, csak pórázoknak és sípoknak; a Felszerel azokat a sávval cseréli. Az állatot tartó póráz soha nem kerül szettbe, és nálad marad. Ha nincs elég hely, semmi sem történik. Az **Átnevezés** nevet ad egy szettnek, például „Közelharc” vagy „Mágus”.\n\nA szettek az öltözékhez hasonlóan a karakterhez tartoznak: minden szekrény mutatja őket, nem nyomnak semmit, és halálkor megmaradnak. Anyagok, érc és trófeák soha nem kerülnek bele, különben minden szekrény súlytalan raktár lenne, amely minden más szekrénynél elérhető. Ha a [[gc.serverrules|szerverszabály]] ki van kapcsolva, a szetteket csak kiürítheted.",
+    "aliases": [
+      "szett",
+      "szettek",
+      "felszerelés-szett"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit"
+    ]
+  }
+}

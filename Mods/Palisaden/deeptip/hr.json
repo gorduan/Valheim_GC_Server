@@ -1,0 +1,24 @@
+{
+  "$locale": "hr",
+  "gc.palisaden": {
+    "title": "Velike palisade",
+    "short": "Veliki zid od balvana od srčike drva i velika vrata: dvostruko viši i širi od Valheimovih originala, četiri puta čvršći.",
+    "body": "**Veliki zid od balvana od srčike drva** je Valheimov zid od balvana u dvostrukoj visini i širini: širok 4 m, visok gotovo 7 m, izdržljivost 4000 umjesto 1000, za 12 umjesto 4 srčike drva. **Velika vrata od srčike drva** su Valheimova drvena vrata u dvostrukoj veličini: jedno krilo široko gotovo 3,4 m i visoko 6 m, izdržljivost 1600 umjesto 400, za 36 srčike drva. Kao u Valheimu, vrata su slabija od zida. Oba izgledaju kao originali, samo tamnije, a balvani su dvostruko deblji.\n\nTu su i **pola zida od balvana od srčike drva** (upola viši i širi od velikog, dakle Valheimove veličine, izdržljivost 2000, 6 srčike drva) i **vrata od srčike drva** (široka kao Valheimova drvena vrata, visoka kao pola zida, izdržljivost 800, 18 srčike drva), oboje jednako tamno. Vrata od srčike drva s pola zida povrh njih visoka su kao veliki zid. Sva četiri imaju točke spajanja na početku, u sredini i na kraju svakog ruba, pa se dva pola komada točno poklope s jednim velikim.\n\nGradiš ih čekićem kod [[valheim.station.workbench|radnog stola]], u istoj kategoriji kao originale. Mod pripada paketu GC Server ([[gc.kern.stufe|nivo]] 3 „Vanilla+“), poslužitelj i svi igrači trebaju ga imati.",
+    "aliases": [
+      "Veliki zid od balvana",
+      "Zid od balvana od srčike drva",
+      "Vrata od srčike drva"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Veliki zid od balvana i velika vrata",
+    "short": "Pravilo poslužitelja: veliki zid i velika vrata mogu se graditi. Isključeno: ne mogu se graditi, izgrađeno ostaje.",
+    "body": "Ovo [[gc.serverrules|pravilo poslužitelja]] postavljeno je na {gc_palisaden_enabled}. Kad je isključeno, obje [[gc.palisaden|velike palisade]] nestaju iz čekića; ono što već stoji ostaje i može se popraviti.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

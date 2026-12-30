@@ -1,0 +1,109 @@
+{
+  "$locale": "zh",
+  "gc.about": {
+    "title": "GC模组",
+    "short": "Gorduan Community的模组：三个包，每项功能都是独立模组，全部可在GC Option菜单中设置。",
+    "body": "GC模组是Gorduan Community制作的Valheim模组，分为三个包：**GC Server**、**GC Client**和**ValheimPlusPlus**。其中每项功能都是一个独立的小模组，拥有从极原版到GC的[[gc.kern.stufe|等级]]；每个模组都可以单独[[gc.modswitch|关闭]]，并且都需要[[gc.kern]]。\n\n所有设置都在[[gc.option]]菜单中进行。这些模组免费，采用MIT许可：任何人都可以使用、修改和重新上传。",
+    "aliases": [
+      "GC模组",
+      "GC Mod",
+      "Gorduan Community"
+    ],
+    "see": [
+      "gc.option",
+      "gc.kern"
+    ]
+  },
+  "gc.option": {
+    "title": "GC Option",
+    "short": "所有GC模组共用的设置菜单，暂停菜单和主菜单中都有对应的按钮。",
+    "body": "你可以在暂停菜单和主菜单中“设置”的正下方找到“GC Option”按钮；如果愿意，也可以用[[gc.kern.menukey|自己的按键]]打开菜单。**设置**标签页按[[gc.kern.stufe|等级]]排列GC模组，其后是所有其他模组的设置，搜索栏可按名称、描述和模组进行筛选。在**模组**和**配置方案**标签页中，你可以[[gc.modswitch|关闭模组]]。\n\n不勾选“显示服务器规则”时，你只能看到自己的设置；勾选后还会看到[[gc.serverrules|服务器规则]]。更改会立即生效，部分模组需要重启后才会采用；所有数值也保存在`BepInEx/config`中。",
+    "aliases": [
+      "GC Option"
+    ],
+    "see": [
+      "gc.serverrules",
+      "gc.modswitch"
+    ]
+  },
+  "gc.serverrules": {
+    "title": "服务器规则",
+    "short": "由服务器为所有人设定的设置：始终以服务器的值为准，只有管理员可以更改。",
+    "body": "服务器规则对所有玩家都相同。服务器会把它的值发送给每个连接进来的人，只要你在那里游戏，它就会取代你自己配置中的值。在[[gc.option]]菜单中，只有勾选“显示服务器规则”后才会显示服务器规则；在世界中只有服务器的管理员可以更改，并且服务器必须装有该模组。\n\n在你自己开设的世界中，你可以更改它们。在主菜单中修改的是你自己的配置，在你自己开设世界时生效。",
+    "aliases": [
+      "服务器规则",
+      "服务端规则"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.modswitch": {
+    "title": "关闭模组",
+    "short": "每个模组都可以单独关闭：在GC Option的“模组”标签页中，服务器上则通过aus.txt文件。",
+    "body": "在[[gc.option]]菜单的**模组**标签页中，每个已安装的模组都有一个勾选框；取消勾选后，通过r2modman下次重启时它就不再加载。需要某个已关闭模组的模组会一并关闭，而菜单本身需要的部分，例如[[gc.kern]]，则始终保持开启。\n\n该列表保存在`BepInEx/config/GC_Kern/aus.txt`中，每行一个GUID；在服务器上，你需要手动在其中填入模组。切换功能需要`BepInEx/patchers`中的预加载器GC_ModSchalter；没有它，勾选框会被锁定。在**配置方案**下，你可以记住哪些模组已关闭，并在以后重新加载这样的组合。",
+    "aliases": [
+      "模组配置方案",
+      "模组配置"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.kern": {
+    "title": "GC核心",
+    "short": "所有GC模组的共同基础：GC Option菜单、文本、服务器的等级和模组比对。",
+    "body": "GC核心（GC_Kern）随每个包一同提供，每个[[gc.about|GC模组]]都需要它；它自身需要Jötunn和[[deeptip.about|DeepTip]]。它提供[[gc.option]]菜单、所有GC模组的德语和英语文本以及[[gc.modswitch|单独关闭模组]]的功能，并把每个模组的说明注册到DeepTip中。\n\n它自己的设置有[[gc.kern.stufe|玩家模组等级]]、[[gc.kern.bossscale|首领进度]]、[[gc.kern.modcheck|模组比对]]和[[gc.kern.menukey|GC Option按键]]。你可以在等级下方的“GC核心”分区中找到它们。",
+    "aliases": [
+      "GC核心",
+      "GC_Kern"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.kern.stufe": {
+    "title": "等级",
+    "short": "每个GC模组都有一个从1极原版到5 GC的等级；服务器决定玩家模组在哪个等级以内生效。",
+    "body": "等级分为1 **极原版**、2 **原版**、3 **原版+**、4 **GC轻度**和5 **GC**；它们表示模组偏离正常游戏的程度，并决定[[gc.option]]菜单的排序。\n\n在玩家端运行的GC模组，如果等级高于服务器的上限，就会在该服务器上自动关闭；它们所在的行会显示“在此服务器上关闭”。“玩家模组等级”这一上限是一条[[gc.serverrules|服务器规则]]，当前设置为{gc_kern_stufe}；0表示自动，即服务器上GC模组的最高等级。等级1始终生效，服务器自身拥有的、带服务器部分的模组也始终生效；没有[[gc.kern|GC核心]]的服务器不设上限。菜单中的这一行会显示当前适用的等级。",
+    "aliases": [
+      "玩家模组等级",
+      "极原版",
+      "GC轻度"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.bossscale": {
+    "title": "首领进度",
+    "short": "每击败一个主要首领，敌人就会变得更强；强多少取决于正在运行的模组，或取决于一个固定值。",
+    "body": "你每击败从赤血灵鹿到凌冽·芬布尔使者这八个主要首领中的一个，敌人和首领就会按一定百分比变得更强，且逐个叠加：他们对你和你驯服的动物造成的伤害更高，承受的伤害更低，就像生命值更多一样。计算的是你自己的进度；使用World Advancement Progression或Guilds_Progress时则采用它们的进度，否则采用世界的进度；这适用于你自己的世界，以及装有[[gc.kern|GC核心]]的服务器。\n\n自动模式为{gc_kern_bossscale}：它会取正在运行的GC模组中最高的补偿值，装有EpicLoot时至少为10%，没有减轻难度的模组时则像Valheim一样为0%。关闭自动模式后，将采用固定值，当前为每个首领{gc_kern_bossscale_percent}；自动模式开启期间，该值保持锁定。两者都是[[gc.serverrules|服务器规则]]，菜单中的这一行会显示当前适用的值。",
+    "aliases": [
+      "首领进度"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.modcheck": {
+    "title": "模组比对",
+    "short": "连接时将你的模组与服务器的模组进行比较，并显示你缺少的或存在差异的模组。",
+    "body": "装有[[gc.kern|GC核心]]的服务器会在你连接时发送它的模组列表。如果连接失败，主菜单会显示一个窗口，列出你缺少的模组、版本不同的模组，以及只在你这边运行的模组（通常无害）；有一个按钮可以复制该列表，例如发到Discord。如果加入后你缺少服务器上的某些模组，该窗口每个会话只会出现一次，在游戏中可以用控制台命令`modcheck`打开它。\n\n这两种显示可以分别关闭；比对只对你自己生效，当前为{gc_kern_modcheck}。如果服务器已将其关闭，则不会出现窗口。",
+    "aliases": [
+      "模组比对",
+      "模组对比"
+    ],
+    "see": [
+      "gc.modswitch"
+    ]
+  },
+  "gc.kern.menukey": {
+    "title": "GC Option按键",
+    "short": "用你自己的按键来打开和关闭GC Option菜单；未设置按键时，只能通过按钮打开。",
+    "body": "要设置它，请在[[gc.option]]菜单中点击该值，然后按下你想要的按键，也可以配合Shift、Ctrl或Alt一起按，或者使用鼠标按键3至7；右键点击会清除绑定，按Esc取消。该按键在主菜单和游戏中有效，但在聊天、控制台或其他文本框中无效。单人游戏时，菜单打开期间游戏会暂停。该绑定只对你自己生效。",
+    "aliases": [
+      "GC Option按键"
+    ]
+  }
+}

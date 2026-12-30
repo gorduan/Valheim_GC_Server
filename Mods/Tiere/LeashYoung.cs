@@ -48,8 +48,10 @@ internal static class Young
 	internal static Func<Character, bool>? FightAllowed;
 
 	/// <summary>Kann das Tier angreifen? Jungtiere mit Tier-KI greifen nie an, andere nur mit Angriffen.</summary>
-	internal static bool CanAttack(Link link) => link.Ai != null && link.Animal is Humanoid humanoid && humanoid.m_defaultItems != null && humanoid.m_defaultItems.Length > 0
-		&& (FightAllowed == null || FightAllowed(link.Animal));
+	internal static bool CanAttack(Link link) => link.Ai != null && CanAttack(link.Animal);
+
+	internal static bool CanAttack(Character animal) => animal.GetBaseAI() is MonsterAI && animal is Humanoid humanoid && humanoid.m_defaultItems != null && humanoid.m_defaultItems.Length > 0
+		&& (FightAllowed == null || FightAllowed(animal));
 
 	/// <summary>
 	/// Das große Tier entsteht (Growup, im Awake): Name, Fütterer, „entwischt“ und eine Anbindung am Pfosten vom Jungtier

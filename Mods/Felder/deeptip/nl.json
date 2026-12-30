@@ -1,0 +1,22 @@
+{
+  "$locale": "nl",
+  "gc.felder": {
+    "title": "Velden voor de ploeg",
+    "short": "Zet een veld af met de ploeg: erin springt de voorvertoning naar de volgende vrije plek, en E ingedrukt houden plant rij voor rij.",
+    "body": "Kies in het bouwmenu van de ploeg “Veld markeren”: linkermuisklik zet hoekpunten, een klik op het startpunt sluit het veld, rechtermuisklik neemt het laatste punt terug, en Esc verwerpt de tekening. Kies je daarna een zaad, dan springt de voorvertoning in het veld naar de volgende vrije plek waar de plant kan groeien, in rijen evenwijdig aan de eerste rand en zo dicht als Valheim toestaat. E ingedrukt houden plant de ene plek na de andere, ook tijdens het lopen, met Valheims eigen klik: kosten, [[valheim.stat.stamina|conditie]] en [[valheim.skill.farming|landbouw]] tellen zoals altijd.\n\nIedereen die een ploeg vasthoudt, ziet de velden; met “Veld markeren” gekozen heft een rechtermuisklik op een veld het na een bevestiging op, de planten blijven staan. De mod maakt deel uit van GC Server ([[gc.kern.stufe|level]] 3 “Vanilla+”) en werkt alleen als de server hem ook heeft; met PlantEasily plant hij niet automatisch.",
+    "aliases": [
+      "Veld markeren"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Velden in- en uitschakelen",
+    "short": "Twee schakelaars: de serverregel staat velden op de server toe, en je eigen schakelaar toont en gebruikt ze bij jou.",
+    "body": "“Velden voor de ploeg” is de [[gc.serverrules|serverregel]]: staat ze uit, dan verdwijnt “Veld markeren” voor iedereen en worden velden niet getoond of beplant. “Velden tonen en beplanten” onder “Velden: weergave” geldt alleen voor jou, net als kleur en dekking van het vlak ({gc_felder_fields_fill}) en van de rand ({gc_felder_fields_line}); 's nachts wordt de kleur gedempt.\n\nDe overige regels bepaalt de server:\n- Wie velden mag opheffen: iedereen, maker en admins, maker met zijn gildeleiders en admins, of alleen admins; zonder gilde-mod tellen gildeleiders niet mee\n- maximaal {gc_felder_fields_points} hoekpunten per veld en randen tot {gc_felder_fields_edge} (0 = onbeperkt)\n- er wordt tot {gc_felder_fields_reach} om je heen geplant, bij het ingedrukt houden van E om de {gc_felder_fields_interval}\n- afstand voor planten zonder eigen groeiregel: struiken {gc_felder_fields_bush}, paddenstoelen {gc_felder_fields_mushroom}, overig {gc_felder_fields_other}\n- altijd: randen mogen elkaar niet kruisen, velden mogen elkaar niet overlappen, en geen enkele hoek ligt meer dan 100 m van het midden",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

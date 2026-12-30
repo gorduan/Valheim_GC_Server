@@ -1,0 +1,34 @@
+{
+  "$locale": "hr",
+  "gc.vorratsleiste": {
+    "title": "Traka zaliha",
+    "short": "Ispod ruksaka {gc_vorratsleiste_slots} mjesta samo za hranu, napitke, medovine i streljivo.",
+    "body": "Na ekranu ruksaka, ispod mjesta tvog ruksaka, nalazi se red **Zalihe:** s {gc_vorratsleiste_slots} mjesta (poslužitelj postavlja 1 do 64, osam po redu, jednako za ruksak i ormar). Unutra smiju samo hrana, napitci i medovine, strijele, vijci i mamci; ne materijali, oklop i oružje. Desni klik jede ili pije kao u ruksaku, a lukovi i samostreli uzimaju streljivo i odavde kad u ruksaku nema odgovarajućeg. Traka nema vlastitih tipki: što u borbi mora biti brzo, pripada u brzu traku.\n\nTraka se računa u tvoju nosivost i pri smrti ide u nadgrobni spomenik; pri skupljanju sve se vraća na staro mjesto. Recepti ne uzimaju ništa iz trake, za izradu sastojke stavi u ruksak. Kod [[gc.outfit.wardrobe|ormara]] [[gc.outfit.sets|setovi opreme]] mijenjaju svoje zalihe s ovom trakom. Mod pripada paketu GC Server ([[gc.kern.stufe|nivo]] 1), poslužitelj i svi igrači trebaju ga imati.\n\nIspod mjesta nalaze se dva gumba. **Napuni** nadopunjuje hrpe trake, prvo iz otvorene škrinje, zatim iz škrinja u dometu, najbližu prvu; prazna mjesta puni samo otvorena škrinja. **Spremi** stavlja zalihe na odgovarajuće hrpe otvorene škrinje, zatim u škrinje u dometu koje taj predmet već imaju, a ostatak u otvorenu škrinju. Domet i provjera stražarskog kamena dolaze od ValheimPlusa (Napuni kao *Craft from Chest*, Spremi kao *Auto Stack*, vidi [[gc.stackfix|popravak automatskog slaganja]]); bez ValheimPlusa računa se samo otvorena škrinja. Škrinja koju netko drugi ima otvorenu ostaje po strani. [[gc.schloesser.itemlock|Zaključani predmeti]] ostaju gdje jesu, na crveno zaključane hrpe ne dolazi ništa novo, a [[gc.schloesser.chestlock|zaključane škrinje]] nitko ne dira.",
+    "aliases": [
+      "zalihe",
+      "traka zaliha"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Traka zaliha",
+    "short": "Pravilo poslužitelja: traka zaliha prima zalihe. Isključeno: može se samo isprazniti.",
+    "body": "Ovo [[gc.serverrules|pravilo poslužitelja]] postavljeno je na {gc_vorratsleiste_enabled}. Kad je isključeno, [[gc.vorratsleiste|traka zaliha]] više ništa ne prima i ne daje streljivo; što je u njoj, može se izvaditi.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Punjenje ostavlja jedan u škrinji",
+    "short": "Pravilo poslužitelja: Napuni uzima iz svake škrinje najviše sve osim jednog komada svake vrste.",
+    "body": "Trenutno {gc_vorratsleiste_keepone}. Pri punjenju [[gc.vorratsleiste|trake zaliha]] jedan komad svake vrste ostaje u svakoj škrinji, i u otvorenoj. Tako škrinja i dalje zna što u nju pripada, a Spremi i sortiranje vraćaju vrstu tamo. Zaključani predmeti računaju se kao taj komad. Postavka je [[gc.serverrules|pravilo poslužitelja]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Vidljivi redovi zaliha",
+    "short": "Koliko redova trake zaliha ruksak prikazuje odjednom; ostale dohvaćaš klizačem.",
+    "body": "Trenutno {gc_vorratsleiste_visiblerows}. Ruksak odjednom prikazuje toliko redova [[gc.vorratsleiste|trake zaliha]]; do ostalih dolaziš klizačem pokraj nje ili kotačićem miša. Ako se otvorena škrinja inače ne bi cijela vidjela na ekranu, prikazuje se manje redova, najmanje jedan. Postavka vrijedi samo za tebe."
+  }
+}

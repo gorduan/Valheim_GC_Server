@@ -1,0 +1,41 @@
+{
+  "$locale": "sk",
+  "gc.blitzspule": {
+    "title": "Bleskové cievky",
+    "short": "Až tri cievky vedľa Ničiteľa odvedú jeho blesk a vrátia časť materiálov na výrobu.",
+    "body": "Ničiteľ zničí bleskom všetko, čo leží v ňom. Ak vedľa neho postavíš kladivom v kategórii Výroba pri [[valheim.station.forge|vyhni]] bleskové cievky, každý stupeň [[gc.blitzspule.chain|reťaze cievok]] pohltí tretinu poškodenia bleskom a so všetkými tromi už nezasiahne nič. Zároveň Ničiteľ [[gc.blitzspule.recycling|vráti]] časť materiálov na výrobu, čím dlhšia reťaz, tým viac, s EpicLoot aj obetné produkty.\n\nCievka I potrebuje Dračiu slzu od Modera ([[valheim.biome.mountain]]), cievka II Kráľovninu korisť ([[valheim.biome.mistlands]]) a cievka III Obetnú krv od Kalla Fimbulbringera ([[valheim.biome.deepnorth]]). Mod je súčasťou GC Server ([[gc.kern.stufe|úroveň]] 4 „GC light“) a potrebuje ho server aj všetci hráči.",
+    "aliases": [
+      "Blesková cievka",
+      "Bleskové cievky"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Bleskové cievky",
+    "short": "Pravidlo servera: bleskové cievky sa dajú stavať a fungujú. Vyp.: nedajú sa stavať, postavené zostanú, ale nefungujú.",
+    "body": "Toto [[gc.serverrules|pravidlo servera]] je nastavené na {gc_blitzspule_enabled}; čo cievky robia, vysvetľuje [[gc.blitzspule]]. Hodnoty nižšie určuje tiež server:\n\n- Dosah: {gc_blitzspule_range}, takto blízko musí cievka stáť pri Ničiteľovi\n- Vrátenie s cievkou I, s I a II a so všetkými tromi: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} a {gc_blitzspule_rate3} materiálov na výrobu\n- EpicLoot najmenej a najviac: {gc_blitzspule_epicmin} a {gc_blitzspule_epicmax} obetných produktov; tieto riadky sa zobrazia len s EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Reťaz cievok",
+    "short": "Funguje len súvislá reťaz od cievky I: I, I+II alebo I+II+III; účinok určuje jej najvyšší stupeň.",
+    "body": "Cievka patrí k Ničiteľovi, ak stojí najviac {gc_blitzspule_range} od neho. Cievku II sa dá postaviť len tam, kde už stojí cievka I, cievku III len s I a II a druhú cievku rovnakého stupňa vôbec nie. Ak cievku zbúraš, cievky nad ňou prestanú fungovať, kým sa medzera opäť nezaplní.\n\nKaždý stupeň reťaze pohltí tretinu poškodenia bleskom a najvyšší určuje [[gc.blitzspule.recycling|vrátenie]]. Samotné cievky neberú poškodenie bleskom ani ohňom.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Vrátenie pri Ničiteľovi",
+    "short": "S bleskovými cievkami Ničiteľ vráti časť materiálov na výrobu, s EpicLoot aj obetné produkty.",
+    "body": "Vrátia sa suroviny z návodov, aj tie z vylepšení až po najvyššiu bežnú kvalitu, pri stohoch pomerne: {gc_blitzspule_rate1} s cievkou I, {gc_blitzspule_rate2} s I a II, {gc_blitzspule_rate3} so všetkými tromi, pre každý druh zaokrúhlené nadol cez celú dávku. Predmety EpicLoot vrátia navyše náhodne {gc_blitzspule_epicmin} až {gc_blitzspule_epicmax} svojich obetných produktov; cievka II zvýši dolnú hranicu na polovicu, zručnosť [[valheim.skill.crafting|Výroba]] hráča pri páke tak robí pomerne a so všetkými tromi cievkami alebo Výrobou 100 platí vždy maximum. Vrátené veci pristanú v Ničiteľovi, čo sa nezmestí, spadne pred neho a hráč pri páke dostane správu.\n\nŽiadne materiály sa nevrátia pri návodoch, ktoré berú jednu z viacerých surovín (napríklad Surová ryba), pri vylepšeniach nad bežnú kvalitu a vo svetoch bez nákladov na výrobu.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

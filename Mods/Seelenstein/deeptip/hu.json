@@ -1,0 +1,66 @@
+{
+  "$locale": "hu",
+  "gc.seelenstein": {
+    "title": "Lélekkő",
+    "short": "Magába fogad egy megszelídített állatot, és oda idézi, ahová nézel; örökre ahhoz az állathoz tartozik.",
+    "body": "A lélekkövet a [[valheim.station.magetable|Galdr asztalnál]] készíted: a [[valheim.biome.mistlands|Ködvidék]] fekete magjából és finomított eitrjéből, valamint az előző biómok egy-egy főellenség-tárgyából (kemény szarv, kriptakulcs, villacsont, sárkánykönny, szétszakadt lélek). Kézben a bal kattintás befog egy [[valheim.tame.taming|megszelídített]] állatot legfeljebb {gc_seelenstein_capturerange} távolságból; onnantól [[gc.seelenstein.binding|a kő örökre ahhoz az állathoz tartozik]].\n\nHa az állat a kőben van, a bal kattintás oda idézi, ahová nézel, legfeljebb {gc_seelenstein_summonrange} távolságra. Ha ellenségre nézel, az állat mellette jelenik meg, és rögtön megtámadja, különben követ téged. A bal kattintás az állatra vagy a jobb egérgomb (legfeljebb {gc_seelenstein_recallrange}) visszahívja. A kőben megáll az ideje: nem éhezik, nem nő, és vemhes marad, ahogy volt. Ha állat van benne, a kő átmehet a portálokon.\n\nHa az állat elpusztul, [[gc.seelenstein.return|a lelke visszatér a kőbe]]. A mod a GC Server része; a szervernek és minden játékosnak szüksége van rá.",
+    "aliases": [
+      "Lélekkő",
+      "Lélekkövek"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Kötődés egyetlen állathoz",
+    "short": "A lélekkő csak azt az állatot fogadja be, amelyet először vett magába, és egy állat csak egy kőhöz tartozik.",
+    "body": "Az első állat, amelyet egy üres [[gc.seelenstein|lélekkő]] befogad, örökre magához köti: onnantól a kő csak ezt az állatot fogadja be, és az állatot másik kővel nem lehet befogni. Nem fogható be vadállat, olyan állat, amelyen épp lovagolnak, és idegen védőkő területén lévő állat. A kőben az állat minden tulajdonsága megmarad: szint, csillagok, méret, név, nyereg, valamint a tenyésztésből és tapasztalatból származó értékek; a póráz közben lekerül.\n\nA kő és az állat sorsa közös: ha a követ elpusztítják vagy feláldozzák, az állat meghal, bárhol is legyen. Ha a henteskéssel levágod az állatot, a kő szétporlad. Minden más halál [[gc.seelenstein.return|visszaküldi a lelket a kőbe]]."
+  },
+  "gc.seelenstein.return": {
+    "title": "A lélek visszatérése",
+    "short": "Ha a lélekkő állata meghal, a lelke visszatér, és a kő szintjétől függően 10, 8, 6 vagy 5 percig pihen.",
+    "body": "Ha egy megidézett állat meghal, nem ejt el sem zsákmányt, sem nyerget: a lelke visszatér a [[gc.seelenstein|lélekkőbe]], akkor is, ha az épp egy ládában hever. Ott pihen, mégpedig 1. [[valheim.item.quality|szintű]] kőben {gc_seelenstein_rest1}, 2. szintűben {gc_seelenstein_rest2}, 3. szintűben {gc_seelenstein_rest3}, 4. szintűben pedig {gc_seelenstein_rest4} világidőt. A lélek pihenését rövidítő varázslat ezt akár 80%-kal csökkenti, de 60 másodpercnél rövidebb sosem lesz. Ezután a kő újra megidézi az állatot teljes életerővel, olyannak, amilyen az utolsó idézéskor volt; amit azóta tanult, elveszett. A követ a Galdr asztalnál fejlesztheted rúnaasztallal (2. szint) és halhatatlan gyertyákkal (3. és 4. szint)."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Lélekkő",
+    "short": "Szerverszabály: a lélekkövek elkészíthetők és használhatók.",
+    "body": "Ez a [[gc.serverrules|szerverszabály]] jelenleg: {gc_seelenstein_enabled}. Ha ki van kapcsolva, a [[gc.seelenstein|lélekköveket]] sem elkészíteni, sem használni nem lehet; az állatok a kövekben maradnak, a megidézett állatok ott maradnak, ahol vannak."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Pihenési idő, 1. szint",
+    "short": "Szerverszabály: ennyi ideig pihen a lélek halál után az 1. szintű kőben.",
+    "body": "Jelenleg {gc_seelenstein_rest1}. Ennyi ideig [[gc.seelenstein.return|pihen a lélek]] az 1. szintű [[gc.seelenstein|lélekkőben]] elpusztult állatnál, mielőtt újra megidézhető. A beállítás egy [[gc.serverrules|szerverszabály]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Pihenési idő, 2. szint",
+    "short": "Szerverszabály: pihenési idő halál után a 2. szintű kőben (rúnaasztal).",
+    "body": "Jelenleg {gc_seelenstein_rest2}. Ennyi ideig [[gc.seelenstein.return|pihen a lélek]] a 2. szintű [[gc.seelenstein|lélekkőben]], amelyet a Galdr asztalnál rúnaasztallal fejlesztettek. A beállítás egy [[gc.serverrules|szerverszabály]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Pihenési idő, 3. szint",
+    "short": "Szerverszabály: pihenési idő halál után a 3. szintű kőben (halhatatlan gyertyák).",
+    "body": "Jelenleg {gc_seelenstein_rest3}. Ennyi ideig [[gc.seelenstein.return|pihen a lélek]] a 3. szintű [[gc.seelenstein|lélekkőben]], amelyet a Galdr asztalnál halhatatlan gyertyákkal fejlesztettek. A beállítás egy [[gc.serverrules|szerverszabály]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Befogási hatótáv",
+    "short": "Szerverszabály: ilyen messze lehet egy állat, hogy bal kattintással befogható vagy visszahívható legyen.",
+    "body": "Jelenleg {gc_seelenstein_capturerange}. Eddig a távolságig a [[gc.seelenstein|lélekkővel]] végzett bal kattintás befogja az állatot, amelyre nézel, vagy visszahívja a kő állatát. A beállítás egy [[gc.serverrules|szerverszabály]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Megidézési hatótáv",
+    "short": "Szerverszabály: ilyen messzire idézi meg a lélekkő az állatot, ahová nézel.",
+    "body": "Jelenleg {gc_seelenstein_summonrange}. Eddig a távolságig jelenik meg a [[gc.seelenstein|lélekkő]] állata ott, ahová nézel; ellenségre idézve rögtön megtámadja. A beállítás egy [[gc.serverrules|szerverszabály]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Visszahívási hatótáv",
+    "short": "Szerverszabály: ilyen messziről hívja vissza a jobb egérgomb a lélekkő állatát.",
+    "body": "Jelenleg {gc_seelenstein_recallrange}. Eddig a távolságig a jobb egérgomb visszahívja a [[gc.seelenstein|lélekkő]] állatát, akkor is, ha nem nézel rá. A beállítás egy [[gc.serverrules|szerverszabály]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "4. szintű pihenőidő",
+    "short": "Szerverszabály: a halál utáni pihenőidő 4. szintű kőben.",
+    "body": "Jelenleg {gc_seelenstein_rest4}. Ennyi ideig [[gc.seelenstein.return|pihen a lélek]] egy 4. szintű [[gc.seelenstein|lélekkőben]], varázslattal sosem rövidebb, mint 60 másodperc. Ez a beállítás [[gc.serverrules|szerverszabály]]."
+  }
+}

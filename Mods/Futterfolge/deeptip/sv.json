@@ -1,0 +1,34 @@
+{
+  "$locale": "sv",
+  "gc.futterfolge": {
+    "title": "Matordning (mod)",
+    "short": "GC-mod: tama djur ser mat längre bort, och djuret med högst nivå äter först.",
+    "body": "Modden ser till att de bästa djuren får mat och parar sig när maten är knapp ([[gc.futterfolge.enabled]]). Med [[gc.tiere|GC_Tiere]] räknas [[gc.tiere.breedlevel|avelsnivån]], annars Valheims stjärnor; med GC_Tiere räknas även [[gc.futterfolge.partner|bästa partner]] vid avel.\n\nAlla värden utom rangvisningen är [[gc.serverrules|serverregler]]. [[gc.kern.stufe|Nivå]] 4 ”GC lätt”; så länge modden är på lägger den till 1 % per boss i [[gc.kern.bossscale|bossprogressionen]].",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Matordning",
+    "short": "Tama djur ser mat {gc_futterfolge_range} så långt som i Valheim om en väg leder dit; den högsta nivån äter först.",
+    "body": "Hungriga tama djur av samma art ställer sig i kö, efter nivå och sedan efter stjärnor. Ungdjur räknas som en egen art; matade djur och djur i strid eller med en ryttare ställer sig inte i kö. Efter tur tar varje djur en bit av den närmaste maten det kan nå. Ett djur låter högre rankade äta först i högst {gc_futterfolge_wait}, sedan äter det ändå.\n\n- Dräktiga sist: {gc_futterfolge_pregnant}\n- Vilda djur som håller på att tämjas ser mat lika långt, utan ordning: {gc_futterfolge_wild}\n- Djur i koppel eller vid en stolpe räknas bara för mat de kan nå där.\n\nJust nu {gc_futterfolge_enabled}. Av: som i Valheim.",
+    "aliases": [
+      "matordning",
+      "matrang"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Bästa partner",
+    "short": "Med GC_Tiere använder ungens nivå den bäst matade partnern vid befruktningen. Just nu {gc_futterfolge_partner}.",
+    "body": "När ett djur blir dräktigt kommer det ihåg den högsta [[gc.tiere.breedlevel|avelsnivån]] bland de matade partnerna av sin art inom parningsavstånd, i stället för att ta det närmaste djuret vid födseln. Utifrån den och sin egen nivå slumpar GC_Tiere ungens nivå. Texten på det dräktiga djuret visar ”Partner: Nivå X”. Utan GC_Tiere finns inga avelsnivåer, och inställningen visas inte."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Visa matrang",
+    "short": "Visar på ett hungrigt tamt djur var det står i matordningen; din egen inställning, just nu {gc_futterfolge_rank}.",
+    "body": "Texten lyder ungefär ”Matrang 2 av 5”, plus ”Låter högre rankade djur äta först” medan djuret väntar. Den här inställningen gäller bara dig, inte servern. Själva ordningen: [[gc.futterfolge.enabled]]."
+  }
+}

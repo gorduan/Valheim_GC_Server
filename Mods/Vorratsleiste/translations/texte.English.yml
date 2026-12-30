@@ -26,3 +26,5 @@ gcvl_reach_store_off: "into no other (chests around only with ValheimPlus and Au
 gcvl_refused: "$1 chest(s) in use or not answering."
 gcvl_t_keepone_name: "Fill leaves one in the chest"
 gcvl_t_keepone_desc: "Fill takes at most all but one of each kind from every chest, the open one too, so the chest still knows what belongs in it."
+gcvl_t_visiblerows_name: "Visible rows"
+gcvl_t_visiblerows_desc: "This many rows of the supply bar the inventory shows at once, the rest via scrollbar or mouse wheel. If an open chest would not fit on the screen otherwise, it shows fewer. Yours only."

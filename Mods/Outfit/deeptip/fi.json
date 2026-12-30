@@ -1,0 +1,64 @@
+{
+  "$locale": "fi",
+  "gc.outfit": {
+    "title": "Asu",
+    "short": "Pue muiden varusteiden ulkonäkö: hahmosi näyttää asun, arvot ja iskut pysyvät oikeiden osien.",
+    "body": "[[gc.outfit.wardrobe|Vaatekaapilla]] laitat panssarit ja aseet asuusi. Jos käytät osaa, jonka [[gc.outfit.slots|paikka]] asussa on täytetty, hahmosi näyttää asun osan; arvot, iskut ja tehosteet pysyvät oikean osan. Tyhjä paikka näyttää oikean osan, paikka ilman käytettyä osaa ei näytä mitään, ja panssarin voi [[gc.outfit.hide|piilottaa]] kokonaan.\n\nAsun esineet eivät ole repussasi: ne eivät lisää [[valheim.stat.carryweight|painoa]], pysyvät mukanasi kuollessasi ja niitä voi vaihtaa vain vaatekaapilla. Kaikki muut pelaajat näkevät asusi, jopa ilman modia, koska Valheim lähettää ulkonäön kuten tavalliset varusteet; modi kuuluu GC Serveriin ([[gc.kern.stufe|taso]] 1 ”Hyvin vanilja”).",
+    "aliases": [
+      "Asu"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit.enabled"
+    ]
+  },
+  "gc.outfit.enabled": {
+    "title": "Asut ja vaatekaappi",
+    "short": "Palvelimen sääntö asuille. Pois: kaikki näkevät oikeat varusteet, eikä vaatekaappia voi rakentaa.",
+    "body": "Tämä [[gc.serverrules|palvelimen sääntö]] on {gc_outfit_enabled}. Kun se on pois päältä, kaikki näkevät oikeat varusteet, [[gc.outfit.wardrobe|vaatekaappi]] katoaa vasarasta, ja olemassa olevalta vaatekaapilta voi enää vain ottaa esineitä ulos; ikkunan nimi on silloin ”Asu (pois päältä tällä palvelimella)”. [[gc.outfit|Asusi]] pysyy tallessa ja näkyy taas heti, kun sääntö on päällä.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.wardrobe": {
+    "title": "Vaatekaappi",
+    "short": "Huonekalu, jolla vaihdat asuasi; rakennetaan vasaralla työpöydän ääressä 10 jalopuusta ja 10 pronssinaulasta.",
+    "body": "Rakennat sen vasaralla Huonekalut-valikosta [[valheim.station.workbench|työpöydän]] ääressä. E vaatekaapilla avaa sen ovet ja reppusi; arkun paikalla näet asusi 18 [[gc.outfit.slots|paikkaa]] kolmessa taulukossa: panssari, yhden käden aseet, kahden käden ja kaukotaisteluaseet. Vetäminen ja pudottaminen toimii kuten arkulla, Shift-napsautus siirtää osan sen paikkaan tai takaisin reppuun, ja osa, joka oli jo paikalla, vaihtuu sen kanssa. Silmä paikan vieressä tai oikea napsautus siihen [[gc.outfit.hide|piilottaa sen]].\n\nVaatekaapilla itsellään ei ole sisältöä, se ei aukea muiden suojeluskiven alueella, ja jos kävelet yli 4 m päähän, ikkuna sulkeutuu. Vaatekaapin paneelia voi vetää reunasta, ja se pysyy siellä; kaksoisnapsautus reunaan palauttaa sen repun viereen.",
+    "aliases": [
+      "Vaatekaappi"
+    ],
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.slots": {
+    "title": "Asun paikat",
+    "short": "18 paikkaa: kuusi panssariosille kypärästä vyöhön, kaksitoista asetyypeille. Työkalut eivät kuulu sisään.",
+    "body": "Kuusi panssaripaikkaa ottaa vain oman lajinsa osia. Kaksitoista asepaikkaa edustavat miekkaa, kirvestä, nuijaa, veistä, keihästä, varsiasetta (atgeir), kahden käden miekkaa, kahden käden kirvestä, kahden käden nuijaa, jousta, varsijousta ja sauvaa; mikä tahansa ase sopii niihin, ja se näkyy heti, kun pidät tämän tyyppistä asetta. Näin kädessäsi oleva miekka voi näyttää kirveeltä.\n\nTyökaluilla, kuten hakulla, haralla tai vavalla, ei ole paikkaa, ja soihtu pysyy aina oikeana.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.hide": {
+    "title": "Osien piilottaminen",
+    "short": "Silmä vaatekaapin paikan vieressä piilottaa osan: hahmosi ei näytä siinä mitään.",
+    "body": "Tämä onnistuu jokaiselle paikalle: panssarilla hahmosi ei näytä siinä mitään, aseilla tämän tyyppinen ase on kädessäsi ja selässäsi näkymätön. Oikea napsautus paikkaan tekee saman. Kun osa on piilotettu, silmä on yliviivattu ja rivi harmaa; toinen napsautus näyttää osan taas. Käytetyn osan arvot pysyvät, vain sen ulkonäkö katoaa.",
+    "see": [
+      "gc.outfit.wardrobe"
+    ]
+  },
+  "gc.outfit.sets": {
+    "title": "Varustesarjat",
+    "short": "Neljä sarjaa vaatekaapilla: panssari, pikapalkki, kahdeksan tarviketta ja hihnapalkki, vaihto yhdellä napsautuksella. Nyt {gc_outfit_sets}.",
+    "body": "[[gc.outfit.wardrobe|Vaatekaapilla]] ylhäällä ovat välilehdet **Tyyli** ([[gc.outfit|asusi]], vain ulkonäköä varten) ja neljä **sarjaa**. Yhtä niistä käytät: sen välilehti (vihreä) näyttää suoraan, mitä sinulla on mukanasi, ja mitä sinne laitat, päätyy suoraan sinulle, panssarit ja aseet puetaan heti. Muut jäävät vaatekaappiin. Ensimmäinen on aluksi nimeltään ”Arki”, muut ”Sarja 2”–”Sarja 4”. Jokainen sarja näyttää **varusteensa** kahdessa taulukossa (panssari: pää, rinta, jalat, viitta; kädet ja asusteet: oikea ja vasen käsi, vyö, koru), niiden alla **pikapalkin** aseille, työkaluille ja tarvikkeille sekä **tarvikkeet** (ruoka, juomat ja mead, ammukset; yhtä monta paikkaa kuin tarvikepalkissasi, kahdeksan riviä kohti). Pikapalkki on Valheimin repun ensimmäinen rivi, tarvikkeet ovat [[gc.vorratsleiste|tarvikepalkkisi]]. Tyhjät paikat näyttävät himmeän kuvan siitä, mikä niille kuuluu.\n\n**Pue** vaihtaa: mitä pikapalkissasi ja tarvikepalkissasi on ja mitä käytät, siirtyy aiempaan sarjaasi, valittu sarja tulee samoille paikoille ja puetaan päälle. Mitä on alempana, pysyy luonasi, samoin kaikki, minkä ei sallita mennä sarjaan sen paikalla. [[gc.tiere.leashbar|Hihnapalkin]] kanssa jokaisella sarjalla on kolmas taulukko sen viidellä paikalla, vain hihnoille ja pilleille; Pue vaihtaa ne palkin kanssa. Hihna, joka juuri pitää eläintä, ei mene mihinkään sarjaan vaan pysyy luonasi. Jos tila ei riitä, mitään ei tapahdu. **Uudelleennimeä** antaa sarjalle nimen, esimerkiksi ”Lähitaistelu” tai ”Velho”.\n\nSarjat kuuluvat hahmoosi kuten asu: jokainen vaatekaappi näyttää ne, ne eivät paina mitään ja pysyvät kuollessasi. Materiaalit, malmi ja trofeet eivät koskaan mene sisään, muuten jokainen vaatekaappi olisi painoton varasto, joka olisi saatavilla jokaisella toisella vaatekaapilla. Jos [[gc.serverrules|palvelimen sääntö]] on pois päältä, voit vain tyhjentää sarjoja.",
+    "aliases": [
+      "sarja",
+      "sarjat",
+      "varustesarja"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit"
+    ]
+  }
+}

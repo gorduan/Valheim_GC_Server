@@ -1,0 +1,198 @@
+{
+  "$locale": "zh",
+  "gc.tierarten": {
+    "title": "动物种类与鞍",
+    "short": "GC模组：每个物种的最高等级、出生时的星级、更多掉落物、更多可驯养的动物、熊宝宝、恶骨和熊鞍。",
+    "body": "该模组扩展了[[gc.tiere|GC_Tiere]]，并且需要它。每个物种都有自己的[[gc.tierarten.maxlevel|最高等级]]，幼崽有很小的几率获得[[gc.tierarten.stars|多一颗星]]，有等级的动物会掉落[[gc.tierarten.loot|更多掉落物]]。你还可以选择性地驯养[[gc.tierarten.species_tame_bjorn|巨熊]]、[[gc.tierarten.species_tame_neck|蜥蜴精]]、[[gc.tierarten.species_tame_deer|鹿]]、[[gc.tierarten.species_tame_hare|野兔]]和[[gc.tierarten.species_tame_seal|海豹]]，它们各有自己的幼崽（[[gc.tierarten.bearcub|熊宝宝]]和[[gc.tierarten.young|其他]]）；巨熊还会带来[[gc.tierarten.unbjorn|恶骨]]和[[gc.tierarten.bearsaddle|鞍]]。此外，[[gc.tierarten.species_young_fight|幼崽也能战斗]]，驯养的动物会[[gc.tierarten.peace|与同类和平相处]]。\n\n所有数值都是[[gc.serverrules|服务器规则]]。[[gc.kern.stufe|等级]]5“GC”；只要牵绳或动物照料处于开启状态，该模组就会在[[gc.kern.bossscale|首领进度]]中为每个首领增加5%。",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "各物种最高等级",
+    "short": "动物通过繁殖和经验提升到该等级为止：平原牦牛和恶骨300，狼和巨熊200，其他150。",
+    "body": "该上限适用于出生时和蛋中的[[gc.tiere.breedlevel|繁殖等级]]、通过[[gc.tiere.animalxp|动物经验]]的升级，以及测试命令`gc_tierstufe`；幼崽按其物种计算。更高的等级会让动物更强，但提升很缓慢，见[[gc.tierarten.species_cap]]。当前数值：\n\n- 狼{gc_tierarten_species_max_wolf}，平原牦牛{gc_tierarten_species_max_lox}，鬓猪{gc_tierarten_species_max_boar}，鸡{gc_tierarten_species_max_hen}\n- 灰烬刚鬣{gc_tierarten_species_max_asksvin}，驼鹿{gc_tierarten_species_max_moose}，巨熊{gc_tierarten_species_max_bjorn}，恶骨{gc_tierarten_species_max_unbjorn}\n- 蜥蜴精{gc_tierarten_species_max_neck}，鹿{gc_tierarten_species_max_deer}，野兔{gc_tierarten_species_max_hare}，海豹{gc_tierarten_species_max_seal}，其他动物{gc_tierarten_species_max_other}",
+    "aliases": [
+      "最高等级"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "自身等级 + 照料者的上限",
+    "short": "计算加成时，动物等级的一半与照料者的动物照料合计最多计到此值；当前为{gc_tierarten_species_cap}。",
+    "body": "照料者是被牵绳拴住的动物的持绳者，否则就是附近[[gc.tiere.care|动物照料]]最高的玩家。动物自身的[[gc.tiere.breedlevel|繁殖等级]]越高，照料者带来的加成就越少：上限为150、动物等级为300时，照料者不再带来任何加成。所有等级加成都按5/12计算，以免高等级变得过于强大；[[gc.tiere.leashbonus|牵绳加成]]则另外叠加，不受此影响。"
+  },
+  "gc.tierarten.species_star1": {
+    "title": "星级几率 0 → 1",
+    "short": "没有星的幼崽或蛋最终获得一颗星的几率；当前为{gc_tierarten_species_star1}。",
+    "body": "每次出生以及产蛋时都会进行判定。饲养者会收到提示消息。更多信息：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.species_star2": {
+    "title": "星级几率 1 → 2",
+    "short": "有一颗星的幼崽或蛋获得两颗星的几率；当前为{gc_tierarten_species_star2}。",
+    "body": "适用于母亲有一颗星的幼崽，包括产蛋时的蛋。饲养者会收到提示消息。更多信息：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.stars": {
+    "title": "出生时的星级",
+    "short": "幼崽最多继承母亲的两颗星；三到五颗星需要很大的运气和强大的父母。",
+    "body": "Valheim会把母亲的星给幼崽，但最多只有两颗星是必定遗传的。如果母亲没有星，幼崽有{gc_tierarten_species_star1}的几率获得一颗；如果母亲有一颗星，则有{gc_tierarten_species_star2}的几率获得两颗。\n\n**三到五颗星**非常罕见，需要父母双方都计入：母亲，以及她怀孕时附近星最多的伴侣。如果双方已经拥有幼崽将要获得的星数，那么三颗星的几率为{gc_tierarten_species_star3}，四颗星为{gc_tierarten_species_star4}，五颗星为{gc_tierarten_species_star5}；否则幼崽的星更少。父母中每有一方少一颗星，几率就降到五分之一；少两颗星则降到五十分之一。\n\n所有这些几率都会随饲养者的[[gc.tiere.care|动物照料]]提高（饲养者是母亲最后吃过其食物的那名玩家）：从50级起为2倍，从75级起为{gc_tierarten_species_star_skill}倍。幼崽出生时的等级（[[gc.tiere.breedlevel|繁殖等级]]）每有100级，几率也会翻倍。两者相乘，任何几率都不会超过100%。对于蛋，在产蛋时进行判定。如果幼崽的星比预期的多，饲养者会收到提示消息，否则由30米内最近的玩家收到。世界中也可能出现三到五颗星：[[gc.tierarten.species_wild_stars]]。星的作用：[[valheim.tame.breeding]]。\n\n星会让这些物种的动物变得更大，以其自身的大小为基准，无论野生还是驯养，幼崽时也一样：一颗星5%，两颗15%，三颗30%，四颗50%，五颗75%；颜色也随之变化。颜色会随着星级沿一条固定的路径变化：每多一颗星，毛色就更浓郁，从两颗星起会越来越红，五颗星时则完全是红色，令人生畏。对于所有其他生物，一颗星和两颗星与Valheim中相同，从三颗星起同样沿这条通向红色的路径变化。通过命令最多可达15颗星：从六颗星起，顶部会出现一条像首领一样显示生命值的大血条，颜色从黄色经绿色、青绿色和蓝色变为粉色，15颗星时的动物体型是五颗星时的两倍。生命值和伤害会随着每一级继续提升。所有星都显示在生命条上方。"
+  },
+  "gc.tierarten.loot": {
+    "title": "按等级获得更多掉落物",
+    "short": "繁殖等级50以上的动物死亡时有50%的几率掉落双倍战利品，从300级起为三倍。",
+    "body": "计入的是[[gc.tiere.breedlevel|繁殖等级]]。Valheim的星级照常叠加；每个掉落条目最多掉落100个。"
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "幼崽也会战斗",
+    "short": "驯养的幼崽会像驯养的成年动物一样攻击敌人，牵绳和哨子的命令也有效。当前为{gc_tierarten_species_young_fight}。",
+    "body": "适用于小猪猪、狼宝宝、小牛犊子、小小猪刚鬣、驼鹿宝宝和[[gc.tierarten.bearcub|熊宝宝]]，不适用于小鸡。它们造成的伤害是同等级成年动物的{gc_tierarten_species_young_damage}，但保留幼崽的生命值和速度。它们绝不会攻击玩家或驯养的动物。关闭：它们不会寻找敌人，也会拒绝攻击命令。",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "狼的最高等级",
+    "short": "狼和狼宝宝通过繁殖和经验提升到该等级为止；当前为{gc_tierarten_species_max_wolf}。",
+    "body": "默认200，比大多数动物都高。更高等级带来的效果：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "平原牦牛的最高等级",
+    "short": "平原牦牛和小牛犊子通过繁殖和经验提升到该等级为止；当前为{gc_tierarten_species_max_lox}。",
+    "body": "默认300，与恶骨并列为最高的上限。更高等级带来的效果：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "鬓猪的最高等级",
+    "short": "鬓猪和小猪猪通过繁殖和经验提升到该等级为止；当前为{gc_tierarten_species_max_boar}。",
+    "body": "默认150。更高等级带来的效果：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "鸡的最高等级",
+    "short": "母鸡和小鸡通过繁殖和经验提升到该等级为止；当前为{gc_tierarten_species_max_hen}。",
+    "body": "默认150。蛋的等级在产下时就已被限制在该值以内。更高等级带来的效果：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "灰烬刚鬣的最高等级",
+    "short": "灰烬刚鬣和小小猪刚鬣通过繁殖和经验提升到该等级为止；当前为{gc_tierarten_species_max_asksvin}。",
+    "body": "默认150。更高等级带来的效果：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "驼鹿的最高等级",
+    "short": "驼鹿和驼鹿宝宝通过繁殖和经验提升到该等级为止；当前为{gc_tierarten_species_max_moose}。",
+    "body": "默认150。更高等级带来的效果：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "恶骨的最高等级",
+    "short": "恶骨通过经验提升到该等级为止；当前为{gc_tierarten_species_max_unbjorn}。",
+    "body": "默认300。[[gc.tierarten.unbjorn|恶骨]]只能由巨熊转变而来，保留其等级，并通过战斗继续提升；它没有幼崽。更高等级带来的效果：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "其他动物的最高等级",
+    "short": "所有其他驯养的动物都提升到该等级为止，包括来自其他模组的动物；当前为{gc_tierarten_species_max_other}。",
+    "body": "默认150。更高等级带来的效果：[[gc.tierarten.maxlevel]]。"
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "巨熊可驯养",
+    "short": "巨熊可以被驯养、拴上牵绳和骑乘，会生宝宝，还能变成恶骨。当前为{gc_tierarten_species_tame_bjorn}。",
+    "body": "巨熊吃蜂蜜和所有种类的生肉，不吃浆果。与Valheim中的[[valheim.tame.taming|驯养]]一样，它们需要在吃饱且不受惊的状态下度过30分钟，有[[gc.tiere.care|动物照料]]时更短。它们最后吃的食物也会计入：蜂蜜让驯养速度翻倍（15分钟），平原牦牛肉使驯养速度提高到1.5倍（20分钟）；平原牦牛肉就这样帮助所有食肉动物，狼也一样。驯养的巨熊与野生巨熊[[gc.tierarten.peace|和平相处]]，直到后者发起攻击或你下令。最高等级{gc_tierarten_species_max_bjorn}。\n\n- 繁殖产生的[[gc.tierarten.bearcub|熊宝宝]]\n- 腐坏的肉会把巨熊变成[[gc.tierarten.unbjorn|恶骨]]\n- 在熔炉处制作[[gc.tierarten.bearsaddle|巨熊鞍和恶骨鞍]]\n\n关闭（默认）：巨熊的行为与Valheim中相同，也无法制作这些鞍。"
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "蜥蜴精可驯养",
+    "short": "蜥蜴精吃生鱼肉，可在30分钟内被驯养、拴上牵绳并繁殖。当前为{gc_tierarten_species_tame_neck}。",
+    "body": "把生鱼肉扔到蜥蜴精附近（10米以内）：只要它饿了并且那里有鱼，它就不会躲避你，也不怕火，而是会去吃鱼。之后它又会变得胆小，但在它逃跑期间驯养仍在继续。不要靠近到6米以内，否则它会发起攻击，驯养也会暂停。吃饱后，它会在30分钟内被驯养，有[[gc.tiere.care|动物照料]]时更快；驯养之后它再也不会逃跑。驯养的蜥蜴精会生[[gc.tierarten.young|宝宝]]（蜥蜴精宝宝），并且可以像任何驯养的动物一样拴上牵绳。最高等级{gc_tierarten_species_max_neck}。关闭（默认）：与Valheim中相同。"
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "鹿可驯养",
+    "short": "鹿会吃地上的浆果和蘑菇，可以被驯养、拴上牵绳并繁殖。当前为{gc_tierarten_species_tame_deer}。",
+    "body": "食物：覆盆子、蓝莓和蘑菇。鹿会躲避你：把食物放在地上并保持距离，这样它们就会在10米范围内吃掉它，并在30分钟内被驯养，有[[gc.tiere.care|动物照料]]时更快。驯养之后，它们不再逃跑，饿了会自己寻找食物，并会生[[gc.tierarten.young|鹿宝宝]]。它们不能攻击，也会拒绝攻击命令。最高等级{gc_tierarten_species_max_deer}。关闭（默认）：与Valheim中相同。"
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "野兔可驯养",
+    "short": "野兔会吃地上的巨人泡泡和胡萝卜，可以被驯养、拴上牵绳并繁殖。当前为{gc_tierarten_species_tame_hare}。",
+    "body": "食物：巨人泡泡和胡萝卜，驯养和繁殖都一样。野兔生活在[[valheim.biome.mistlands|迷雾之地]]，会躲避你：把食物放在地上并保持距离，这样它们就会在10米范围内吃掉它并被驯养，吃巨人泡泡需要30分钟，吃胡萝卜速度减半，需要60分钟，有[[gc.tiere.care|动物照料]]时更快。驯养之后，它们不再逃跑，并会生[[gc.tierarten.young|野兔宝宝]]；它们不能攻击。最高等级{gc_tierarten_species_max_hare}。关闭（默认）：与Valheim中相同。"
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "海豹可驯养",
+    "short": "北方深境的海豹会吃地上的生鱼肉，可以被驯养、拴上牵绳并繁殖。当前为{gc_tierarten_species_tame_seal}。",
+    "body": "海豹生活在[[valheim.biome.deepnorth|北方深境]]，会躲避你：把鱼放在地上并保持距离，这样它们就会在10米范围内吃掉它，并在30分钟内被驯养，有[[gc.tiere.care|动物照料]]时更快。驯养之后，它们不再逃跑，并会生[[gc.tierarten.young|海豹宝宝]]；它们不能攻击。最高等级{gc_tierarten_species_max_seal}。关闭（默认）：与Valheim中相同。"
+  },
+  "gc.tierarten.bearcub": {
+    "title": "熊宝宝",
+    "short": "被驯养的巨熊的幼崽：体型是三分之一，生命值也是三分之一；100分钟后长成巨熊。",
+    "body": "只要[[gc.tierarten.species_tame_bjorn|巨熊可驯养]]，驯养且吃饱的巨熊就会像平原牦牛一样生幼崽。熊宝宝像任何动物一样继承它的[[gc.tiere.breedlevel|繁殖等级]]，可以拴上牵绳，并且在[[gc.tierarten.species_young_fight|幼崽也会战斗]]开启时，造成巨熊{gc_tierarten_species_young_damage}的伤害。长大后，等级、名字和牵绳都会保留。",
+    "aliases": [
+      "熊宝宝",
+      "巨熊幼崽"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "恶骨（Unbjørn）",
+    "short": "巨熊吃下腐坏的肉后，通常会在30分钟后因此死去；只有不死时，才会变成恶骨，无论是驯养的还是野生的。",
+    "body": "只有在[[gc.tierarten.species_tame_bjorn|巨熊可驯养]]期间才会发生。巨熊有{gc_tierarten_species_unbjorn_death}的几率撑不过这块肉：它会像在战斗中一样死亡，并掉落它的掉落物。否则它会发生变化：等级、星级、名字、牵绳、柱子和驯养状态都会保留；巨熊鞍会掉下来，40米内的玩家会收到提示消息。如果附近没有人，巨熊会在其所在区域重新加载后立即变化。驯养的恶骨会自行攻击一切野生生物，但绝不会攻击玩家或驯养的动物。恶骨和巨熊一样吃蜂蜜和肉，无法被驯养，也不会生幼崽；它的最高等级是{gc_tierarten_species_max_unbjorn}，要骑乘它需要[[gc.tierarten.bearsaddle|恶骨鞍]]。",
+    "aliases": [
+      "Unbjørn",
+      "恶骨"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "巨熊鞍",
+    "short": "驯养的巨熊和恶骨的鞍，只在巨熊可驯养时才能在熔炉处制作；骑乘方式与平原牦牛相同。",
+    "body": "- 巨熊鞍：5个巨熊毛皮，10个青铜\n- 恶骨鞍：5个邪骨胸甲，5个巨熊毛皮，20个黑金属\n\n把鞍放到驯养的巨熊或恶骨身上；之后按E就能骑乘该动物，即使你看的是它的身体而不是鞍。手里拿着牵绳时，E仍作用于牵绳。如果装了鞍的巨熊变成恶骨，鞍会掉下来。装有EpicLoot时，两种鞍都可以像所有[[gc.tiere.saddle|鞍]]一样被附魔。",
+    "aliases": [
+      "巨熊鞍",
+      "恶骨鞍"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "新物种的幼崽",
+    "short": "驯养的鹿、野兔、海豹和蜥蜴精会生宝宝：鹿宝宝、野兔宝宝、海豹宝宝和蜥蜴精宝宝。",
+    "body": "这些幼崽体型是一半大小，生命值也是一半，在50分钟内长成成年动物，野兔宝宝则是25分钟；它们和父母一样是驯养的。只有在该物种可驯养时才会繁殖，它们像任何动物一样继承[[gc.tiere.breedlevel|繁殖等级]]。它们可以像所有[[gc.tiere.young|幼崽]]一样拴上牵绳。",
+    "aliases": [
+      "鹿宝宝",
+      "野兔宝宝",
+      "海豹宝宝",
+      "蜥蜴精宝宝"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "繁殖产生的三颗星",
+    "short": "双方父母都有三颗星时，幼崽获得三颗星的几率；当前为{gc_tierarten_species_star3}。",
+    "body": "父母中有一方少一颗星时，几率降到五分之一；少两颗星则降到五十分之一。更多信息：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.species_star4": {
+    "title": "繁殖产生的四颗星",
+    "short": "双方父母都有四颗星时，幼崽获得四颗星的几率；当前为{gc_tierarten_species_star4}。",
+    "body": "两个各有三颗星的父母只有它的二十分之一。更多信息：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.species_star5": {
+    "title": "繁殖产生的五颗星",
+    "short": "双方父母都有五颗星时，幼崽获得五颗星的几率；当前为{gc_tierarten_species_star5}。",
+    "body": "两个各有四颗星的父母只有它的二十分之一。更多信息：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "世界中的三到五颗星",
+    "short": "在世界中以两颗星出现的生物，有{gc_tierarten_species_wild_stars}的几率是三颗星。",
+    "body": "适用于除首领外的所有动物和敌人，在它们出现在世界中时判定（繁殖时不适用）。三颗星的生物中，每十个有一个是四颗星，四颗星的生物中每十个有一个是五颗星。Valheim按星级计算：生命值乘以（星级+1），伤害每颗星增加50%，掉落物乘以（星级+1）；因此五颗星的敌人有六倍生命值、三点五倍伤害和六倍掉落物。更多信息：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "动物照料与星级",
+    "short": "动物照料达到75时，繁殖产生的所有星级几率都会乘以{gc_tierarten_species_star_skill}。",
+    "body": "从动物照料50起，繁殖产生的所有星级几率翻倍，从75起适用该系数；任何几率都不会超过100%。计入的是饲养者，也就是母亲最后吃过谁的食物。更多信息：[[gc.tierarten.stars]]。"
+  },
+  "gc.tierarten.peace": {
+    "title": "与同类和平相处",
+    "short": "驯养的动物不会打扰同类的野生动物，直到后者攻击玩家或驯养的动物，或你下令攻击。",
+    "body": "驯养的动物不会主动攻击同类的野生动物，野生动物也同样不会打扰它。这适用于所有驯养的动物，包括狼和巨熊；幼崽按其物种计算。\n\n如果野生动物攻击玩家或驯养的动物，它会成为敌人30秒：同类的驯养动物只要在20米以内就会扑向它。通过[[gc.tiere.leash|牵绳]]或[[gc.tiere.whistle|哨子]]下达“攻击”命令后，它们随时都会发起攻击。其他物种的野生动物仍然像Valheim中一样是敌人。",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "骷髅怪与训练假人",
+    "short": "服务器规则：附近没有敌人时，召唤出的骷髅怪会攻击训练假人。",
+    "body": "当前为{gc_tierarten_species_skeleton_dummy}。附近没有敌人时，召唤出的骷髅怪会攻击 15 米内的训练假人；它们的命中会锻炼你的[[valheim.skill.bloodmagic|嗜血魔法]]。作为代价，假人对它们造成双倍伤害，且每次被假人击中后 10 秒内不会恢复生命。此设置是一项[[gc.serverrules|服务器规则]]。"
+  }
+}

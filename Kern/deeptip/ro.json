@@ -1,0 +1,109 @@
+{
+  "$locale": "ro",
+  "gc.about": {
+    "title": "Moduri GC",
+    "short": "Modurile Gorduan Community: trei pachete, fiecare funcție este un mod propriu, toate se setează în meniul GC Option.",
+    "body": "Modurile GC sunt modurile Valheim ale Gorduan Community. Vin în trei pachete: **GC Server**, **GC Client** și **ValheimPlusPlus**. Fiecare funcție din ele este un mic mod propriu cu un [[gc.kern.stufe|nivel]] de la Foarte vanilla la GC; fiecare poate fi [[gc.modswitch|oprit]] separat, iar toate au nevoie de [[gc.kern]].\n\nTotul se setează în meniul [[gc.option]]. Modurile sunt gratuite și sub licență MIT: oricine le poate folosi, schimba și reîncărca.",
+    "aliases": [
+      "moduri GC",
+      "mod GC",
+      "Gorduan Community"
+    ],
+    "see": [
+      "gc.option",
+      "gc.kern"
+    ]
+  },
+  "gc.option": {
+    "title": "GC Option",
+    "short": "Meniul de setări comun al tuturor modurilor GC, cu un buton în meniul de pauză și în meniul principal.",
+    "body": "Găsești butonul „GC Option” în meniul de pauză și în meniul principal, chiar sub „Setări”; dacă dorești, o [[gc.kern.menukey|tastă proprie]] deschide și ea meniul. Fila **Setări** listează modurile GC ordonate după [[gc.kern.stufe|nivel]], urmate de setările tuturor celorlalte moduri, iar câmpul de căutare filtrează după nume, descriere și mod. În filele **Mods** și **Profiluri** [[gc.modswitch|oprești moduri]].\n\nFără bifa de la „Arată regulile de server” vezi doar propriile setări; cu ea vezi și [[gc.serverrules|regulile de server]]. Modificările se aplică imediat, unele moduri le preiau abia după o repornire; toate valorile sunt și în `BepInEx/config`.",
+    "aliases": [
+      "GC Option"
+    ],
+    "see": [
+      "gc.serverrules",
+      "gc.modswitch"
+    ]
+  },
+  "gc.serverrules": {
+    "title": "Reguli de server",
+    "short": "Setări pe care serverul le stabilește pentru toți: valoarea lui se aplică mereu, iar doar adminii le pot schimba.",
+    "body": "O regulă de server este aceeași pentru fiecare jucător. Serverul trimite valoarea ei tuturor celor care se conectează, iar cât timp joci acolo, aceasta înlocuiește valoarea din propria ta configurare. În meniul [[gc.option]], regulile de server apar doar cu bifa de la „Arată regulile de server”; într-o lume le poate schimba doar un admin al serverului, și doar dacă serverul are modul.\n\nÎntr-o lume pe care o găzduiești tu însuți le poți schimba. În meniul principal îți editezi propria configurare, care se aplică de îndată ce găzduiești tu o lume.",
+    "aliases": [
+      "reguli de server",
+      "regulă de server"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.modswitch": {
+    "title": "Oprirea modurilor",
+    "short": "Fiecare mod poate fi oprit separat: în fila „Mods” din GC Option, pe un server prin fișierul aus.txt.",
+    "body": "În fila **Mods** a meniului [[gc.option]], fiecare mod instalat are o bifă; debifează-l și nu se mai încarcă după următoarea repornire din r2modman. Modurile care au nevoie de un mod oprit se opresc odată cu el, iar ce îi trebuie meniului însuși, cum este [[gc.kern]], rămâne mereu pornit.\n\nLista este păstrată în `BepInEx/config/GC_Kern/aus.txt`, un GUID pe linie; pe un server introduci acolo modurile manual. Comutarea necesită preîncărcătorul GC_ModSchalter în `BepInEx/patchers`; fără el, bifele sunt blocate. La **Profiluri** reții ce moduri sunt oprite și încarci astfel de seturi din nou mai târziu.",
+    "aliases": [
+      "profil de moduri",
+      "profiluri de moduri"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.kern": {
+    "title": "Nucleul GC",
+    "short": "Baza comună a tuturor modurilor GC: meniul GC Option, textele, nivelul serverului și verificarea modurilor.",
+    "body": "Nucleul GC (GC_Kern) vine cu fiecare pachet, iar fiecare [[gc.about|mod GC]] are nevoie de el; el însuși are nevoie de Jötunn și [[deeptip.about|DeepTip]]. Oferă meniul [[gc.option]], textele tuturor modurilor GC în germană și engleză și [[gc.modswitch|oprirea modurilor individuale]], și înregistrează explicațiile fiecărui mod la DeepTip.\n\nPropriile setări sunt [[gc.kern.stufe|nivelul pentru modurile jucătorului]], [[gc.kern.bossscale|progresia boșilor]], [[gc.kern.modcheck|verificarea modurilor]] și [[gc.kern.menukey|tasta pentru GC Option]]. Le găsești în secțiunea „Nucleul GC” sub niveluri.",
+    "aliases": [
+      "Nucleul GC",
+      "GC_Kern"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.kern.stufe": {
+    "title": "Nivel",
+    "short": "Fiecare mod GC are un nivel de la 1 Foarte vanilla la 5 GC; serverul decide până la ce nivel funcționează modurile jucătorului.",
+    "body": "Nivelurile sunt 1 **Foarte vanilla**, 2 **Vanilla**, 3 **Vanilla+**, 4 **GC light** și 5 **GC**; ele arată cât se abate un mod de la jocul normal și ordonează meniul [[gc.option]].\n\nModurile GC care rulează la jucător se opresc pe un server când nivelul lor este peste limita acestuia; rândul lor spune atunci „Oprit pe acest server”. Limita „Nivel pentru modurile jucătorului” este o [[gc.serverrules|regulă de server]], setată acum pe {gc_kern_stufe}; 0 înseamnă automat, adică cel mai înalt nivel dintre modurile GC de pe server. Nivelul 1 funcționează mereu, la fel și orice mod cu o parte de server pe care serverul însuși o are; un server fără [[gc.kern|nucleul GC]] nu stabilește nicio limită. Rândul din meniu arată ce nivel se aplică chiar acum.",
+    "aliases": [
+      "Nivel pentru modurile jucătorului",
+      "Foarte vanilla",
+      "GC light"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.bossscale": {
+    "title": "Progresia boșilor",
+    "short": "Dușmanii devin mai puternici cu fiecare boss principal învins; cât depinde de modurile active sau de o valoare fixă.",
+    "body": "Pentru fiecare dintre cei opt boși principali, de la Eikthyr la Kall Fimbulbringer, pe care i-ai învins, dușmanii și boșii devin mai puternici cu un procent, cumulat: te lovesc pe tine și animalele tale îmblânzite mai tare și primesc mai puține daune, ca și cum ar avea mai multă viață. Contează progresul tău, cu World Advancement Progression sau Guilds_Progress starea lor, altfel cel al lumii; se aplică în propria ta lume și pe servere cu [[gc.kern|nucleul GC]].\n\nModul automat este {gc_kern_bossscale}: preia cea mai mare compensație dintre modurile GC active, cel puțin 10 % cu EpicLoot, 0 % ca Valheim fără moduri care ușurează jocul. Când este oprit, se aplică o valoare fixă, acum {gc_kern_bossscale_percent} per boss; cât timp este pornit, acea valoare rămâne blocată. Ambele sunt o [[gc.serverrules|regulă de server]], iar rândul din meniu arată ce se aplică chiar acum.",
+    "aliases": [
+      "Progresia boșilor"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.modcheck": {
+    "title": "Verificarea modurilor",
+    "short": "Compară modurile tale cu cele ale serverului la conectare și arată ce îți lipsește sau ce diferă.",
+    "body": "Un server cu [[gc.kern|nucleul GC]] trimite lista lui de moduri când te conectezi. Dacă conexiunea eșuează, meniul principal arată o fereastră cu modurile care îți lipsesc, cele cu o versiune diferită și cele care rulează doar la tine (de obicei inofensive); un buton copiază lista, de exemplu pentru Discord. Dacă după intrare îți lipsesc unele dintre modurile serverului, fereastra apare o dată pe sesiune, iar în joc comanda de consolă `modcheck` o deschide.\n\nAmbele afișări pot fi oprite separat; verificarea se aplică doar ție și este acum {gc_kern_modcheck}. Dacă serverul a oprit-o, nu apare nicio fereastră.",
+    "aliases": [
+      "Verificarea modurilor",
+      "Compararea modurilor"
+    ],
+    "see": [
+      "gc.modswitch"
+    ]
+  },
+  "gc.kern.menukey": {
+    "title": "Tastă pentru GC Option",
+    "short": "O tastă proprie deschide și închide meniul GC Option; fără ea, doar butonul.",
+    "body": "Ca s-o setezi, dă clic pe valoare în meniul [[gc.option]] și apasă tasta dorită, și împreună cu Shift, Ctrl sau Alt, sau unul dintre butoanele mouse-ului 3 până la 7; clic dreapta șterge legătura, Esc anulează. Tasta funcționează în meniul principal și în joc, dar nu în chat, în consolă sau în alte câmpuri de text. În single player jocul se pune pe pauză cât timp meniul este deschis. Legătura se aplică doar ție.",
+    "aliases": [
+      "Tastă pentru GC Option"
+    ]
+  }
+}

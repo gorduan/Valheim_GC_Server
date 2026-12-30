@@ -1,0 +1,60 @@
+{
+  "$locale": "ja",
+  "gc.walkuerentransport": {
+    "title": "ヴァルキリー輸送（Mod）",
+    "short": "GC Mod：ヴァルキリーが、荷物を積んだ荷車を空輸します。ポータルを通れない積み荷も運べます。",
+    "body": "荷車のそばで[[gc.walkuerentransport.whistle|ヴァルキリーの笛]]を吹くと、ヴァルキリーが荷車を[[gc.walkuerentransport.pickup|引き取りに来ます]]。次に吹くと、あなたが立っている場所へ[[gc.walkuerentransport.delivery|呼び寄せられます]]。その間には[[gc.walkuerentransport.courier_raid|襲撃]]があり、お好みで[[gc.walkuerentransport.courier_easter|イースターエッグ]]も発生します。\n\nヴァルキリーの笛は動物の笛の1つなので、このModには[[gc.tiere|GC_Tiere]]が必要です。すべての値は[[gc.serverrules|サーバールール]]です。[[gc.kern.stufe|レベル]]は5「GC」です。",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "ヴァルキリー輸送",
+    "short": "荷物を積んだ荷車の前でヴァルキリーの笛を吹くと、ヴァルキリーが引き取ります。次に吹くと荷車があなたのもとに届きます。現在は{gc_walkuerentransport_courier}です。",
+    "body": "- [[gc.walkuerentransport.pickup|引き取り]]：荷車にロックス肉{gc_walkuerentransport_courier_meat}個とユミルの肉{gc_walkuerentransport_courier_ymir}個が入っていて、荷車から1m以内で笛を吹きます。\n- 引き取り地点での[[gc.walkuerentransport.courier_raid|襲撃]]：{gc_walkuerentransport_courier_raid}。\n- [[gc.walkuerentransport.delivery|配達]]：次に吹くと、屋外であればあなたが立っている場所に荷車が落とされます。\n\nこの方法なら、ポータルを通れない積み荷も運べます（[[valheim.item.noteleport]]）。空中にある荷車は1人につき1台で、呼び寄せられるのは送った本人だけです。オフの場合：引き取りは行われず、ヴァルキリーの笛は作れなくなります。",
+    "aliases": [
+      "ヴァルキリー輸送"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "ヴァルキリーの笛",
+    "short": "4種類の動物の笛の3つ目（黒い金属＋稲妻の石、鍛冶場）。荷車のためにヴァルキリーを呼ぶこともできます。",
+    "body": "動物に対しては[[gc.tiere.whistle|動物の笛]]と同じように機能します（命令後の待ち時間−35%、吹いたとき速度+18%）。さらに、従った動物は5秒間、追加で5%の[[valheim.damage.lightning|雷ダメージ]]を与え、通常ダメージは5%減ります。荷物を積んだ荷車から1m以内、または荷車が空中にあるときは、動物の代わりにヴァルキリーを呼びます（[[gc.walkuerentransport.courier]]）。そのときに壊れることはありません。作成できるのは、ヴァルキリー輸送がオンの間だけです。",
+    "aliases": [
+      "ヴァルキリーの笛"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "引き取り",
+    "short": "ロックス肉とユミルの肉を入れた荷車から1m以内で笛を吹くと、ヴァルキリーが運び去ります。",
+    "body": "荷車にはロックス肉{gc_walkuerentransport_courier_meat}個とユミルの肉{gc_walkuerentransport_courier_ymir}個が入っている必要があります。ヴァルキリーは報酬としてその両方を受け取り、残りの積み荷は後から届きます。荷車は引いている最中や開いている状態であってはならず、誰かが座っていてもいけません。他のプレイヤーの守護石の範囲内では使えません。辺りが暗くなって雷雨になり、3秒後に雷が荷車に落ちてダメージを与えます。笛を吹いたら離れてください。ヴァルキリーがすでに別の荷車を取りに行っている場合、あなたの荷車は順番を待ちます。\n\nその後、引き取り地点で[[gc.walkuerentransport.courier_raid|襲撃]]が始まります。襲撃が終わって初めて、荷車を[[gc.walkuerentransport.delivery|配達]]してもらえます。",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "配達",
+    "short": "ヴァルキリーの笛を次に吹くと荷車を呼び寄せます。荷車はそこへ空から落ちて砕け、積み荷が地面に散らばります。",
+    "body": "屋外ならどこでも可能で、ダンジョン内では使えません。引き取り後の[[gc.walkuerentransport.courier_raid|襲撃]]が終わってからです。笛を吹くと地面に標識が現れ、3秒後に雷が落ち、その場所に荷車が落ちてきます。衝撃は荷車の重量と同じだけの[[valheim.damage.blunt|叩きダメージ]]を与え、アーマー、[[valheim.combat.block|ブロック]]、回避で軽減できます。笛を吹いたら、その場から離れてください。馴らした動物と建物は無事です。ロックス肉とユミルの肉はヴァルキリーが受け取ったままです。",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "引き取り後の襲撃",
+    "short": "引き取り後、建物がなくても、その時点で発生しうる襲撃が荷車の場所で始まります。現在は{gc_walkuerentransport_courier_raid}です。",
+    "body": "どの襲撃が起こりうるかは、Valheimが倒したボスとバイオームから決めます。Valheimは一度に1つの襲撃しか扱えないため、すでに襲撃が進行中の場合は、この襲撃が最大10分待ちます。荷車のそばに誰もいなくなった場合は、中止されます。襲撃が終わって初めて、荷車を[[gc.walkuerentransport.delivery|配達]]してもらえます。[[gc.walkuerentransport.courier_easter|イースターエッグ]]がある場合は、戦闘鶏が現れます。オフの場合：襲撃はなく、積み荷はすぐに自由になります。"
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "イースターエッグ",
+    "short": "引き取り時の大げさな演出：守護者、ヴァルキリーの代わりのカモメ、戦闘鶏が登場します。現在は{gc_walkuerentransport_courier_easter}です。",
+    "body": "騒音、雷、地震、空の炎という8つの場面が展開されます。危険に見えますが、ダメージを与えるのはいつもどおり落ちる雷1発だけです。その後、ボスバーを持つ3体の守護者が現れます。灰色ドワーフ、灰色ドワーフブルート、灰色ドワーフシャーマンで、星2つ、体力とダメージが2倍です。3体すべてが倒れて初めて、カモメが荷車を運び去ります。その後の襲撃は戦闘鶏で、猪のように突進し、プレイヤーだけを攻撃し、戦利品は残しません。配達は変わりません。",
+    "aliases": [
+      "戦闘鶏"
+    ]
+  }
+}

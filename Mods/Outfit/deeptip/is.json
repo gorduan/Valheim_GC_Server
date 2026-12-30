@@ -1,0 +1,63 @@
+{
+  "$locale": "is",
+  "gc.outfit": {
+    "title": "Klæðnaður",
+    "short": "Berðu útlit annars búnaðar: persónan sýnir klæðnaðinn, en tölur og árásir haldast þær sömu og hjá raunverulegu hlutunum.",
+    "body": "Við [[gc.outfit.wardrobe|fataskápinn]] setur þú brynjur og vopn í klæðnaðinn þinn. Ef þú berð hlut þar sem [[gc.outfit.slots|plássið]] í klæðnaðinum er fyllt, sýnir persónan þín klæðnaðarhlutinn; tölur, árásir og áhrif haldast þau sömu og hjá raunverulega hlutnum. Tómt pláss sýnir raunverulega hlutinn, pláss án hlutar sem er borinn sýnir ekkert, og þú getur [[gc.outfit.hide|falið]] brynjur alveg.\n\nHlutir í klæðnaðinum eru ekki í eignaskránni þinni: þeir bæta engri [[valheim.stat.carryweight|þyngd]] við, haldast hjá þér þegar þú deyrð og er aðeins hægt að breyta við fataskápinn. Allir aðrir spilarar sjá klæðnaðinn þinn, jafnvel án modsins, því Valheim sendir útlitið eins og venjulegan búnað; modið er hluti af GC Server ([[gc.kern.stufe|stig]] 1 „Mjög vanilla“).",
+    "aliases": [
+      "Klæðnaður"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit.enabled"
+    ]
+  },
+  "gc.outfit.enabled": {
+    "title": "Klæðnaður og fataskápur",
+    "short": "Netþjónaregla fyrir klæðnað. Slökkt: allir sjá raunverulegan búnað, og ekki er hægt að byggja fataskápinn.",
+    "body": "Þessi [[gc.serverrules|netþjónaregla]] er {gc_outfit_enabled}. Þegar slökkt er á henni sjá allir raunverulegan búnað, [[gc.outfit.wardrobe|fataskápurinn]] hverfur úr hamrinum, og við fataskáp sem þegar er til er aðeins hægt að taka hluti út; glugginn heitir þá „Klæðnaður (slökkt á þessum netþjóni)“. [[gc.outfit|Klæðnaðurinn]] þinn helst vistaður og birtist aftur um leið og kveikt er á reglunni.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.wardrobe": {
+    "title": "Fataskápur",
+    "short": "Húsgagn þar sem þú skiptir um klæðnað; byggt með hamrinum við vinnustöðina úr 10 fínvið og 10 bronsnöglum.",
+    "body": "Þú byggir hann með hamrinum undir Húsgögn við [[valheim.station.workbench|vinnustöðina]]. E á fataskápinn opnar dyr hans og eignaskrána þína; þar sem kista væri sérðu 18 [[gc.outfit.slots|pláss]] klæðnaðarins í þremur borðum: brynjur, einhendis vopn, tvíhendis og skotvopn. Draga og sleppa virkar eins og með kistu, Shift-smellur færir hlut í plássið sitt eða aftur í eignaskrána, og hlutur sem er þegar í því plássi skiptist á við hann. Augað við hlið plássins eða hægri smellur á það [[gc.outfit.hide|felur það]].\n\nFataskápurinn sjálfur geymir ekkert, hann opnast ekki innan svæðis varnarsteins annars, og ef þú gengur meira en 4 m í burtu lokast glugginn. Þú getur dregið fataskápsspjaldið á brúninni og það helst þar; tvísmellur á brúnina setur það aftur við hlið eignaskrárinnar.",
+    "aliases": [
+      "Fataskápur"
+    ],
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.slots": {
+    "title": "Klæðnaðarpláss",
+    "short": "18 pláss: sex fyrir brynjuhluta frá hjálmi að belti, tólf fyrir vopnategundir. Verkfæri fara ekki í.",
+    "body": "Sex brynjuplássin taka aðeins hluti af sinni gerð. Tólf vopnaplássin standa fyrir sverð, öxi, kylfu, hníf, spjót, atgeir, tvíhendis sverð, tvíhendis öxi, tvíhendis kylfu, boga, lásboga og stafur; hvaða vopn sem er passar í þau, og það sést um leið og þú heldur á vopni af þeirri gerð. Þannig getur sverð í hendi þinni litið út eins og öxi.\n\nVerkfæri eins og haki, plógherfi eða veiðistöng hafa ekkert pláss, og kyndillinn er alltaf raunverulegur.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.hide": {
+    "title": "Fela hluti",
+    "short": "Augað við hlið plássins við fataskápinn felur þann hlut: persónan sýnir ekkert þar.",
+    "body": "Þetta virkar fyrir hvert pláss: fyrir brynjur sýnir persónan þín ekkert þar, fyrir vopn er vopn af þeirri gerð ósýnilegt í hendi þinni og á baki þínu. Hægri smellur á plássið gerir það sama. Meðan hlutur er falinn er augað strikað yfir og röðin grá; annar smellur sýnir hlutinn aftur. Tölur hlutarins sem er borinn haldast, aðeins útlit hans hverfur.",
+    "see": [
+      "gc.outfit.wardrobe"
+    ]
+  },
+  "gc.outfit.sets": {
+    "title": "Búnaðarsett",
+    "short": "Fjögur sett við fataskápinn: brynvörn, flýtistika, átta birgðir og taumastika, skipt með einum smelli. Núna {gc_outfit_sets}.",
+    "body": "Við [[gc.outfit.wardrobe|fataskápinn]] eru flipar efst **Stíll** ([[gc.outfit|klæðnaðurinn]] þinn, aðeins útlit) og fjögur **sett**. Þú berð eitt þeirra: flipi þess (grænn) sýnir í beinni það sem þú hefur á þér, og það sem þú setur þar fer beint til þín, brynvörn og vopn eru sett á strax. Hin haldast í fataskápnum. Fyrsta heitir fyrst „Hversdags“, hin „Sett 2“ til „Sett 4“. Hvert sett sýnir **búnað** sinn í tveimur borðum (brynvörn: höfuð, bolur, fætur, skikkja; hendur og fylgihlutir: hægri og vinstri hönd, belti, hnoss), fyrir neðan þau **flýtistikuna** fyrir vopn, verkfæri og birgðir og **birgðirnar** (matur, drykkir og mjöður, skotfæri; jafn mörg pláss og birgðastikan þín, átta í röð). Flýtistikan er fyrsta röð eignaskrár Valheim, birgðirnar eru [[gc.vorratsleiste|birgðastikan]] þín. Tóm pláss sýna daufa mynd af því sem á þar heima.\n\n**Klæðast** skiptir: það sem liggur í flýtistikunni og birgðastikunni þinni og það sem þú berð fer í fyrra settið þitt, það valda kemur í sömu pláss og er sett á. Það sem liggur neðar helst hjá þér, eins og allt sem má ekki fara í settið á sínum stað. Með [[gc.tiere.leashbar|taumastikunni]] hefur hvert sett þriðja borð með fimm plássum sínum, aðeins fyrir tauma og flautur; Klæðast skiptir þeim við stikuna. Taumur sem heldur dýri fer aldrei í sett og helst hjá þér. Ef ekki er nóg pláss gerist ekkert. **Endurnefna** gefur setti nafn, eins og „Návígi“ eða „Galdramaður“.\n\nSett tilheyra persónunni þinni eins og klæðnaðurinn: hver fataskápur sýnir þau, þau vega ekkert og haldast þegar þú deyrð. Efni, málmgrýti og veiðigripir fara aldrei í, annars væri hver fataskápur þyngdarlaus geymsla í boði í hverjum öðrum fataskáp. Ef slökkt er á [[gc.serverrules|netþjónareglunni]] geturðu aðeins tæmt sett.",
+    "aliases": [
+      "sett",
+      "búnaðarsamsetning"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit"
+    ]
+  }
+}

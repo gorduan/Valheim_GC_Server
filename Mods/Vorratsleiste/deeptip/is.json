@@ -1,0 +1,34 @@
+{
+  "$locale": "is",
+  "gc.vorratsleiste": {
+    "title": "Birgðastika",
+    "short": "Fyrir neðan eignaskrána, {gc_vorratsleiste_slots} pláss aðeins fyrir mat, drykki, mjöð og skotfæri.",
+    "body": "Á eignaskrárskjánum, fyrir neðan bakpokaplássin þín, er röðin **Birgðir:** með {gc_vorratsleiste_slots} plássum (netþjónninn stillir 1 til 64, átta í röð, fyrir bakpoka og fataskáp jafnt). Aðeins matur, drykkir og mjöður, örvar, lásbogaörvar og agn fara í hana; engin efni, brynvörn eða vopn. Hægri smellur étur eða drekkur eins og í eignaskránni, og bogar og lásbogar taka skotfæri héðan líka þegar engin sem passa eru í eignaskránni. Stikan hefur enga eigin lykla: það sem þarf að vera fljótt í bardaga á heima á flýtistikunni.\n\nStikan telst með í burðargetu þinni og fer í gröfina þegar þú deyrð; þegar þú tekur hana aftur fer allt í sitt gamla pláss. Uppskriftir taka ekkert úr stikunni, settu hráefni í eignaskrána til að smíða. Við [[gc.outfit.wardrobe|fataskápinn]] skiptast [[gc.outfit.sets|búnaðarsettin]] á birgðum sínum við þessa stiku. Modið er hluti af GC Server ([[gc.kern.stufe|stig]] 1), netþjónninn og allir spilarar þurfa það.\n\nFyrir neðan plássin eru tveir hnappar. **Fylla** fyllir upp í staflana í stikunni, fyrst úr opnu kistunni, svo úr kistum innan seilingar, þeirri næstu fyrst; tóm pláss eru aðeins fyllt úr opnu kistunni. **Geyma** setur birgðirnar á samsvarandi staflana í opnu kistunni, svo í kistur innan seilingar sem geyma hlutinn nú þegar, afganginn í opnu kistuna. Seilingin og varnarsteinsathugunin koma frá ValheimPlus (Fylla eins og *Craft from Chest*, Geyma eins og *Auto Stack*, sjá [[gc.stackfix|hrúgulagfæringu]]); án ValheimPlus telst aðeins opna kistan. Kista sem einhver annar hefur opna er sleppt. [[gc.schloesser.itemlock|Læstir hlutir]] haldast á sínum stað, rauðir læstir staflar taka ekkert meira við, og [[gc.schloesser.chestlock|læstar kistur]] eru aldrei snertar.",
+    "aliases": [
+      "birgðir",
+      "birgðastika"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Birgðastika",
+    "short": "Netþjónaregla: birgðastikan tekur við birgðum. Slökkt: aðeins er hægt að tæma hana.",
+    "body": "Þessi [[gc.serverrules|netþjónaregla]] er stillt á {gc_vorratsleiste_enabled}. Þegar slökkt er á henni tekur [[gc.vorratsleiste|birgðastikan]] ekkert meira við og gefur engin skotfæri; það sem er í henni má taka út.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Fylla skilur eitt eftir í kistunni",
+    "short": "Netþjónaregla: Fylla tekur í mesta lagi allt nema eitt af hverri tegund úr hverri kistu.",
+    "body": "Núna {gc_vorratsleiste_keepone}. Þegar [[gc.vorratsleiste|birgðastikan]] er fyllt verður eitt af hverri tegund eftir í hverri kistu, líka þeirri opnu. Þannig veit kistan enn hvað á heima í henni, og Geyma og röðun setja tegundina aftur þangað. Læstir hlutir teljast sem þetta eina. Stillingin er [[gc.serverrules|netþjónaregla]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Sýnilegar birgðaraðir",
+    "short": "Hversu margar raðir af birgðastikunni eignaskráin sýnir í einu; hinar með skrunstikunni.",
+    "body": "Núna {gc_vorratsleiste_visiblerows}. Eignaskráin sýnir svona margar raðir af [[gc.vorratsleiste|birgðastikunni]] í einu; til hinna kemstu með skrunstikunni við hliðina eða með músarhjólinu. Ef opin kista kæmist annars ekki fyrir á skjánum eru færri raðir sýndar, að minnsta kosti ein. Stillingin gildir aðeins fyrir þig."
+  }
+}

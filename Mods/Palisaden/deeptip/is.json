@@ -1,0 +1,24 @@
+{
+  "$locale": "is",
+  "gc.palisaden": {
+    "title": "Stór virki",
+    "short": "Stór viðartrumbaveggur og hlið úr kjarnavið: tvöfalt hærri og breiðari en upprunalegir hlutir Valheim, fjórum sinnum sterkari.",
+    "body": "**Stóri viðartrumbaveggurinn úr kjarnavið** er viðartrumbaveggur Valheim í tvöfaldri hæð og breidd: 4 m á breidd, tæpir 7 m á hæð, 4000 endingu í stað 1000, fyrir 12 kjarnavið í stað 4. **Stóra hliðið úr kjarnavið** er viðarhlið Valheim í tvöfaldri stærð: einn vængur tæpir 3,4 m á breidd og 6 m á hæð, 1600 endingu í stað 400, fyrir 36 kjarnavið. Eins og í Valheim er hliðið veikara en veggurinn. Báðir líta út eins og upprunalegu hlutirnir, aðeins dekkri, og staurarnir eru tvöfalt þykkari.\n\nEinnig er til **hálfi viðartrumbaveggurinn úr kjarnavið** (helmingi lægri og mjórri en sá stóri, það er stærð Valheim, 2000 endingu, 6 kjarnaviður) og **hliðið úr kjarnavið** (jafn breitt og viðarhlið Valheim, jafn hátt og hálfi veggurinn, 800 endingu, 18 kjarnaviður), báðir jafn dökkir. Hlið úr kjarnavið með hálfum viðartrumbavegg ofan á er jafn hátt og stóri veggurinn. Allir fjórir hafa festipunkta í upphafi, miðju og enda hverrar brúnar, svo tveir hálfir hlutar falla nákvæmlega að einum stórum.\n\nÞú byggir þá með hamrinum við [[valheim.station.workbench|vinnustöðina]], í sama flokki og upprunalegu hlutina. Modið er hluti af GC Server ([[gc.kern.stufe|stig]] 3 „Vanilla+“), og netþjónninn og allir spilarar þurfa það.",
+    "aliases": [
+      "stór viðartrumbaveggur",
+      "viðartrumbaveggur úr kjarnavið",
+      "hlið úr kjarnavið"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Stór viðartrumbaveggur og hlið",
+    "short": "Netþjónaregla: hægt er að byggja stóra viðartrumbavegginn og hliðið. Slökkt: ekki byggjanlegt lengur, byggðir hlutir standa.",
+    "body": "Þessi [[gc.serverrules|netþjónaregla]] er stillt á {gc_palisaden_enabled}. Þegar slökkt er á henni hverfa bæði [[gc.palisaden|stóru virkin]] úr hamrinum; það sem þegar stendur helst og má gera við.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

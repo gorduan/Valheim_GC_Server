@@ -282,6 +282,7 @@ internal static class Bonds
 				Animals[mount] = Animals.TryGetValue(mount, out BondStats leash) ? leash.With(saddle) : saddle;
 			}
 		}
+		FreeOrders.Tick(Animals); // Pfiff für Tiere ohne Leine: nur Tempo (Gorduan, 30.12.2026)
 		Illusions.AddBonds(Animals); // Lokis Trugbilder kämpfen mit den Tier-Werten ihrer Leine
 		foreach (KeyValuePair<Character, BondStats> entry in Animals)
 		{
@@ -379,11 +380,11 @@ internal static class Bonds
 				continue;
 			}
 			BaseAI? ai = animal.m_baseAI;
-			if (bond.Youth > 0f && ai != null && ai.m_timeSinceHurt >= bond.Youth)
+			if (bond.Youth > 0f && ai != null && ai.m_timeSinceHurt >= bond.Youth && !AnimalCombat.InCombat(animal))
 			{
 				animal.Heal(max - health, true); // Iduns Apfel: eine Weile unversehrt, dann wieder ganz heil
 			}
-			else if (bond.Regen > 0f)
+			else if (bond.Regen > 0f && !AnimalCombat.InCombat(animal)) // Gorduan, 30.12.2026: only out of combat
 			{
 				animal.Heal(max * bond.Regen / 100f / 10f * seconds, false);
 			}
@@ -1115,16 +1116,13 @@ internal static class BondAttackPatch
 	internal static void Apply(Character character, BondStats bond, ref HitData hitData)
 	{
 		float total = hitData.GetTotalDamage();
-		float factor = 1f + (bond.Damage + LeashUniqueEffects.Kin(bond, character)) / 100f; // Arten-Leine: nur bei ihrer Art (Gorduan, 27.10.2026)
-		if (bond.Berserk > 0f && character.GetHealthPercentage() < 0.3f)
-		{
-			factor *= 1f + bond.Berserk / 100f;
-		}
+		// Gorduan, 30.12.2026: added to leash bonus and levels (which CareAttackPatch applies as a factor), not multiplied with them
+		float factor = 1f + AnimalCombat.BondDamage(character, bond) / AnimalCombat.CareSum(character);
 		if (factor != 1f)
 		{
 			hitData.m_damage.Modify(factor);
 		}
-		float part = total * factor / 100f;
+		float part = total / AnimalCombat.CareSum(character) / 100f; // elements join the sum as well
 		if (bond.StaggerPower > 0f)
 		{
 			// Wucht (nur Nahkampf: Geschosse übernehmen den Wert nicht); unter 100 bleiben, ab 100 taumelt jeder Getroffene sofort
@@ -1178,7 +1176,7 @@ internal static class BondAttackSpeedPatch
 		ItemDrop.ItemData? weapon = __instance.GetCurrentWeapon();
 		if (weapon?.m_shared != null)
 		{
-			weapon.m_lastAttackTime -= weapon.m_shared.m_aiAttackInterval * (1f - 1f / (1f + bond.AttackSpeed / 100f));
+			weapon.m_lastAttackTime -= weapon.m_shared.m_aiAttackInterval * (1f - 1f / (1f + AnimalCombat.SpeedShare(__instance, bond)));
 		}
 	}
 }
@@ -1222,13 +1220,13 @@ internal static class BondDamagedPatch
 		float health = bond.Health + LeashUniqueEffects.Kin(bond, __instance); // Arten-Leine: mehr Leben nur bei ihrer Art (Gorduan, 27.10.2026)
 		if (health > 0f)
 		{
-			float keep = 1f / (1f + health / 100f);
+			float keep = 1f / (1f + health / 100f / AnimalCombat.CareHealth(__instance)); // added to leash, levels and soulstone
 			hit.ApplyModifier(keep);
 			hit.m_damage.m_damage *= keep;
 		}
 		if (bond.Resist > 0f)
 		{
-			float keep = Mathf.Clamp01(1f - bond.Resist / 100f);
+			float keep = 1f - Mathf.Min(bond.Resist, 75f) / 100f; // leash and whistle together (Gorduan, 30.12.2026)
 			hit.m_damage.m_fire *= keep;
 			hit.m_damage.m_frost *= keep;
 			hit.m_damage.m_lightning *= keep;

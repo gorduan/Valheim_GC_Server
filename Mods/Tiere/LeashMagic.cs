@@ -117,9 +117,9 @@ internal static partial class LeashMagic
 	{
 		Roll("GC_LeashRange", "range", 1f, 1, 2, 1, 3, 2, 5, 3, 8, 5, 10, 8, 20),
 		Roll("GC_LeashDurability", "durability", 5f, 5, 15, 10, 25, 20, 40, 30, 60, 50, 80, 70, 100),
-		Roll("GC_LeashAnimalDamage", "damage", 5f, 5, 15, 10, 25, 20, 40, 35, 60, 50, 80, 70, 100),
-		Roll("GC_LeashAnimalAttackSpeed", "attackspeed", 5f, 5, 15, 10, 25, 20, 40, 35, 60, 50, 80, 70, 100),
-		Roll("GC_LeashAnimalHealth", "health", 5f, 5, 15, 10, 25, 20, 40, 35, 60, 50, 80, 70, 100),
+		Roll("GC_LeashAnimalDamage", "damage", 5f, 5, 15, 10, 25, 20, 35, 30, 50, 45, 65, 60, 75),
+		Roll("GC_LeashAnimalAttackSpeed", "attackspeed", 5f, 5, 15, 10, 25, 20, 35, 30, 50, 45, 65, 60, 75),
+		Roll("GC_LeashAnimalHealth", "health", 5f, 5, 15, 10, 25, 20, 35, 30, 50, 45, 65, 60, 75),
 		Roll("GC_LeashAnimalSpeed", "speed", 5f, 5, 15, 10, 25, 20, 40, 35, 60, 50, 80, 70, 100),
 		Roll("GC_LeashAnimalRegen", "regen", 1f, 1, 1, 1, 2, 2, 3, 3, 4, 4, 6, 6, 8),
 		Roll("GC_LeashAnimalResist", "resist", 5f, 5, 10, 10, 20, 15, 30, 25, 40, 35, 50, 45, 60),
@@ -233,22 +233,22 @@ internal static partial class LeashMagic
 	private static readonly (string Id, string Kind, string Key, (string Type, float Min, float Max)[] Effects)[] Uniques =
 	{
 		("GC_SleipnirsReins", "Legendary", "sleipnir", new[] { ("GC_LeashAnimalSpeed", 60f, 100f), ("GC_LeashRange", 4f, 8f), ("GC_LeashBondSpeed", 15f, 15f) }),
-		("GC_FreyjasHarness", "Legendary", "freyja", new[] { ("GC_LeashAnimalAttackSpeed", 40f, 80f), ("GC_LeashDurability", 40f, 60f), ("GC_LeashBondCarry", 100f, 100f) }),
-		("GC_TanngrisnirsRope", "Legendary", "tanngrisnir", new[] { ("GC_LeashAnimalDamage", 50f, 80f), ("GC_LeashAnimalHealth", 50f, 80f), ("GC_LeashRevive", 30f, 60f) }),
-		("GC_SkadisHuntingLeash", "Legendary", "skadi", new[] { ("GC_LeashAnimalDamage", 40f, 70f), ("GC_LeashRange", 3f, 6f), ("GC_LeashFrostBite", 25f, 25f) }),
+		("GC_FreyjasHarness", "Legendary", "freyja", new[] { ("GC_LeashAnimalAttackSpeed", 40f, 65f), ("GC_LeashDurability", 40f, 60f), ("GC_LeashBondCarry", 100f, 100f) }),
+		("GC_TanngrisnirsRope", "Legendary", "tanngrisnir", new[] { ("GC_LeashAnimalDamage", 45f, 65f), ("GC_LeashAnimalHealth", 45f, 65f), ("GC_LeashRevive", 30f, 60f) }),
+		("GC_SkadisHuntingLeash", "Legendary", "skadi", new[] { ("GC_LeashAnimalDamage", 40f, 60f), ("GC_LeashRange", 3f, 6f), ("GC_LeashFrostBite", 25f, 25f) }),
 		("GC_HuginnAndMuninn", "Legendary", "huginn", new[] { ("GC_LeashRange", 5f, 10f), ("GC_LeashDurability", 40f, 60f), ("GC_LeashBondReveal", 40f, 40f) }),
-		("GC_Gleipnir", "Mythic", "gleipnir", new[] { ("GC_LeashUnbreakable", 1f, 1f), ("GC_LeashRange", 15f, 20f), ("GC_LeashAnimalDamage", 80f, 100f), ("GC_LeashAnimalHealth", 80f, 100f), ("GC_LeashBerserk", 100f, 100f) }),
+		("GC_Gleipnir", "Mythic", "gleipnir", new[] { ("GC_LeashUnbreakable", 1f, 1f), ("GC_LeashRange", 15f, 20f), ("GC_LeashAnimalDamage", 65f, 75f), ("GC_LeashAnimalHealth", 65f, 75f), ("GC_LeashBerserk", 100f, 100f) }),
 		("GC_Gullinbursti", "Mythic", "gullinbursti", new[] { ("GC_LeashAnimalSpeed", 80f, 100f), ("GC_LeashAnimalRegen", 5f, 8f), ("GC_LeashGlow", 12f, 12f), ("GC_LeashBondRegen", 2f, 2f), ("GC_LeashThunder", 25f, 25f) }),
 		// zweite Runde (Gorduan: 5 weitere legendäre, 3 weitere mythische, eine davon Lokis)
-		("GC_HeimdallsWatch", "Legendary", "heimdall", new[] { ("GC_LeashBondWatch", 30f, 30f), ("GC_LeashRange", 4f, 8f), ("GC_LeashAnimalHealth", 40f, 70f) }),
-		("GC_GarmsChain", "Legendary", "garm", new[] { ("GC_LeashSpiritBite", 30f, 30f), ("GC_LeashFearless", 1f, 1f), ("GC_LeashAnimalDamage", 40f, 70f) }),
-		("GC_UllrsStrap", "Legendary", "ullr", new[] { ("GC_LeashBondHunt", 15f, 15f), ("GC_LeashAnimalAttackSpeed", 30f, 60f), ("GC_LeashRange", 3f, 6f) }),
+		("GC_HeimdallsWatch", "Legendary", "heimdall", new[] { ("GC_LeashBondWatch", 30f, 30f), ("GC_LeashRange", 4f, 8f), ("GC_LeashAnimalHealth", 40f, 60f) }),
+		("GC_GarmsChain", "Legendary", "garm", new[] { ("GC_LeashSpiritBite", 30f, 30f), ("GC_LeashFearless", 1f, 1f), ("GC_LeashAnimalDamage", 40f, 60f) }),
+		("GC_UllrsStrap", "Legendary", "ullr", new[] { ("GC_LeashBondHunt", 15f, 15f), ("GC_LeashAnimalAttackSpeed", 30f, 55f), ("GC_LeashRange", 3f, 6f) }),
 		("GC_NjordsRope", "Legendary", "njord", new[] { ("GC_LeashSwim", 50f, 50f), ("GC_LeashAnimalSpeed", 40f, 70f), ("GC_LeashDurability", 40f, 60f) }),
 		("GC_IdunsApple", "Legendary", "idun", new[] { ("GC_LeashYouth", 30f, 30f), ("GC_LeashAnimalRegen", 3f, 4f), ("GC_LeashBondRegen", 1f, 1f) }),
 		// Gorduan (13.10.2026): Zahl der Trugbilder (1 oder 2) würfelt EpicLoot beim Erschaffen der Leine, nicht beim Anleinen
 		("GC_LokisMirage", "Mythic", "loki", new[] { ("GC_LeashIllusions", 1f, 2f), ("GC_LeashEvade", 25f, 25f), ("GC_LeashBondStealth", 50f, 50f), ("GC_LeashAnimalSpeed", 50f, 80f), ("GC_LeashRange", 5f, 10f) }),
-		("GC_JormungandsRing", "Mythic", "jormungand", new[] { ("GC_LeashPoisonBite", 40f, 40f), ("GC_LeashPoisonImmune", 1f, 1f), ("GC_LeashRange", 10f, 15f), ("GC_LeashAnimalHealth", 80f, 100f), ("GC_LeashAnimalThorns", 40f, 60f) }),
-		("GC_YggdrasilsRoot", "Mythic", "yggdrasil", new[] { ("GC_LeashSteadfast", 1f, 1f), ("GC_LeashRevive", 15f, 15f), ("GC_LeashAnimalRegen", 5f, 8f), ("GC_LeashBondRegen", 2f, 2f), ("GC_LeashAnimalHealth", 60f, 90f) }),
+		("GC_JormungandsRing", "Mythic", "jormungand", new[] { ("GC_LeashPoisonBite", 40f, 40f), ("GC_LeashPoisonImmune", 1f, 1f), ("GC_LeashRange", 10f, 15f), ("GC_LeashAnimalHealth", 65f, 75f), ("GC_LeashAnimalThorns", 40f, 60f) }),
+		("GC_YggdrasilsRoot", "Mythic", "yggdrasil", new[] { ("GC_LeashSteadfast", 1f, 1f), ("GC_LeashRevive", 15f, 15f), ("GC_LeashAnimalRegen", 5f, 8f), ("GC_LeashBondRegen", 2f, 2f), ("GC_LeashAnimalHealth", 55f, 75f) }),
 	};
 
 	/// <summary>
@@ -1193,6 +1193,9 @@ internal static partial class LeashMagic
 		return stats;
 	}
 
+	/// <summary>Gorduan, 30.12.2026: most a single effect gives for damage, attack speed or health; items from before may carry up to 100.</summary>
+	private const float MaxPercent = 75f;
+
 	private static void Apply(BondStats s, string type, float v)
 	{
 		switch (type)
@@ -1205,9 +1208,9 @@ internal static partial class LeashMagic
 			case "GC_LeashPull": s.Pull += v; break;
 			case "GC_LeashTamer": s.Tamer += v; break;
 			case "GC_LeashObedience": s.Obedience = Math.Min(100f, s.Obedience + v); break;
-			case "GC_LeashAnimalDamage": s.Damage += v; break;
-			case "GC_LeashAnimalAttackSpeed": s.AttackSpeed += v; break;
-			case "GC_LeashAnimalHealth": s.Health += v; break;
+			case "GC_LeashAnimalDamage": s.Damage += Math.Min(v, MaxPercent); break;
+			case "GC_LeashAnimalAttackSpeed": s.AttackSpeed += Math.Min(v, MaxPercent); break;
+			case "GC_LeashAnimalHealth": s.Health += Math.Min(v, MaxPercent); break;
 			case "GC_LeashAnimalSpeed": s.Speed += v; break;
 			case "GC_LeashAnimalRegen": s.Regen += v; break;
 			case "GC_LeashAnimalResist": s.Resist += v; break;

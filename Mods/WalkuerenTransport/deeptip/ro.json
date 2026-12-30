@@ -1,0 +1,62 @@
+{
+  "$locale": "ro",
+  "gc.walkuerentransport": {
+    "title": "Transport cu valkirie (mod)",
+    "short": "Mod GC: o valkirie îți duce căruța încărcată prin aer, chiar și o încărcătură care nu trece prin portaluri.",
+    "body": "Fluieră cu [[gc.walkuerentransport.whistle|fluierul valkiriei]] lângă o căruță: o valkirie [[gc.walkuerentransport.pickup|o ridică]], iar următorul tău fluierat o [[gc.walkuerentransport.delivery|cheamă]] acolo unde stai. Între ele are loc un [[gc.walkuerentransport.courier_raid|raid]] și, opțional, un [[gc.walkuerentransport.courier_easter|easter egg]].\n\nModul are nevoie de [[gc.tiere|GC_Tiere]], deoarece fluierul valkiriei este unul dintre fluierele pentru animale. Toate valorile sunt [[gc.serverrules|reguli de server]]; [[gc.kern.stufe|nivel]] 5 „GC”.",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Transport cu valkirie",
+    "short": "Fluierul valkiriei la o căruță încărcată: o valkirie o ridică, următorul fluierat o cheamă. Acum {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Ridicare]]: căruța conține {gc_walkuerentransport_courier_meat} Carne de Lox și {gc_walkuerentransport_courier_ymir} Carnea lui Ymir, iar tu fluieri la cel mult 1 m.\n- [[gc.walkuerentransport.courier_raid|Raid]] la locul ridicării: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Livrare]]: următorul tău fluierat lasă căruța acolo unde stai în aer liber.\n\nAstfel călătorește chiar și încărcătura care nu trece prin portaluri ([[valheim.item.noteleport]]). Fiecare jucător poate avea o singură căruță în aer, iar doar cine a trimis-o o poate chema. Oprit: nicio ridicare, iar fluierul valkiriei nu mai poate fi fabricat.",
+    "aliases": [
+      "Transport cu valkirie"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Fluierul valkiriei",
+    "short": "Al treilea dintre cele patru fluiere pentru animale (Metal negru + Piatra Fulgerului, forjă); cheamă și valkiria pentru căruța ta.",
+    "body": "Pentru animale funcționează ca un [[gc.tiere.whistle|fluier pentru animale]] (pauza dintre comenzi −35 %, +18 % viteză la fluierat); în plus, animalele care ascultă fac cu 5 % mai multe [[valheim.damage.lightning|daune de fulger]] și cu 5 % mai puține daune normale timp de 5 s. La cel mult 1 m de o căruță încărcată, sau cu o căruță în aer, cheamă valkiria în loc de animale ([[gc.walkuerentransport.courier]]). Nu se strică făcând asta; poate fi fabricat doar cât timp transportul cu valkirie este pornit.",
+    "aliases": [
+      "fluierul valkiriei",
+      "fluierele valkiriei"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Ridicare",
+    "short": "Fluieră la cel mult 1 m de căruța ta cu Carne de Lox și Carnea lui Ymir în ea: o valkirie o duce.",
+    "body": "Căruța trebuie să conțină {gc_walkuerentransport_courier_meat} Carne de Lox și {gc_walkuerentransport_courier_ymir} Carnea lui Ymir; valkiria le ia pe amândouă ca plată, restul încărcăturii ajunge mai târziu. Căruța nu trebuie să fie trasă sau deschisă, nimeni nu are voie să stea pe ea și nu funcționează în zona unei bariere a altcuiva. Cerul se întunecă cu o furtună cu tunete, iar după 3 s un fulger lovește căruța și face daune: îndepărtează-te după fluierat. Dacă valkiria aduce o altă căruță, a ta așteaptă la rând.\n\nDupă aceea începe un [[gc.walkuerentransport.courier_raid|raid]] la locul ridicării; abia când s-a terminat poți face ca căruța să fie [[gc.walkuerentransport.delivery|livrată]].",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Livrare",
+    "short": "Următorul fluierat cu fluierul valkiriei îți cheamă căruța: cade din cer acolo și se sparge, iar încărcătura rămâne pe pământ.",
+    "body": "Funcționează oriunde în aer liber, nu în temnițe, și abia după ce [[gc.walkuerentransport.courier_raid|raidul]] de după ridicare s-a terminat. După fluierat, un semn marchează pământul, după 3 s lovește fulgerul, apoi căruța cade exact acolo: impactul face [[valheim.damage.blunt|daune de tranșare]] egale cu greutatea căruței, reduse de armură, [[valheim.combat.block|blocare]] și eschivare. Așa că ferește-te din drum după fluierat. Animalele îmblânzite și clădirile sunt cruțate; valkiria păstrează Carnea de Lox și Carnea lui Ymir.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Raid după ridicare",
+    "short": "După ridicare, un raid posibil în acel moment începe la căruță, chiar și fără clădiri. Acum {gc_walkuerentransport_courier_raid}.",
+    "body": "Care raiduri sunt posibile hotărăște Valheim după boșii învinși și biom. Valheim cunoaște un singur raid o dată: dacă unul rulează, acesta așteaptă până la 10 minute; dacă nu mai rămâne nimeni la căruță, este abandonat. Căruța poate fi [[gc.walkuerentransport.delivery|livrată]] abia după ce raidul s-a terminat. Cu [[gc.walkuerentransport.courier_easter|easter egg]]-ul, vin găini de luptă. Oprit: niciun raid, iar încărcătura este liberă imediat."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Easter egg",
+    "short": "Ridicare exagerată: gardieni, un pescăruș în locul valkiriei și găini de luptă. Acum {gc_walkuerentransport_courier_easter}.",
+    "body": "Opt scene de zgomot, fulgere, cutremure și foc pe cer; arată periculos, dar ca de obicei doar acel singur fulger face daune. Apoi se ridică trei gardieni cu bare de boss: Pitic Negru, Pitic Negru Brută și Pitic Negru Șaman, cu două stele și dublul vieții și al daunelor. Abia când au căzut toți trei, un pescăruș duce căruța, iar raidul de după constă din găini de luptă care lovesc ca mistreții, atacă doar jucători și nu lasă pradă. Livrarea rămâne la fel.",
+    "aliases": [
+      "găină de luptă",
+      "găini de luptă"
+    ]
+  }
+}

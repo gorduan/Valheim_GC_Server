@@ -1,0 +1,65 @@
+{
+  "$locale": "zh-tw",
+  "gc.seelenstein": {
+    "title": "靈魂石",
+    "short": "收納一隻馴服的動物，並將牠召喚到你注視之處；永遠屬於那隻動物。",
+    "body": "你可以在[[valheim.station.magetable|咒文桌]]製作靈魂石：材料為[[valheim.biome.mistlands|迷霧之地]]的黑色核心與精煉的巨蛇之毒，以及先前每個生態域各一件 Boss 物品（硬鹿角、沼澤鑰匙、許願骨、龍淚珠、撕裂的靈魂）。拿在手上時，點擊左鍵可捕捉 {gc_seelenstein_capturerange} 內一隻[[valheim.tame.taming|馴服的]]動物；從此[[gc.seelenstein.binding|這顆石頭永遠屬於那隻動物]]。\n\n動物在石頭中時，點擊左鍵會將牠召喚到你注視之處，最遠 {gc_seelenstein_summonrange}。如果你注視著敵人，牠會出現在敵人身旁並立即攻擊，否則牠會跟著你。對動物點擊左鍵或按滑鼠右鍵（最遠 {gc_seelenstein_recallrange}）即可將牠召回。在石頭裡，牠的時間會靜止：不會挨餓、不會長大，懷孕狀態也維持原樣。裡面有動物時，石頭可以通過傳送門。\n\n如果動物死亡，[[gc.seelenstein.return|牠的靈魂會回到石頭中]]。此模組屬於 GC Server，伺服器與所有玩家都需要安裝。",
+    "aliases": [
+      "靈魂石"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "綁定單一動物",
+    "short": "靈魂石只接納它最先收納的那隻動物，一隻動物也只屬於一顆靈魂石。",
+    "body": "空的[[gc.seelenstein|靈魂石]]收納的第一隻動物會與它永久綁定：此後它只接納這隻動物，而這隻動物也無法用其他靈魂石捕捉。野生動物、正被人騎乘的動物，以及位於他人保護石範圍內的動物無法捕捉。動物在石頭中會保留一切：等級、星級、體型、名稱、鞍具以及來自繁殖和經驗的數值；牽繩會脫落。\n\n靈魂石與動物命運相連：如果靈魂石被摧毀或獻祭，無論動物身在何處都會死亡。如果你用屠夫刀宰殺這隻動物，靈魂石會碎裂。其他任何死亡都會讓[[gc.seelenstein.return|靈魂回到石頭中]]。"
+  },
+  "gc.seelenstein.return": {
+    "title": "靈魂歸來",
+    "short": "靈魂石的動物死亡後，靈魂會歸來，並依靈魂石的等級休息 10、8、6 或 5 分鐘。",
+    "body": "召喚出的動物死亡時，不會掉落任何戰利品或鞍具：牠的靈魂會回到[[gc.seelenstein|靈魂石]]中，即使靈魂石正放在寶箱裡。靈魂在石中休息：[[valheim.item.quality|等級]] 1 的石頭需 {gc_seelenstein_rest1}，等級 2 需 {gc_seelenstein_rest2}，等級 3 需 {gc_seelenstein_rest3}，等級 4 需 {gc_seelenstein_rest4}（以世界時間計算）。縮短靈魂休息時間的附魔最多可縮短 80%，但絕不會少於 60 秒。之後靈魂石可再次召喚出生命值全滿的動物，狀態與上次召喚時相同；之後學到的一切都會遺失。你可以在咒文桌用符文桌（等級 2）和不滅之燭（等級 3 和 4）升級靈魂石。"
+  },
+  "gc.seelenstein.enabled": {
+    "title": "靈魂石",
+    "short": "伺服器規則：可以製作與使用靈魂石。",
+    "body": "這項[[gc.serverrules|伺服器規則]]設為 {gc_seelenstein_enabled}。關閉時，[[gc.seelenstein|靈魂石]]既無法製作也無法使用；動物會留在石頭中，已召喚的動物則留在原地。"
+  },
+  "gc.seelenstein.rest1": {
+    "title": "等級 1 休息時間",
+    "short": "伺服器規則：動物死亡後，靈魂在等級 1 的石頭中休息的時間。",
+    "body": "目前為 {gc_seelenstein_rest1}。在等級 1 的[[gc.seelenstein|靈魂石]]中，死亡動物的[[gc.seelenstein.return|靈魂會休息]]這麼久，之後才能再次召喚。此設定是一項[[gc.serverrules|伺服器規則]]。"
+  },
+  "gc.seelenstein.rest2": {
+    "title": "等級 2 休息時間",
+    "short": "伺服器規則：動物死亡後在等級 2 石頭（符文桌）中的休息時間。",
+    "body": "目前為 {gc_seelenstein_rest2}。在等級 2 的[[gc.seelenstein|靈魂石]]中，[[gc.seelenstein.return|靈魂會休息]]這麼久；這種石頭是在配有符文桌的咒文桌升級而成。此設定是一項[[gc.serverrules|伺服器規則]]。"
+  },
+  "gc.seelenstein.rest3": {
+    "title": "等級 3 休息時間",
+    "short": "伺服器規則：動物死亡後在等級 3 石頭（不滅之燭）中的休息時間。",
+    "body": "目前為 {gc_seelenstein_rest3}。在等級 3 的[[gc.seelenstein|靈魂石]]中，[[gc.seelenstein.return|靈魂會休息]]這麼久；這種石頭是在配有不滅之燭的咒文桌升級而成。此設定是一項[[gc.serverrules|伺服器規則]]。"
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "捕捉範圍",
+    "short": "伺服器規則：點擊左鍵捕捉或召回動物時，動物與你的最大距離。",
+    "body": "目前為 {gc_seelenstein_capturerange}。在此距離內，手持[[gc.seelenstein|靈魂石]]點擊左鍵可捕捉你注視的動物，或召回它的動物。此設定是一項[[gc.serverrules|伺服器規則]]。"
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "召喚範圍",
+    "short": "伺服器規則：靈魂石將動物召喚到你注視之處的最大距離。",
+    "body": "目前為 {gc_seelenstein_summonrange}。在此距離內，[[gc.seelenstein|靈魂石]]中的動物會出現在你注視之處；若召喚到敵人身上，牠會立即攻擊。此設定是一項[[gc.serverrules|伺服器規則]]。"
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "召回範圍",
+    "short": "伺服器規則：按滑鼠右鍵召回靈魂石動物的最大距離。",
+    "body": "目前為 {gc_seelenstein_recallrange}。在此距離內，按滑鼠右鍵即可召回[[gc.seelenstein|靈魂石]]的動物，即使你沒有注視著牠。此設定是一項[[gc.serverrules|伺服器規則]]。"
+  },
+  "gc.seelenstein.rest4": {
+    "title": "等級 4 休息時間",
+    "short": "伺服器規則：在等級 4 靈魂石中死亡後的休息時間。",
+    "body": "目前為 {gc_seelenstein_rest4}。這是[[gc.seelenstein.return|靈魂]]在等級 4 [[gc.seelenstein|靈魂石]]中休息的時間，有附魔時也絕不少於 60 秒。此設定是一項[[gc.serverrules|伺服器規則]]。"
+  }
+}

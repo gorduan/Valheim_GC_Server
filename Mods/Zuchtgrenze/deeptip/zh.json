@@ -1,0 +1,22 @@
+{
+  "$locale": "zh",
+  "gc.zuchtgrenze": {
+    "title": "繁殖上限（模组）",
+    "short": "GC模组：在繁殖停止之前，每个范围内可容纳更多动物；被牵绳拴住的动物算得更少。",
+    "body": "当同种类的动物聚集得太多时，Valheim就会停止[[valheim.tame.breeding|繁殖]]。该模组提高了上限（[[gc.zuchtgrenze.breed]]）；使用[[gc.tiere|GC_Tiere]]时，被牵绳或柱子拴住的动物只按比例计数。\n\n所有数值都是[[gc.serverrules|服务器规则]]。[[gc.kern.stufe|等级]]4“GC轻度”；开启期间，该模组会为[[gc.kern.bossscale|首领进度]]贡献每个首领1%的补偿。",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "繁殖上限",
+    "short": "附近允许同种类动物有多少只，超过后就没有任何一只会再怀孕。当前为{gc_zuchtgrenze_breed}。",
+    "body": "Valheim会统计附近同种类的成年和幼年动物，野生的也算，并且只有在低于每个物种的上限时才允许产生后代，例如10米内4只狼。这里：\n\n- 上限：Valheim数值的{gc_zuchtgrenze_breed_factor}，范围：Valheim数值的{gc_zuchtgrenze_breed_radius}\n- 被牵绳或柱子拴住的动物按{gc_zuchtgrenze_breed_leashed}计数（使用GC_Tiere时）。\n- 对于鸡，计入母鸡和已下的蛋，不计小鸡，并有各自的数值：上限为Valheim数值的{gc_zuchtgrenze_breed_chicken_factor}，范围为Valheim数值的{gc_zuchtgrenze_breed_chicken_radius}，被牵绳拴住的母鸡按{gc_zuchtgrenze_breed_chicken_leashed}计数。\n\n关闭：与Valheim完全相同。每个物种的上限会在服务器启动时写入日志。",
+    "aliases": [
+      "繁殖上限"
+    ]
+  }
+}

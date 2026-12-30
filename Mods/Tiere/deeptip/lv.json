@@ -1,0 +1,330 @@
+{
+  "$locale": "lv",
+  "gc.tiere": {
+    "title": "Dzīvnieki: pavadas, svilpes, dzīvnieku kopšana, barotavas",
+    "short": "GC mods pieradinātiem dzīvniekiem: vadi tos pavadā, komandē ar klikšķi vai svilpi un stiprini ar dzīvnieku kopšanu.",
+    "body": "Tu vadi pieradinātus dzīvniekus [[gc.tiere.leash|pavadā]], dod tiem [[gc.tiere.commands|komandas]] ar klikšķi vai [[gc.tiere.whistle|dzīvnieku svilpi]] un padari tos stiprākus ar prasmi [[gc.tiere.care|Dzīvnieku kopšana]]. Audzētie dzīvnieki iegūst [[gc.tiere.breedlevel|vaislas pakāpi]], kas turpina augt ar [[gc.tiere.animalxp|dzīvnieku pieredzi]]. Atpakaļskaitīšana virs dzīvniekiem un olām (līdz 20 m) parāda, kad dzīvnieks tiks pieradināts, piedzims, izaugs vai izšķilsies.\n\n- Pavadas: {gc_tiere_leash}, dzīvnieku kopšana: {gc_tiere_care}\n- [[gc.futtertrog|Barotavas]] trīs izmēros, no kurām ēd izsalkuši dzīvnieki\n- Ar EpicLoot: [[gc.tiere.magic|apburumi]] un [[gc.tiere.unique|unikālas mantas]]\n- Uz tā balstās: [[gc.tierarten]], [[gc.walkuerentransport|Valkīru transports]], [[gc.futterfolge|Barošanas secība]], [[gc.zuchtgrenze|Vairošanās robeža]]\n\nVisas vērtības ir [[gc.serverrules|servera noteikumi]]. [[gc.kern.stufe|Pakāpe]] 5 “GC”; kamēr pavadas vai dzīvnieku kopšana ir ieslēgtas, mods pieskaita 5 % par katru priekšnieku [[gc.kern.bossscale|priekšnieku progresijai]].",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Vārtejas maksa dzīvniekiem",
+    "short": "Vest pavadā esošus dzīvniekus caur vārteju maksā resursus atbilstoši to dzimtajam biomam; pašlaik {gc_tiere_leash_portal_cost}.",
+    "body": "Pie vārtejas logs parāda kopējo maksu par visiem dzīvniekiem tavās [[gc.tiere.leash|pavadās]]; tikai izvēloties Jā, tu samaksā un ej cauri. Ja kaut kā trūkst, vārteja to nosauc un tu paliec, kur esi. Ar sarkanu slēdzeni aizslēgtas lietas maksāšanai netiek izmantotas.\n\nPar katru dzīvnieku, ja serveris nenosaka citādi:\n\n- Pļava (mežacūka, vista, stirna, neks): 1 Ciets brieža rags\n- Melnais mežs (lācis): 1 Sūrtlinga serde\n- Kalni (vilks): 1 Ledus dziedzeris\n- Līdzenums (loks, Vile): 1 Melnmetāls\n- Miglainās zemes (zaķis): 1 Black Core\n- Pīšļulauki (Asksvin): 1 Molten Core\n- Dziļie Ziemeļi (alnis, ronis): 1 Bloodgold\n\nMazuļi, ieejas pazemēs un dzīvnieki dvēseles akmenī ir bez maksas.",
+    "aliases": [
+      "vārtejas maksa",
+      "vārtejas cena"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Pavadas",
+    "short": "Pavada rokā, E uz pieradināta dzīvnieka: tas tev seko pavadā, kļūst stiprāks un pieņem pavēles ar klikšķi.",
+    "body": "Katrai biomai ir viena pavada, ko izgatavo pie [[valheim.station.workbench|darba galda]]: Stirnas āda, Troļļa āda, Vilka kažoks, Loksa kažoks, Zvīņu āda, Asksvin āda un Aļņa āda, sākot ar Vilka kažoku ar metāla stieņiem. Ieliec to ātrajā joslā vai [[gc.tiere.leashbar|pavadu joslā]] un paņem rokā ar tās taustiņu: E uz pieradināta dzīvnieka pieķēdē vai noņem to, kreisais un labais klikšķis dod [[gc.tiere.commands|pavēles]]. Katra pavada tur vienu dzīvnieku, un ātrajā joslā dzīvnieku tur tikai viena pavada.\n\n- Pavadā esoši dzīvnieki saņem [[gc.tiere.leashbonus|pavadas bonusu]].\n- Cik tālu dzīvnieks drīkst iet un kad pavada nolietojas: [[gc.tiere.length|pavadas garums]] un [[gc.tiere.leashload|pavadas slodze]].\n- [[gc.tiere.post|Piesien]] dzīvniekus pie stabiem, žogiem un sienām; pavadā var vest arī [[gc.tiere.young|mazuļus]].\n- Dzīvnieks līdzi iet cauri vārtejām un pazemēs: {gc_tiere_leash_portal}.\n- Ja tu jāj uz sava pavadā vestā dzīvnieka, pavada paliek klāt.\n\nPašlaik {gc_tiere_leash}. Atslēgts: pavadas un svilpes vairs nevar izgatavot, un tās nedarbojas; esošās tiek saglabātas.",
+    "aliases": [
+      "pavada",
+      "pavadas",
+      "dzīvnieku pavada",
+      "dzīvnieku pavadas"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Dzīvnieku kopšana",
+    "short": "Jauna prasme: tavā tuvumā pieradināti dzīvnieki kļūst stiprāki, pieradināšana notiek ātrāk un mazuļi manto vairāk. Tagad {gc_tiere_care}.",
+    "body": "Pieredzi iegūsti par barošanu ar nomestu vai salasītu barību ({gc_tiere_care_feed}, katram dzīvniekam ik pēc {gc_tiere_care_feed_cd}), glāstīšanu bez pavadas rokā ({gc_tiere_care_pet}, katram dzīvniekam ik pēc {gc_tiere_care_pet_cd}), pieradināšanu ({gc_tiere_care_tame}), audzēšanu ({gc_tiere_care_breed}) un kad dzīvnieks uz tavas pavadas kaut ko nogalina ({gc_tiere_care_kill} par katru upura pakāpi).\n\nPieradināti dzīvnieki {gc_tiere_care_radius} rādiusā iegūst vairāk dzīvību, bojājuma, ātruma un dziedēšanas, un pieradināšana notiek ātrāk. No pakāpes 75 tas ir +20 % dzīvību, +10 % bojājuma, +5 % ātruma, 5 dzīvības + 0,4 % sekundē un trīskārtīgs pieradināšanas ātrums. Skaitās tas spēlētājs, kuram ir augstākā dzīvnieku kopšana; dzīvnieks pavadā iegūst sava turētāja kopšanu. Prasmju saraksts parāda tavus bonusus, Alt+E uz pieradināta dzīvnieka parāda tā bonusus.\n\n- **Dziedēšana** darbojas tikai ārpus cīņas: kad dzīvniekam nav mērķa un tas 10 sekundes nav ne saņēmis sitienu, ne kaut kam trāpījis.\n- **Pret bosiem** visi dzīvnieka bonusi skaitās tikai uz pusi, gan bojājumam, gan aizsardzībai: pakāpes, pavada, burvestības, Dvēseles akmens un zvaigznes virs divām.\n\nDzīvnieku kopšana arī atver [[gc.tiere.leashbar|pavadu joslas]] vietas un paaugstina mazuļu [[gc.tiere.breedlevel|vaislas pakāpi]]. Atslēgts: nav pieredzes, nav bonusu un nav vaislas pakāpju.",
+    "aliases": [
+      "Dzīvnieku kopšana"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Pavadas garums",
+    "short": "Katrai pavadai ir minimālais un maksimālais garums; virs tā tā stiepjas, nolietojas un beigās velk dzīvnieku līdzi.",
+    "body": "Kamēr tu ej, dzīvnieks turas minimālajā garumā; kamēr tu stāvi, tas brīvi klaiņo līdz 90 % no maksimālā garuma ap tevi. Līdz maksimālajam garumam nekas neizmaksā [[valheim.item.durability|izturību]], arī cīnoties. Līdz 15 % virs tā (vilkšanas robeža) pavada stiepjas un ik pēc {gc_tiere_leash_interval} zaudē tik daudz izturības, cik dzīvniekam ir [[gc.tiere.leashload|pavadas slodze]]. Aiz tās tu dzīvnieku velc līdzi, bet pats kusties uz pusi lēnāk; ja pavada to nevar pavilkt, piemēram, pāri dziļai malai, tā {gc_tiere_leash_slip} aiz vilkšanas robežas izslīd no rokas.\n\n- Minimālais un maksimālais garums svārstās no 2 un 5 m (Stirnas āda) līdz 10 un 54,5 m (Aļņa āda, [[valheim.item.quality|kvalitāte]] 4); norāde tos rāda kā garumu.\n- Shift + peles ritenītis saīsina pavadu rokā līdz 1 m, un visas zonas saraujas līdzi. Saīsināta tā, dzīvniekam raujot, nolietojas ātrāk un pavēļu laikā piekāpjas līdz normālajam garumam.\n- Ja pavada pārtrūkst, dzīvnieks ir aizmucis: tas neklausa nevienu, kamēr tu to atkal nenoķer ar citu vai salabotu pavadu.",
+    "aliases": [
+      "pavadas garums",
+      "minimālais garums",
+      "maksimālais garums",
+      "vilkšanas robeža"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Pavadas slodze",
+    "short": "Cik stipri dzīvnieks velk pavadu: pārstiepta pavada katrā pārbaudē zaudē tik daudz izturības.",
+    "body": "Tā atkarīga no dzīvnieka lieluma, spēka un svara: vista 0,5, mežacūka 1, vilks 1,5, asksvin 2,5, alnis 3, loks 3,5, mazuļi puse. Ar [[gc.tierarten|GC_Tierarten]]: neks un zaķis 0,5, stirna 1,5, ronis 2, lācis 3, Vile 3,5. Tā maksā tikai tad, kamēr pavada ir stiepta pāri maksimālajam garumam ([[gc.tiere.length|pavadas garums]]), tad ik pēc {gc_tiere_leash_interval}.\n\nCitu modifikāciju dzīvniekus modifikācija novērtē pēc to spēles datiem; administratori var iestatīt savas vērtības konfigurācijā (`AnimalRules`). Ar EpicLoot burvestība Pavadas slodze samazina vērtību ar soli 0,5, ne zemāk par 0,5.",
+    "aliases": [
+      "pavadas slodze"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Pavadas bonuss",
+    "short": "Dzīvniekiem pavadā ir vairāk dzīvību un bojājuma: no +10 % (Stirnas āda) līdz +120 % (Aļņa āda, kvalitāte 4).",
+    "body": "Katra pavada dod vismaz 1,25 reizes vairāk nekā iepriekšējā, un katra [[valheim.item.quality|kvalitātes]] pakāpe nedaudz vairāk; pavadas norāde rāda vērtību. Bonuss darbojas, kamēr dzīvnieks karājas pie darbojošās pavadas vai ar to ir [[gc.tiere.post|piesiets]], un tas tiek pieskaitīts [[gc.tiere.care|Dzīvnieku kopšanas]] bonusiem. Dzīvības pieaug kā īsts maksimums, un pašreizējo dzīvību daļa paliek tāda pati: pavadas uzlikšana tātad nedziedē.",
+    "aliases": [
+      "pavadas bonuss"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Pavēles ar pavadu",
+    "short": "Turot pavadu rokā, kreisais klikšķis nosūta dzīvnieku uz vietu, bet labais liek tam uzbrukt ienaidniekam.",
+    "body": "Dzīvnieks pilda pavēles tikai no {gc_tiere_leash_cmd_level}. pakāpes ([[gc.tiere.leash_cmd_level|minimālā pakāpe]]); pēc katras pavēles seko [[gc.tiere.leash_cmd_cooldown|komandu pauze]] līdz {gc_tiere_leash_cmd_cooldown}. Kad turi tā pavadu, norāde pie dzīvnieka rāda, vai tas ir gatavs.\n\n- Kreisais klikšķis: dzīvnieks aiziet uz vietu, uz kuru tēmē, ne tālāk, kā pavada ļauj tam brīvi staigāt, un gaida tur. Pa ceļam tas neļauj sevi novērst.\n- Labais klikšķis: dzīvnieks uzbrūk mērķim, uz kuru skaties, ja tas ir ienaidnieks (ne spēlētāji un ne pieradināti dzīvnieki), ne tālāk par {gc_tiere_leash_chase} no dzīvnieka un pavadas sniedzamībā. Tas cīnās, līdz ienaidnieks ir miris vai attālinājies.\n\nAr [[gc.tiere.whistle|dzīvnieku svilpi]] pavēles attiecas uz visiem taviem tuvumā esošajiem dzīvniekiem. Mazuļi uzbrūk tikai tad, ja ir ieslēgts [[gc.tierarten.species_young_fight|Mazuļi cīnās]] (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Piesiešana",
+    "short": "E uz staba, žoga vai sienas piesien tavu pavadā vesto dzīvnieku tur; pavada tad karājas pie būvdaļas kā mezgls.",
+    "body": "Ar pavadu rokā E uz būvdaļas piesien tās dzīvnieku, bez pavadas rokā visus tavus pavadā vestos dzīvniekus sasniedzamībā. Dzīvnieks paliek savas pavadas rādiusā un patur [[gc.tiere.leashbonus|pavadas bonusu]]. Pavadas mezgls zaudē izturību tikai no tiešā bojājuma, ceturto daļu no tā, un to var salabot ar āmuru; ja tas tiek iznīcināts, dzīvnieks ir brīvs un salauztā pavada guļ zemē.\n\nPavadu atpakaļ tu paņem ar E uz mezgla vai, ar pavadu rokā, ar E uz piesietā dzīvnieka; ja pie būvdaļas ir vairāki dzīvnieki, parādās izvēle. Tā nonāk atvērtā [[gc.tiere.leashbar|pavadu joslas]] vietā vai ātrajā joslā, ja tur vēl neviena pavada nenotur dzīvnieku.",
+    "aliases": [
+      "pavadas mezgls"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Pavadu josla",
+    "short": "Piecas atsevišķas vietas pa labi no ātrās joslas pavadām un svilpēm; Alt+1 līdz Alt+5 paņem tās rokā.",
+    "body": "Vietas atveras ar [[gc.tiere.care|Dzīvnieku kopšanu]] no pakāpes 1, 20, 40, 60 un 75; ja Dzīvnieku kopšana ir atslēgta, visas ir atvērtas. Pavadas un svilpes der katrā vietā, bet darbojas tikai atvērtajās: tur pavada tur savu dzīvnieku, un Alt+cipars paņem pavadu vai svilpi rokā. Kopā ar vienu pavadu ātrajā joslā tu vari vadīt līdz sešiem dzīvniekiem.\n\n- Pavadu ar dzīvnieku nevar ielikt slēgtā vietā. Ja tava Dzīvnieku kopšana samazinās, pavada paliek vietā, bet tās dzīvnieks ir brīvs.\n- Pavadas no staba nonāk tikai atvērtās vietās.\n- Nāvē josla nonāk kapā. Savācot katra manta atgriežas savā vecajā vietā; kas tur tagad atrodas, pārceļas uz inventāru.\n\nInventāra ekrānā pavadas velc iekšā un ārā; darba galds tās tur arī salabo. Inventārā joslu var vilkt aiz malas, un attēlojums spēlē pārvietojas līdzi; dubultklikšķis uz malas to atliek atpakaļ.",
+    "aliases": [
+      "pavadu josla",
+      "pavadas vieta"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Dzīvnieku svilpe",
+    "short": "Turot svilpi rokā, kreisais un labais klikšķis attiecas uz visiem taviem tuvumā esošajiem dzīvniekiem reizē.",
+    "body": "Ir četras svilpes: no laba koka pie [[valheim.station.workbench|darba galda]], dzelzs, [[gc.walkuerentransport.whistle|Valkīru svilpe]] (tikai ar Valkīru transportu) un no liesmmetāla [[valheim.station.forge|kalvē]]. Svilpei klausa dzīvnieki tavās pavadās un visi [[gc.tiere.owner|tavi dzīvnieki]] darbības attālumā: labs koks 20 m, dzelzs 30 m, Valkīru svilpe 40 m, liesmmetāls 50 m. Kreisais klikšķis nosūta tos uz mērķi, izkārtojot aplī ap to; dzīvnieki bez pavadas paliek tur. Labais klikšķis liek visiem uzbrukt; pēc tam tie turpina kā iepriekš. Katram dzīvniekam ir spēkā [[gc.tiere.commands|pavēļu]] noteikumi; piesieti un jāti dzīvnieki neklausa.\n\n- [[gc.tiere.leash_cmd_cooldown|Komandu pauze]] kļūst īsāka: labs koks −5 %, dzelzs −20 %, Valkīru svilpe −35 %, liesmmetāls −50 %.\n- Katrs dzīvnieks, kas paklausa, 5 s ir ātrāks (+3 % līdz +25 %), un tā pavada šajā laikā nesaņem bojājumus. Svilpes [[gc.tiere.magic|apbūrumi]] iedarbojas tikai uz pavadā piesietiem dzīvniekiem.\n- Pēc katra svilpiena svilpe ir bloķēta 5 s.\n\nSvilpes darbojas no ātrās piekļuves joslas un no [[gc.tiere.leashbar|pavadu joslas]] atvērtajām vietām. Dzīvnieku svilpes: {gc_tiere_leash_whistles}; tām vajag ieslēgtas pavadas.",
+    "aliases": [
+      "Dzīvnieku svilpe",
+      "Dzīvnieku svilpes",
+      "svilpe",
+      "svilpes",
+      "svilpiens"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Mazuļi pavadā",
+    "short": "Sivēnu, Vilcēnu, Loksa teļu, cālīti, Asksvin mazuli un Aļņa teļu var vest pavadā, piesiet un glāstīt.",
+    "body": "Valheim tas mazuļiem nav atļauts; ar šo modifikāciju tie seko pavadā kā pieaugušie, ar uz pusi mazāku [[gc.tiere.leashload|pavadas slodzi]]. Ja mazulis izaug pavadā vai pie staba, pieaugušais dzīvnieks paliek tajā, ieskaitot vārdu. Uzbrukt tie var tikai ar [[gc.tierarten.species_young_fight|Mazuļi cīnās]] no GC_Tierarten; citādi tie uzbrukuma pavēli noraida.",
+    "aliases": [
+      "mazulis",
+      "mazuļi"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Vaislas pakāpe",
+    "short": "Pieradināta dzīvnieka pakāpe (Lvl aiz vārda) no audzēšanas un cīņas pieredzes; tā uz visiem laikiem padara dzīvnieku stiprāku.",
+    "body": "Mazulis saņem nejaušu pakāpi starp ¾ no vecāku vidējā un augstākā vecāka pakāpi, kā arī līdz 25 pakāpēm no sava audzētāja [[gc.tiere.care|Dzīvnieku kopšanas]] (visas 25 no Dzīvnieku kopšanas 75). Audzētājs ir tas, kura barību māte ēda pēdējo, nomestu vai salasītu; viņam dzimšanas brīdī nav jābūt klāt. Olām pakāpe jau ir olā, dažādu pakāpju olas nekaudzējas.\n\n- Par katrām 10 pakāpēm dzīvniekam uz visiem laikiem ir +4 % dzīvību, +2 % bojājuma, +1 % ātruma un nedaudz vairāk dziedēšanas, arī bez spēlētājiem tuvumā.\n- Pakāpe turpina augt ar [[gc.tiere.animalxp|dzīvnieku pieredzi]] līdz maksimālajai pakāpei 150 vai ar [[gc.tierarten.maxlevel|GC_Tierarten]] līdz sava veida maksimumam.\n- Par partneri tiek ņemts tuvākais viena veida pieradinātais dzīvnieks, ar [[gc.futterfolge.partner|GC_Futterfolge]] labākais paēdušais partneris.\n- Testēšanai `gc_tierstufe` (konsole, ar devcommands) iestata pakāpi dzīvniekam zem krustiņa.",
+    "aliases": [
+      "vaislas pakāpe",
+      "dzīvnieka pakāpe"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Dzīvnieku pieredze",
+    "short": "Pieradināti dzīvnieki cīņā gūst pieredzi un paaugstinās pakāpi; tā ir tā pati pakāpe kā no audzēšanas.",
+    "body": "Katrs uzbrukums, kas trāpa ienaidniekam, dod 1 pieredzi, nogalināšana papildus {gc_tiere_care_xp_kill} reizes upura pakāpi (bez zvaigznes 1, viena zvaigzne 2, divas zvaigznes 3). Tiek ņemti vērā tikai briesmoņi un savvaļas dzīvnieki, nevis treniņlelles. Pakāpe maksā tikpat kā Valheim ieroču [[valheim.skill.overview|prasmēm]] (1 pie pakāpes 1, 178 pie 50, 501 pie 100, 920 pie 150), un dzīvnieki mācās {gc_tiere_care_xp_factor} tik ātri kā tur; darbojas arī Valheim pasaules uzstādījums prasmēm.\n\nPaaugstinoties pakāpei, virs dzīvnieka parādās “Lvl X!”, Alt+E rāda progresu. Loki ilūzijas savu pieredzi nodod savam īstajam dzīvniekam, izsauktie to nesaņem. Pašlaik {gc_tiere_care_xp}; dzīvnieku pieredzei vajadzīga [[gc.tiere.care|Dzīvnieku kopšana]].",
+    "aliases": [
+      "dzīvnieku pieredze"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Segli",
+    "short": "Jāšana ar pavadu un, ar EpicLoot, apburti segli, kuru efekti jāšanas laikā darbojas uz jājamdzīvnieku un jātnieku.",
+    "body": "Ja tu jāj uz sava pavadā vestā dzīvnieka, pavada paliek klāt un [[gc.tiere.leashbonus|pavadas bonuss]] turpina darboties; kamēr tu sēdi seglos, pavada nevelk, nenolietojas un nepieņem pavēles. Ja jāj kāds cits, pavada tiek noņemta.\n\nAr EpicLoot Loksa un Asksvin segli un [[gc.tierarten.bearsaddle|lāču segli]] izmet svilpju kaujas efektus (bez spīdēšanas un uzbrukuma ātruma) un savus efektus jājamdzīvnieka [[valheim.stat.stamina|izturībai]]. [[valheim.skill.ride|Jājot]] ātrums, dzīvības, aizsardzība un izturība darbojas uz jājamdzīvnieku, bojājums, elementi, dzīvības zagšana un satricinājums uz taviem sitieniem. Uzliekot segļus, segļu manta kopā ar burvestību pārceļas dzīvniekā un atgriežas, kad segli nokrīt. Segli krīt arī kā laupījums (0,5 % par būtni), un ir [[gc.tiere.unique|unikāli segli]].",
+    "aliases": [
+      "segli"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Apburtas pavadas, svilpes un segli",
+    "short": "Ar EpicLoot pavadas, dzīvnieku svilpes un segļus var apburt; tie izmet savus dzīvnieku efektus ieroču efektu vietā.",
+    "body": "Darbojas visi EpicLoot ceļi: apburšana, pastiprināšana, burvestību noņemšana, upurēšana, rūnas un ligzdas. Kā laupījums ar 1 % par būtni krīt biomas pavada, Pļavā un Melnajā mežā ne augstāka par episku.\n\n- Pavadas: efekti pavadai (sasniedzamība, izturība, [[gc.tiere.leashload|pavadas slodze]] …), dzīvniekam (bojājums, dzīvības, ātrums, kodieni ar elementiem, [[gc.tiere.obedience|Paklausība]], [[gc.tiere.revive|Atgriešanās]] …) un tev. Tie darbojas, kamēr pavada darbojas un tai karājas dzīvnieks; pie mezgla tikai Neiznīcināms un izturība.\n- [[gc.tiere.whistle|Svilpes]]: tikai kaujas efekti dzīvniekam, svilpjot 5 s katram dzīvniekam, kas klausa.\n- [[gc.tiere.saddle|Segli]]: darbojas tikai jājot.\n- Bojājums un uzbrukuma ātrums no pakāpes, pavadas, burvestībām un Dvēseles akmens tiek saskaitīti. Dziedēšana cīņā apstājas, turpina darboties tikai Dzīvības zagšana. Aizsardzība pret elementiem darbojas ne vairāk kā ar 75 %.\n\nRetiem efektiem ir sava fiksēta zvaigžņu skala: ★ Uguns, Sala, Indes un Svētā spēka kodiens, Pērkona grāviens, Dzīvības zagšana, Maldu plīvurs, Atturēšana, Fenrira dusmas un Zelta sari; ★★ Nelokāms; ★★★ Atgriešanās un Neiznīcināms. Bez EpicLoot burvestības paliek saglabātas, bet nedarbojas.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Unikālas mantas",
+    "short": "Leģendāras, mītiskas un aizvēsturiskas pavadas, svilpes un segli ar fiksētiem īpašiem efektiem, tikai ar EpicLoot.",
+    "body": "Katrai mantai ir nosaukums no ziemeļnieku mītiem, piemēram, Gleipnir, Loki miraža vai Gjallarhorn, un fiksēti efekti, daudzi no tiem tikai šeit. EpicLoot to izvēlas kā laupījumu vai apburot tikai tad, kad esi uzvarējis tās priekšnieku, un tikai uz pavadas vai svilpes, kas ir vismaz tik laba, cik šim priekšniekam vajag, vai uz atbilstošajiem segliem. Sugu pavadas darbojas tikai savai sugai, lāču pavada tikai tad, kad [[gc.tierarten.species_tame_bjorn|lāčus var pieradināt]].\n\nTestēšanai konsoles komanda `gc_einzigartig` (ar devcommands) ieliek mantu inventārā, piemēram, `gc_einzigartig gleipnir 4` kvalitātei 4; bez norādēm tā izvada visas mantas.",
+    "aliases": [
+      "sugas pavada"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Paklausība",
+    "short": "Pavadas EpicLoot efekts: kamēr tu kusties, dzīvnieks iet kopā ar tevi un retāk novēršas.",
+    "body": "Pie 100 % dzīvnieks ceļā neuzbrūk nevienam. Zem tā tas drīzāk uzbrūk tuviem ienaidniekiem nekā tāliem: iespēja ir (100 % − Paklausība) × {gc_tiere_leash_chase} ÷ attālums, ik pēc 2 s izmesta no jauna. Kamēr tu ej, tas arī atstāj barību guļam ar savas paklausības varbūtību. Kad tu stāvi, tas cīnās normāli, un uzbrukuma pavēlei tas seko vienmēr.",
+    "aliases": [
+      "Paklausība"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Atgriešanās",
+    "short": "Rets pavadas EpicLoot efekts: nāvējošs sitiens dzīvnieku nenogalina, tas uz kādu laiku tikai noģībst.",
+    "body": "Ģīboņa laikā dzīvnieks ir neredzams, nekustīgs, neievainojams un nav ienaidnieku mērķis; tad uz tā nevar jāt un to nevar vest pavadā. Pēc tam tas pieceļas ar pilnām dzīvībām, bet pavada ir noņemta. Uzliec to atkal, un Atgriešanās atkal darbojas. Efekts izmetas tikai no leģendāra, un jo labāka retums, jo īsāks ģībonis.",
+    "aliases": [
+      "Atdzimšana",
+      "ģībonis"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Loki ilūzijas",
+    "short": "Mītiskā pavada Loki miraža izsauc vienu vai divas dzīvnieka ilūzijas, kas cīnās līdzi (tikai ar EpicLoot).",
+    "body": "Cik to ir, EpicLoot izmet vienreiz, pavadu izveidojot. Ilūzija ir dzīvnieka kopija ar tām pašām zvaigznēm un to pašu vārdu; tā tev seko un cīnās ar pavadas dzīvnieka vērtībām, neatstāj neko, neēd un nevairojas, un to nevar ne vest pavadā, ne komandēt. Tās pieredze nonāk īstajam dzīvniekam.\n\nNogalināta ilūzija pati atgriežas pēc {gc_tiere_leash_loki}, kamēr dzīvnieks ir pavadā. Laiks pavadā skrien tālāk arī tad, ja tu pavadu uzliec no jauna; Loki paziņo, cik ilgi vēl jāgaida, pavadu uzliekot un ilūzijai mirstot. Ja pavada tiek noņemta, piesieta vai noglabāta, ilūzijas izzūd.",
+    "aliases": [
+      "Loki ilūzijas",
+      "Loki ilūzija"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Pavēles no dzīvnieka pakāpes",
+    "short": "Dzīvnieks pavadu un svilpju klikšķa pavēles pieņem tikai no šīs pakāpes; pašlaik no {gc_tiere_leash_cmd_level}.",
+    "body": "Tiek domāta [[gc.tiere.breedlevel|vaislas pakāpe]], kas redzama kā Lvl aiz vārda. Audzētie dzīvnieki to manto, tikko pieradinātiem tā ir 0, un tā aug tikai ar [[gc.tiere.animalxp|dzīvnieku pieredzi]] cīņā. Robeža darbojas tikai, kamēr [[gc.tiere.care|Dzīvnieku kopšana]] ir ieslēgta; noraidītas pavēles pauzi nesāk."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Komandu pauze",
+    "short": "Pēc pavēles dzīvnieks gaida līdz {gc_tiere_leash_cmd_cooldown}, pirms pieņem nākamo.",
+    "body": "Pauze tiek glabāta dzīvniekā, tāpēc tā attiecas arī pēc atkārtotas pieķēršanas pavadai un uz citiem spēlētājiem. Tā ir par 1 % īsāka par katrām 2 dzīvnieka pakāpēm, no pakāpes 200 pauzes nav. [[gc.tiere.whistle|Dzīvnieku svilpe]] to saīsina vēl vairāk, no −5 % (Labs koks) līdz −50 % (Liesmmetāls).",
+    "aliases": [
+      "komandu pauze"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Pavadu izturība",
+    "short": "Pavadu pamatizturība: Stirnas ādas pavadai ir {gc_tiere_leash_durability}, katrai labākai tās daudzkārtnis.",
+    "body": "Troļļa āda ×2, Vilka kažoks ×3, Loksa kažoks ×4, Zvīņu āda ×5, Asksvin āda ×6, Aļņa āda ×8. Katra [[valheim.item.quality|kvalitātes]] pakāpe pieliek pusi no pamatizturības, tāpēc kvalitātei 4 ir 2,5 reizes vairāk. Izturību zaudē tikai pārstiepta pavada ([[gc.tiere.length|pavadas garums]]) vai mezgls, kuram trāpa tieši; pavadas salabo [[valheim.station.workbench|darba galds]], mezglus āmurs."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Vilcināšanās, dodoties ceļā",
+    "short": "Kad tu sāc iet, dzīvnieks pavadā īsi vilcinās, pirms seko: līdz {gc_tiere_care_delay}, atkarībā no tā pakāpes.",
+    "body": "Apdomāšanās laiks katru reizi tiek izmests no jauna; tikmēr dzīvnieks turpina klaiņot, un pavada velk kā parasti. Jo augstāka dzīvnieka [[gc.tiere.breedlevel|pakāpe]], jo īsāk tas vilcinās; no pakāpes {gc_tiere_care_delay_level} tas seko uzreiz. Jauns apdomāšanās laiks rodas tikai tad, kad esi brīdi stāvējis. Bez dzīvnieku kopšanas neviens dzīvnieks nevilcinās."
+  },
+  "gc.tiere.ride": {
+    "title": "Cīņa jāšanas laikā",
+    "short": "Kreisais, labais un vidējais klikšķis liek tavam jājamdzīvniekam uzbrukt, A/D pagriež to uz vietas. Pašlaik {gc_tiere_ride}.",
+    "body": "Uz loksa, asksvin, lāča un [[gc.tierarten.unbjorn|Vile]]: **kreisais klikšķis** ir viegls uzbrukums, **labais klikšķis** smags, **peles vidējā poga** trešais, uz ienaidnieku, uz kuru tu skaties, citādi skatiena virzienā. Lācis un Vile kož, lec ar triecienu un sit ar ķepām, loks kož un mīda (trešā uzbrukuma tam nav), asksvin kož, uzklūp un sit ar galvu. Katram uzbrukumam ir dzīvnieka atjaunošanās laiks, un tas maksā jājamdzīvnieka izturību: viegls {gc_tiere_ride_stamina}, smags {gc_tiere_ride_stamina_heavy} no 240. Segli Hildisvíni (kara jājamdzīvnieks) uzbrūk bez izturības un ir gatavi divreiz ātrāk.\n\n**A/D** pagriež jājamdzīvnieku uz vietas stāvot un stūrē to kustībā; W, S un skriešana paliek kā Valheim; nokāpt var tikai ar E, peles pogas, lēciens un izvairīšanās tevi vairs nenomet. Jāts lācis un Vile ir par {gc_tiere_ride_bear_speed} % ātrāki un pagriežas {gc_tiere_ride_bear_turn} reizes ātrāk; loks paliek smagnējs.\n\nAtslēgts: kā Valheim, kreisais klikšķis, peles vidējā poga, lēciens un izvairīšanās tevi nomet, un peles labā poga pagriež dzīvnieku.",
+    "aliases": [
+      "cīņa jāšanas laikā",
+      "jāšanas cīņa"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Barotavas",
+    "short": "GC_Tiere daļa: barotavas trīs izmēros dzīvnieku barībai, no kurām ēd izsalkuši dzīvnieki un kuras tiek papildinātas no kastēm.",
+    "body": "[[gc.futtertrog.trough|Barotava]] ir kaste tikai dzīvnieku barībai. Izsalkuši dzīvnieki tuvumā ēd no tās, it kā barība gulētu uz zemes, gan pieradināti, gan savvaļas, kurus tikko pieradina ([[valheim.tame.taming|pieradināšana]]). Barība uz zemes ir pirmajā vietā. Barotava tiek papildināta ar to pašu barību no [[gc.futtertrog.refill|tuvumā esošām kastēm]].\n\nAr [[gc.tiere|GC_Tiere]] pieredzi par barošanu ([[gc.tiere.care|Dzīvnieku kopšana]]) iegūst tas, kurš barību ielika; ar [[gc.futterfolge|GC_Futterfolge]] tās secība darbojas arī pie barotavas; ar [[gc.tierarten|GC_Tierarten]] no tās ēd arī lācis, neks, stirna, zaķis un ronis.\n\nVisas vērtības ir [[gc.serverrules|servera noteikumi]]. Barotavas pieder pie [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|pakāpe]] 5 “GC”), un tur tās var izslēgt atsevišķi; serverim un visiem spēlētājiem vajadzīgs mods.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Barotava",
+    "short": "Kaste tikai dzīvnieku barībai, no kuras ēd izsalkuši dzīvnieki: maza un vidēja ar 2, liela ar 4 vietām.",
+    "body": "Tu to būvē ar āmuru sadaļā mēbeles pie [[valheim.station.workbench|darba galda]]. E to atver kā kasti. Tajā der tikai tas, ko kāds dzīvnieks ēd: gaļa, zivis, ogas, sēnes, dārzeņi, sēklas, medus un tā tālāk; visu pārējo tā noraida, arī novietojot visu kaudzē un ar ValheimPlus automātisko kaudzēšanu.\n\n**Izmēri:** Mazi dzīvnieki piekļūst tikai mazajai barotavai, vidēji lielie arī vidējai, lielie visām ([[gc.futtertrog.sizematch]]).\n- maza, koka sienaudzis virs siles: visiem dzīvniekiem; 10 koka, 2 vietas\n- vidēja, pusbareļa ar vara stīpām uz ķīļiem: vidēji lieliem un lieliem dzīvniekiem; 10 smalkā koka, 3 vara, 2 vietas\n- liela, divi pusbareļi ar dzelzs stīpām uz koka steķiem: tikai lieliem dzīvniekiem; 10 smalkā koka, 4 bronzas naglas, 4 vietas\n\n**Ēšana:** Izsalcis dzīvnieks, kas uz zemes neatrod barību, meklē tuvāko barotavu sava rādiusa robežās ([[gc.futtertrog.search]]), kurā ir kaut kas, ko tas ēd, un uz kuru ved ceļš. Tas aiziet tur, apēd vienu gabalu un ir paēdis tāpat kā pēc barības no zemes: pieradināšana, pārošanās un [[valheim.tame.breeding|audzēšana]] darbojas kā ierasts. Fiksētos priekšmetus ([[gc.schloesser.itemlock|slēdzenes]]) tas neēd, un kamēr kāds barotavu ir atvēris, tas gaida. Dzīvnieki [[gc.tiere.leash|pavadā]] vai pie [[gc.tiere.post|staba]] dodas tikai pie tām barotavām, kuras tie tur var sasniegt.\n\n**Daudzspēlētāju režīms:** Gabalu vienmēr paņem tā spēle, kurai barotava pašlaik pieder, un tikai pēc tam dzīvnieks ēd; tāpēc nekas netiek dubultots un nekas nepazūd.",
+    "aliases": [
+      "barotava",
+      "barotavas",
+      "Maza barotava",
+      "Vidēja barotava",
+      "Liela barotava"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Barotavas",
+    "short": "Servera noteikums barotavām, tagad {gc_futtertrog_enabled}. Atslēgts: vairs nevar uzcelt, esošās barotavas ir parastas kastes.",
+    "body": "Ja šis [[gc.serverrules|servera noteikums]] ir atslēgts, visas [[gc.futtertrog.trough|barotavas]] pazūd no āmura. Jau uzceltās paliek un saglabā saturu, bet ir parastas kastes: dzīvnieki no tām neēd, nekas netiek papildināts, un tajās der viss.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "Dzīvnieka izmērs atbilst barotavai",
+    "short": "Servera noteikums, tagad {gc_futtertrog_sizematch}: dzīvnieks ēd pie sava izmēra barotavas un visām mazākajām.",
+    "body": "Kamēr šis [[gc.serverrules|servera noteikums]] ir ieslēgts, ne katrs dzīvnieks piekļūst katrai [[gc.futtertrog.trough|barotavai]]: tas ēd pie sava izmēra barotavas un pie visām mazākajām.\\n- **mazi dzīvnieki** tikai pie mazās barotavas: vistas, zaķi, neki un visi mazuļi, līdz tie izaug (cāļi, sivēni, kucēni, loku teļi, lāčuki)\\n- **vidēji lieli dzīvnieki** pie mazās un vidējās: mežacūkas, vilki, stirnas, roņi\\n- **lieli dzīvnieki** pie visām trim: loki, asksvini, lāči, maitu lāči\\n\\nCitu modu dzīvnieki tiek iedalīti pēc to ķermeņa izmēra. Kamēr noteikums ir atslēgts, katrs dzīvnieks ēd pie katras barotavas.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Dzīvnieku redzesloks",
+    "short": "Cik tālu izsalcis dzīvnieks redz barotavu: {gc_futtertrog_search} Valheim barības rādiusa.",
+    "body": "Valheim katrs dzīvnieks meklē barību sava rādiusa robežās ik pēc 10 sekundēm, kamēr ir izsalcis. Ar 1 tas redz [[gc.futtertrog.trough|barotavu]] tik tālu kā barību uz zemes; ar vairāk tas atrod arī tālāk esošas barotavas. Ar [[gc.futterfolge.enabled|barošanas secību]] pieradinātiem dzīvniekiem pievienojas tās darbības rādiuss, un tās secība darbojas arī pie barotavas: augstāka ranga tā paša veida dzīvnieki, kas barotavu var sasniegt, vispirms saņem pa gabalam. Stirna, zaķis un ronis ar [[gc.tierarten|GC_Tierarten]] meklē 10 m reiz šī vērtība. Vienmēr jābūt ceļam uz turieni. Šis iestatījums ir [[gc.serverrules|servera noteikums]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Papildināt no kastēm",
+    "short": "Barotavas ik pēc 10 sekundēm tiek papildinātas ar to pašu barību no kastēm {gc_futtertrog_refillrange} rādiusā. Tagad {gc_futtertrog_refill}.",
+    "body": "Katra [[gc.futtertrog.trough|barotavas]] vieta atceras savu barību. Kad dzīvnieki to apēd līdz tukšumam, tā atkal piepildās tieši ar šo barību, līdz kaudze ir pilna, no kastēm rādiusā ([[gc.futtertrog.refillrange]]), vispirms no tuvākās. Ja pats izņem visu no vietas, tā aizmirst savu barību; ja ieliec ko citu, tā atceras to.\n\nNetiek aiztiktas fiksētie priekšmeti ([[gc.schloesser.itemlock|slēdzenes]]), kastes ar [[gc.schloesser.chestlock|automātikas slēdzeni]], kastes, ko kāds ir atvēris, citas barotavas, ratiņi un kuģi, citu spēlētāju privātās kastes un kastes aizsargātās zonās, kurās barotavas uzbūvētājam nav pieejas. Barošana tiek ieskaitīta tam, kurš pēdējais ielika šo veidu, citādi uzbūvētājam ([[gc.tiere.care|Dzīvnieku kopšana]]). Šis iestatījums ir [[gc.serverrules|servera noteikums]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Kastu rādiuss",
+    "short": "Barotavas tiek papildinātas no kastēm līdz {gc_futtertrog_refillrange} ap tām.",
+    "body": "Šis [[gc.serverrules|servera noteikums]] attiecas uz katras barotavas [[gc.futtertrog.refill|papildināšanu]], mērot no tās centra līdz kastei, no 2 līdz 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Viens gabals paliek kastē",
+    "short": "Papildinot no katra veida kastē paliek viens gabals. Tagad {gc_futtertrog_keepone}.",
+    "body": "Tā kaste turpina zināt, kas tajā ietilpst, un visa novietošana kaudzē un kārtošana atgriež veidu tur, tāpat kā [[gc.kisten.keepone|Viens gabals paliek kastē]] no GC_Kisten. Fiksēts šī veida gabals skaitās kā šis viens. Šis iestatījums ir [[gc.serverrules|servera noteikums]] [[gc.futtertrog.refill|papildināšanai]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Dzīvnieku īpašnieki",
+    "short": "Katrs pieradināts dzīvnieks pieder vienam spēlētājam; pavada, svilpe un dvēseles akmens darbojas tikai ar tavējiem un ģildes dzīvniekiem.",
+    "body": "Dzīvnieks pieder tam, kura barība to pieradināja, bet mazulis – audzētājam. Barot un glāstīt to drīkst ikviens un tā nopelna pieķeršanos, ne vairāk par 100 katram spēlētājam un dzīvniekam.\n\n- Barošana dod 5, glāstīšana 10, ar [[gc.tiere.care|Dzīvnieku kopšanas]] pauzēm.\n- Pie 100 dzīvnieks pieder jaunajam draugam. Kad īpašnieks pats par to rūpējas, visu pārējo pieķeršanās krītas.\n- Kamēr īpašnieks ir bezsaistē, nekas nemainās. Īpašnieka ģildes biedri drīkst izmantot dzīvnieku, bet nekad to nepārņem.\n- Dzīvnieku ar [[gc.seelenstein|dvēseles akmeni]] nevar pārvilināt; tas pieder tam, kurš to izsauc.\n- Alt+Shift+E pie sava dzīvnieka uzdāvina to blakus stāvošajam spēlētājam.\n\nĪpašnieks ir norādīts pie dzīvnieka, Alt+E parāda pieķeršanos. /gc_tiere sarakstē uzskaita tavus dzīvniekus. Dzīvnieku īpašnieki: {gc_tiere_owner}.",
+    "aliases": [
+      "Dzīvnieku īpašnieki"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

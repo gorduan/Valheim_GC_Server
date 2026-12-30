@@ -1,0 +1,326 @@
+{
+  "$locale": "pt-br",
+  "gc.tiere": {
+    "title": "Animais: guias, apitos, Cuidado com animais, comedouros",
+    "short": "Mod GC para animais domados: leve-os com uma guia, dê ordens por clique ou apito e fortaleça-os com o Cuidado com animais.",
+    "body": "Você leva animais domados com uma [[gc.tiere.leash|guia]], dá a eles [[gc.tiere.commands|ordens]] com um clique ou com um [[gc.tiere.whistle|apito de animais]] e os fortalece com a habilidade [[gc.tiere.care|Cuidado com animais]]. Animais criados recebem um [[gc.tiere.breedlevel|nível de criação]] que continua subindo com a [[gc.tiere.animalxp|experiência do animal]]. Contagens regressivas sobre animais e ovos (até 20 m) mostram quando um animal será domado, nascerá, crescerá ou chocará.\n\n- Guias: {gc_tiere_leash}, Cuidado com animais: {gc_tiere_care}\n- [[gc.futtertrog|Comedouros]] em três tamanhos, onde animais famintos comem\n- Com EpicLoot: [[gc.tiere.magic|encantamentos]] e [[gc.tiere.unique|peças únicas]]\n- Construídos sobre ele: [[gc.tierarten]], [[gc.walkuerentransport|Transporte de valquíria]], [[gc.futterfolge|Ordem de alimentação]], [[gc.zuchtgrenze|Limite de criação]]\n\nTodos os valores são [[gc.serverrules|regras do servidor]]. [[gc.kern.stufe|Nível]] 5 “GC”; enquanto guias ou Cuidado com animais estiverem ativos, a mod soma 5 % por chefe à [[gc.kern.bossscale|progressão dos chefes]].",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Custo de portal para animais",
+    "short": "Levar animais na guia por um portal custa recursos conforme o bioma; atualmente {gc_tiere_leash_portal_cost}.",
+    "body": "No portal, uma janela mostra o custo total de todos os animais nas suas [[gc.tiere.leash|guias]]; só com Sim você paga e atravessa. Se faltar algo, o portal diz o que é e você fica onde está. Itens com cadeado vermelho nunca são usados no pagamento.\n\nPor animal, a menos que o servidor defina outra coisa:\n\n- Prado (javali, galinha, cervo, lagarto): 1 Galhada dura\n- Floresta negra (urso): 1 Minério de Surtling\n- Montanha (lobo): 1 Glândula de gelo\n- Planície (lox, Zomburso): 1 Metal negro\n- Terras nevoadas (lebre): 1 Núcleo sombrio\n- Terras Cinzentas (Asksvin): 1 Núcleo derretido\n- Norte profundo (alce, foca): 1 Ourossangue\n\nFilhotes, entradas de masmorras e animais dentro de uma pedra da alma são de graça.",
+    "aliases": [
+      "custo do portal"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Guias",
+    "short": "Guia na mão, E em um animal domesticado: ele segue você na guia, fica mais forte e aceita ordens por clique.",
+    "body": "Há uma guia por bioma, feita na [[valheim.station.workbench|bancada]]: Pele de cervo, Pele de Troll, Couro de lobo, Peliça de Lox, Escamas, Pele de Asksvin e Pele de alce, a partir do Couro de lobo com barras de metal. Coloque-a na sua barra rápida ou na [[gc.tiere.leashbar|barra de guias]] e pegue-a na mão com a tecla dela: E em um animal domesticado o prende ou solta, os cliques esquerdo e direito dão [[gc.tiere.commands|ordens]]. Cada guia segura um animal, e na barra rápida só uma guia segura um animal.\n\n- Animais na guia recebem o [[gc.tiere.leashbonus|bônus de guia]].\n- Até onde o animal pode ir e quando a guia se desgasta: [[gc.tiere.length|comprimento da guia]] e [[gc.tiere.leashload|carga da guia]].\n- [[gc.tiere.post|Prenda]] animais a postes, cercas e paredes; [[gc.tiere.young|filhotes]] também podem ser presos à guia.\n- O animal vai junto por portais e para dentro de masmorras: {gc_tiere_leash_portal}.\n- Se você montar o seu animal na guia, a guia permanece.\n\nAtualmente {gc_tiere_leash}. Desligado: guias e apitos não podem mais ser produzidos e não fazem nada; os existentes são mantidos.",
+    "aliases": [
+      "guia",
+      "guias"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Cuidado com animais",
+    "short": "Nova habilidade: animais domados perto de você ficam mais fortes, domar é mais rápido e os filhotes herdam mais. Agora {gc_tiere_care}.",
+    "body": "Você ganha experiência ao alimentar com comida que você derrubou ou colheu ({gc_tiere_care_feed}, a cada {gc_tiere_care_feed_cd} por animal), ao acariciar sem uma guia na mão ({gc_tiere_care_pet}, a cada {gc_tiere_care_pet_cd} por animal), ao domar ({gc_tiere_care_tame}), ao criar ({gc_tiere_care_breed}) e quando um animal na sua guia mata algo ({gc_tiere_care_kill} por nível da vítima).\n\nAnimais domados num raio de {gc_tiere_care_radius} ganham mais vida, dano, velocidade e cura, e domar é mais rápido. A partir do nível 75 isso dá +20 % de vida, +10 % de dano, +5 % de velocidade, 5 de vida + 0,4 % por segundo e três vezes a velocidade de domar. Conta o jogador com o maior cuidado com animais; um animal na guia recebe o de quem o segura. A lista de habilidades mostra seus bônus, Alt+E em um animal domado mostra os bônus dele.\n\n- **A cura** só funciona fora de combate: quando o animal não tem alvo e não foi atingido nem atingiu nada por 10 segundos.\n- **Contra chefes**, todos os bônus de um animal contam só pela metade, para dano e defesa: níveis, guia, encantamentos, Pedra da alma e as estrelas acima de duas.\n\nO Cuidado com animais também abre espaços da [[gc.tiere.leashbar|barra de guias]] e aumenta o [[gc.tiere.breedlevel|nível de criação]] dos filhotes. Deslig.: sem experiência, sem bônus e sem níveis de criação.",
+    "aliases": [
+      "Cuidado com animais"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Comprimento da guia",
+    "short": "Toda guia tem um comprimento mínimo e um máximo; além disso, ela estica, se desgasta e por fim arrasta o animal.",
+    "body": "Enquanto você anda, o animal mantém o comprimento mínimo; enquanto você fica parado, ele vaga livremente até 90% do comprimento máximo. Até o comprimento máximo, nada custa [[valheim.item.durability|durabilidade]], nem lutar. Até 15% além dele (o limite de puxão), a guia estica e perde, a cada {gc_tiere_leash_interval}, tanta durabilidade quanto a [[gc.tiere.leashload|carga da guia]] do animal. Além disso, você arrasta o animal, mas se move na metade da velocidade; se a guia não consegue puxá-lo, por exemplo sobre um desnível profundo, ela escapa da sua mão {gc_tiere_leash_slip} além do limite de puxão.\n\n- Os comprimentos mínimo e máximo vão de 2 e 5 m (Pele de cervo) a 10 e 54,5 m (Pele de alce, [[valheim.item.quality|qualidade]] 4); a dica os mostra como comprimento.\n- Shift + roda do mouse encurta a guia na sua mão até 1 m, e todas as zonas diminuem junto. Encurtada, ela se desgasta mais quando o animal puxa e cede até o comprimento normal para ordens.\n- Se a guia arrebenta, o animal escapou: ele não obedece a ninguém até você capturá-lo de novo com outra guia ou uma guia consertada.",
+    "aliases": [
+      "comprimento da guia",
+      "comprimento mínimo",
+      "comprimento máximo",
+      "limite de puxão"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Carga da guia",
+    "short": "O quanto um animal puxa a guia: uma guia esticada demais perde essa durabilidade por verificação.",
+    "body": "Depende do tamanho, da força e do peso do animal: galinha 0,5, javali 1, lobo 1,5, asksvin 2,5, alce 3, Lox 3,5, filhotes metade. Com o [[gc.tierarten|GC_Tierarten]]: lagarto e lebre 0,5, cervo 1,5, foca 2, urso 3, Zomburso 3,5. Ela só custa durabilidade enquanto a guia está esticada além do comprimento máximo ([[gc.tiere.length|comprimento da guia]]), então uma vez a cada {gc_tiere_leash_interval}.\n\nOs animais de outros mods são estimados a partir dos dados do jogo deles; administradores podem definir valores próprios na config (`AnimalRules`). Com o EpicLoot, o encantamento Carga da guia reduz o valor em passos de 0,5, no máximo até 0,5.",
+    "aliases": [
+      "carga da guia"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Bônus de guia",
+    "short": "Animais na guia têm mais vida e dano: de +10% (Pele de cervo) a +120% (Pele de alce, qualidade 4).",
+    "body": "Cada guia dá pelo menos 1,25 vez a anterior, e cada nível de [[valheim.item.quality|qualidade]] um pouco mais; a dica da guia mostra o valor. O bônus vale enquanto o animal está preso a uma guia funcional ou [[gc.tiere.post|amarrado]] com ela, e soma-se aos bônus do [[gc.tiere.care|Cuidado com animais]]. A vida sobe como vida máxima real e a proporção da vida atual continua a mesma, então prender à guia não cura.",
+    "aliases": [
+      "bônus de guia"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Ordens pela guia",
+    "short": "Com a guia na mão, o clique esquerdo manda o animal a um ponto e o clique direito o faz atacar um inimigo.",
+    "body": "Um animal só aceita ordens a partir do nível {gc_tiere_leash_cmd_level} ([[gc.tiere.leash_cmd_level|nível mínimo]]); depois de cada ordem há uma [[gc.tiere.leash_cmd_cooldown|pausa de comando]] de até {gc_tiere_leash_cmd_cooldown}. Enquanto você segura a guia dele, o aviso no animal mostra se ele está pronto.\n\n- Clique esquerdo: o animal vai até o ponto mirado, no máximo até onde a guia o deixa andar livremente, e espera lá. No caminho ele não se distrai.\n- Clique direito: o animal ataca o alvo para o qual você olha se ele for um inimigo (nada de jogadores nem animais domados), a no máximo {gc_tiere_leash_chase} do animal e ao alcance da guia. Ele luta até o inimigo morrer ou ficar longe demais.\n\nCom um [[gc.tiere.whistle|apito de animais]], as ordens valem para todos os seus animais por perto. Filhotes só atacam enquanto [[gc.tierarten.species_young_fight|Filhotes lutam]] estiver ativado (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Amarrar",
+    "short": "E em um poste, cerca ou parede amarra seu animal na guia ali; a guia fica então pendurada na peça de construção como um nó.",
+    "body": "Com uma guia na mão, E na peça amarra o animal dela; sem uma guia na mão, todos os seus animais na guia ao alcance. O animal fica dentro do alcance da guia e mantém o [[gc.tiere.leashbonus|bônus de guia]]. O nó da guia só perde durabilidade por dano direto, um quarto dele, e pode ser consertado com o martelo; se for destruído, o animal fica livre e a guia quebrada fica no chão.\n\nPegue a guia de volta com E no nó ou, com uma guia na mão, com E no animal amarrado; se vários animais estiverem na peça, aparece uma seleção. A guia vai para um espaço aberto da [[gc.tiere.leashbar|barra de guias]], ou para a barra rápida se nenhuma guia ali ainda segurar um animal.",
+    "aliases": [
+      "nó da guia"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Barra de guias",
+    "short": "Cinco espaços extras à direita da barra rápida para guias e apitos; Alt+1 a Alt+5 os pegam na mão.",
+    "body": "Os espaços se abrem com o [[gc.tiere.care|Cuidado com animais]] nos níveis 1, 20, 40, 60 e 75; se o Cuidado com animais estiver desligado, todos ficam abertos. Guias e apitos cabem em qualquer espaço, mas só funcionam nos abertos: ali uma guia segura seu animal, e Alt+número pega a guia ou o apito na mão. Junto com a única guia da barra rápida, você pode levar até seis animais.\n\n- Uma guia que segura um animal não pode ser colocada em um espaço bloqueado. Se o seu Cuidado com animais cair, a guia permanece no espaço, mas o animal dela fica livre.\n- Guias retiradas de um poste só vão para espaços abertos.\n- Quando você morre, a barra vai para o seu túmulo. Ao recolher o túmulo, cada peça volta ao seu espaço antigo; o que estiver ali agora vai para o seu inventário.\n\nArraste guias para dentro e para fora na tela de inventário; a bancada também as conserta ali. No inventário, você pode arrastar a barra pela borda, e a exibição no jogo se move junto; um clique duplo na borda a coloca de volta.",
+    "aliases": [
+      "barra de guias",
+      "espaço de guia"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Apito de animais",
+    "short": "Com um apito na mão, os cliques esquerdo e direito valem para todos os seus animais por perto de uma vez.",
+    "body": "Há quatro apitos: madeira de qualidade na [[valheim.station.workbench|bancada]], ferro, o [[gc.walkuerentransport.whistle|apito de valquíria]] (só com o transporte de valquíria) e lumetal na [[valheim.station.forge|forja]]. O apito alcança os animais nas suas guias e todos os [[gc.tiere.owner|seus próprios animais]] ao alcance: madeira de qualidade 20 m, ferro 30 m, apito de valquíria 40 m, lumetal 50 m. O clique esquerdo os manda para o alvo, espalhados em círculo ao redor dele; animais sem guia ficam lá. O clique direito faz todos atacarem; depois eles continuam como antes. Para cada animal valem as regras das [[gc.tiere.commands|ordens]]; animais amarrados e montados não obedecem.\n\n- A [[gc.tiere.leash_cmd_cooldown|pausa de comando]] fica mais curta: madeira de qualidade −5%, ferro −20%, apito de valquíria −35%, lumetal −50%.\n- Cada animal que obedece fica mais rápido por 5 s (+3% a +25%), e nesse tempo a guia dele não sofre dano. Os [[gc.tiere.magic|encantamentos]] do apito só afetam animais na guia.\n- Depois de cada apito, o apito fica bloqueado por 5 s.\n\nOs apitos funcionam pela barra rápida e pelos espaços abertos da [[gc.tiere.leashbar|barra de guias]]. Apitos de animais: {gc_tiere_leash_whistles}; eles precisam que as guias estejam ativadas.",
+    "aliases": [
+      "apito de animais",
+      "apitos de animais",
+      "apito",
+      "apitos"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Filhotes na guia",
+    "short": "Porcos, pintinhos e filhotes de lobo, Lox, asksvin e alce podem ser presos à guia, amarrados e acariciados.",
+    "body": "Valheim não permite isso para filhotes; com este mod, eles seguem na guia como os adultos, com metade da [[gc.tiere.leashload|carga da guia]]. Se um filhote crescer na guia ou em um poste, o adulto continua nela, nome incluído. Eles só atacam com [[gc.tierarten.species_young_fight|Filhotes lutam]] do GC_Tierarten; caso contrário, recusam ordens de ataque.",
+    "aliases": [
+      "filhote",
+      "filhotes"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Nível de criação",
+    "short": "O nível de um animal domesticado (Nv após o nome) por criação e experiência de combate; ele deixa o animal mais forte para sempre.",
+    "body": "Um filhote recebe um nível aleatório entre ¾ da média dos pais e o nível do pai de nível mais alto, mais até 25 níveis pelo [[gc.tiere.care|Cuidado com animais]] do criador (os 25 completos a partir do Cuidado com animais 75). O criador é quem deu a comida que a mãe comeu por último, solta ou colhida; ele não precisa estar presente no nascimento. Nos ovos, o nível já está guardado no ovo, e ovos de níveis diferentes não se empilham.\n\n- A cada 10 níveis, um animal tem para sempre +4 % de vida, +2 % de dano, +1 % de velocidade e um pouco mais de cura, mesmo sem jogadores por perto.\n- O nível continua subindo com a [[gc.tiere.animalxp|experiência do animal]], até o máximo de 150 ou, com o [[gc.tierarten.maxlevel|GC_Tierarten]], o da espécie dele.\n- O parceiro é o animal domesticado mais próximo da espécie, com o [[gc.futterfolge.partner|GC_Futterfolge]] o melhor parceiro alimentado.\n- Para testes, `gc_tierstufe` (console, com devcommands) define o nível do animal sob a mira.",
+    "aliases": [
+      "nível de criação",
+      "nível do animal"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Experiência do animal",
+    "short": "Animais domesticados ganham experiência em combate e sobem de nível; é o mesmo nível da criação.",
+    "body": "Cada ataque que acerta um inimigo dá 1 de experiência, e um abate soma {gc_tiere_care_xp_kill} vezes o nível da vítima (sem estrela 1, uma estrela 2, duas estrelas 3). Só contam monstros e animais selvagens, não bonecos de treino. Um nível custa tanto quanto as [[valheim.skill.overview|habilidades]] de arma de Valheim (1 no nível 1, 178 no 50, 501 no 100, 920 no 150), e os animais aprendem {gc_tiere_care_xp_factor} tão rápido quanto isso; a configuração de mundo de Valheim para habilidades também vale.\n\nAo subir de nível, “Nv X!” aparece acima do animal, e Alt+E mostra o progresso. As ilusões de Loki passam sua experiência ao animal verdadeiro, invocações não recebem nenhuma. Atualmente {gc_tiere_care_xp}; a experiência do animal precisa do [[gc.tiere.care|Cuidado com animais]].",
+    "aliases": [
+      "experiência do animal"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Selas",
+    "short": "Montar com guia e, com o EpicLoot, selas encantadas cujos efeitos valem para a montaria e o cavaleiro ao montar.",
+    "body": "Se você monta o seu animal na guia, a guia permanece e o [[gc.tiere.leashbonus|bônus de guia]] continua valendo; enquanto você está na sela, a guia não puxa, não se desgasta e não aceita ordens. Se outra pessoa o monta, a guia é solta.\n\nCom o EpicLoot, as selas de Lox e de Asksvin e as [[gc.tierarten.bearsaddle|selas de urso]] sorteiam os efeitos de combate dos apitos (sem brilho e velocidade de ataque) mais efeitos próprios para o [[valheim.stat.stamina|vigor]] da montaria. Durante a [[valheim.skill.ride|montaria]], velocidade, vida, proteção e vigor valem para a montaria, e dano, elementos, roubo de vida e atordoamento para os seus golpes. Ao selar, o item da sela com seu encantamento passa para o animal e volta quando a sela cai. As selas também caem como espólio (0,5% por criatura), e há [[gc.tiere.unique|selas únicas]].",
+    "aliases": [
+      "sela",
+      "selas"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Guias, apitos e selas encantados",
+    "short": "Com o EpicLoot, guias, apitos e selas podem ser encantados; sorteiam efeitos de animais em vez de efeitos de arma.",
+    "body": "Valem todos os caminhos do EpicLoot: encantar, aprimorar, desencantar, sacrificar, runas e engastes. Como espólio, cai uma guia do bioma com 1% por criatura, no Prado e na Floresta negra no máximo épica.\n\n- Guias: efeitos para a guia (alcance, durabilidade, [[gc.tiere.leashload|carga da guia]] …), para o animal (dano, vida, velocidade, mordidas elementais, [[gc.tiere.obedience|Obediência]], [[gc.tiere.revive|Retorno]] …) e para você. Eles funcionam enquanto a guia funciona e um animal está preso a ela; em um nó, só Indestrutível e durabilidade.\n- [[gc.tiere.whistle|Apitos]]: só efeitos de combate para animais, por 5 s em cada animal que obedece ao apito.\n- [[gc.tiere.saddle|Selas]]: só ao montar.\n- O dano e a velocidade de ataque de nível, guia, encantamentos e Pedra da alma são somados. A cura pausa em combate, só o Roubo de vida continua agindo. A proteção elemental age no máximo com 75%.\n\nEfeitos raros têm uma escala de estrelas própria e fixa: ★ Mordida de fogo, Mordida gelada, Mordida venenosa, Mordida de Espírito, Trovão, Roubo de vida, Véu do engano, Dissuasão, Ira de Fenrir e Cerdas douradas; ★★ Firme; ★★★ Retorno e Indestrutível. Sem o EpicLoot, os encantamentos continuam guardados, mas não fazem nada.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Peças únicas",
+    "short": "Guias, apitos e selas lendários, míticos e ancestrais com efeitos especiais fixos, só com o EpicLoot.",
+    "body": "Cada peça leva um nome da mitologia nórdica, como Gleipnir, Miragem de Loki ou Gjallarhorn, e efeitos fixos, muitos deles só encontrados aqui. O EpicLoot só a escolhe como espólio ou ao encantar depois que você derrotou o chefe dela, e somente em uma guia ou apito pelo menos tão bom quanto o chefe exige, ou na sela correspondente. Guias de espécie só funcionam na espécie delas, a de urso só enquanto os [[gc.tierarten.species_tame_bjorn|ursos forem domáveis]].\n\nPara testes, o comando de console `gc_einzigartig` (com devcommands) coloca uma peça no seu inventário, por exemplo `gc_einzigartig gleipnir 4` para qualidade 4; sem argumentos, lista todas as peças.",
+    "aliases": [
+      "guia de espécie"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Obediência",
+    "short": "Efeito EpicLoot de uma guia: enquanto você se move, o animal anda com você e se distrai com menos facilidade.",
+    "body": "Com 100%, o animal não ataca ninguém pelo caminho. Abaixo disso, ele ataca inimigos próximos com mais probabilidade do que distantes: a chance é (100% − Obediência) × {gc_tiere_leash_chase} ÷ distância, sorteada de novo a cada 2 s. Enquanto você anda, ele também deixa comida de lado com a probabilidade da sua obediência. Quando você para, ele luta normalmente, e sempre segue uma ordem de ataque.",
+    "aliases": [
+      "Obediência"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Retorno",
+    "short": "Efeito EpicLoot raro de uma guia: um golpe fatal não mata o animal, ele só desmaia por um tempo.",
+    "body": "Enquanto está inconsciente, o animal fica invisível, imóvel, invulnerável e não é alvo de inimigos; ele não pode ser montado nem preso à guia nesse estado. Depois, levanta-se com a vida cheia, mas a guia é solta. Prenda-o de novo e o Retorno volta a funcionar. O efeito só é sorteado a partir de lendário, e quanto melhor a raridade, mais curta a inconsciência.",
+    "aliases": [
+      "inconsciente"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Ilusões de Loki",
+    "short": "A guia mítica Miragem de Loki invoca uma ou duas ilusões do animal que lutam junto (só com o EpicLoot).",
+    "body": "Quantas são é sorteado pelo EpicLoot uma vez, quando a guia é criada. Uma ilusão é uma cópia do animal com as mesmas estrelas e o mesmo nome; ela segue você e luta com os valores de animal da guia, não larga nada, não come nem se reproduz e não pode ser presa à guia nem comandada. A experiência dela vai para o animal verdadeiro.\n\nUma ilusão morta volta sozinha depois de {gc_tiere_leash_loki} enquanto o animal estiver na guia. O tempo continua correndo na guia, mesmo que você prenda de novo; Loki informa quanto falta ao prender o animal e quando uma ilusão morre. Se a guia for solta, amarrada ou guardada, as ilusões desaparecem.",
+    "aliases": [
+      "Ilusões de Loki",
+      "Ilusão de Loki"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Ordens a partir do nível do animal",
+    "short": "Um animal só aceita ordens por clique de guias e apitos a partir deste nível; atualmente a partir de {gc_tiere_leash_cmd_level}.",
+    "body": "Este é o [[gc.tiere.breedlevel|nível de criação]] mostrado como Nv após o nome. Animais criados o herdam; os recém-domados têm 0 e só sobem com a [[gc.tiere.animalxp|experiência do animal]] em combate. O limite só vale enquanto o [[gc.tiere.care|Cuidado com animais]] estiver ligado; ordens recusadas não iniciam pausa."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Pausa de comando",
+    "short": "Depois de uma ordem, um animal espera até {gc_tiere_leash_cmd_cooldown} antes de aceitar a próxima.",
+    "body": "A pausa é guardada no animal, então também vale depois de prendê-lo de novo à guia e para outros jogadores. Ela fica 1% mais curta a cada 2 níveis do animal, a partir do nível 200 não há pausa. Um [[gc.tiere.whistle|apito de animais]] a encurta ainda mais, de −5% (Madeira de qualidade) a −50% (Lumetal).",
+    "aliases": [
+      "pausa de comando"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Durabilidade das guias",
+    "short": "Durabilidade base das guias: a guia de Pele de cervo tem {gc_tiere_leash_durability}, cada uma melhor um múltiplo disso.",
+    "body": "Pele de Troll ×2, Couro de lobo ×3, Peliça de Lox ×4, Escamas ×5, Pele de Asksvin ×6, Pele de alce ×8. Cada nível de [[valheim.item.quality|qualidade]] soma metade da durabilidade base, então a qualidade 4 tem 2,5 vezes mais. Só perde durabilidade uma guia esticada demais ([[gc.tiere.length|comprimento da guia]]) ou um nó atingido diretamente; a [[valheim.station.workbench|bancada]] conserta guias, o martelo conserta nós."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Hesitação ao partir",
+    "short": "Ao começar a andar, um animal na guia hesita antes de seguir: até {gc_tiere_care_delay}, conforme o nível dele.",
+    "body": "O atraso é sorteado de novo a cada vez; nesse meio-tempo o animal continua vagando e a guia puxa como de costume. Quanto mais alto o [[gc.tiere.breedlevel|nível]] do animal, menos ele hesita; a partir do nível {gc_tiere_care_delay_level}, ele segue na hora. Um novo atraso só vem depois que você ficou parado um momento. Sem o Cuidado com animais, nenhum animal hesita."
+  },
+  "gc.tiere.ride": {
+    "title": "Combate ao montar",
+    "short": "Os cliques esquerdo, direito e do meio fazem sua montaria atacar, A/D a gira no lugar. Atualmente {gc_tiere_ride}.",
+    "body": "Em Lox, asksvin, urso e [[gc.tierarten.unbjorn|Zomburso]]: o **clique esquerdo** é um ataque leve, o **clique direito** um pesado e o **botão do meio do mouse** um terceiro, no inimigo para o qual você olha, caso contrário na direção do seu olhar. Urso e Zomburso mordem, saltam com impacto e golpeiam com as garras, o Lox morde e pisoteia (não tem um terceiro ataque), o asksvin morde, salta sobre o alvo e dá cabeçadas. Cada ataque tem o tempo de recarga do animal e custa vigor da montaria: leve {gc_tiere_ride_stamina}, pesado {gc_tiere_ride_stamina_heavy} de 240. A sela Hildisvíni (montaria de guerra) ataca sem vigor e fica pronta de novo duas vezes mais rápido.\n\n**A/D** gira a montaria no lugar quando parada e a conduz em movimento; W, S e correr continuam como em Valheim; desmontar só com E, botões do mouse, pulo e esquiva não derrubam mais você. Montados, urso e Zomburso ficam {gc_tiere_ride_bear_speed}% mais rápidos e viram {gc_tiere_ride_bear_turn} vezes mais rápido; o Lox continua pesado.\n\nDesligado: como em Valheim, o clique esquerdo, o botão do meio do mouse, o pulo e a esquiva fazem desmontar e o botão direito do mouse vira o animal.",
+    "aliases": [
+      "combate ao montar",
+      "combate montado"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Comedouros",
+    "short": "Parte do GC_Tiere: comedouros em três tamanhos para comida de animais, onde animais famintos comem e que se reabastecem de baús.",
+    "body": "Um [[gc.futtertrog.trough|comedouro]] é um baú apenas para comida de animais. Animais famintos por perto comem dele como se a comida estivesse no chão, tanto os domados quanto os selvagens que estão sendo domados ([[valheim.tame.taming|domesticação]]). A comida no chão tem prioridade. Um comedouro se reabastece com a mesma comida de [[gc.futtertrog.refill|baús próximos]].\n\nCom o [[gc.tiere|GC_Tiere]], quem colocou a comida ganha a experiência de alimentar ([[gc.tiere.care|Cuidado com animais]]); com o [[gc.futterfolge|GC_Futterfolge]], a ordem dele também vale no comedouro; com o [[gc.tierarten|GC_Tierarten]], urso, lagarto, cervo, lebre e foca também comem dele.\n\nTodos os valores são [[gc.serverrules|regras do servidor]]. Os comedouros pertencem ao [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|nível]] 5 “GC”) e podem ser desligados lá separadamente; o servidor e todos os jogadores precisam da mod.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Comedouro",
+    "short": "Baú apenas para comida de animais, onde animais famintos comem: pequeno e médio com 2, grande com 4 espaços.",
+    "body": "Você o constrói com o martelo em mobília, na [[valheim.station.workbench|bancada]]. E o abre como um baú. Só cabe o que algum animal come: carne, peixe, frutas silvestres, cogumelos, legumes, sementes, mel e assim por diante; ele recusa todo o resto, também ao empilhar tudo e com o empilhamento automático do ValheimPlus.\n\n**Tamanhos:** Animais pequenos só alcançam o comedouro pequeno, os médios também o médio, os grandes todos ([[gc.futtertrog.sizematch]]).\n- pequeno, um cocho de madeira para feno sobre uma calha: para todos os animais; 10 madeira, 2 espaços\n- médio, meio barril com aros de cobre sobre cunhas: para animais médios e grandes; 10 madeira fina, 3 cobre, 2 espaços\n- grande, dois meios barris com aros de ferro sobre cavaletes de madeira: apenas para animais grandes; 10 madeira fina, 4 pregos de bronze, 4 espaços\n\n**Comer:** Um animal faminto que não encontra comida no chão procura o comedouro mais próximo dentro do seu alcance ([[gc.futtertrog.search]]) que contenha algo que ele come e ao qual exista um caminho. Ele vai até lá, come uma unidade e fica saciado como com comida do chão: domar, acasalamento e [[valheim.tame.breeding|criação]] funcionam como de costume. Ele não come itens fixados ([[gc.schloesser.itemlock|cadeados]]) e, enquanto alguém estiver com o comedouro aberto, ele espera. Animais em uma [[gc.tiere.leash|guia]] ou em um [[gc.tiere.post|poste]] só vão a comedouros que alcançam de lá.\n\n**Multijogador:** A unidade é sempre retirada pelo jogo que é o dono do comedouro no momento, e só depois o animal come; assim nada é duplicado e nada se perde.",
+    "aliases": [
+      "comedouro",
+      "comedouros",
+      "Comedouro pequeno",
+      "Comedouro médio",
+      "Comedouro grande"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Comedouros",
+    "short": "Regra do servidor para os comedouros, agora {gc_futtertrog_enabled}. Deslig.: não podem mais ser construídos, os existentes são baús comuns.",
+    "body": "Se esta [[gc.serverrules|regra do servidor]] estiver desligada, todos os [[gc.futtertrog.trough|comedouros]] somem do martelo. O que já foi construído permanece e mantém seu conteúdo, mas é um baú comum: animais não comem dele, nada é reabastecido e tudo cabe nele.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "Tamanho do animal combina com o comedouro",
+    "short": "Regra do servidor, agora {gc_futtertrog_sizematch}: um animal come no comedouro do seu tamanho e em todos os menores.",
+    "body": "Enquanto esta [[gc.serverrules|regra do servidor]] estiver ativa, nem todo animal alcança todo [[gc.futtertrog.trough|comedouro]]: ele come no comedouro do seu tamanho e em todos os menores.\\n- **animais pequenos** só no comedouro pequeno: galinhas, lebres, lagartos e todos os filhotes até crescerem (pintinhos, leitões, filhotes, bezerros de Lox, filhotes de urso)\\n- **animais médios** no pequeno e no médio: javalis, lobos, cervos, focas\\n- **animais grandes** nos três: Lox, Asksvin, ursos, Viles\\n\\nAnimais de outras mods são classificados pelo tamanho do corpo. Com a regra desligada, todo animal come em todo comedouro.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Alcance de visão dos animais",
+    "short": "A que distância um animal faminto vê um comedouro: {gc_futtertrog_search} do raio do Valheim para comida.",
+    "body": "No Valheim, todo animal procura comida dentro do seu próprio raio, a cada 10 segundos enquanto estiver faminto. Com 1 ele vê um [[gc.futtertrog.trough|comedouro]] tão longe quanto a comida no chão; mais que isso o faz encontrar comedouros mais distantes. Com a [[gc.futterfolge.enabled|ordem de alimentação]], o alcance dela é somado para animais domados, e a ordem dela também vale no comedouro: animais de patente mais alta da mesma espécie que alcançam o comedouro recebem uma unidade cada primeiro. Cervo, lebre e foca com o [[gc.tierarten|GC_Tierarten]] procuram em 10 m vezes este valor. Sempre precisa haver um caminho até lá. Esta configuração é uma [[gc.serverrules|regra do servidor]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Reabastecer a partir de baús",
+    "short": "Os comedouros se reabastecem com a mesma comida a cada 10 segundos a partir de baús em {gc_futtertrog_refillrange}. Agora {gc_futtertrog_refill}.",
+    "body": "Cada espaço de um [[gc.futtertrog.trough|comedouro]] memoriza sua comida. Quando os animais o esvaziam, ele se enche de novo com exatamente essa comida até a pilha ficar cheia, a partir de baús dentro do alcance ([[gc.futtertrog.refillrange]]), o mais próximo primeiro. Se você mesmo tirar tudo de um espaço, ele esquece sua comida; se colocar outra coisa, ele memoriza essa.\n\nNão são tocados itens fixados ([[gc.schloesser.itemlock|cadeados]]), baús com o [[gc.schloesser.chestlock|cadeado de automação]], baús que alguém está com abertos, outros comedouros, carroças e navios, baús privados de outros jogadores e baús em áreas protegidas onde o construtor do comedouro não tem acesso. A alimentação conta para quem colocou esse tipo por último e, caso contrário, para o construtor ([[gc.tiere.care|Cuidado com animais]]). Esta configuração é uma [[gc.serverrules|regra do servidor]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Raio dos baús",
+    "short": "Os comedouros se reabastecem de baús até {gc_futtertrog_refillrange} ao redor deles.",
+    "body": "Esta [[gc.serverrules|regra do servidor]] vale para o [[gc.futtertrog.refill|reabastecimento]] de todo comedouro, medido do centro dele até o baú, de 2 a 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Uma unidade fica no baú",
+    "short": "O reabastecimento deixa uma unidade de cada tipo em cada baú. Agora {gc_futtertrog_keepone}.",
+    "body": "Assim o baú continua sabendo o que pertence a ele, e empilhar tudo e ordenar colocam o tipo de volta lá, como em [[gc.kisten.keepone|Uma unidade fica no baú]] do GC_Kisten. Uma unidade fixada desse tipo conta como essa uma. Esta configuração é uma [[gc.serverrules|regra do servidor]] para o [[gc.futtertrog.refill|reabastecimento]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Donos de animais",
+    "short": "Todo animal domado tem um dono; guia, apito e pedra da alma só funcionam nos seus animais e nos da sua guilda.",
+    "body": "Um animal pertence a quem o domou com a própria comida; um filhote, ao criador. Qualquer um pode alimentá-lo e acariciá-lo e assim ganha afeto, no máximo 100 por jogador e animal.\n\n- Alimentar dá 5, acariciar 10, com as pausas do [[gc.tiere.care|Cuidado com animais]].\n- Com 100, o animal passa a pertencer ao novo amigo. Quando o dono cuida dele, o afeto de todos os outros cai.\n- Enquanto o dono está offline, nada muda. Membros da guilda dele podem usar o animal, mas nunca ficam com ele.\n- Um animal com [[gc.seelenstein|pedra da alma]] não pode ser conquistado; ele pertence a quem o invoca.\n- Alt+Shift+E num animal seu o dá ao jogador ao seu lado.\n\nO dono aparece no animal, Alt+E mostra o afeto. /gc_tiere no chat lista seus animais. Donos de animais: {gc_tiere_owner}.",
+    "aliases": [
+      "Donos de animais"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

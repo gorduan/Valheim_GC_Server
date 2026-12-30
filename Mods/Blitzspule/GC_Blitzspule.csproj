@@ -4,7 +4,7 @@
     <AssemblyName>GC_Blitzspule</AssemblyName>
     <RootNamespace>GC.Mods.Blitzspule</RootNamespace>
     <Product>GC_Blitzspule</Product>
-    <Version>1.10.0</Version>
+    <Version>1.12.0</Version>
     <GcPaket>GC_Server</GcPaket>
     <GcId>blitzspule</GcId>
     <GcStufe>4</GcStufe>
@@ -15,7 +15,7 @@
     <GcAlteConfig></GcAlteConfig>
     <GcAusgleich>0</GcAusgleich>
     <GcTitel>Blitzspulen</GcTitel>
-    <GcBeschreibung>Drei Blitzspulen (Berge, Nebellande, Tiefer Norden) am Vernichter leiten seinen Blitz ab: je Spule ein Drittel weniger Blitzschaden, Vernichtetes gibt 25, 55 oder 85 % der Baumaterialien zurück, EpicLoot-Items dazu 50 bis 80 % ihrer Opfer-Produkte.</GcBeschreibung>
+    <GcBeschreibung>Drei Blitzspulen (Berge, Nebellande, Tiefer Norden) am Vernichter leiten seinen Blitz ab: je Spule ein Drittel weniger Blitzschaden, Vernichtetes gibt 25, 50 oder 75 % der Baumaterialien zurück, EpicLoot-Items dazu 50 bis 80 % ihrer Opfer-Produkte.</GcBeschreibung>
   </PropertyGroup>
   <ItemGroup>
     <EmbeddedResource Include="Assets\*.gcm" />

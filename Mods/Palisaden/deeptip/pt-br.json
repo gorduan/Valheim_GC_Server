@@ -1,0 +1,24 @@
+{
+  "$locale": "pt-br",
+  "gc.palisaden": {
+    "title": "Paliçadas grandes",
+    "short": "Paliçada e portão grandes de madeira de lei: o dobro de altura e largura dos originais, quatro vezes mais resistentes.",
+    "body": "A **paliçada grande de madeira de lei** é a paliçada de Valheim com o dobro da altura e da largura: 4 m de largura, quase 7 m de altura, 4000 de durabilidade em vez de 1000, por 12 em vez de 4 de madeira de lei. O **portão grande de madeira de lei** é o portão de madeira de Valheim com o dobro do tamanho: uma folha com quase 3,4 m de largura e 6 m de altura, 1600 de durabilidade em vez de 400, por 36 de madeira de lei. Como em Valheim, o portão é mais fraco que a parede. Ambos têm a aparência dos originais, só que mais escuros, e as estacas são duas vezes mais grossas.\n\nHá também a **meia paliçada de madeira de lei** (metade da altura e da largura da grande, ou seja, o tamanho de Valheim, 2000 de durabilidade, 6 de madeira de lei) e o **portão de madeira de lei** (tão largo quanto o portão de madeira de Valheim, tão alto quanto a meia paliçada, 800 de durabilidade, 18 de madeira de lei), ambos igualmente escuros. Um portão de madeira de lei com uma meia paliçada por cima tem a altura da parede grande. Todas as quatro têm pontos de encaixe no início, no meio e no fim de cada borda, então duas peças pela metade se alinham exatamente com uma grande.\n\nVocê as constrói com o martelo na [[valheim.station.workbench|bancada]], na mesma categoria dos originais. O mod faz parte do GC Server ([[gc.kern.stufe|nível]] 3 “Vanilla+”), e o servidor e todos os jogadores precisam dele.",
+    "aliases": [
+      "paliçada grande",
+      "paliçada de madeira de lei",
+      "portão de madeira de lei"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Paliçada e portão grandes",
+    "short": "Regra do servidor: a paliçada e o portão grandes podem ser construídos. Desligado: não mais; o já construído fica.",
+    "body": "Esta [[gc.serverrules|regra do servidor]] está definida como {gc_palisaden_enabled}. Quando está desligada, ambas as [[gc.palisaden|paliçadas grandes]] desaparecem do martelo; o que já está de pé continua e pode ser reparado.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

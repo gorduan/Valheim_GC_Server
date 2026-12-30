@@ -1,0 +1,22 @@
+{
+  "$locale": "hi",
+  "gc.zuchtgrenze": {
+    "title": "प्रजनन सीमा (मॉड)",
+    "short": "GC मॉड: प्रजनन रुकने से पहले हर क्षेत्र में ज़्यादा जानवर; पट्टे वाले जानवर कम गिने जाते हैं।",
+    "body": "जैसे ही एक प्रजाति के बहुत ज़्यादा जानवर एक साथ खड़े होते हैं, Valheim [[valheim.tame.breeding|प्रजनन]] रोक देता है। यह मॉड सीमा बढ़ाता है ([[gc.zuchtgrenze.breed]]); [[gc.tiere|GC_Tiere]] के साथ पट्टे पर या खंभे से बँधे जानवर सिर्फ़ आंशिक गिने जाते हैं।\n\nसारे मान [[gc.serverrules|सर्वर नियम]] हैं। [[gc.kern.stufe|स्तर]] 4 “GC light”; चालू रहने पर यह मॉड [[gc.kern.bossscale|बॉस प्रगति]] में हर बॉस के लिए 1 % जोड़ता है।",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "प्रजनन सीमा",
+    "short": "एक प्रजाति के कितने जानवर आसपास खड़े हो सकते हैं, उसके बाद कोई गर्भवती नहीं होता। अभी {gc_zuchtgrenze_breed}।",
+    "body": "Valheim आसपास एक ही प्रजाति के वयस्कों और बच्चों को गिनता है, जंगली को भी, और हर प्रजाति की एक सीमा से नीचे ही संतान होने देता है, जैसे 10 मी के भीतर 4 भेड़िये। यहाँ:\n\n- सीमा: Valheim के मान का {gc_zuchtgrenze_breed_factor}, दायरा: Valheim के मान का {gc_zuchtgrenze_breed_radius}\n- पट्टे पर या खंभे से बँधा जानवर {gc_zuchtgrenze_breed_leashed} गिना जाता है (GC_Tiere के साथ)।\n- मुर्गियों में मुर्गियाँ और दिए हुए अंडे गिने जाते हैं, चूज़े नहीं, अपने अलग मानों के साथ: सीमा Valheim के मान का {gc_zuchtgrenze_breed_chicken_factor} और दायरा {gc_zuchtgrenze_breed_chicken_radius}, पट्टे पर मुर्गी {gc_zuchtgrenze_breed_chicken_leashed} गिनी जाती है।\n\nबंद: बिल्कुल Valheim की तरह। हर प्रजाति की सीमाएँ सर्वर शुरू होते समय लॉग में लिखी जाती हैं।",
+    "aliases": [
+      "प्रजनन सीमा"
+    ]
+  }
+}

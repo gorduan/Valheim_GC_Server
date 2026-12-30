@@ -1,0 +1,66 @@
+{
+  "$locale": "ro",
+  "gc.seelenstein": {
+    "title": "Piatra sufletului",
+    "short": "Primește un animal îmblânzit și îl invocă acolo unde te uiți; aparține acelui animal pentru totdeauna.",
+    "body": "Piatra sufletului o creezi la [[valheim.station.magetable|Masa Galdr]]: din miez negru și Eitr rafinat din [[valheim.biome.mistlands|Tărâmurile Ceții]] și câte un obiect de la șeful fiecărui biom dinainte (corn tare, cheia mlaștinii, claviculă, lacrimă de dragon, spirit sfâșiat). Ținută în mână, un clic stânga capturează un animal [[valheim.tame.taming|îmblânzit]] aflat la cel mult {gc_seelenstein_capturerange}; din acel moment [[gc.seelenstein.binding|piatra aparține acelui animal pentru totdeauna]].\n\nCu animalul în piatră, un clic stânga îl invocă acolo unde te uiți, până la {gc_seelenstein_summonrange} distanță. Dacă țintești un inamic, apare lângă el și îl atacă imediat, altfel te urmărește. Un clic stânga pe animal sau butonul drept al mausului (până la {gc_seelenstein_recallrange}) îl cheamă înapoi. În piatră timpul lui stă în loc: nu îi e foame, nu crește și rămâne gestant, așa cum era. Cu un animal înăuntru, piatra poate trece prin portaluri.\n\nDacă animalul moare, [[gc.seelenstein.return|sufletul lui se întoarce în piatră]]. Mod-ul face parte din GC Server: serverul și toți jucătorii au nevoie de el.",
+    "aliases": [
+      "Piatra sufletului",
+      "Pietrele sufletului"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Legătura cu un animal",
+    "short": "O piatră a sufletului primește doar animalul luat prima dată, iar un animal ține de o singură piatră.",
+    "body": "Primul animal pe care îl primește o [[gc.seelenstein|piatră a sufletului]] goală o leagă pentru totdeauna: de atunci ia doar acel animal, iar animalul nu poate fi capturat cu nicio altă piatră. Nu pot fi capturate animalele sălbatice, animalele călărite de cineva și animalele aflate în bariera altcuiva. În piatră se păstrează totul despre animal: nivel, stele, mărime, nume, șa și valorile din reproducere și experiență; lesa însă se desprinde.\n\nPiatra și animalul au aceeași soartă: dacă piatra este distrusă sau sacrificată, animalul moare oriunde s-ar afla. Dacă sacrifici animalul cu cuțitul măcelarului, piatra se sfărâmă. Orice altă moarte trimite [[gc.seelenstein.return|sufletul înapoi în piatră]]."
+  },
+  "gc.seelenstein.return": {
+    "title": "Întoarcerea sufletului",
+    "short": "Dacă animalul unei pietre a sufletului moare, sufletul se întoarce și se odihnește 10, 8, 6 sau 5 minute, după nivelul pietrei.",
+    "body": "Dacă un animal invocat moare, nu lasă nici pradă, nici șa: sufletul lui se întoarce în [[gc.seelenstein|piatra sufletului]], chiar dacă aceasta se află într-un cufăr. Acolo se odihnește, în timpul lumii, {gc_seelenstein_rest1} într-o piatră de [[valheim.item.quality|nivel]] 1, {gc_seelenstein_rest2} la nivelul 2, {gc_seelenstein_rest3} la nivelul 3 și {gc_seelenstein_rest4} la nivelul 4. Vraja pentru o odihnă mai scurtă a sufletului reduce acest timp cu până la 80%, dar niciodată sub 60 de secunde. Apoi piatra invocă din nou animalul cu viața plină, așa cum era la ultima invocare; ce a învățat de atunci se pierde. Îmbunătățești piatra la masa Galdr cu o masă runică (nivel 2) și lumânări eterne (nivelurile 3 și 4)."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Piatra sufletului",
+    "short": "Regulă de server: pietrele sufletului pot fi create și folosite.",
+    "body": "Această [[gc.serverrules|regulă de server]] este setată pe {gc_seelenstein_enabled}. Dacă este oprită, [[gc.seelenstein|pietrele sufletului]] nu mai pot fi nici create, nici folosite; animalele rămân în pietrele lor, iar cele invocate rămân unde sunt."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Timp de odihnă nivel 1",
+    "short": "Regulă de server: cât se odihnește sufletul după moarte într-o piatră de nivel 1.",
+    "body": "Acum {gc_seelenstein_rest1}. Atât [[gc.seelenstein.return|se odihnește sufletul]] unui animal mort într-o [[gc.seelenstein|piatră a sufletului]] de nivel 1, înainte de a putea fi invocat din nou. Setarea este o [[gc.serverrules|regulă de server]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Timp de odihnă nivel 2",
+    "short": "Regulă de server: timpul de odihnă după moarte într-o piatră de nivel 2 (Masă Runică).",
+    "body": "Acum {gc_seelenstein_rest2}. Atât [[gc.seelenstein.return|se odihnește sufletul]] într-o [[gc.seelenstein|piatră a sufletului]] de nivel 2, îmbunătățită la Masa Galdr cu o Masă Runică. Setarea este o [[gc.serverrules|regulă de server]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Timp de odihnă nivel 3",
+    "short": "Regulă de server: timpul de odihnă după moarte într-o piatră de nivel 3 (Lumânări eterne).",
+    "body": "Acum {gc_seelenstein_rest3}. Atât [[gc.seelenstein.return|se odihnește sufletul]] într-o [[gc.seelenstein|piatră a sufletului]] de nivel 3, îmbunătățită la Masa Galdr cu Lumânări eterne. Setarea este o [[gc.serverrules|regulă de server]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Rază de capturare",
+    "short": "Regulă de server: cât de departe poate fi un animal ca să-l capturezi sau să-l chemi înapoi cu clic stânga.",
+    "body": "Acum {gc_seelenstein_capturerange}. Până la această distanță, un clic stânga cu [[gc.seelenstein|piatra sufletului]] capturează animalul la care te uiți sau își cheamă animalul înapoi. Setarea este o [[gc.serverrules|regulă de server]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Rază de invocare",
+    "short": "Regulă de server: până la această distanță piatra sufletului invocă un animal acolo unde te uiți.",
+    "body": "Acum {gc_seelenstein_summonrange}. Până la această distanță animalul din [[gc.seelenstein|piatra sufletului]] apare acolo unde te uiți; invocat peste un inamic, îl atacă imediat. Setarea este o [[gc.serverrules|regulă de server]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Rază de chemare înapoi",
+    "short": "Regulă de server: de la această distanță butonul drept cheamă înapoi animalul pietrei sufletului.",
+    "body": "Acum {gc_seelenstein_recallrange}. Până la această distanță butonul drept al mausului cheamă înapoi animalul [[gc.seelenstein|pietrei sufletului]], chiar dacă nu te uiți la el. Setarea este o [[gc.serverrules|regulă de server]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "Timp de odihnă nivel 4",
+    "short": "Regulă de server: timpul de odihnă după moarte într-o piatră de nivel 4.",
+    "body": "În prezent {gc_seelenstein_rest4}. Atât [[gc.seelenstein.return|se odihnește sufletul]] într-o [[gc.seelenstein|piatră a sufletului]] de nivel 4, cu vrajă niciodată mai puțin de 60 de secunde. Setarea este o [[gc.serverrules|regulă de server]]."
+  }
+}

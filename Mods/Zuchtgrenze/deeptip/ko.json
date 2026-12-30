@@ -1,0 +1,22 @@
+{
+  "$locale": "ko",
+  "gc.zuchtgrenze": {
+    "title": "번식 제한 (모드)",
+    "short": "GC 모드: 번식이 멈추기 전까지 범위 안에 더 많은 동물이 있을 수 있으며, 목줄에 묶인 동물은 덜 계산됩니다.",
+    "body": "Valheim은 같은 종의 동물이 너무 많이 모여 있으면 [[valheim.tame.breeding|번식]]을 멈춥니다. 이 모드는 그 한계를 높이며([[gc.zuchtgrenze.breed]]), [[gc.tiere|GC_Tiere]]가 있으면 목줄에 묶이거나 말뚝에 매인 동물은 일부만 계산됩니다.\n\n모든 값은 [[gc.serverrules|서버 규칙]]입니다. [[gc.kern.stufe|레벨]] 4 “GC 라이트”이며, 켜져 있는 동안 이 모드는 [[gc.kern.bossscale|보스 진행도]]에 보스당 1 %를 더합니다.",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "번식 제한",
+    "short": "같은 종의 동물이 주변에 몇 마리까지 있어도 되는지 정하며, 넘으면 어느 동물도 더 이상 임신하지 않습니다. 현재 {gc_zuchtgrenze_breed}.",
+    "body": "Valheim은 주변의 같은 종 성체와 새끼(야생 포함)를 세어, 종마다 정해진 한계보다 적을 때만 새끼를 낳게 합니다. 예를 들어 10 m 안에 늑대 4마리입니다. 여기서는 다음과 같습니다.\n\n- 한계: Valheim 값의 {gc_zuchtgrenze_breed_factor}, 범위: Valheim 값의 {gc_zuchtgrenze_breed_radius}\n- 목줄에 묶이거나 말뚝에 매인 동물은 {gc_zuchtgrenze_breed_leashed}로 계산됩니다(GC_Tiere가 있을 때).\n- 닭은 암탉과 낳은 알을 세며 병아리는 세지 않고, 고유한 값을 씁니다. 한계는 Valheim 값의 {gc_zuchtgrenze_breed_chicken_factor}, 범위는 {gc_zuchtgrenze_breed_chicken_radius}이며, 목줄에 묶인 암탉은 {gc_zuchtgrenze_breed_chicken_leashed}로 계산됩니다.\n\n꺼짐: Valheim과 똑같습니다. 종별 한계는 서버 시작 시 로그에 기록됩니다.",
+    "aliases": [
+      "번식 제한"
+    ]
+  }
+}

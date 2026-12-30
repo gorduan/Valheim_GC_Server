@@ -1,0 +1,22 @@
+{
+  "$locale": "pt-br",
+  "gc.zuchtgrenze": {
+    "title": "Limite de criação (mod)",
+    "short": "Mod GC: mais animais por área antes de a criação parar; animais em guias contam menos.",
+    "body": "Valheim para a [[valheim.tame.breeding|criação]] assim que animais demais de uma espécie ficam juntos. Este mod eleva o limite ([[gc.zuchtgrenze.breed]]); com o [[gc.tiere|GC_Tiere]], animais em uma guia ou em um poste contam só em parte.\n\nTodos os valores são [[gc.serverrules|regras do servidor]]. [[gc.kern.stufe|Nível]] 4 “GC leve”; enquanto está ligado, o mod soma 1% por chefe à [[gc.kern.bossscale|progressão dos chefes]].",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Limite de criação",
+    "short": "Quantos animais de uma espécie podem ficar por perto antes de nenhum engravidar mais. Atualmente {gc_zuchtgrenze_breed}.",
+    "body": "Valheim conta adultos e filhotes da mesma espécie por perto, inclusive selvagens, e só permite descendência abaixo de um limite por espécie, como 4 lobos em 10 m. Aqui:\n\n- Limite: {gc_zuchtgrenze_breed_factor} o valor de Valheim, raio: {gc_zuchtgrenze_breed_radius} o valor de Valheim\n- Um animal em uma guia ou em um poste conta {gc_zuchtgrenze_breed_leashed} (com o GC_Tiere).\n- Para galinhas, contam galinhas e ovos postos, não pintinhos, com valores próprios: limite {gc_zuchtgrenze_breed_chicken_factor} e raio {gc_zuchtgrenze_breed_chicken_radius} o valor de Valheim, uma galinha em uma guia conta {gc_zuchtgrenze_breed_chicken_leashed}.\n\nDesligado: exatamente como em Valheim. Os limites por espécie são escritos no log do servidor na inicialização.",
+    "aliases": [
+      "limite de criação"
+    ]
+  }
+}

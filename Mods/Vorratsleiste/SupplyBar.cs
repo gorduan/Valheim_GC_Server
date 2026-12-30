@@ -6,6 +6,7 @@ using GC.Shared;
 using HarmonyLib;
 using TMPro;
 using UnityEngine;
+using UnityEngine.Events;
 using UnityEngine.UI;
 
 namespace GC.Server.Supplies;
@@ -40,6 +41,7 @@ internal static class SupplyBar
 	internal static ConfigEntry<bool> Enabled = null!;
 	internal static ConfigEntry<int> SlotCount = null!;
 	internal static ConfigEntry<bool> KeepOne = null!;
+	internal static ConfigEntry<int> VisibleRows = null!;
 	internal static ManualLogSource Log = null!;
 
 	private static Player? owner;
@@ -53,6 +55,7 @@ internal static class SupplyBar
 		Enabled = Gc.BindSynced(config, "1 - Supply bar", "Enabled", true, "Gorduan, 03.11.2026: Plätze unter dem Inventar nur für Vorräte (Essen, Tränke, Mets, Munition), zählt zum Gewicht, kommt beim Tod mit ins Grab. Aus: nimmt nichts mehr an, Vorhandenes lässt sich herausnehmen.");
 		SlotCount = Gc.BindSynced(config, "1 - Supply bar", "Slots", DefaultSlots, "Gorduan, 03./04.11.2026: so viele Vorratsplätze hat jeder Spieler, im Rucksack und in den Sätzen am Kleiderschrank gleichermaßen (1–64, Standard 8; je acht eine Reihe). Weniger: was in den übrigen Plätzen liegt, lässt sich nur noch herausnehmen.", new AcceptableValueRange<int>(1, MaxSlots));
 		KeepOne = Gc.BindSynced(config, "1 - Supply bar", "KeepOneInChest", true, "Gorduan, 05.11.2026: Auffüllen nimmt von jeder Sorte höchstens alles bis auf ein Stück aus jeder Kiste (auch der offenen), damit die Kiste weiter weiß, was in sie gehört (Sortieren, Einlagern).");
+		VisibleRows = Gc.Bind(config, "2 - Supply bar - Interface", "VisibleRows", 2, "Gorduan, 07.11.2026: So viele Reihen der Vorratsleiste zeigt das Inventar auf einmal, die übrigen per Scrollbalken oder Mausrad. Passt eine offene Kiste sonst nicht auf den Bildschirm, werden es weniger (mindestens eine). Nur für diesen Spieler.", new AcceptableValueRange<int>(1, Rows));
 	}
 
 	/// <summary>Nummer eines Platzes (Reihe für Reihe), wie sie die Server-Regel Slots zählt.</summary>
@@ -429,6 +432,11 @@ internal static class SupplyBar
 
 	private static InventoryGrid? grid;
 	private static RectTransform? line; // Zeile im Inventar-Feld: Überschrift, Raster und Knöpfe
+	private static RectTransform? viewport; // sichtbarer Ausschnitt der Plätze (Gorduan, 07.11.2026: Scrollbalken statt wachsendem Feld)
+	private static RectTransform? content; // so hoch wie alle gezeigten Reihen, darin das Raster
+	private static ScrollRect? scroll;
+	private static Scrollbar? scrollbar; // Kopie von Valheims Scrollbalken der Kisten
+	private static float barWidth = 10f;
 	private static TMP_Text? label;
 	private static Button? fillButton;
 	private static Button? storeButton;
@@ -507,8 +515,9 @@ internal static class SupplyBar
 	/// Zeile unter der letzten Reihe des Inventars, im selben Feld (Gorduan, 03.11.2026: „nach den Rucksackplätzen eine Zeile
 	/// ‚Vorräte:‘ und anschließend die Inhalte“): links die Überschrift, dahinter die Plätze, acht je Reihe, darunter die Knöpfe
 	/// Auffüllen und Einlagern (Gorduan, 04.11.2026: „an der Leiste und nicht an der Kiste“). Die Plätze sind so klein, dass sie neben
-	/// der Überschrift in die Breite des Inventars passen und die Zeile samt einer offenen Kiste darunter auf den Bildschirm
-	/// (bis 64 Plätze, also acht Reihen). Valheims Feld wird dafür nach unten verlängert. ValheimPlus setzt die Größe des Felds
+	/// der Überschrift in die Breite des Inventars passen. Seit 07.11.2026 (Gorduan: Kisten rutschten aus dem Bild) zeigt ein
+	/// Ausschnitt höchstens VisibleRows Reihen und nur so viele, wie samt offener Kiste auf den Bildschirm passen; die übrigen
+	/// erreicht man mit dem Scrollbalken rechts daneben oder dem Mausrad. Valheims Feld wird um diese Zeile nach unten verlängert. ValheimPlus setzt die Größe des Felds
 	/// für mehr Reihen selbst (auch nach dem Öffnen): Weicht das Feld von dem ab, was hier zuletzt gesetzt wurde, gilt sein neuer
 	/// Stand als Grundlage. Erster Versuch (03.11.) merkte sich die Größe beim Öffnen und setzte jedes Bild darauf zurück: Das Feld
 	/// endete dann nach vier Reihen (Gorduans Bildschirmfoto).
@@ -560,27 +569,56 @@ internal static class SupplyBar
 		int columns = Math.Min(shown, Width);
 		int rows = (shown + Width - 1) / Width;
 		float top = bottom - Gap * unit;
-		float scale = Mathf.Min(MaxScale, (right - left - labelWorld) / (columns * spaceWorld));
+		// Ab zwei Reihen kann gescrollt werden: rechts Platz für den Scrollbalken lassen
+		float barWorld = rows > 1 && scrollbar != null ? (barWidth + Gap) * unit : 0f;
+		float scale = Mathf.Clamp(Mathf.Min(MaxScale, (right - left - labelWorld - barWorld) / (columns * spaceWorld)), MinScale, MaxScale);
+		float rowHeight = space * scale; // in Einheiten der Zeile
+		// Gorduan, 07.11.2026: Die Leiste vergrößerte das Inventar so sehr, dass offene Kisten und Schiffe unten aus dem Bild
+		// rutschten (mit mehr Inventar-Reihen wie auf dem Server). Jetzt zeigt sie höchstens VisibleRows Reihen und nur so viele,
+		// wie neben einer offenen Kiste auf den Bildschirm passen (mindestens eine); die übrigen per Scrollbalken oder Mausrad.
+		int visible = Math.Min(rows, Mathf.Clamp(VisibleRows.Value, 1, Rows));
 		if (ScreenBottom(panel) is float screen)
 		{
 			float below = (Gap * 3f + ButtonHeight) * unit + ContainerHeight(gui);
-			scale = Mathf.Min(scale, (top - below - screen) / (rows * spaceWorld)); // viele Reihen: kleiner statt aus dem Bild
+			int fit = Mathf.FloorToInt((top - below - screen) / (rowHeight * unit));
+			visible = Math.Max(1, Math.Min(visible, fit));
 		}
-		scale = Mathf.Clamp(scale, MinScale, MaxScale);
-		float gridHeight = rows * space * scale; // in Einheiten der Zeile
-		float height = gridHeight + Gap + ButtonHeight;
+		bool scrolls = rows > visible;
+		float viewHeight = visible * rowHeight;
+		float gridWidth = columns * rowHeight;
+		float height = viewHeight + Gap + ButtonHeight;
 		lineRect.position = new Vector3(left, top, lineRect.position.z);
 		lineRect.sizeDelta = new Vector2((right - left) / unit, height);
 		RectTransform labelRect = label!.rectTransform;
 		labelRect.anchoredPosition = Vector2.zero;
-		labelRect.sizeDelta = new Vector2(LabelSlots * space - Gap, space * scale);
+		labelRect.sizeDelta = new Vector2(LabelSlots * space - Gap, rowHeight);
+		float viewLeft = LabelSlots * space;
+		viewport!.anchoredPosition = new Vector2(viewLeft, 0f);
+		viewport.sizeDelta = new Vector2(gridWidth, viewHeight);
+		content!.sizeDelta = new Vector2(gridWidth, rows * rowHeight);
 		RectTransform gridRect = (RectTransform)grid.transform;
 		gridRect.localScale = new Vector3(scale, scale, 1f);
-		gridRect.position = new Vector3(left + labelWorld, top, gridRect.position.z);
+		gridRect.anchoredPosition = Vector2.zero;
+		scroll!.vertical = scrolls;
+		scroll.scrollSensitivity = rowHeight; // eine Raste des Mausrads = eine Reihe
+		if (!scrolls && content.anchoredPosition != Vector2.zero)
+		{
+			content.anchoredPosition = Vector2.zero;
+		}
+		if (scrollbar != null)
+		{
+			if (scrollbar.gameObject.activeSelf != scrolls)
+			{
+				scrollbar.gameObject.SetActive(scrolls);
+			}
+			RectTransform barRect = (RectTransform)scrollbar.transform;
+			barRect.anchoredPosition = new Vector2(viewLeft + gridWidth + Gap * 0.5f, 0f);
+			barRect.sizeDelta = new Vector2(barWidth, viewHeight);
+		}
 		float buttonsLeft = LabelSlots * space;
 		float buttonWidth = ((right - left) / unit - buttonsLeft - Gap) / 2f;
-		PlaceButton(fillButton, buttonsLeft, -(gridHeight + Gap), buttonWidth);
-		PlaceButton(storeButton, buttonsLeft + buttonWidth + Gap, -(gridHeight + Gap), buttonWidth);
+		PlaceButton(fillButton, buttonsLeft, -(viewHeight + Gap), buttonWidth);
+		PlaceButton(storeButton, buttonsLeft + buttonWidth + Gap, -(viewHeight + Gap), buttonWidth);
 
 		// Feld nach unten verlängern, bis die Zeile mit etwas Rand hineinpasst
 		panel.GetWorldCorners(c);
@@ -659,14 +697,16 @@ internal static class SupplyBar
 		container.GetWorldCorners(c);
 		Vector3[] p = new Vector3[4];
 		gui.m_player.GetWorldCorners(p);
-		float overlap = c[1].y - (p[0].y - Gap * gui.m_player.lossyScale.y);
+		float shift = Mathf.Max(0f, c[1].y - (p[0].y - Gap * gui.m_player.lossyScale.y)); // unter das verlängerte Feld
 		if (ScreenBottom(container) is float screen)
 		{
-			overlap = Mathf.Min(overlap, c[0].y - screen);
+			// nie unter den Bildschirmrand; liegt sie schon darunter (viele Inventar-Reihen), ein Stück hoch (Gorduan, 07.11.2026:
+			// Kisten und Schiffe verschwanden unten aus dem Bild; bis dahin rückte sie hier nur nach unten)
+			shift = Mathf.Min(shift, c[0].y - screen);
 		}
-		if (overlap > 0f)
+		if (!Mathf.Approximately(shift, 0f))
 		{
-			container.position -= new Vector3(0f, overlap, 0f);
+			container.position -= new Vector3(0f, shift, 0f);
 		}
 	}
 
@@ -715,6 +755,9 @@ internal static class SupplyBar
 		line.anchorMin = line.anchorMax = new Vector2(0f, 1f);
 		line.pivot = new Vector2(0f, 1f);
 		GameObject text = new("GC_SupplyBarTitle", typeof(RectTransform));
+		// TMP lädt seine Schrift im Awake. Seit Valheim 1.0.32 gibt es keine Standardschrift mehr, Unity warnt sonst
+		// „The LiberationSans SDF Font Asset was not found“: Objekt inaktiv anlegen, Schrift setzen, dann einschalten.
+		text.SetActive(false);
 		text.transform.SetParent(line, false);
 		TextMeshProUGUI title = text.AddComponent<TextMeshProUGUI>();
 		TMP_Text font = gui.m_containerName;
@@ -731,10 +774,56 @@ internal static class SupplyBar
 		RectTransform titleRect = title.rectTransform;
 		titleRect.anchorMin = titleRect.anchorMax = new Vector2(0f, 1f);
 		titleRect.pivot = new Vector2(0f, 1f);
+		text.SetActive(true);
 		label = title;
 
-		GameObject go = UnityEngine.Object.Instantiate(gui.m_playerGrid.gameObject, line, false);
+		// Sichtbarer Ausschnitt mit Scrollen (Gorduan, 07.11.2026): RectMask2D schneidet Bild und Klicks außerhalb ab, das
+		// durchsichtige Bild fängt das Mausrad auch zwischen den Plätzen. Ziehen von Items bleibt beim Platz (UIDragHandler).
+		GameObject view = new("GC_SupplyBarView", typeof(RectTransform), typeof(RectMask2D), typeof(Image));
+		view.transform.SetParent(line, false);
+		viewport = (RectTransform)view.transform;
+		viewport.anchorMin = viewport.anchorMax = new Vector2(0f, 1f);
+		viewport.pivot = new Vector2(0f, 1f);
+		view.GetComponent<Image>().color = new Color(0f, 0f, 0f, 0f);
+		GameObject inner = new("GC_SupplyBarContent", typeof(RectTransform));
+		inner.transform.SetParent(viewport, false);
+		content = (RectTransform)inner.transform;
+		content.anchorMin = content.anchorMax = new Vector2(0f, 1f);
+		content.pivot = new Vector2(0f, 1f);
+		scroll = view.AddComponent<ScrollRect>();
+		scroll.viewport = viewport;
+		scroll.content = content;
+		scroll.horizontal = false;
+		scroll.vertical = true;
+		scroll.movementType = ScrollRect.MovementType.Clamped;
+		scroll.inertia = false;
+		Scrollbar? barTemplate = gui.m_containerGrid != null ? gui.m_containerGrid.m_scrollbar : null;
+		if (barTemplate != null)
+		{
+			GameObject barGo = UnityEngine.Object.Instantiate(barTemplate.gameObject, line, false);
+			barGo.name = "GC_SupplyBarScrollbar";
+			scrollbar = barGo.GetComponent<Scrollbar>();
+			for (int i = 0; i < scrollbar.onValueChanged.GetPersistentEventCount(); i++)
+			{
+				scrollbar.onValueChanged.SetPersistentListenerState(i, UnityEventCallState.Off); // nicht die Kiste mitscrollen
+			}
+			scrollbar.onValueChanged.RemoveAllListeners();
+			scrollbar.direction = Scrollbar.Direction.BottomToTop;
+			float width = ((RectTransform)barTemplate.transform).rect.width;
+			barWidth = width > 1f ? width : 10f;
+			RectTransform barRect = (RectTransform)barGo.transform;
+			barRect.anchorMin = barRect.anchorMax = new Vector2(0f, 1f);
+			barRect.pivot = new Vector2(0f, 1f);
+			scroll.verticalScrollbar = scrollbar;
+			scroll.verticalScrollbarVisibility = ScrollRect.ScrollbarVisibility.Permanent; // ein und aus schaltet Place
+		}
+
+		GameObject go = UnityEngine.Object.Instantiate(gui.m_playerGrid.gameObject, content, false);
 		go.name = "GC_SupplyBarGrid";
+		foreach (ScrollRect inherited in go.GetComponentsInChildren<ScrollRect>(true))
+		{
+			inherited.enabled = false; // ein Scrollen aus Valheims Vorlage finge das Mausrad vor dem eigenen ab
+		}
 		InventoryGrid copy = go.GetComponent<InventoryGrid>();
 		foreach (Transform child in copy.m_gridRoot)
 		{

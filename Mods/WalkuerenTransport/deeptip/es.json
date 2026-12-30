@@ -1,0 +1,62 @@
+{
+  "$locale": "es",
+  "gc.walkuerentransport": {
+    "title": "Transporte de valquirias (mod)",
+    "short": "Mod GC: una valquiria lleva tu carro cargado por el aire, incluso carga que no puede pasar por portales.",
+    "body": "Silba con el [[gc.walkuerentransport.whistle|silbato de valquiria]] junto a un carro: una valquiria [[gc.walkuerentransport.pickup|lo recoge]], y tu siguiente silbido [[gc.walkuerentransport.delivery|lo llama]] adonde estés. Entremedias hay un [[gc.walkuerentransport.courier_raid|ataque]] y, si quieres, un [[gc.walkuerentransport.courier_easter|huevo de Pascua]].\n\nEl mod necesita [[gc.tiere|GC_Tiere]], ya que el silbato de valquiria es uno de los silbatos para animales. Todos los valores son [[gc.serverrules|reglas del servidor]]; [[gc.kern.stufe|nivel]] 5 “GC”.",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Transporte de valquirias",
+    "short": "Silbato de valquiria junto al carro: una valquiria lo recoge, y el siguiente silbido lo llama. Ahora {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Recogida]]: el carro contiene {gc_walkuerentransport_courier_meat} de Carne de luey y {gc_walkuerentransport_courier_ymir} de Carne de Ymir, y silbas a no más de 1 m.\n- [[gc.walkuerentransport.courier_raid|Ataque]] en el punto de recogida: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Entrega]]: tu siguiente silbido suelta el carro allí donde estés al aire libre.\n\nAsí viaja incluso la carga que no puede pasar por portales ([[valheim.item.noteleport]]). Cada jugador puede tener un carro en el aire, y solo quien lo envió puede llamarlo. Desactivado: sin recogidas, y el silbato de valquiria ya no se puede elaborar.",
+    "aliases": [
+      "Transporte de valquirias"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Silbato de valquiria",
+    "short": "El tercero de los cuatro silbatos para animales (Metal negro + Piedra del trueno, forja); también llama a la valquiria para tu carro.",
+    "body": "Para los animales funciona como un [[gc.tiere.whistle|silbato para animales]] (pausa de órdenes −35 %, +18 % de velocidad al silbar); además, los animales que obedecen infligen un 5 % extra de [[valheim.damage.lightning|daño de rayo]] y un 5 % menos de daño normal durante 5 s. A no más de 1 m de un carro cargado, o con un carro en el aire, llama a la valquiria en lugar de a los animales ([[gc.walkuerentransport.courier]]). No se rompe al hacerlo; solo se puede elaborar mientras el transporte de valquirias esté activado.",
+    "aliases": [
+      "silbato de valquiria",
+      "silbatos de valquiria"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Recogida",
+    "short": "Silba a no más de 1 m de tu carro con Carne de luey y Carne de Ymir dentro: una valquiria se lo lleva.",
+    "body": "El carro debe contener {gc_walkuerentransport_courier_meat} de Carne de luey y {gc_walkuerentransport_courier_ymir} de Carne de Ymir; la valquiria toma ambas como pago, y el resto de la carga llega más tarde. El carro no debe estar siendo jalado ni estar abierto, nadie puede estar sentado en él, y no funciona dentro de la zona protegida de otro jugador. Oscurece un momento con una tormenta eléctrica, y a los 3 s un rayo golpea el carro y causa daño: aléjate después de silbar. Si la valquiria está recogiendo otro carro, el tuyo espera en la cola.\n\nDespués comienza un [[gc.walkuerentransport.courier_raid|ataque]] en el punto de recogida; solo cuando termina puedes hacer que se [[gc.walkuerentransport.delivery|entregue]] el carro.",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Entrega",
+    "short": "Tu siguiente silbido con un silbato de valquiria llama a tu carro: cae allí del cielo y se hace pedazos, y la carga cae al suelo.",
+    "body": "Esto funciona en cualquier lugar al aire libre, no en mazmorras, y solo cuando ha terminado el [[gc.walkuerentransport.courier_raid|ataque]] posterior a la recogida. Tras el silbido, una señal avisa en el suelo; a los 3 s cae un rayo y luego el carro cae exactamente ahí: el impacto causa [[valheim.damage.blunt|daño contundente]] igual al peso del carro, reducido por la armadura, el [[valheim.combat.block|bloqueo]] y la esquiva. Así que apártate después de silbar. Los animales domados y los edificios se libran; la valquiria se ha quedado la Carne de luey y la Carne de Ymir.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Ataque tras la recogida",
+    "short": "Tras la recogida empieza junto al carro un ataque posible, incluso sin edificios. Ahora {gc_walkuerentransport_courier_raid}.",
+    "body": "Valheim decide qué ataques son posibles según los jefes derrotados y el bioma. Valheim solo conoce un ataque a la vez: si ya hay uno en marcha, este espera hasta 10 minutos; si ya no queda nadie junto al carro, se cancela. Solo cuando termina el ataque se puede [[gc.walkuerentransport.delivery|entregar]] el carro. Con el [[gc.walkuerentransport.courier_easter|huevo de Pascua]] llegan gallinas de batalla. Desactivado: sin ataque, y la carga queda libre al instante."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Huevo de Pascua",
+    "short": "Recogida exagerada: guardianes, gaviota en vez de valquiria y gallinas de batalla. Ahora {gc_walkuerentransport_courier_easter}.",
+    "body": "Ocho escenas de ruido, rayos, temblores y fuego en el cielo; parecen peligrosas, pero, como siempre, solo el único rayo causa daño. Luego se alzan tres guardianes con barras de jefe: Grisucio, Grisucio Bruto y Grisucio Chamán, con dos estrellas y el doble de salud y daño. Solo cuando los tres han caído, una gaviota se lleva el carro, y el ataque posterior consiste en gallinas de batalla que embisten como jabalíes, atacan solo a jugadores y no sueltan botín. La entrega sigue igual.",
+    "aliases": [
+      "gallina de batalla",
+      "gallinas de batalla"
+    ]
+  }
+}

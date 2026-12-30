@@ -1,0 +1,109 @@
+{
+  "$locale": "sk",
+  "gc.about": {
+    "title": "Mody GC",
+    "short": "Mody komunity Gorduan: tri balíky, každá funkcia je samostatný mod, všetko sa nastavuje v menu GC Option.",
+    "body": "Mody GC sú valheimské mody komunity Gorduan. Sú v troch balíkoch: **GC Server**, **GC Client** a **ValheimPlusPlus**. Každá funkcia v nich je malý samostatný mod s [[gc.kern.stufe|úrovňou]] od Veľmi vanilla po GC; každý sa dá [[gc.modswitch|vypnúť]] zvlášť a všetky potrebujú [[gc.kern|jadro GC]].\n\nVšetko sa nastavuje v menu [[gc.option]]. Mody sú zadarmo a pod licenciou MIT: každý ich smie používať, upravovať a znova nahrávať.",
+    "aliases": [
+      "Mody GC",
+      "Mod GC",
+      "Komunita Gorduan"
+    ],
+    "see": [
+      "gc.option",
+      "gc.kern"
+    ]
+  },
+  "gc.option": {
+    "title": "GC Option",
+    "short": "Spoločné menu nastavení všetkých modov GC, s tlačidlom v menu pauzy a v hlavnom menu.",
+    "body": "Tlačidlo „GC Option“ nájdeš v menu pauzy a v hlavnom menu hneď pod „Nastavenia“; na želanie menu otvára aj [[gc.kern.menukey|vlastný kláves]]. Karta **Nastavenia** ukazuje mody GC zoradené podľa [[gc.kern.stufe|úrovní]], pod nimi nastavenia všetkých ostatných modov, a vyhľadávacie pole filtruje podľa mena, popisu a modu. Na kartách **Mods** a **Profily** [[gc.modswitch|vypínaš mody]].\n\nBez začiarknutia pri „Zobraziť pravidlá servera“ vidíš len svoje vlastné nastavenia, so začiarknutím aj [[gc.serverrules|pravidlá servera]]. Zmeny platia hneď, niektoré mody ich prevezmú až po reštarte; všetky hodnoty sú aj v `BepInEx/config`.",
+    "aliases": [
+      "GC Option"
+    ],
+    "see": [
+      "gc.serverrules",
+      "gc.modswitch"
+    ]
+  },
+  "gc.serverrules": {
+    "title": "Pravidlá servera",
+    "short": "Nastavenia, ktoré server určuje pre všetkých: vždy platí jeho hodnota a meniť ich smú len admini.",
+    "body": "Pravidlo servera platí pre všetkých hráčov rovnako. Server pošle svoju hodnotu každému, kto sa pripojí, a kým tam hráš, nahrádza hodnotu z tvojej vlastnej konfigurácie. V menu [[gc.option]] sa pravidlá servera zobrazia až so začiarknutím pri „Zobraziť pravidlá servera“; v svete ich smie meniť len admin servera, a len ak server mod má.\n\nVo svete, ktorý hostíš sám, ich meniť smieš. V hlavnom menu upravuješ svoju vlastnú konfiguráciu, ktorá platí, hneď ako sám hostíš svet.",
+    "aliases": [
+      "Pravidlá servera",
+      "Pravidlo servera"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.modswitch": {
+    "title": "Vypínanie modov",
+    "short": "Každý mod sa dá vypnúť zvlášť: na karte „Mods“ v GC Option, na serveri cez súbor aus.txt.",
+    "body": "Na karte **Mods** v menu [[gc.option]] má každý nainštalovaný mod políčko; odškrtneš ho a po ďalšom reštarte cez r2modman sa už nenačíta. Mody, ktoré potrebujú vypnutý mod, sa vypnú s ním, a čo potrebuje samotné menu, napríklad [[gc.kern|jadro GC]], zostáva vždy zapnuté.\n\nZoznam je v `BepInEx/config/GC_Kern/aus.txt`, jeden GUID na riadok; na serveri tam mody zapíšeš ručne. Prepínanie potrebuje predspúšťač GC_ModSchalter v `BepInEx/patchers`, bez neho sú políčka zamknuté. Pod **Profily** si pamätáš, ktoré mody sú vypnuté, a takéto zostavy neskôr opäť načítaš.",
+    "aliases": [
+      "profil modov",
+      "profily modov"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.kern": {
+    "title": "Jadro GC",
+    "short": "Spoločný základ všetkých modov GC: menu GC Option, texty, úroveň servera a porovnanie modov.",
+    "body": "Jadro GC (GC_Kern) je súčasťou každého balíka a každý [[gc.about|mod GC]] ho potrebuje; samo potrebuje Jötunn a [[deeptip.about|DeepTip]]. Prináša menu [[gc.option]], texty všetkých modov GC v nemčine a angličtine a [[gc.modswitch|vypínanie jednotlivých modov]] a hlási vysvetlenia každého modu v DeepTip.\n\nJeho vlastné nastavenia sú [[gc.kern.stufe|úroveň pre hráčske mody]], [[gc.kern.bossscale|postup bossov]], [[gc.kern.modcheck|porovnanie modov]] a [[gc.kern.menukey|kláves pre GC Option]]. Nájdeš ich v sekcii „Jadro GC“ pod úrovňami.",
+    "aliases": [
+      "Jadro GC",
+      "GC_Kern"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.kern.stufe": {
+    "title": "Úroveň",
+    "short": "Každý mod GC má úroveň od 1 Veľmi vanilla po 5 GC; server určuje, do akej úrovne hráčske mody fungujú.",
+    "body": "Úrovne sa volajú 1 **Veľmi vanilla**, 2 **Vanilla**, 3 **Vanilla+**, 4 **GC light** a 5 **GC**; hovoria, ako ďaleko sa mod odchyľuje od bežnej hry, a usporadúvajú menu [[gc.option]].\n\nMody GC, ktoré bežia u hráča, sa na serveri vypnú, ak je ich úroveň nad jeho hranicou; v ich riadku potom stojí „Na tomto serveri vypnuté“. Hranica „Úroveň pre hráčske mody“ je [[gc.serverrules|pravidlo servera]], nastavené je {gc_kern_stufe}; 0 znamená automaticky, teda najvyššiu úroveň modov GC na serveri. Úroveň 1 funguje vždy, rovnako každý mod so serverovou časťou, ktorú má sám server, a server bez [[gc.kern|jadra GC]] hranicu nenastavuje. Riadok v menu ukazuje, ktorá úroveň práve platí.",
+    "aliases": [
+      "Úroveň pre hráčske mody",
+      "Veľmi vanilla",
+      "GC light"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.bossscale": {
+    "title": "Postup bossov",
+    "short": "S každým porazeným hlavným bossom sú nepriatelia silnejší; koľko, závisí od bežiacich modov alebo od pevnej hodnoty.",
+    "body": "Za každého z ôsmich hlavných bossov od Eikthyra po Kalla Fimbulbringera, ktorého si porazil, sa nepriatelia a bossovia zosilnia o percento, sčítané: zasiahnu teba a tvoje ochočené zvieratá tvrdšie a berú menej poškodenia, ako by mali viac života. Počíta sa tvoj vlastný postup, s World Advancement Progression alebo Guilds_Progress ich stav, inak stav sveta; platí to vo vlastnom svete a na serveroch s [[gc.kern|jadrom GC]].\n\nAutomatika je {gc_kern_bossscale}: berie najvyššie vyrovnanie z bežiacich modov GC, s EpicLoot najmenej 10 %, bez uľahčujúcich modov 0 % ako vo Valheime. Keď je vypnutá, platí pevná hodnota, momentálne {gc_kern_bossscale_percent} na bossa; kým je zapnutá, táto hodnota zostáva zamknutá. Obe sú [[gc.serverrules|pravidlo servera]] a riadok v menu ukazuje, čo práve platí.",
+    "aliases": [
+      "Postup bossov"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.modcheck": {
+    "title": "Porovnanie modov",
+    "short": "Pri pripájaní porovná tvoje mody s modmi servera a ukáže, čo ti chýba alebo sa líši.",
+    "body": "Server s [[gc.kern|jadrom GC]] pošle pri pripájaní svoj zoznam modov. Ak pripojenie zlyhá, hlavné menu ukáže okno s modmi, ktoré ti chýbajú, ktoré majú inú verziu a ktoré bežia len u teba (väčšinou neškodné); tlačidlo skopíruje zoznam, napríklad pre Discord. Ak ti po pripojení chýbajú mody servera, okno sa objaví raz za reláciu a v hre ho otvorí príkaz konzoly `modcheck`.\n\nObe zobrazenia sa dajú vypnúť zvlášť; porovnanie platí len pre teba a momentálne je {gc_kern_modcheck}. Ak ho server vypol, okno sa neobjaví.",
+    "aliases": [
+      "Porovnanie modov",
+      "Kontrola modov"
+    ],
+    "see": [
+      "gc.modswitch"
+    ]
+  },
+  "gc.kern.menukey": {
+    "title": "Kláves pre GC Option",
+    "short": "Vlastný kláves otvára a zatvára menu GC Option; bez priradenia to ide len tlačidlom.",
+    "body": "Na priradenie klikni v menu [[gc.option]] na hodnotu a stlač požadovaný kláves, aj spolu so Shift, Ctrl alebo Alt, alebo jedno z tlačidiel myši 3 až 7; pravý klik priradenie odstráni, Esc zruší. Kláves funguje v hlavnom menu a v hre, ale nie v chate, konzole ani iných textových poliach. V hre pre jedného hráča sa hra zastaví, kým je menu otvorené. Priradenie platí len pre teba.",
+    "aliases": [
+      "Kláves pre GC Option"
+    ]
+  }
+}

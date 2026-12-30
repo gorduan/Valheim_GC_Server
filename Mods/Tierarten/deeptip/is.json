@@ -1,0 +1,198 @@
+{
+  "$locale": "is",
+  "gc.tierarten": {
+    "title": "Dýrategundir og hnakkar",
+    "short": "GC mod: hámarksstig fyrir hverja tegund, stjörnur við fæðingu, meira herfang, fleiri temjanleg dýr, bjarnarhúnar, Argnár og bjarnarhnakkar.",
+    "body": "Modið útvíkkar [[gc.tiere|GC_Tiere]] og þarf það. Hver tegund fær sitt eigið [[gc.tierarten.maxlevel|hámarksstig]], ung dýr hafa litla möguleika á [[gc.tierarten.stars|einni stjörnu í viðbót]], og dýr með stig sleppa [[gc.tierarten.loot|meira herfangi]]. Valfrjálst geturðu tamið [[gc.tierarten.species_tame_bjorn|björninn]], [[gc.tierarten.species_tame_neck|nykurinn]], [[gc.tierarten.species_tame_deer|dádýrið]], [[gc.tierarten.species_tame_hare|héra]] og [[gc.tierarten.species_tame_seal|selinn]], hvert með sín eigin afkvæmi ([[gc.tierarten.bearcub|bjarnarhúnn]] og [[gc.tierarten.young|fleiri]]); birnir bæta við [[gc.tierarten.unbjorn|Argnár]] og [[gc.tierarten.bearsaddle|hnökkum]]. [[gc.tierarten.species_young_fight|Ung dýr]] geta líka barist, og tamin dýr halda [[gc.tierarten.peace|friði við sína eigin tegund]].\n\nÖll gildi eru [[gc.serverrules|netþjónareglur]]. [[gc.kern.stufe|Stig]] 5 „GC“; meðan taumar eða Dýraumönnun eru kveikt telur modið 5 % á hvern yfirmann til [[gc.kern.bossscale|framvindu yfirmanna]].",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "Hámarksstig fyrir hverja tegund",
+    "short": "Upp að þessu stigi hækkar dýr með ræktun og reynslu: luxi og Argnár 300, úlfur og björn 200, önnur 150.",
+    "body": "Mörkin gilda um [[gc.tiere.breedlevel|ræktunarstigið]] við fæðingu og í eggjum, um stigshækkun með [[gc.tiere.animalxp|dýrareynslu]] og um prófunarskipunina `gc_tierstufe`; ung dýr teljast sem tegund sín. Hærri stig gera dýr sterkara, en aðeins hægt, sjá [[gc.tierarten.species_cap]]. Núverandi gildi:\n\n- Úlfur {gc_tierarten_species_max_wolf}, luxi {gc_tierarten_species_max_lox}, villisvín {gc_tierarten_species_max_boar}, hæna {gc_tierarten_species_max_hen}\n- Asksvín {gc_tierarten_species_max_asksvin}, elgur {gc_tierarten_species_max_moose}, björn {gc_tierarten_species_max_bjorn}, Argnár {gc_tierarten_species_max_unbjorn}\n- Nykur {gc_tierarten_species_max_neck}, dádýr {gc_tierarten_species_max_deer}, héri {gc_tierarten_species_max_hare}, selur {gc_tierarten_species_max_seal}, önnur dýr {gc_tierarten_species_max_other}",
+    "aliases": [
+      "hámarksstig"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "Þak: eigið stig + umsjónarmaður",
+    "short": "Fyrir bónusana telja helmingur stigs dýrsins og Dýraumönnun umsjónarmannsins saman upp að þessu; núna {gc_tierarten_species_cap}.",
+    "body": "Umsjónarmaðurinn er handhafi dýrs í taumi, annars spilarinn með hæstu [[gc.tiere.care|Dýraumönnun]] í nágrenninu. Því hærra sem eigið [[gc.tiere.breedlevel|ræktunarstig]] dýrsins er, því minna bætir umsjónarmaðurinn við: með þaki 150 og dýrastig 300 bætir hann engu við. Allir stigabónusar eru kvarðaðir með 5/12 svo há stig verði ekki of öflug; [[gc.tiere.leashbonus|taumabónusinn]] bætist ofan á óháð því."
+  },
+  "gc.tierarten.species_star1": {
+    "title": "Stjörnulíkur 0 → 1",
+    "short": "Líkur á að ungt dýr eða egg án stjörnu fái eina samt; núna {gc_tierarten_species_star1}.",
+    "body": "Dregið við hverja fæðingu og þegar egg er orpið. Ræktandinn fær að vita það með skilaboðum. Meira: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star2": {
+    "title": "Stjörnulíkur 1 → 2",
+    "short": "Líkur á að ungt dýr eða egg með eina stjörnu fái tvær; núna {gc_tierarten_species_star2}.",
+    "body": "Gildir um afkvæmi mæðra með eina stjörnu, egg meðtalin þegar þau eru orpin. Ræktandinn fær skilaboð. Meira: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.stars": {
+    "title": "Stjörnur við fæðingu",
+    "short": "Afkvæmi erfa allt að tvær stjörnur móðurinnar; þrjár til fimm stjörnur þurfa mikla heppni og sterk foreldri.",
+    "body": "Valheim gefur afkvæminu stjörnur móður sinnar, en í mesta lagi tvær erfast örugglega. Ef hún hefur enga fær afkvæmið eina með {gc_tierarten_species_star1} líkum; ef hún hefur eina fær það tvær með {gc_tierarten_species_star2} líkum.\n\n**Þrjár til fimm stjörnur** eru mjög sjaldgæfar, og bæði foreldrin telja: móðirin og makinn með flestar stjörnur sem var nálægt þegar hún varð þunguð. Ef bæði hafa nú þegar jafn margar stjörnur og afkvæmið á að fá eru líkurnar {gc_tierarten_species_star3} á þremur, {gc_tierarten_species_star4} á fjórum og {gc_tierarten_species_star5} á fimm stjörnum; annars fær það færri. Fyrir hvert foreldri sem vantar eina stjörnu lækka líkurnar í fimmtung; vanti það tvær, í fimmtugasta hluta.\n\nAllar þessar líkur hækka með [[gc.tiere.care|Dýraumönnun]] ræktandans (ræktandinn er sá sem móðirin át síðast mat frá): tvöfaldar frá stigi 50, {gc_tierarten_species_star_skill} sinnum frá stigi 75. Þær tvöfaldast líka fyrir hver 100 stig sem afkvæmið hefur við fæðingu ([[gc.tiere.breedlevel|ræktunarstig]]). Bæði eru margfölduð, engar líkur fara yfir 100 %. Fyrir egg er dregið þegar þau eru orpin. Ef afkvæmi hefur fleiri stjörnur en búist var við fær ræktandinn skilaboð, annars næsti spilari innan 30 m. Þrjár til fimm stjörnur geta líka birst í heiminum: [[gc.tierarten.species_wild_stars]]. Hvað stjörnur gera: [[valheim.tame.breeding]].\n\nStjörnur gera dýr af þessum tegundum stærra, mælt miðað við eigin stærð, villt eða tamið og sem ungt dýr líka: ein stjarna 5 %, tvær 15 %, þrjár 30 %, fjórar 50 %, fimm 75 %; liturinn breytist með. Liturinn fylgir fastri braut með stjörnunum: hver stjarna gerir feldinn ríkari, frá tveimur stjörnum verður hann sífellt rauðari, með fimm er hann alrauður og ógnvekjandi. Á öllum öðrum verum haldast ein og tvær stjörnur eins og í Valheim, frá þremur gildir sama braut að rauðu. Með skipun eru allt að 15 stjörnur: frá sex sýnir stór stika efst lífskraftinn eins og hjá yfirmanni, liturinn liggur frá gulu gegnum grænt, túrkís og blátt í bleikt, og með 15 er dýrið tvöfalt stærra en með fimm. Lífskraftur og skaði halda áfram að hækka með hverju stigi. Allar stjörnur sjást fyrir ofan lífskraftsstikuna."
+  },
+  "gc.tierarten.loot": {
+    "title": "Meira herfang eftir stigi",
+    "short": "Dýr frá ræktunarstigi 50 hefur 50 % líkur á að sleppa tvöföldu herfangi þegar það deyr, frá stigi 300 þreföldu.",
+    "body": "[[gc.tiere.breedlevel|Ræktunarstigið]] telur. Stjörnur Valheim bætast við eins og venjulega; í mesta lagi 100 hlutir falla á hverja herfangsfærslu."
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "Ung dýr berjast",
+    "short": "Tamin ung dýr ráðast á óvini eins og tamin fullorðin, líka við tauma- og flautuskipanir. Núna {gc_tierarten_species_young_fight}.",
+    "body": "Gildir um Gríslinga, Úlfhvolpa, Luxakálfa, Askgrísunga, Elgskálfa og [[gc.tierarten.bearcub|bjarnarhúna]], ekki um hænuunga. Þau valda {gc_tierarten_species_young_damage} af skaða fullorðins dýrs af sama stigi en halda lífskrafti og hraða unga dýrsins. Þau ráðast aldrei á spilara eða tamin dýr. Slökkt: þau leita engra óvina og neita árásarskipunum.",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "Hámarksstig úlfs",
+    "short": "Upp að þessu stigi hækka úlfar og úlfhvolpar með ræktun og reynslu; núna {gc_tierarten_species_max_wolf}.",
+    "body": "Sjálfgefið 200, meira en flest dýr. Hvað hærra stig færir: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "Hámarksstig luxa",
+    "short": "Upp að þessu stigi hækka luxar og luxakálfar með ræktun og reynslu; núna {gc_tierarten_species_max_lox}.",
+    "body": "Sjálfgefið 300, hæstu mörkin ásamt Argnár. Hvað hærra stig færir: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "Hámarksstig villisvíns",
+    "short": "Upp að þessu stigi hækka villisvín og gríslingar með ræktun og reynslu; núna {gc_tierarten_species_max_boar}.",
+    "body": "Sjálfgefið 150. Hvað hærra stig færir: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "Hámarksstig hænsna",
+    "short": "Upp að þessu stigi hækka hænur og hænuungar með ræktun og reynslu; núna {gc_tierarten_species_max_hen}.",
+    "body": "Sjálfgefið 150. Stig eggs er þegar takmarkað við þetta gildi þegar það er orpið. Hvað hærra stig færir: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "Hámarksstig asksvíns",
+    "short": "Upp að þessu stigi hækka asksvín og askgrísir þeirra með ræktun og reynslu; núna {gc_tierarten_species_max_asksvin}.",
+    "body": "Sjálfgefið 150. Hvað hærra stig færir: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "Hámarksstig elgs",
+    "short": "Upp að þessu stigi hækka elgir og elgskálfar með ræktun og reynslu; núna {gc_tierarten_species_max_moose}.",
+    "body": "Sjálfgefið 150. Hvað hærra stig færir: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "Hámarksstig Argnár",
+    "short": "Upp að þessu stigi hækkar Argnár með reynslu; núna {gc_tierarten_species_max_unbjorn}.",
+    "body": "Sjálfgefið 300. [[gc.tierarten.unbjorn|Argnár]] kemur aðeins frá birni, heldur stigi sínu og heldur áfram að hækka í bardögum; hann á engin afkvæmi. Hvað hærra stig færir: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "Hámarksstig annarra dýra",
+    "short": "Upp að þessu stigi hækka öll önnur tamin dýr, líka þau úr öðrum modum; núna {gc_tierarten_species_max_other}.",
+    "body": "Sjálfgefið 150. Hvað hærra stig færir: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "Birnir temjanlegir",
+    "short": "Hægt er að temja, leiða í taumi og ríða björnum, þeir eiga húna og geta breyst í Argnár. Núna {gc_tierarten_species_tame_bjorn}.",
+    "body": "Birnir éta Hunang og alls konar hrátt kjöt, engin ber. Eins og með [[valheim.tame.taming|tamningu]] í Valheim þurfa þeir 30 mínútur fóðraðir og óhræddir, minna með [[gc.tiere.care|Dýraumönnun]]. Maturinn sem þeir átu síðast telur líka: Hunang temur tvöfalt hraðar (15 mínútur), Luxakjöt einu og hálfu sinni hraðar (20 mínútur); Luxakjöt hjálpar þannig hverjum kjötætu, úlfinum líka. Tamdir birnir halda [[gc.tierarten.peace|friði]] við villta birni þar til þeir ráðast á eða þú skipar það. Hámarksstig {gc_tierarten_species_max_bjorn}.\n\n- [[gc.tierarten.bearcub|Bjarnarhúnar]] úr ræktun\n- Úldið kjöt breytir birni í [[gc.tierarten.unbjorn|Argnár]]\n- [[gc.tierarten.bearsaddle|Hnakkar fyrir birni og Argnár]] í smiðjunni\n\nSlökkt (sjálfgefið): birnir haga sér eins og í Valheim, og ekki er hægt að smíða hnakkana."
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "Nykrar temjanlegir",
+    "short": "Nykrar éta Hráan fisk og hægt er að temja þá á 30 mínútum, leiða í taumi og rækta. Núna {gc_tierarten_species_tame_neck}.",
+    "body": "Kastaðu Hráum fiski nálægt nykri (innan 10 m): meðan hann er svangur og fiskur liggur þar flýr hann þig ekki og er ekki hræddur við eld, hann fer að éta. Á eftir er hann hlédrægur aftur, en tamningin heldur áfram meðan hann flýr. Komdu ekki nær en 6 m, annars ræðst hann á og tamningin stöðvast. Fóðraður verður hann taminn á 30 mínútum, hraðar með [[gc.tiere.care|Dýraumönnun]]; þegar hann er taminn flýr hann aldrei aftur. Tamdir nykrar eiga [[gc.tierarten.young|afkvæmi]] (unga nykra) og hægt er að leiða þá í taumi eins og hvert tamið dýr. Hámarksstig {gc_tierarten_species_max_neck}. Slökkt (sjálfgefið): eins og í Valheim."
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "Dádýr temjanleg",
+    "short": "Dádýr éta ber og sveppi af jörðinni og hægt er að temja þau, leiða í taumi og rækta. Núna {gc_tierarten_species_tame_deer}.",
+    "body": "Matur: Hindber, Bláber og Sveppur. Dádýr flýja þig: settu matinn niður og haltu fjarlægð, þá éta þau hann innan 10 m og verða tamin á 30 mínútum, hraðar með [[gc.tiere.care|Dýraumönnun]]. Tamin flýja þau ekki lengur, leita sjálf að mat þegar þau eru svöng og eiga [[gc.tierarten.young|dádýrskálfa]]. Þau geta ekki ráðist á og neita árásarskipunum. Hámarksstig {gc_tierarten_species_max_deer}. Slökkt (sjálfgefið): eins og í Valheim."
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "Hérar temjanlegir",
+    "short": "Hérar éta Jötunsvepp og gulrætur af jörðinni og hægt er að temja þá, leiða í taumi og rækta. Núna {gc_tierarten_species_tame_hare}.",
+    "body": "Matur: Jötunsveppur og gulrætur, bæði fyrir tamningu og ræktun. Hérar lifa í [[valheim.biome.mistlands|Dimmuborgum]] og flýja þig: settu matinn niður og haltu fjarlægð, þá éta þeir hann innan 10 m og verða tamdir, á 30 mínútum með Jötunsvepp, helmingi hægar á 60 með gulrótum, hraðar með [[gc.tiere.care|Dýraumönnun]]. Tamdir flýja þeir ekki lengur og eiga [[gc.tierarten.young|héraunga]]; þeir geta ekki ráðist á. Hámarksstig {gc_tierarten_species_max_hare}. Slökkt (sjálfgefið): eins og í Valheim."
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "Selir temjanlegir",
+    "short": "Selir Norðurskautsins éta Hráan fisk af jörðinni og hægt er að temja þá, leiða í taumi og rækta. Núna {gc_tierarten_species_tame_seal}.",
+    "body": "Selir lifa á [[valheim.biome.deepnorth|Norðurskautinu]] og flýja þig: settu fiskinn niður og haltu fjarlægð, þá éta þeir hann innan 10 m og verða tamdir á 30 mínútum, hraðar með [[gc.tiere.care|Dýraumönnun]]. Tamdir flýja þeir ekki lengur og eiga [[gc.tierarten.young|selkópa]]; þeir geta ekki ráðist á. Hámarksstig {gc_tierarten_species_max_seal}. Slökkt (sjálfgefið): eins og í Valheim."
+  },
+  "gc.tierarten.bearcub": {
+    "title": "Bjarnarhúnn",
+    "short": "Afkvæmi tamdra bjarna: þriðjungur af stærðinni, með þriðjung af lífskraftinum; eftir 100 mínútur er hann björn.",
+    "body": "Tamdir, fóðraðir birnir eiga afkvæmi eins og luxinn meðan [[gc.tierarten.species_tame_bjorn|birnir eru temjanlegir]]. Húnninn erfir [[gc.tiere.breedlevel|ræktunarstig]] sitt eins og hvert dýr, má leiða í taumi og berst, meðan kveikt er á [[gc.tierarten.species_young_fight|Ung dýr berjast]], með {gc_tierarten_species_young_damage} af skaða bjarnar. Þegar hann vex upp haldast stig, nafn og taumur.",
+    "aliases": [
+      "bjarnarhúnn",
+      "bjarnarhúnar"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "Argnár (Unbjørn)",
+    "short": "Ef björn étur Úldið kjöt deyr hann venjulega af því 30 mínútum síðar; aðeins annars breytist hann í Argnár, taminn eða villtur.",
+    "body": "Þetta gerist aðeins meðan [[gc.tierarten.species_tame_bjorn|birnir eru temjanlegir]]. Með {gc_tierarten_species_unbjorn_death} líkum lifir björninn kjötið ekki af: hann deyr eins og í bardaga og sleppir herfangi sínu. Annars breytist hann: stig, stjörnur, nafn, taumur, staur og tamið ástand haldast; bjarnarhnakkur fellur af, og spilarar innan 40 m fá skilaboð. Ef enginn er nálægt breytist björninn um leið og svæði hans er hlaðið aftur. Tamdur Argnár ræðst sjálfur á allt villt, en aldrei á spilara eða tamin dýr. Argnárar éta Hunang og kjöt eins og birnir, er ekki hægt að temja og eiga engin afkvæmi; hámarksstig þeirra er {gc_tierarten_species_max_unbjorn}, og þeim er riðið með [[gc.tierarten.bearsaddle|Argnárshnakknum]].",
+    "aliases": [
+      "Unbjørn",
+      "Unbjorn"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "Bjarnarhnakkur",
+    "short": "Hnakkar fyrir tamda birni og Argnára, smíðaðir í smiðjunni aðeins meðan birnir eru temjanlegir; þeim er riðið eins og luxa.",
+    "body": "- Bjarnarhnakkur: 5 Bjarnarfeldur, 10 Brons\n- Argnárshnakkur: 5 Argnársbrjóstkassi, 5 Bjarnarfeldur, 20 Svartmálmur\n\nSettu hnakkinn á taminn björn eða Argnár; þá ríður E dýrinu jafnvel þótt þú horfir á búk þess í stað hnakksins. Með tauminn í hendi helst E við tauminn. Ef björn með hnakk breytist í Argnár fellur hnakkurinn af. Með EpicLoot má töfra báða eins og alla [[gc.tiere.saddle|hnakka]].",
+    "aliases": [
+      "Bjarnarhnakkur",
+      "Argnárshnakkur"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "Afkvæmi nýju tegundanna",
+    "short": "Tamin dádýr, hérar, selir og nykrar eiga afkvæmi: dádýrskálf, héraunga, selkóp og ungan nykur.",
+    "body": "Afkvæmin eru hálf að stærð með hálfan lífskraft og vaxa upp í dýrið á 50 mínútum, héraunginn á 25; þau eru tamin eins og foreldrar þeirra. Þau eru aðeins ræktuð meðan tegundin er temjanleg, og þau erfa [[gc.tiere.breedlevel|ræktunarstigið]] eins og hvert dýr. Hægt er að leiða þau í taumi eins og öll [[gc.tiere.young|ung dýr]].",
+    "aliases": [
+      "Dádýrskálfur",
+      "Héraungi",
+      "Selkópur",
+      "Ungur nykur"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "Þrjár stjörnur úr ræktun",
+    "short": "Líkur á afkvæmi með þrjár stjörnur þegar bæði foreldri hafa þrjár; núna {gc_tierarten_species_star3}.",
+    "body": "Vanti foreldri eina stjörnu lækka líkurnar í fimmtung; vanti það tvær, í fimmtugasta hluta. Meira: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star4": {
+    "title": "Fjórar stjörnur úr ræktun",
+    "short": "Líkur á afkvæmi með fjórar stjörnur þegar bæði foreldri hafa fjórar; núna {gc_tierarten_species_star4}.",
+    "body": "Tvö foreldri með þrjár stjörnur fá tuttugasta hluta af því. Meira: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star5": {
+    "title": "Fimm stjörnur úr ræktun",
+    "short": "Líkur á afkvæmi með fimm stjörnur þegar bæði foreldri hafa fimm; núna {gc_tierarten_species_star5}.",
+    "body": "Tvö foreldri með fjórar stjörnur fá tuttugasta hluta af því. Meira: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "Þrjár til fimm stjörnur í heiminum",
+    "short": "Sá sem birtist í heiminum með tvær stjörnur hefur þrjár með {gc_tierarten_species_wild_stars} líkum.",
+    "body": "Gildir um öll dýr og óvini nema yfirmenn, þegar þau birtast í heiminum (ekki þegar þau eru ræktuð). Einn af tíu með þrjár stjörnur hefur fjórar, einn af tíu þeirra fimm. Valheim kvarðar með stjörnunum: lífskraftur sinnum stjörnur plús einn, skaði plús 50 % á hverja stjörnu, herfang sinnum stjörnur plús einn; óvinur með fimm stjörnur hefur sexfaldan lífskraft, þrjá og hálfan skaða og sexfalt herfang. Meira: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "Dýraumönnun og stjörnur",
+    "short": "Dýraumönnun 75 margfaldar allar stjörnulíkur úr ræktun með {gc_tierarten_species_star_skill}.",
+    "body": "Frá dýraumönnun 50 tvöfaldast allar stjörnulíkur úr ræktun, frá 75 gildir þessi stuðull; engar líkur fara yfir 100 %. Ræktandinn telur, það er sá sem móðirin át síðast mat frá. Meira: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.peace": {
+    "title": "Friður við sína eigin tegund",
+    "short": "Tamin dýr láta villt dýr af sinni tegund í friði þar til þau ráðast á spilara eða tamið dýr, eða þú skipar árás.",
+    "body": "Tamið dýr ræðst ekki sjálft á villt dýr af sinni eigin tegund, og þau villtu láta það líka í friði. Þetta gildir um hvert tamið dýr, úlfa og birni meðtalda; ung teljast sem tegund sín.\n\nEf villt dýr ræðst á spilara eða tamið dýr er það óvinur í 30 sekúndur: tamin dýr af tegund þess innan 20 m fara á eftir því. Með skipuninni „ráðast“ gegnum [[gc.tiere.leash|tauminn]] eða [[gc.tiere.whistle|flautuna]] ráðast þau á hvenær sem er. Villt dýr af öðrum tegundum eru áfram óvinir eins og í Valheim.",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Beinagrindur og æfingabrúður",
+    "short": "Netþjónsregla: uppvaktar beinagrindur ráðast á æfingabrúður þegar enginn óvinur er nálægt.",
+    "body": "Núna {gc_tierarten_species_skeleton_dummy}. Uppvaktar beinagrindur ráðast á æfingabrúður í allt að 15 m fjarlægð þegar enginn óvinur er nálægt; högg þeirra þjálfa [[valheim.skill.bloodmagic|blóðgaldurinn]] þinn. Í staðinn hittir brúðan þær tvöfalt fastar og eftir hvert högg frá brúðunni gróa sár þeirra ekki í 10 sekúndur. Stillingin er [[gc.serverrules|netþjónsregla]]."
+  }
+}

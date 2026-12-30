@@ -1,0 +1,22 @@
+{
+  "$locale": "pl",
+  "gc.portalnamen": {
+    "title": "Nazwy portali",
+    "short": "Przy zmianie nazwy portalu obok pojawia się lista zapisanych nazw; kliknięcie zmienia nazwę portalu.",
+    "body": "Gdy otworzysz okno zmiany nazwy portalu, przy prawej krawędzi ekranu pojawia się lista: u góry twoje własne nazwy, pod nimi lista serwera, jeśli serwer ma moda. Kliknięcie nazwy od razu zmienia nazwę portalu, „+ Zapisz nazwę z pola” zapamiętuje wpisaną nazwę, a „×” usuwa wpis. Ponieważ portale z tym samym znacznikiem są ze sobą połączone, w ten sposób zawsze trafiasz dokładnie w nazwę.\n\nTwoja własna lista pozostaje na twoim komputerze; lista serwera jest taka sama dla wszystkich, a to, kto może ją edytować, określa [[gc.serverrules|reguła serwera]]. Mod jest częścią GC Server ([[gc.kern.stufe|poziom]] 1 „Bardzo vanilla”).",
+    "aliases": [
+      "nazwy portali"
+    ],
+    "see": [
+      "gc.portalnamen.portalnames"
+    ]
+  },
+  "gc.portalnamen.portalnames": {
+    "title": "Włączanie i wyłączanie nazw portali",
+    "short": "Dwa przełączniki: twoja własna lista nazw przy zmianie nazwy i wspólna lista serwera.",
+    "body": "„Lista nazw portali” dotyczy tylko ciebie i pokazuje listę obok okna. Gdy „Kliknięcie od razu zmienia nazwę” jest wyłączone (obecnie {gc_portalnamen_portalnames_click}), kliknięcie tylko wpisuje nazwę w pole; twoje nazwy znajdują się w `BepInEx/config/gorduan.gc_client.portalnames.txt`.\n\n„Lista nazw portali serwera” to [[gc.serverrules|reguła serwera]]: daje wszystkim graczom tę samą listę do 200 nazw, zapisywaną na serwerze osobno dla każdego świata. Poniżej znajdziesz, kto może ją edytować, tylko administratorzy czy wszyscy; oglądać i używać mogą jej zawsze wszyscy.",
+    "see": [
+      "gc.portalnamen"
+    ]
+  }
+}

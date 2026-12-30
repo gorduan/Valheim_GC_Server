@@ -1,0 +1,64 @@
+{
+  "$locale": "it",
+  "gc.outfit": {
+    "title": "Outfit",
+    "short": "Indossa l'aspetto di altro equipaggiamento: il personaggio mostra l'outfit, mentre valori e attacchi restano quelli dei pezzi reali.",
+    "body": "Al [[gc.outfit.wardrobe|guardaroba]] metti armature e armi nel tuo outfit. Se indossi un pezzo il cui [[gc.outfit.slots|slot]] nell'outfit è occupato, il tuo personaggio mostra il pezzo dell'outfit; valori, attacchi ed effetti restano quelli del pezzo reale. Uno slot vuoto mostra il pezzo reale, uno slot senza un pezzo indossato non mostra nulla e puoi [[gc.outfit.hide|nascondere]] completamente l'armatura.\n\nGli oggetti nell'outfit non sono nel tuo inventario: non aggiungono [[valheim.stat.carryweight|peso]], restano con te quando muori e si possono cambiare solo al guardaroba. Tutti gli altri giocatori vedono il tuo outfit, anche senza la mod, perché Valheim trasmette l'aspetto come un normale equipaggiamento; la mod fa parte di GC Server ([[gc.kern.stufe|livello]] 1 “Molto Vanilla”).",
+    "aliases": [
+      "Outfit"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit.enabled"
+    ]
+  },
+  "gc.outfit.enabled": {
+    "title": "Outfit e guardaroba",
+    "short": "Regola del server per gli outfit. Disattivo: tutti vedono l'equipaggiamento reale e il guardaroba non si può costruire.",
+    "body": "Questa [[gc.serverrules|regola del server]] è {gc_outfit_enabled}. Quando è disattivata, tutti vedono l'equipaggiamento reale, il [[gc.outfit.wardrobe|guardaroba]] scompare dal martello e a un guardaroba esistente puoi solo prelevare gli oggetti; la finestra si chiama allora “Outfit (disattivo su questo server)”. Il tuo [[gc.outfit|outfit]] resta salvato e si mostra di nuovo non appena la regola è attiva.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.wardrobe": {
+    "title": "Guardaroba",
+    "short": "Arredo in cui cambi il tuo outfit; si costruisce con il martello al banco di lavoro con 10 legna pregiata e 10 chiodi di bronzo.",
+    "body": "Lo costruisci con il martello alla voce Arredo presso il [[valheim.station.workbench|banco di lavoro]]. E sul guardaroba apre le sue ante e il tuo inventario; dove di solito c'è uno scrigno vedi i 18 [[gc.outfit.slots|slot]] del tuo outfit in tre tabelle: armature, armi a una mano, armi a due mani e a distanza. Trascina e rilascia funziona come con uno scrigno, Shift+clic sposta un pezzo nel suo slot o di nuovo nell'inventario e un pezzo già presente in quello slot si scambia con esso. L'occhio accanto a uno slot o un clic destro su di esso lo [[gc.outfit.hide|nasconde]].\n\nIl guardaroba stesso non contiene nulla, non si apre all'interno dell'area della pietra guardiana di un altro e se ti allontani di più di 4 m la finestra si chiude. Puoi trascinare il pannello del guardaroba dal bordo e lì resta; un doppio clic sul bordo lo rimette accanto all'inventario.",
+    "aliases": [
+      "Guardaroba"
+    ],
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.slots": {
+    "title": "Slot dell'outfit",
+    "short": "18 slot: sei per i pezzi di armatura dall'elmo alla cintura, dodici per i tipi di arma. Gli strumenti non entrano.",
+    "body": "I sei slot per le armature accettano solo pezzi del loro tipo. I dodici slot per le armi corrispondono a spada, ascia, mazza, pugnale, lancia, arma inastata (atgeir), spada a due mani, ascia a due mani, mazza a due mani, arco, balestra e bastone; ci entra qualsiasi arma e si mostra non appena impugni un'arma di quel tipo. Così una spada in mano può avere l'aspetto di un'ascia.\n\nGli strumenti come il piccone, il coltivatore o la canna da pesca non hanno uno slot e la torcia resta sempre reale.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.hide": {
+    "title": "Nascondere i pezzi",
+    "short": "L'occhio accanto a uno slot al guardaroba nasconde quel pezzo: il tuo personaggio non mostra nulla lì.",
+    "body": "Funziona per ogni slot: per le armature il tuo personaggio non mostra nulla lì, per le armi un'arma di quel tipo è invisibile in mano e sulla schiena. Un clic destro sullo slot fa lo stesso. Finché un pezzo è nascosto, l'occhio è barrato e la riga è grigia; un secondo clic mostra di nuovo il pezzo. I valori del pezzo indossato restano, scompare solo il suo aspetto.",
+    "see": [
+      "gc.outfit.wardrobe"
+    ]
+  },
+  "gc.outfit.sets": {
+    "title": "Set di equipaggiamento",
+    "short": "Quattro set al guardaroba: armatura, barra rapida, otto scorte e barra dei guinzagli, scambiati con un clic. Attualmente {gc_outfit_sets}.",
+    "body": "Al [[gc.outfit.wardrobe|guardaroba]], in alto ci sono le schede **Stile** (il tuo [[gc.outfit|outfit]], solo per l'aspetto) e quattro **set**. Uno di essi lo indossi: la sua scheda (verde) mostra in tempo reale ciò che hai con te e ciò che metti lì finisce direttamente a te, armature e armi le indossi subito. Gli altri restano nel guardaroba. Il primo si chiama inizialmente “Quotidiano”, gli altri “Set 2” fino a “Set 4”. Ogni set mostra il suo **equipaggiamento** in due tabelle (armatura: testa, torso, gambe, mantello; mani e accessori: mano destra e sinistra, cintura, gingillo), sotto di esse la **barra rapida** per armi, strumenti e scorte e le **scorte** (cibo, pozioni e idromeli, munizioni; tanti slot quanti la tua barra delle scorte, otto per riga). La barra rapida è la prima riga d'inventario di Valheim, le scorte sono la tua [[gc.vorratsleiste|barra delle scorte]]. Gli slot vuoti mostrano un'immagine tenue di ciò che vi appartiene.\n\n**Indossa** scambia: ciò che si trova nella tua barra rapida e nella tua barra delle scorte e ciò che indossi finisce nel tuo set precedente, quello scelto va negli stessi slot e viene indossato. Ciò che si trova più in basso resta con te, così come tutto ciò che al suo posto non può entrare nel set. Con la [[gc.tiere.leashbar|barra dei guinzagli]] ogni set ha una terza tabella con i suoi cinque slot, solo per guinzagli e fischietti; Indossa li scambia con la barra. Un guinzaglio che sta trattenendo un animale non entra in nessun set e resta con te. Se non c'è abbastanza spazio, non succede nulla. Con **Rinomina** dai un nome a un set, come “Mischia” o “Mago”.\n\nI set appartengono al tuo personaggio come l'outfit: ogni guardaroba li mostra, non pesano nulla e restano quando muori. Materiali, minerali e trofei non entrano mai, altrimenti ogni guardaroba sarebbe un magazzino senza peso disponibile a ogni altro guardaroba. Se la [[gc.serverrules|regola del server]] è disattivata, puoi solo svuotare i set.",
+    "aliases": [
+      "set",
+      "kit di equipaggiamento",
+      "set di armature"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit"
+    ]
+  }
+}

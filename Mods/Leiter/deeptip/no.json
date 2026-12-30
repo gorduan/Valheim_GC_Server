@@ -1,0 +1,19 @@
+{
+  "$locale": "no",
+  "gc.leiter": {
+    "title": "Stige",
+    "short": "En vertikal stige du kan bygge: E tar deg til øvre eller nedre ende, og flere deler stables.",
+    "body": "Du bygger den med hammeren under Diverse ved [[valheim.station.workbench|sløydbenken]]; hver del er 1 m høy, og deler som plasseres oppå hverandre regnes som én lang stige. Det finnes ingen klatreanimasjon: E på de nedre trinnene tar deg helt opp, på de øvre trinnene helt ned, Shift+E alltid ned. Øverst lander du på plattformen bak stigen, nederst foran den på den frie siden, uten fallskade og aldri inne i området til en annens verge.\n\nModden er en del av GC Server ([[gc.kern.stufe|nivå]] 4 «GC lett»), og serveren og alle spillere trenger den. Treverkskostnad og avstand stilles inn i [[gc.leiter.ladder|innstillingene]] dens.",
+    "aliases": [
+      "vertikal stige"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Stige",
+    "short": "Serverregel: stigen kan bygges og brukes. Av: den kan ikke lenger bygges, bygde stiger blir stående.",
+    "body": "Denne [[gc.serverrules|serverregelen]] er {gc_leiter_ladder}. Er den av, forsvinner [[gc.leiter|stigen]] fra hammeren; bygde stiger blir stående, men tar deg ingen steder.\n\n- Treverk per 2 m stige: {gc_leiter_ladder_cost}; en del på 1 m koster halvparten, rundet opp (serverregel)\n- Avstand ved avstigning: {gc_leiter_ladder_exit}, hvor langt foran eller bak stigen du lander (gjelder bare deg)"
+  }
+}

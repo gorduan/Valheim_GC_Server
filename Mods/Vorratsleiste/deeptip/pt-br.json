@@ -1,0 +1,34 @@
+{
+  "$locale": "pt-br",
+  "gc.vorratsleiste": {
+    "title": "Barra de suprimentos",
+    "short": "Abaixo do inventário, {gc_vorratsleiste_slots} espaços só para comida, poções, hidromeis e munição.",
+    "body": "Na tela de inventário, abaixo dos espaços da sua mochila, fica a linha **Suprimentos:** com {gc_vorratsleiste_slots} espaços (o servidor define de 1 a 64, oito por fileira, para a mochila e o guarda-roupa igualmente). Só entram comida, poções e hidromeis, flechas, virotes e iscas; nada de materiais, armaduras ou armas. Um clique direito come ou bebe como no inventário, e arcos e bestas pegam munição daqui também quando não há nenhuma adequada no inventário. A barra não tem teclas próprias: o que precisa ser rápido em um combate pertence à barra rápida.\n\nA barra conta para o seu peso carregado e vai para o túmulo quando você morre; quando você o recolhe, tudo volta ao espaço antigo. As receitas não tiram nada da barra; coloque os ingredientes no inventário para produzir. No [[gc.outfit.wardrobe|guarda-roupa]], os [[gc.outfit.sets|conjuntos de equipamento]] trocam seus suprimentos com esta barra. O mod faz parte do GC Server ([[gc.kern.stufe|nível]] 1), e o servidor e todos os jogadores precisam dele.\n\nAbaixo dos espaços há dois botões. **Abastecer** completa as pilhas da barra, primeiro a partir do baú aberto, depois de baús ao alcance, o mais próximo primeiro; espaços vazios são preenchidos somente a partir do baú aberto. **Guardar** coloca os suprimentos em pilhas correspondentes do baú aberto, depois em baús ao alcance que já têm o item e o restante no baú aberto. O alcance e a verificação de proteção vêm do ValheimPlus (Abastecer como *Craft from Chest*, Guardar como *Auto Stack*, veja [[gc.stackfix|correção do empilhamento automático]]); sem o ValheimPlus, só conta o baú aberto. Um baú que outra pessoa mantém aberto fica de fora. [[gc.schloesser.itemlock|Itens bloqueados]] ficam onde estão, pilhas com cadeado vermelho não recebem mais nada, e [[gc.schloesser.chestlock|baús bloqueados]] nunca são tocados.",
+    "aliases": [
+      "suprimentos",
+      "barra de suprimentos"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Barra de suprimentos",
+    "short": "Regra do servidor: a barra de suprimentos aceita suprimentos. Desligado: só pode ser esvaziada.",
+    "body": "Esta [[gc.serverrules|regra do servidor]] está definida como {gc_vorratsleiste_enabled}. Quando está desligada, a [[gc.vorratsleiste|barra de suprimentos]] não aceita mais nada e não fornece munição; o que estiver nela pode ser retirado.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Abastecer deixa um no baú",
+    "short": "Regra do servidor: Abastecer tira de cada baú no máximo tudo menos uma unidade de cada tipo.",
+    "body": "Atualmente {gc_vorratsleiste_keepone}. Ao abastecer a [[gc.vorratsleiste|barra de suprimentos]], uma unidade de cada tipo fica em cada baú, inclusive no aberto. Assim o baú continua sabendo o que pertence a ele, e Guardar e ordenar devolvem o tipo para lá. Itens bloqueados contam como essa unidade. A configuração é uma [[gc.serverrules|regra do servidor]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Linhas de suprimentos visíveis",
+    "short": "Quantas linhas da barra de suprimentos o inventário mostra de uma vez; as demais pela barra de rolagem.",
+    "body": "Atualmente {gc_vorratsleiste_visiblerows}. O inventário mostra essa quantidade de linhas da [[gc.vorratsleiste|barra de suprimentos]] de uma vez; você chega às outras com a barra de rolagem ao lado ou com a roda do mouse. Se um baú aberto não coubesse na tela de outra forma, são mostradas menos linhas, no mínimo uma. A configuração vale só para você."
+  }
+}

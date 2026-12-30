@@ -1,0 +1,12 @@
+# texte.Swedish.yml - Swedish. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+gck_mod_palisaden: "Stora palissader"
+gcpa_wall: "Stor kärntimmerpalissad"
+gcpa_wall_desc: "Dubbelt så hög och bred som palissaden och fyra gånger så tålig."
+gcpa_gate: "Stor kärntimmerport"
+gcpa_gate_desc: "Dubbelt så hög och bred som träporten och fyra gånger så tålig. Ensam eller som par."
+gcpa_t_enabled_name: "Kärntimmerpalissader och -portar"
+gcpa_t_enabled_desc: "Stor kärntimmerpalissad (12 kärntimmer, 4000 varaktighet, 4 m bred, nästan 7 m hög), stor kärntimmerport (36 kärntimmer, 1600), halv kärntimmerpalissad (6 kärntimmer, 2000) och kärntimmerport (18 kärntimmer, 800) kan byggas med hammaren vid arbetsbänken. Av: kan inte längre byggas, byggda delar finns kvar."
+gcpa_wall_half: "Halv kärntimmerpalissad"
+gcpa_wall_half_desc: "Hälften så hög och bred som den stora palissaden, lika mörk. Passar ovanpå kärntimmerporten."
+gcpa_gate_dark: "Kärntimmerport"
+gcpa_gate_dark_desc: "Lika bred som träporten, lika hög som den halva palissaden. Med en halv palissad ovanpå lika hög som den stora väggen."

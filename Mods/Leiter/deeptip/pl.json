@@ -1,0 +1,19 @@
+{
+  "$locale": "pl",
+  "gc.leiter": {
+    "title": "Drabina",
+    "short": "Pionowa drabina do zbudowania: E zabiera cię na jej górny lub dolny koniec, a kilka elementów można piętrzyć.",
+    "body": "Budujesz ją młotem w kategorii Pozostałe przy [[valheim.station.workbench|warsztacie]]; każdy element ma 1 m wysokości, a elementy ustawione jeden na drugim liczą się jako jedna długa drabina. Wspinaczka odbywa się bez animacji: E na dolnych szczeblach zabiera cię całkiem na górę, na górnych całkiem w dół, Shift+E zawsze w dół. Na górze lądujesz na platformie za drabiną, na dole przed nią po wolnej stronie, bez obrażeń od upadku i nigdy w zasięgu cudzego kamienia strażniczego.\n\nMod jest częścią GC Server ([[gc.kern.stufe|poziom]] 4 „GC lekki”), a potrzebują go serwer i wszyscy gracze. Koszt drewna i odległość regulują jego [[gc.leiter.ladder|ustawienia]].",
+    "aliases": [
+      "pionowa drabina"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Drabina",
+    "short": "Reguła serwera: drabinę można budować i używać. Wył.: nie da się jej budować, zbudowane drabiny zostają.",
+    "body": "Ta [[gc.serverrules|reguła serwera]] jest ustawiona na {gc_leiter_ladder}. Gdy jest wyłączona, [[gc.leiter|drabina]] znika z młota; zbudowane drabiny stoją dalej, ale nigdzie cię nie zabierają.\n\n- Drewno na 2 m drabiny: {gc_leiter_ladder_cost}; element o długości 1 m kosztuje połowę, zaokrągloną w górę (reguła serwera)\n- Odległość przy schodzeniu: {gc_leiter_ladder_exit}, tak daleko przed drabiną lub za nią lądujesz (dotyczy tylko ciebie)"
+  }
+}

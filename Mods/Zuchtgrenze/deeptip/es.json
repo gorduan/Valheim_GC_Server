@@ -1,0 +1,22 @@
+{
+  "$locale": "es",
+  "gc.zuchtgrenze": {
+    "title": "Límite de cría (mod)",
+    "short": "Mod GC: más animales por zona antes de que la cría se detenga; los animales con correa cuentan menos.",
+    "body": "Valheim detiene la [[valheim.tame.breeding|cría]] en cuanto hay demasiados animales de una especie juntos. Este mod eleva el límite ([[gc.zuchtgrenze.breed]]); con [[gc.tiere|GC_Tiere]], los animales con correa o atados a un poste cuentan solo en parte.\n\nTodos los valores son [[gc.serverrules|reglas del servidor]]. [[gc.kern.stufe|Nivel]] 4 “GC ligero”; mientras está activado, el mod suma un 1 % por jefe al [[gc.kern.bossscale|progreso de jefes]].",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Límite de cría",
+    "short": "Cuántos animales de una especie pueden estar cerca antes de que ninguno quede preñado. Ahora {gc_zuchtgrenze_breed}.",
+    "body": "Valheim cuenta los adultos y las crías de la misma especie cercanos, también los salvajes, y solo permite descendencia por debajo de un límite por especie, como 4 lobos en 10 m. Aquí rige:\n\n- Límite: {gc_zuchtgrenze_breed_factor} el valor de Valheim, radio: {gc_zuchtgrenze_breed_radius} el valor de Valheim\n- Un animal con correa o atado a un poste cuenta {gc_zuchtgrenze_breed_leashed} (con GC_Tiere).\n- En las gallinas cuentan las gallinas y los huevos puestos, no los polluelos, con valores propios: límite {gc_zuchtgrenze_breed_chicken_factor} y radio {gc_zuchtgrenze_breed_chicken_radius} el valor de Valheim; una gallina con correa cuenta {gc_zuchtgrenze_breed_chicken_leashed}.\n\nDesactivado: exactamente como en Valheim. Los límites por especie se escriben en el registro del servidor al arrancar.",
+    "aliases": [
+      "límite de cría"
+    ]
+  }
+}

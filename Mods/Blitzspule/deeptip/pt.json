@@ -1,0 +1,41 @@
+{
+  "$locale": "pt",
+  "gc.blitzspule": {
+    "title": "Bobinas de relâmpago",
+    "short": "Até três bobinas junto ao Obliterador desviam o seu relâmpago e fazem-no devolver materiais de fabrico.",
+    "body": "O Obliterador destrói com um relâmpago tudo o que se encontra dentro dele. Se construíres bobinas de relâmpago junto dele com o martelo, em Fabricar, na [[valheim.station.forge|forja]], cada nível da [[gc.blitzspule.chain|cadeia de bobinas]] absorve um terço dos danos do relâmpago, e com as três já não atinge nada. Ao mesmo tempo, o Obliterador [[gc.blitzspule.recycling|devolve]] parte dos materiais de fabrico, tanto mais quanto mais longa for a cadeia, incluindo os produtos de sacrifício do EpicLoot.\n\nA bobina I precisa de uma Lágrima de dragão de Moder ([[valheim.biome.mountain]]), a bobina II de uma Gota da Rainha ([[valheim.biome.mistlands]]) e a bobina III de Sangue de Sacrifício de Kall Fimbulbringer ([[valheim.biome.deepnorth]]). A mod faz parte do GC Server ([[gc.kern.stufe|nível]] 4 “GC leve”), e o servidor e todos os jogadores precisam dela.",
+    "aliases": [
+      "Bobina de relâmpago",
+      "Bobinas de relâmpago"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Bobinas de relâmpago",
+    "short": "Regra do servidor: as bobinas de relâmpago podem ser construídas e funcionam. Desligado: não se constroem, as feitas ficam mas nada fazem.",
+    "body": "Esta [[gc.serverrules|regra do servidor]] está {gc_blitzspule_enabled}; o que as bobinas fazem é explicado em [[gc.blitzspule]]. O servidor define também os valores abaixo:\n\n- Alcance: {gc_blitzspule_range}, uma bobina tem de estar tão perto do Obliterador\n- Devolução com a bobina I, com I e II e com as três: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} e {gc_blitzspule_rate3} dos materiais de fabrico\n- EpicLoot mínimo e máximo: {gc_blitzspule_epicmin} e {gc_blitzspule_epicmax} dos produtos de sacrifício; estas linhas só aparecem com o EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Cadeia de bobinas",
+    "short": "Só funciona a cadeia contínua a partir da bobina I: I, I+II ou I+II+III; o nível mais alto define o efeito.",
+    "body": "Uma bobina pertence a um Obliterador quando está, no máximo, a {gc_blitzspule_range} dele. A bobina II só pode ser construída onde a bobina I já está, a bobina III apenas com I e II, e uma segunda bobina do mesmo nível não pode ser construída. Se demolires uma bobina, as bobinas acima dela deixam de funcionar até a falha ser preenchida de novo.\n\nCada nível da cadeia absorve um terço dos danos do relâmpago, e o mais alto define a [[gc.blitzspule.recycling|devolução]]. As próprias bobinas não sofrem danos de relâmpago nem de fogo.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Devolução no Obliterador",
+    "short": "Com bobinas de relâmpago, o Obliterador devolve parte dos materiais de fabrico, e com EpicLoot também produtos de sacrifício.",
+    "body": "Recuperas os ingredientes das receitas, incluindo os das melhorias até à qualidade normal mais alta, proporcionalmente para pilhas: {gc_blitzspule_rate1} com a bobina I, {gc_blitzspule_rate2} com I e II, {gc_blitzspule_rate3} com as três, arredondado para baixo por tipo sobre toda a carga. Os objetos EpicLoot devolvem além disso, ao acaso, {gc_blitzspule_epicmin} a {gc_blitzspule_epicmax} dos seus produtos de sacrifício; a bobina II eleva o limite inferior até ao meio, a competência de [[valheim.skill.crafting|Fabricar]] do jogador na alavanca fá-lo proporcionalmente, e com as três bobinas ou Fabricar 100 vale sempre o máximo. A devolução fica no Obliterador, o que não couber cai à frente dele, e o jogador na alavanca recebe uma mensagem.\n\nNão são devolvidos materiais de fabrico para receitas que levam um de vários ingredientes (como Peixe cru), para melhorias para além da qualidade normal, nem em mundos sem custos de fabrico.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

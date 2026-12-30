@@ -1,0 +1,62 @@
+{
+  "$locale": "no",
+  "gc.walkuerentransport": {
+    "title": "Valkyrjetransport (modd)",
+    "short": "GC-modd: en valkyrje bærer den lastede vognen din gjennom lufta, også last som ikke kan gå gjennom portaler.",
+    "body": "Fløyt med [[gc.walkuerentransport.whistle|valkyrjefløyten]] ved siden av en vogn: en valkyrje [[gc.walkuerentransport.pickup|henter den]], og din neste fløyting [[gc.walkuerentransport.delivery|kaller den]] dit du står. Imellom kommer et [[gc.walkuerentransport.courier_raid|raid]], og valgfritt et [[gc.walkuerentransport.courier_easter|påskeegg]].\n\nModden trenger [[gc.tiere|GC_Tiere]], siden valkyrjefløyten er en av dyrefløytene. Alle verdier er [[gc.serverrules|serverregler]]; [[gc.kern.stufe|nivå]] 5 «GC».",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Valkyrjetransport",
+    "short": "Valkyrjefløyte ved lastet vogn: en valkyrje henter den, neste fløyting kaller den til deg. Nå: {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Henting]]: vognen har {gc_walkuerentransport_courier_meat} Loxekjøtt og {gc_walkuerentransport_courier_ymir} Ymirskjøtt, og du fløyter høyst 1 m unna.\n- [[gc.walkuerentransport.courier_raid|Raid]] ved hentestedet: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Levering]]: din neste fløyting slipper vognen ned der du står utendørs.\n\nPå den måten reiser selv last som ikke kan gå gjennom portaler ([[valheim.item.noteleport]]). Hver spiller kan ha én vogn i lufta, og bare den som sendte den, kan kalle den. Av: ingen henting, og valkyrjefløyten kan ikke lenger lages.",
+    "aliases": [
+      "Valkyrjetransport"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Valkyrjefløyte",
+    "short": "Den tredje av de fire dyrefløytene (Svartmetall + Tordenstein, smie); den kaller også valkyrjen til vognen din.",
+    "body": "For dyr virker den som en [[gc.tiere.whistle|dyrefløyte]] (ordrepause −35 %, +18 % fart ved fløyting); i tillegg gjør dyr som adlyder, 5 % ekstra [[valheim.damage.lightning|lynskade]] og 5 % mindre vanlig skade i 5 s. Høyst 1 m fra en lastet vogn, eller med en vogn i lufta, kaller den valkyrjen i stedet for dyrene ([[gc.walkuerentransport.courier]]). Den går ikke i stykker av det; den kan bare lages mens valkyrjetransporten er på.",
+    "aliases": [
+      "valkyrjefløyte",
+      "valkyrjefløyter"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Henting",
+    "short": "Fløyt høyst 1 m fra vognen din med Loxekjøtt og Ymirskjøtt i: en valkyrje bærer den bort.",
+    "body": "Vognen må ha {gc_walkuerentransport_courier_meat} Loxekjøtt og {gc_walkuerentransport_courier_ymir} Ymirskjøtt; valkyrjen tar begge som betaling, resten av lasten kommer senere. Vognen må ikke dras eller være åpen, ingen må sitte på den, og det virker ikke i en annens vergeområde. Det mørkner med et tordenvær, og etter 3 s slår et lyn ned i vognen og gjør skade: gå unna etter fløytingen. Henter valkyrjen en annen vogn, venter din i kø.\n\nEtterpå starter et [[gc.walkuerentransport.courier_raid|raid]] ved hentestedet; først når det er over, kan du la vognen [[gc.walkuerentransport.delivery|leveres]].",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Levering",
+    "short": "Din neste fløyting med en valkyrjefløyte kaller vognen din: den faller fra himmelen der og knuses, og lasten lander på bakken.",
+    "body": "Dette virker overalt utendørs, ikke i fangehull, og først når [[gc.walkuerentransport.courier_raid|raidet]] etter hentingen er over. Etter fløytingen markerer et skilt bakken, etter 3 s slår lynet ned, så faller vognen nøyaktig der: nedslaget gjør [[valheim.damage.blunt|slagskade]] lik vekten til vognen, redusert av rustning, [[valheim.combat.block|blokkering]] og unnviking. Gå derfor unna etter fløytingen. Tamme dyr og bygninger skånes; valkyrjen beholder Loxekjøttet og Ymirskjøttet.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Raid etter henting",
+    "short": "Etter hentingen starter et mulig raid ved vognen, også uten bygninger. For øyeblikket {gc_walkuerentransport_courier_raid}.",
+    "body": "Hvilke raid som er mulige, avgjør Valheim ut fra beseirede bosser og biomet. Valheim kjenner bare ett raid om gangen: kjører et, venter dette i opptil 10 minutter; er ingen igjen ved vognen, forkastes det. Vognen kan først [[gc.walkuerentransport.delivery|leveres]] når raidet er over. Med [[gc.walkuerentransport.courier_easter|påskeegget]] kommer stridshøner. Av: ingen raid, og lasten er fri med en gang."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Påskeegg",
+    "short": "Overdreven henting: voktere, en måke i stedet for valkyrjen og stridshøner. For øyeblikket {gc_walkuerentransport_courier_easter}.",
+    "body": "Åtte scener med lyd, lyn, skjelv og brann på himmelen; de ser farlige ut, men som vanlig gjør bare det ene lynet skade. Så reiser tre voktere med bossbarer seg: Grådverg, Grådvergskjempe og Grådvergssjaman, med to stjerner og dobbelt helse og skade. Først når alle tre har falt, bærer en måke vognen bort, og raidet etterpå består av stridshøner som slår som villsvin, bare angriper spillere og ikke etterlater bytte. Leveringen forblir den samme.",
+    "aliases": [
+      "stridshøne",
+      "stridshøner"
+    ]
+  }
+}

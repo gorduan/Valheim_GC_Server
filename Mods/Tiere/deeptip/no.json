@@ -1,0 +1,327 @@
+{
+  "$locale": "no",
+  "gc.tiere": {
+    "title": "Dyr: bånd, fløyter, Dyrepleie, fôrtrau",
+    "short": "GC-mod for tamme dyr: led dem i bånd, gi ordre med klikk eller fløyte og gjør dem sterkere med Dyrepleie.",
+    "body": "Du leder tamme dyr i [[gc.tiere.leash|bånd]], gir dem [[gc.tiere.commands|ordre]] med et klikk eller en [[gc.tiere.whistle|dyrefløyte]] og gjør dem sterkere med ferdigheten [[gc.tiere.care|Dyrepleie]]. Avlede dyr får et [[gc.tiere.breedlevel|avlsnivå]] som fortsetter å stige med [[gc.tiere.animalxp|dyreerfaring]]. Nedtellinger over dyr og egg (innen 20 m) viser når et dyr blir tamt, fødes, vokser opp eller klekkes.\n\n- Bånd: {gc_tiere_leash}, Dyrepleie: {gc_tiere_care}\n- [[gc.futtertrog|Fôrtrau]] i tre størrelser som sultne dyr spiser fra\n- Med EpicLoot: [[gc.tiere.magic|fortryllelser]] og [[gc.tiere.unique|unike deler]]\n- Dette bygger på det: [[gc.tierarten]], [[gc.walkuerentransport|Valkyrjetransport]], [[gc.futterfolge|Fôrrekkefølge]], [[gc.zuchtgrenze|Avlsgrense]]\n\nAlle verdier er [[gc.serverrules|serverregler]]. [[gc.kern.stufe|Nivå]] 5 «GC»; så lenge bånd eller Dyrepleie er på, legger modden til 5 % per boss i [[gc.kern.bossscale|bossprogresjonen]].",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Portalpris for dyr",
+    "short": "Dyr i bånd gjennom en portal koster ressurser etter hjembiomet deres; for øyeblikket {gc_tiere_leash_portal_cost}.",
+    "body": "Ved portalen viser et vindu den samlede prisen for alle dyrene i [[gc.tiere.leash|båndene]] dine; bare med Ja betaler du og går gjennom. Mangler det noe, sier portalen hva, og du blir stående. Rødlåste gjenstander brukes aldri som betaling.\n\nPer dyr, med mindre serveren har satt noe annet:\n\n- Eng (villsvin, høne, hjort, nøkk): 1 Hardt gevir\n- Svartskog (bjørn): 1 Surtlingkjerne\n- Fjell (ulv): 1 Iskjertel\n- Slette (lox, Vemmel): 1 Svartmetall\n- Tåkeheim (hare): 1 Svartkjerne\n- Askelandet (Asksvin): 1 Flytende kjerne\n- Norddjupet (elg, sel): 1 Bloodgold\n\nUnge dyr, innganger til fangehull og dyr i en Sjelestein er gratis.",
+    "aliases": [
+      "portalpris"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Bånd",
+    "short": "Bånd i hånden, E på et tamt dyr: det følger deg i båndet, blir sterkere og tar klikkordre.",
+    "body": "Det finnes ett bånd per biom, laget ved [[valheim.station.workbench|sløydbenken]]: Hjorteskinn, Trollskinn, Ulveskinn, Loxeskinn, Skjellskinn, Asksvinskinn og Elgskinn, fra Ulveskinn og oppover med metallbarrer. Legg det i hurtigtastlinjen eller [[gc.tiere.leashbar|båndlinjen]] og ta det i hånden med tasten: E på et tamt dyr fester eller fjerner det, venstre- og høyreklikk gir [[gc.tiere.commands|ordre]]. Hvert bånd holder ett dyr, og i hurtigtastlinjen holder bare ett bånd et dyr.\n\n- Dyr i bånd får [[gc.tiere.leashbonus|båndbonusen]].\n- Hvor langt dyret kan gå og når båndet slites: [[gc.tiere.length|båndlengde]] og [[gc.tiere.leashload|båndlast]].\n- [[gc.tiere.post|Bind]] dyr til påler, gjerder og vegger; [[gc.tiere.young|unge dyr]] kan også settes i bånd.\n- Dyret blir med gjennom portaler og inn i fangehull: {gc_tiere_leash_portal}.\n- Rider du dyret ditt i bånd, blir båndet på.\n\nFor øyeblikket {gc_tiere_leash}. Av: bånd og fløyter kan ikke lenger lages og gjør ingenting; eksisterende beholdes.",
+    "aliases": [
+      "bånd",
+      "båndene"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Dyrepleie",
+    "short": "Ny ferdighet: tamme dyr nær deg blir sterkere, temmingen går raskere og ungene arver mer. Nå {gc_tiere_care}.",
+    "body": "Du får erfaring for å fôre med mat du har sluppet eller plukket ({gc_tiere_care_feed}, hvert {gc_tiere_care_feed_cd} per dyr), klappe uten bånd i hånden ({gc_tiere_care_pet}, hvert {gc_tiere_care_pet_cd} per dyr), temme ({gc_tiere_care_tame}), avle ({gc_tiere_care_breed}) og når et dyr i båndet ditt dreper noe ({gc_tiere_care_kill} per nivå på offeret).\n\nTamme dyr innenfor en radius på {gc_tiere_care_radius} får mer helse, skade, fart og helbredelse, og temmingen går raskere. Fra nivå 75 blir det +20 % helse, +10 % skade, +5 % fart, 5 helse + 0,4 % per sekund og tre ganger så rask temming. Spilleren med høyest dyrepleie teller; et dyr i bånd får eierens. Ferdighetslisten viser bonusene dine, Alt+E på et tamt dyr viser dyrets bonuser.\n\n- **Helbredelse** virker bare utenfor kamp: når dyret ikke har noe mål og verken har blitt truffet eller truffet noe på 10 sekunder.\n- **Mot bosser** teller alle bonusene til et dyr bare halvt, for skade og forsvar: nivåer, bånd, fortryllelser, Sjelestein og stjernene over to.\n\nDyrepleie åpner også plasser i [[gc.tiere.leashbar|båndlinjen]] og hever [[gc.tiere.breedlevel|avlsnivået]] til ungene. Av: ingen erfaring, ingen bonuser og ingen avlsnivåer.",
+    "aliases": [
+      "Dyrepleie"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Båndlengde",
+    "short": "Hvert bånd har en minimums- og en maksimumslengde; utover det strekkes det, slites og drar til slutt dyret med.",
+    "body": "Mens du går, holder dyret seg til minimumslengden; mens du står, streifer det fritt opptil 90 % av maksimumslengden. Opptil maksimumslengden koster ingenting [[valheim.item.durability|varighet]], kamp inkludert. Opptil 15 % utover den (trekkgrensen) strekkes båndet og mister like mye varighet per {gc_tiere_leash_interval} som dyret har [[gc.tiere.leashload|båndlast]]. Utover det drar du dyret med deg, men beveger deg med halv fart; kan ikke båndet trekke det, for eksempel over en dyp avsats, glir det ut av hånden din {gc_tiere_leash_slip} forbi trekkgrensen.\n\n- Minimums- og maksimumslengde går fra 2 og 5 m (Hjorteskinn) til 10 og 54,5 m (Elgskinn, nivå 4 av [[valheim.item.quality|kvalitet]]); verktøytipset viser dem som lengde.\n- Shift + musehjul forkorter båndet i hånden ned til 1 m, og alle soner krymper med det. Forkortet slites det raskere når dyret napper, og gir etter opptil normal lengde for ordre.\n- Røker båndet, har dyret unnsluppet: det adlyder ingen før du fanger det inn igjen med et annet eller reparert bånd.",
+    "aliases": [
+      "båndlengde",
+      "minimumslengde",
+      "maksimumslengde",
+      "trekkgrense"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Båndlast",
+    "short": "Hvor hardt et dyr napper i båndet: et overstrukket bånd mister så mye varighet per sjekk.",
+    "body": "Den avhenger av dyrets størrelse, styrke og vekt: høne 0,5, villsvin 1, ulv 1,5, asksvin 2,5, elg 3, lox 3,5, unge dyr halvparten. Med [[gc.tierarten|GC_Tierarten]]: nøkk og hare 0,5, hjort 1,5, sel 2, bjørn 3, Vemmel 3,5. Den koster bare varighet mens båndet er strukket utover maksimumslengden ([[gc.tiere.length|båndlengde]]), da én gang per {gc_tiere_leash_interval}.\n\nDyr fra andre modder anslås ut fra spilldataene sine; administratorer kan sette egne verdier i configen (`AnimalRules`). Med EpicLoot senker fortryllelsen Båndlast verdien i trinn på 0,5, ned til 0,5 som minimum.",
+    "aliases": [
+      "båndlast"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Båndbonus",
+    "short": "Dyr i bånd har mer helse og skade: fra +10 % (Hjorteskinn) til +120 % (Elgskinn, kvalitet 4).",
+    "body": "Hvert bånd gir minst 1,25 ganger det forrige, og hvert nivå av [[valheim.item.quality|kvalitet]] litt mer; verktøytipset for båndet viser verdien. Bonusen gjelder mens dyret henger i et fungerende bånd eller er [[gc.tiere.post|bundet]] med det, og den legges til bonusene fra [[gc.tiere.care|Dyrepleie]]. Helsen øker som ekte maksimal helse, og andelen nåværende helse forblir den samme, så å sette i bånd helbreder ikke.",
+    "aliases": [
+      "båndbonus"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Båndordre",
+    "short": "Med båndet i hånden sender venstreklikk dyret til et sted, og høyreklikk får det til å angripe en fiende.",
+    "body": "Et dyr tar først imot ordre fra nivå {gc_tiere_leash_cmd_level} ([[gc.tiere.leash_cmd_level|minstenivå]]); etter hver ordre følger en [[gc.tiere.leash_cmd_cooldown|ordrepause]] på opptil {gc_tiere_leash_cmd_cooldown}. Mens du holder båndet, viser hintet på dyret om det er klart.\n\n- Venstreklikk: dyret går til stedet du sikter på, høyst så langt som båndet lar det bevege seg fritt, og venter der. Det lar seg ikke distrahere på veien.\n- Høyreklikk: dyret angriper målet du ser på, hvis målet er en fiende (ingen spillere, ingen tamme dyr), høyst {gc_tiere_leash_chase} fra dyret og innenfor båndets rekkevidde. Det kjemper til fienden er død eller lenger unna.\n\nMed en [[gc.tiere.whistle|dyrefløyte]] gjelder ordrene for alle dyrene dine i nærheten. Unge dyr angriper bare mens [[gc.tierarten.species_young_fight|Unge dyr kjemper]] er på (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Binde fast",
+    "short": "E på en påle, et gjerde eller en vegg binder dyret ditt i bånd der; båndet henger da på byggebiten som en knute.",
+    "body": "Med et bånd i hånden binder E på delen dyret til båndet; uten bånd i hånden alle dine dyr i bånd innen rekkevidde. Dyret holder seg innenfor rekkevidden til båndet sitt og beholder [[gc.tiere.leashbonus|båndbonusen]]. Båndknuten mister bare varighet av direkte skade, en fjerdedel av den, og kan repareres med hammeren; blir den ødelagt, er dyret fritt og det ødelagte båndet ligger på bakken.\n\nTa båndet tilbake med E på knuten eller, med et bånd i hånden, med E på det bundne dyret; henger flere dyr på delen, vises et utvalg. Båndet havner i en åpen plass i [[gc.tiere.leashbar|båndlinjen]], eller i hurtigtastlinjen hvis ikke noe bånd der holder et dyr ennå.",
+    "aliases": [
+      "båndknute"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Båndlinje",
+    "short": "Fem ekstra plasser til høyre for hurtigtastlinjen for bånd og fløyter; Alt+1 til Alt+5 tar dem i hånden.",
+    "body": "Plassene åpnes med [[gc.tiere.care|Dyrepleie]] på nivå 1, 20, 40, 60 og 75; er Dyrepleie av, er alle åpne. Bånd og fløyter passer i hver plass, men virker bare i åpne: der holder et bånd dyret sitt, og Alt+tall tar båndet eller fløyten i hånden. Sammen med det ene båndet i hurtigtastlinjen kan du lede opptil seks dyr.\n\n- Et bånd som holder et dyr, kan ikke legges i en låst plass. Synker Dyrepleie-nivået ditt, blir båndet i plassen sin, men dyret er fritt.\n- Bånd tatt fra en påle havner bare i åpne plasser.\n- Når du dør, går linjen i graven din. Når du plyndrer graven, går hver del tilbake til sin gamle plass; det som ligger der nå, flyttes til inventaret ditt.\n\nDra bånd inn og ut i inventarvisningen; sløydbenken reparerer dem der også. I inventaret kan du dra linjen etter kanten, og visningen i spillet flytter seg med; et dobbeltklikk på kanten setter den tilbake.",
+    "aliases": [
+      "båndlinje",
+      "båndplass"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Dyrefløyte",
+    "short": "Med en fløyte i hånden gjelder venstre- og høyreklikk for alle dyrene dine i nærheten på én gang.",
+    "body": "Det finnes fire fløyter: finved ved [[valheim.station.workbench|sløydbenken]], jern, [[gc.walkuerentransport.whistle|valkyrjefløyten]] (bare med valkyrjetransporten) og flammetall ved [[valheim.station.forge|smia]]. Fløyten når dyrene i båndene dine og alle [[gc.tiere.owner|dine egne dyr]] innen rekkevidde: finved 20 m, jern 30 m, valkyrjefløyte 40 m, flammetall 50 m. Venstreklikk sender dem til målet, spredt i en sirkel rundt det; dyr uten bånd blir der. Høyreklikk får alle til å angripe; etterpå fortsetter de som før. Reglene for [[gc.tiere.commands|ordre]] gjelder for hvert dyr; bundne dyr og dyr med rytter lytter ikke.\n\n- [[gc.tiere.leash_cmd_cooldown|Ordrepausen]] blir kortere: finved −5 %, jern −20 %, valkyrjefløyte −35 %, flammetall −50 %.\n- Hvert dyr som adlyder, er raskere i 5 s (+3 % til +25 %), og båndet tar ikke skade imens. Fløytens [[gc.tiere.magic|fortryllelser]] virker bare på dyr i bånd.\n- Etter hvert fløyt er fløyten sperret i 5 s.\n\nFløyter virker fra hurtigtastlinjen og fra åpne plasser i [[gc.tiere.leashbar|båndlinjen]]. Dyrefløyter: {gc_tiere_leash_whistles}; de krever at bånd er slått på.",
+    "aliases": [
+      "dyrefløyte",
+      "dyrefløyter",
+      "fløyte",
+      "fløyter",
+      "fløyt"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Unge dyr i bånd",
+    "short": "Grisunge, Ulvevalp, Loxekalv, Kylling, Asksvinunge og Elgkalv kan settes i bånd, bindes og klappes.",
+    "body": "Valheim tillater ikke det for unge dyr; med denne modden følger de med i båndet som de voksne, med halv [[gc.tiere.leashload|båndlast]]. Vokser et ungt dyr opp i båndet eller ved en påle, blir det voksne dyret værende på det, navnet inkludert. De angriper bare med [[gc.tierarten.species_young_fight|Unge dyr kjemper]] fra GC_Tierarten; ellers avslår de angrepsordre.",
+    "aliases": [
+      "ungt dyr",
+      "unge dyr"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Avlsnivå",
+    "short": "Nivået til et tamt dyr (nivå etter navnet) fra avl og kamperfaring; det gjør dyret varig sterkere.",
+    "body": "Et ungt dyr får et tilfeldig nivå mellom ¾ av gjennomsnittet til foreldrene og nivået til den høyeste forelderen, pluss opptil 25 nivåer fra oppdretterens [[gc.tiere.care|Dyrepleie]] (alle 25 fra Dyrepleie 75). Oppdretteren er den hvis mat moren spiste sist, sluppet ned eller plukket; vedkommende trenger ikke være til stede ved fødselen. For egg er nivået allerede lagret i egget, og egg med ulikt nivå stables ikke.\n\n- For hver 10 nivåer har et dyr varig +4 % helse, +2 % skade, +1 % fart og litt mer helbredelse, også uten spillere i nærheten.\n- Nivået fortsetter å stige gjennom [[gc.tiere.animalxp|dyreerfaring]], opptil maksimum på 150 eller, med [[gc.tierarten.maxlevel|GC_Tierarten]], den til arten.\n- Partneren er det nærmeste tamme dyret av arten, med [[gc.futterfolge.partner|GC_Futterfolge]] den best fôrede partneren.\n- For testing setter `gc_tierstufe` (konsoll, med devcommands) nivået til dyret under siktekrysset.",
+    "aliases": [
+      "avlsnivå",
+      "dyrenivå"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Dyreerfaring",
+    "short": "Tamme dyr får erfaring i kamp og stiger i nivå; det er det samme nivået som fra avl.",
+    "body": "Hvert angrep som treffer en fiende gir 1 erfaring, et drap legger til {gc_tiere_care_xp_kill} ganger nivået til ofret (uten stjerne 1, én stjerne 2, to stjerner 3). Bare monstre og ville dyr teller, ingen treningsdukker. Et nivå koster like mye som Valheims våpen-[[valheim.skill.overview|ferdigheter]] (1 på nivå 1, 178 på 50, 501 på 100, 920 på 150), og dyr lærer {gc_tiere_care_xp_factor} så fort som det; Valheims verdensinnstilling for ferdigheter gjelder også.\n\nVed nivåstigning vises «Nivå X!» over dyret, og Alt+E viser framdriften. Lokes illusjoner gir erfaringen sin videre til det ekte dyret, tilkallinger får ingen. For øyeblikket {gc_tiere_care_xp}; dyreerfaring trenger [[gc.tiere.care|Dyrepleie]].",
+    "aliases": [
+      "dyreerfaring"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Saler",
+    "short": "Ridning med bånd og, med EpicLoot, fortryllede saler hvis effekter virker på ridedyr og rytter under ridning.",
+    "body": "Rider du dyret ditt i bånd, blir båndet på og [[gc.tiere.leashbonus|båndbonusen]] fortsetter å virke; mens du sitter i salen, trekker, slites og tar ikke båndet ordre. Rider noen andre på det, fjernes båndet.\n\nMed EpicLoot trekker Loxesalen og Asksvinsalen og [[gc.tierarten.bearsaddle|bjørnesalene]] kampeffektene til fløytene (uten glød og angrepsfart) pluss egne effekter for ridedyrets [[valheim.stat.stamina|utholdenhet]]. Mens du [[valheim.skill.ride|rider]], virker fart, helse, beskyttelse og utholdenhet på ridedyret, skade, elementer, livstyveri og vakling på treffene dine. Når du setter på salen, flytter salgjenstanden med fortryllelsen sin inn i dyret og kommer tilbake når salen faller av. Saler faller også som bytte (0,5 % per skapning), og det finnes [[gc.tiere.unique|unike saler]].",
+    "aliases": [
+      "sal",
+      "saler"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Fortryllede bånd, fløyter og saler",
+    "short": "Med EpicLoot kan bånd, dyrefløyter og saler fortrylles; de trekker egne dyreeffekter i stedet for våpeneffekter.",
+    "body": "Alle EpicLoot-veier gjelder: fortrylling, forsterking, avfortrylling, ofring, runer og sokler. Som bytte faller et bånd fra biomet med 1 % per skapning, i Eng og Svartskog høyst episk.\n\n- Bånd: effekter for båndet (rekkevidde, varighet, [[gc.tiere.leashload|båndlast]] …), for dyret (skade, helse, fart, elementbitt, [[gc.tiere.obedience|Lydighet]], [[gc.tiere.revive|Gjenkomst]] …) og for deg. De virker så lenge båndet virker og et dyr henger i det; ved en knute bare Uknuselig og varighet.\n- [[gc.tiere.whistle|Fløyter]]: bare kampeffekter for dyr, i 5 s på hvert dyr som adlyder fløyten.\n- [[gc.tiere.saddle|Saler]]: bare under ridning.\n- Skade og angrepsfart fra nivå, bånd, fortryllelser og Sjelestein legges sammen. Helbredelsen hviler under kamp, bare Livstyveri virker videre. Elementbeskyttelse virker med høyst 75 %.\n\nSjeldne effekter har en fast stjerneskala av egen art: ★ Brannbitt, Frostbitt, Giftbitt, Åndebitt, Tordenskrall, Livstyveri, Bedragets slør, Avskrekking, Fenrirs vrede og Gullbust; ★★ Standhaftig; ★★★ Gjenkomst og Uknuselig. Uten EpicLoot forblir fortryllelser lagret, men gjør ingenting.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Unike deler",
+    "short": "Legendariske, mytiske og eldgamle bånd, fløyter og saler med faste spesialeffekter, bare med EpicLoot.",
+    "body": "Hver del bærer et navn fra norrøn mytologi, som Gleipnir, Lokes luftspeiling eller Gjallarhorn, og faste effekter, mange av dem du ikke finner noe annet sted. EpicLoot velger den som bytte eller ved fortrylling først når du har beseiret bossen dens, og bare på et bånd eller en fløyte som er minst så god som bossen krever, eller på den tilhørende salen. Artsbånd virker bare på arten sin, bjørnebåndet bare mens [[gc.tierarten.species_tame_bjorn|bjørner kan temmes]].\n\nFor testing legger konsollkommandoen `gc_einzigartig` (med devcommands) en del i inventaret ditt, for eksempel `gc_einzigartig gleipnir 4` for kvalitet 4; uten argumenter lister den alle deler.",
+    "aliases": [
+      "artsbånd"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Lydighet",
+    "short": "EpicLoot-effekt på et bånd: mens du beveger deg, går dyret med deg og lar seg mindre lett distrahere.",
+    "body": "Ved 100 % angriper dyret ingen på veien. Under det er det mer tilbøyelig til å angripe nære fiender enn fjerne: sjansen er (100 % − Lydighet) × {gc_tiere_leash_chase} ÷ avstand, trukket på nytt hvert 2. sekund. Mens du går, lar det også mat bli liggende med sannsynligheten til lydigheten sin. Når du står stille, kjemper det normalt, og det følger alltid en angrepsordre.",
+    "aliases": [
+      "Lydighet"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Gjenkomst",
+    "short": "Sjelden EpicLoot-effekt på et bånd: et dødelig treff dreper ikke dyret, det faller bare bevisstløst en stund.",
+    "body": "Mens det er bevisstløst, er dyret usynlig, ubevegelig, usårlig og ikke noe mål for fiender; det kan ikke rides eller settes i bånd da. Etterpå reiser det seg med full helse, men båndet fjernes. Sett det i bånd igjen, så virker Gjenkomst igjen. Effekten trekkes først fra legendarisk, og jo bedre sjeldenhet, desto kortere bevisstløshet.",
+    "aliases": [
+      "bevisstløs"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Lokes illusjoner",
+    "short": "Det mytiske båndet Lokes luftspeiling tilkaller én eller to illusjoner av dyret som kjemper med (bare med EpicLoot).",
+    "body": "Hvor mange det er, trekkes av EpicLoot én gang når båndet lages. En illusjon er en kopi av dyret med de samme stjernene og samme navn; den følger deg og kjemper med båndets dyreverdier, slipper ingenting, verken spiser eller avles og kan ikke settes i bånd eller kommanderes. Erfaringen dens går til det ekte dyret.\n\nEn drept illusjon kommer tilbake av seg selv etter {gc_tiere_leash_loki} så lenge dyret er i båndet. Tiden fortsetter å gå i båndet selv om du setter det i bånd igjen; Loke forteller deg hvor lang tid det tar når du setter dyret i bånd og når en illusjon dør. Fjernes båndet, bindes det fast eller legges det bort, forsvinner illusjonene.",
+    "aliases": [
+      "Lokes illusjoner",
+      "Lokes illusjon"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Ordre fra dyrenivå",
+    "short": "Et dyr tar bare klikkordre fra bånd og fløyter fra dette nivået; for øyeblikket fra {gc_tiere_leash_cmd_level}.",
+    "body": "Dette er [[gc.tiere.breedlevel|avlsnivået]] som vises som nivå etter navnet. Oppdrettede dyr arver det; nytemte har 0 og stiger bare gjennom [[gc.tiere.animalxp|dyreerfaring]] i kamp. Grensen gjelder bare mens [[gc.tiere.care|Dyrepleie]] er på; avslåtte ordre starter ingen pause."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Ordrepause",
+    "short": "Etter en ordre venter et dyr opptil {gc_tiere_leash_cmd_cooldown} før det tar imot den neste.",
+    "body": "Pausen lagres i dyret, så den gjelder også etter at du har satt det i bånd igjen og for andre spillere. Den er 1 % kortere for hver 2 nivåer dyret har, fra nivå 200 er det ingen pause. En [[gc.tiere.whistle|dyrefløyte]] forkorter den ytterligere, fra −5 % (Finved) til −50 % (Flammetall).",
+    "aliases": [
+      "ordrepause"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Båndvarighet",
+    "short": "Grunnvarighet for båndene: Hjorteskinn-båndet har {gc_tiere_leash_durability}, hvert bedre et multiplum av det.",
+    "body": "Trollskinn ×2, Ulveskinn ×3, Loxeskinn ×4, Skjellskinn ×5, Asksvinskinn ×6, Elgskinn ×8. Hvert nivå av [[valheim.item.quality|kvalitet]] legger til halve grunnvarigheten, så kvalitet 4 har 2,5 ganger så mye. Bare et overstrukket bånd ([[gc.tiere.length|båndlengde]]) eller en knute som treffes direkte, mister varighet; [[valheim.station.workbench|sløydbenken]] reparerer bånd, hammeren reparerer knuter."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Nøling ved avgang",
+    "short": "Når du begynner å gå, nøler et dyr i bånd kort før det følger: opptil {gc_tiere_care_delay}, avhengig av nivået.",
+    "body": "Forsinkelsen trekkes på nytt hver gang; i mellomtiden fortsetter dyret å streife omkring og båndet trekker som vanlig. Jo høyere [[gc.tiere.breedlevel|nivå]] dyret har, desto kortere nøler det; fra nivå {gc_tiere_care_delay_level} følger det med en gang. En ny forsinkelse kommer først etter at du har stått stille en stund. Uten Dyrepleie nøler ingen dyr."
+  },
+  "gc.tiere.ride": {
+    "title": "Slåssing under ridning",
+    "short": "Venstre-, høyre- og midtklikk får ridedyret til å angripe, A/D svinger det på stedet. For øyeblikket {gc_tiere_ride}.",
+    "body": "På lox, asksvin, bjørn og [[gc.tierarten.unbjorn|Vemmel]]: **venstreklikk** er et lett angrep, **høyreklikk** et tungt, **midtre museknapp** et tredje, mot fienden du ser på, ellers dit du ser. Bjørn og Vemmel biter, hopper med nedslag og slår med klørne, loxen biter og tramper (den har ikke noe tredje angrep), asksvinen biter, kaster seg over og stanger. Hvert angrep har ventetiden til dyret og koster ridedyrets utholdenhet: lett {gc_tiere_ride_stamina}, tungt {gc_tiere_ride_stamina_heavy} av 240. Salen Hildisvíni (krigsridedyr) angriper uten utholdenhet og er klar igjen dobbelt så fort.\n\n**A/D** svinger ridedyret på stedet når det står og styrer det når det beveger seg; W, S og løping forblir som i Valheim; avstigning bare med E, museknapper, hopp og unnviking kaster deg ikke lenger av. Ridd er bjørn og Vemmel {gc_tiere_ride_bear_speed} % raskere og svinger {gc_tiere_ride_bear_turn} ganger så fort; loxen forblir treg.\n\nAv: som i Valheim, venstreklikk, midtre museknapp, hopp og unnviking stiger av, og høyre museknapp svinger dyret.",
+    "aliases": [
+      "slåssing under ridning",
+      "kamp under ridning"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Fôrtrau",
+    "short": "Del av GC_Tiere: fôrtrau i tre størrelser for dyrefôr, som sultne dyr spiser fra og som fylles på fra kister.",
+    "body": "Et [[gc.futtertrog.trough|fôrtrau]] er en kiste bare for dyrefôr. Sultne dyr i nærheten spiser fra det som om maten lå på bakken, både tamme og ville som holder på å bli temmet ([[valheim.tame.taming|temming]]). Mat på bakken går foran. Et trau fylles på med den samme maten fra [[gc.futtertrog.refill|kister i nærheten]].\n\nMed [[gc.tiere|GC_Tiere]] får den som la maten i, erfaringen for fôringen ([[gc.tiere.care|Dyrepleie]]); med [[gc.futterfolge|GC_Futterfolge]] gjelder rekkefølgen også ved trauet; med [[gc.tierarten|GC_Tierarten]] spiser også bjørn, nøkk, hjort, hare og sel fra det.\n\nAlle verdier er [[gc.serverrules|serverregler]]. Fôrtrauene hører til [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|nivå]] 5 «GC») og kan slås av der hver for seg; serveren og alle spillere trenger modden.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Fôrtrau",
+    "short": "Kiste bare for dyrefôr som sultne dyr spiser fra: lite og middels har 2 plasser hver, stort har 4.",
+    "body": "Du bygger det med hammeren under møbler ved [[valheim.station.workbench|sløydbenken]]. E åpner det som en kiste. Bare det et eller annet dyr spiser, får plass: kjøtt, fisk, bær, sopp, grønnsaker, frø, honning og så videre; alt annet avvises, også når du legger i stabler og med automatisk stabling i ValheimPlus.\n\n**Størrelser:** Små dyr når bare det lille trauet, middels store også det middels, store alle ([[gc.futtertrog.sizematch]]).\n- lite, en høyhekk av tre over et trau: for alle dyr; 10 treverk, 2 plasser\n- middels, en halv tønne med kobberbånd på kiler: for middels store og store dyr; 10 fint treverk, 3 kobber, 2 plasser\n- stort, to halve tønner med jernbånd på trebukker: bare for store dyr; 10 fint treverk, 4 bronsespiker, 4 plasser\n\n**Spising:** Et sultent dyr som ikke finner mat på bakken, leter etter det nærmeste trauet innen rekkevidden sin ([[gc.futtertrog.search]]) som inneholder noe det spiser, og som det går en vei til. Det går dit, spiser ett stykke og er mett på samme måte som med mat fra bakken: temming, paring og [[valheim.tame.breeding|avl]] fungerer som vanlig. Det spiser ikke låste gjenstander ([[gc.schloesser.itemlock|låser]]), og mens noen har trauet åpent, venter det. Dyr i [[gc.tiere.leash|bånd]] eller ved en [[gc.tiere.post|påle]] går bare til trau de kan nå derfra.\n\n**Flerspiller:** Stykket tas alltid av spillet som eier trauet akkurat da, og først deretter spiser dyret; slik blir ingenting duplisert, og ingenting går tapt.",
+    "aliases": [
+      "fôrtrau",
+      "fôrtrauene",
+      "Lite fôrtrau",
+      "Middels fôrtrau",
+      "Stort fôrtrau"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Fôrtrau",
+    "short": "Serverregel for fôrtrauene, nå {gc_futtertrog_enabled}. Av: kan ikke lenger bygges, trau som står, er vanlige kister.",
+    "body": "Hvis denne [[gc.serverrules|serverregelen]] er av, forsvinner alle [[gc.futtertrog.trough|fôrtrau]] fra hammeren. Trau som allerede er bygget, blir stående og beholder innholdet, men de er vanlige kister: dyr spiser ikke fra dem, ingenting fylles på, og alt får plass.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "Dyrestørrelse passer trauet",
+    "short": "Serverregel, nå {gc_futtertrog_sizematch}: et dyr spiser ved fôrtrauet i sin størrelse og alle mindre.",
+    "body": "Mens denne [[gc.serverrules|serverregelen]] er på, når ikke alle dyr alle [[gc.futtertrog.trough|fôrtrau]]: de spiser ved trauet i sin egen størrelse og ved alle mindre.\\n- **små dyr** bare ved det lille trauet: høner, harer, nøkker og alle unger til de er utvokst (kyllinger, grisunger, valper, loxkalver, bjørneunger)\\n- **middels store dyr** ved det lille og det middels: villsvin, ulver, hjorter, seler\\n- **store dyr** ved alle tre: lox, asksvin, bjørner, viler\\n\\nDyr fra andre modder sorteres etter kroppsstørrelsen. Mens regelen er av, spiser alle dyr ved alle trau.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Dyrenes synsvidde",
+    "short": "Så langt ser et sultent dyr et fôrtrau: {gc_futtertrog_search} Valheims radius for mat.",
+    "body": "I Valheim leter hvert dyr etter mat innenfor sin egen radius, hvert 10. sekund så lenge det er sultent. Ved 1 ser det et [[gc.futtertrog.trough|fôrtrau]] like langt som mat på bakken; høyere verdi lar det finne trau lenger unna. Med [[gc.futterfolge.enabled|fôrrekkefølgen]] kommer rekkevidden derfra i tillegg for tamme dyr, og rekkefølgen gjelder også ved trauet: dyr av samme slag med høyere rang som kan nå trauet, får ett stykke hver først. Hjort, hare og sel med [[gc.tierarten|GC_Tierarten]] leter innen 10 m ganger denne verdien. Det må alltid gå en vei dit. Denne innstillingen er en [[gc.serverrules|serverregel]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Påfyll fra kister",
+    "short": "Trau fylles med samme mat hvert 10. sekund fra kister innen {gc_futtertrog_refillrange}. Nå {gc_futtertrog_refill}.",
+    "body": "Hver plass i et [[gc.futtertrog.trough|fôrtrau]] husker maten sin. Når dyrene har spist den tom, fylles den igjen med nøyaktig den maten til stabelen er full, fra kister innen rekkevidde ([[gc.futtertrog.refillrange]]), den nærmeste først. Tar du selv alt ut av en plass, glemmer den maten sin; legger du noe annet i, husker den det.\n\nDisse røres ikke: låste gjenstander ([[gc.schloesser.itemlock|låser]]), kister med [[gc.schloesser.chestlock|automatikklås]], kister noen har åpne, andre trau, kjerrer og skip, andre spilleres private kister og kister i vernede områder der den som bygde trauet, ikke har tilgang. Fôringen teller for den som sist la inn den sorten, ellers for den som bygde ([[gc.tiere.care|Dyrepleie]]). Denne innstillingen er en [[gc.serverrules|serverregel]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Kisteradius",
+    "short": "Trau fylles fra kister opptil {gc_futtertrog_refillrange} rundt dem.",
+    "body": "Denne [[gc.serverrules|serverregelen]] gjelder [[gc.futtertrog.refill|påfyllet]] av alle fôrtrau, målt fra midten av trauet til kisten, fra 2 til 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Ett stykke blir i kisten",
+    "short": "Påfyll lar ett stykke av hver sort bli igjen i hver kiste. Nå {gc_futtertrog_keepone}.",
+    "body": "Slik vet kisten fortsatt hva som hører hjemme i den, og stabling og sortering legger sorten tilbake dit, på samme måte som [[gc.kisten.keepone|ett stykke blir i kisten]] i GC_Kisten. Et låst stykke av den sorten teller som dette ene. Denne innstillingen er en [[gc.serverrules|serverregel]] for [[gc.futtertrog.refill|påfyll]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Dyreeiere",
+    "short": "Hvert temmede dyr tilhører én spiller; bånd, fløyte og sjelestein virker bare på dine egne og gildets dyr.",
+    "body": "Et dyr tilhører den hvis mat temmet det, et ungt dyr tilhører oppdretteren. Alle kan fôre og klappe det og får slik hengivenhet, høyst 100 per spiller og dyr.\n\n- Fôring gir 5, klapping 10, med pausene fra [[gc.tiere.care|Dyrepleie]].\n- Ved 100 tilhører dyret sin nye venn. Når eieren tar seg av det, synker hengivenheten til alle andre.\n- Mens eieren er frakoblet, endres ingenting. Medlemmer av eierens gilde kan bruke dyret, men overtar det aldri.\n- Et dyr med en [[gc.seelenstein|sjelestein]] kan ikke vinnes over; det tilhører den som påkaller det.\n- Alt+Shift+E på ditt eget dyr gir det til spilleren ved siden av deg.\n\nEieren vises på dyret, Alt+E viser hengivenheten. /gc_tiere i chatten lister opp dyrene dine. Dyreeiere: {gc_tiere_owner}.",
+    "aliases": [
+      "Dyreeiere"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

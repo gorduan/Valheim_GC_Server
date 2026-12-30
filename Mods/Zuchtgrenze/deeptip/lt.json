@@ -1,0 +1,22 @@
+{
+  "$locale": "lt",
+  "gc.zuchtgrenze": {
+    "title": "Veisimo riba (modifikacija)",
+    "short": "GC modifikacija: daugiau gyvūnų plote, kol veisimas sustoja; gyvūnai ant pavadėlių skaičiuojami mažiau.",
+    "body": "Valheim sustabdo [[valheim.tame.breeding|veisimą]], kai per daug tos pačios rūšies gyvūnų stovi greta. Ši modifikacija pakelia ribą ([[gc.zuchtgrenze.breed]]); su [[gc.tiere|GC_Tiere]] gyvūnai ant pavadėlio arba prie stulpo skaičiuojami tik iš dalies.\n\nVisos vertės yra [[gc.serverrules|serverio taisyklės]]. [[gc.kern.stufe|Lygis]] 4 „GC lengvas“; kai įjungta, modifikacija prideda po 1 % už kiekvieną bosą prie [[gc.kern.bossscale|bosų progreso]].",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Veisimo riba",
+    "short": "Kiek vienos rūšies gyvūnų gali stovėti šalia, kol nė vienas nebeapsiveda. Dabar {gc_zuchtgrenze_breed}.",
+    "body": "Valheim skaičiuoja netoliese esančius tos pačios rūšies suaugusius gyvūnus ir jauniklius, taip pat laukinius, ir leidžia palikuonių tik žemiau kiekvienai rūšiai nustatytos ribos, pavyzdžiui, 4 vilkai 10 m spinduliu. Čia galioja:\n\n- Riba: {gc_zuchtgrenze_breed_factor} Valheim vertės, spindulys: {gc_zuchtgrenze_breed_radius} Valheim vertės\n- Gyvūnas ant pavadėlio arba prie stulpo skaičiuojamas kaip {gc_zuchtgrenze_breed_leashed} (su GC_Tiere).\n- Viščiukų atveju skaičiuojamos vištos ir padėti kiaušiniai, bet ne viščiukų jaunikliai, su savomis vertėmis: riba {gc_zuchtgrenze_breed_chicken_factor} ir spindulys {gc_zuchtgrenze_breed_chicken_radius} Valheim vertės, višta ant pavadėlio skaičiuojama kaip {gc_zuchtgrenze_breed_chicken_leashed}.\n\nIšjungta: lygiai kaip Valheim. Kiekvienos rūšies ribos serverio paleidimo metu įrašomos į žurnalą.",
+    "aliases": [
+      "veisimo riba"
+    ]
+  }
+}

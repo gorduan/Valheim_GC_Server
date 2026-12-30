@@ -1,0 +1,109 @@
+{
+  "$locale": "no",
+  "gc.about": {
+    "title": "GC-modder",
+    "short": "Modder fra Gorduan Community: tre pakker, hver funksjon sin egen modd, alt stilles inn i menyen GC Option.",
+    "body": "GC-moddene er Valheim-moddene til Gorduan Community. De kommer i tre pakker: **GC Server**, **GC Client** og **ValheimPlusPlus**. Hver funksjon i dem er en liten modd for seg med et [[gc.kern.stufe|nivå]] fra Veldig vanilla til GC; hver av dem kan [[gc.modswitch|slås av]] for seg, og alle trenger [[gc.kern]].\n\nAlt stilles inn i menyen [[gc.option]]. Moddene er gratis og MIT-lisensiert: alle kan bruke, endre og laste dem opp igjen.",
+    "aliases": [
+      "GC-modder",
+      "GC-modd",
+      "Gorduan Community"
+    ],
+    "see": [
+      "gc.option",
+      "gc.kern"
+    ]
+  },
+  "gc.option": {
+    "title": "GC Option",
+    "short": "Den felles innstillingsmenyen for alle GC-modder, med en knapp i pausemenyen og i hovedmenyen.",
+    "body": "Du finner knappen «GC Option» i pausemenyen og i hovedmenyen rett under «Innstillinger»; om du vil, åpner også en [[gc.kern.menukey|egen tast]] menyen. Fanen **Innstillinger** lister GC-moddene sortert etter [[gc.kern.stufe|nivå]], etterfulgt av innstillingene til alle andre modder, og søkefeltet filtrerer etter navn, beskrivelse og modd. I fanene **Modder** og **Profiler** [[gc.modswitch|slår du av modder]].\n\nUten haken ved «Vis serverregler» ser du bare dine egne innstillinger; med den ser du også [[gc.serverrules|serverreglene]]. Endringer gjelder umiddelbart, noen modder henter dem først etter en omstart; alle verdier står også i `BepInEx/config`.",
+    "aliases": [
+      "GC Option"
+    ],
+    "see": [
+      "gc.serverrules",
+      "gc.modswitch"
+    ]
+  },
+  "gc.serverrules": {
+    "title": "Serverregler",
+    "short": "Innstillinger serveren setter for alle: verdien gjelder alltid, og bare administratorer kan endre dem.",
+    "body": "En serverregel er lik for alle spillere. Serveren sender verdien sin til alle som kobler til, og mens du spiller der, erstatter den verdien fra din egen config. I menyen [[gc.option]] vises serverregler bare med haken ved «Vis serverregler»; i en verden kan bare en administrator på serveren endre dem, og bare hvis serveren har modden.\n\nI en verden du starter selv, kan du endre dem. I hovedmenyen redigerer du din egen config, som gjelder så snart du starter en verden selv.",
+    "aliases": [
+      "serverregler",
+      "serverregel"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.modswitch": {
+    "title": "Slå av modder",
+    "short": "Hver modd kan slås av for seg: i fanen «Modder» i GC Option, på en server via filen aus.txt.",
+    "body": "I fanen **Modder** i menyen [[gc.option]] har hver installerte modd en hake; fjerner du den, lastes den ikke lenger etter neste omstart fra r2modman. Modder som trenger en avslått modd, slås av sammen med den, og det menyen selv trenger, som [[gc.kern]], blir alltid på.\n\nListen ligger i `BepInEx/config/GC_Kern/aus.txt`, én GUID per linje; på en server legger du inn moddene der for hånd. Av/på-bryteren trenger forhåndslasteren GC_ModSchalter i `BepInEx/patchers`; uten den er hakene låst. Under **Profiler** husker du hvilke modder som er av, og laster slike sett inn igjen senere.",
+    "aliases": [
+      "moddprofil",
+      "moddprofiler"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.kern": {
+    "title": "GC-kjerne",
+    "short": "Det felles grunnlaget for alle GC-modder: menyen GC Option, tekster, serverens nivå og moddsjekken.",
+    "body": "GC-kjernen (GC_Kern) følger med hver pakke, og hver [[gc.about|GC-modd]] trenger den; selv trenger den Jötunn og [[deeptip.about|DeepTip]]. Den gir menyen [[gc.option]], tekstene til alle GC-modder på tysk og engelsk og [[gc.modswitch|avslåing av enkeltmodder]], og den melder hver modds forklaringer inn hos DeepTip.\n\nDens egne innstillinger er [[gc.kern.stufe|nivået for spillermodder]], [[gc.kern.bossscale|bossprogresjon]], [[gc.kern.modcheck|moddsjekken]] og [[gc.kern.menukey|tasten for GC Option]]. Du finner dem i delen «GC-kjerne» under nivåene.",
+    "aliases": [
+      "GC-kjerne",
+      "GC_Kern"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.kern.stufe": {
+    "title": "Nivå",
+    "short": "Hver GC-modd har et nivå fra 1 Veldig vanilla til 5 GC; serveren bestemmer opp til hvilket nivå spillermodder virker.",
+    "body": "Nivåene er 1 **Veldig vanilla**, 2 **Vanilla**, 3 **Vanilla+**, 4 **GC lett** og 5 **GC**; de sier hvor langt en modd avviker fra det vanlige spillet, og de sorterer menyen [[gc.option]].\n\nGC-modder som kjører hos spilleren, slås av på en server når nivået deres er over serverens grense; raden deres sier da «Av på denne serveren». Grensen «Nivå for spillermodder» er en [[gc.serverrules|serverregel]], for øyeblikket satt til {gc_kern_stufe}; 0 betyr automatisk, altså det høyeste nivået blant GC-moddene på serveren. Nivå 1 virker alltid, og det gjør også hver modd med en serverdel som serveren selv har; en server uten [[gc.kern|GC-kjernen]] setter ingen grense. Raden i menyen viser hvilket nivå som gjelder akkurat nå.",
+    "aliases": [
+      "Nivå for spillermodder",
+      "Veldig vanilla",
+      "GC lett"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.bossscale": {
+    "title": "Bossprogresjon",
+    "short": "Fiender blir sterkere for hver beseiret hovedboss; hvor mye avhenger av moddene som kjører eller av en fast verdi.",
+    "body": "For hver av de åtte hovedbossene fra Eikthyr til Kall Fimbulbringer du har beseiret, blir fiender og bosser sterkere med en prosent, lagt sammen: de treffer deg og de tamme dyrene dine hardere og tar mindre skade, som om de hadde mer helse. Din egen framgang teller, med World Advancement Progression eller Guilds_Progress deres tilstand, ellers verdens; dette gjelder i din egen verden og på servere med [[gc.kern|GC-kjernen]].\n\nAutomatisk modus er {gc_kern_bossscale}: den tar den høyeste kompensasjonen blant GC-moddene som kjører, minst 10 % med EpicLoot, 0 % som Valheim uten modder som gjør spillet lettere. Når den er av, gjelder en fast verdi, for øyeblikket {gc_kern_bossscale_percent} per boss; mens den er på, blir den verdien låst. Begge er en [[gc.serverrules|serverregel]], og raden i menyen viser hva som gjelder akkurat nå.",
+    "aliases": [
+      "Bossprogresjon"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.modcheck": {
+    "title": "Moddsjekk",
+    "short": "Sammenligner modder du har med serverens når du kobler til, og viser hva du mangler eller hva som avviker.",
+    "body": "En server med [[gc.kern|GC-kjernen]] sender modd-listen sin når du kobler til. Mislykkes tilkoblingen, viser hovedmenyen et vindu med moddene du mangler, de med en annen versjon og de som bare kjører hos deg (vanligvis harmløst); en knapp kopierer listen, for eksempel til Discord. Mangler du noen av serverens modder etter at du har kommet inn, vises vinduet én gang per økt, og i spillet åpner konsollkommandoen `modcheck` det.\n\nBegge visningene kan slås av hver for seg; sjekken gjelder bare deg og er for øyeblikket {gc_kern_modcheck}. Har serveren slått den av, kommer det ikke noe vindu.",
+    "aliases": [
+      "Moddsjekk",
+      "Moddsammenligning"
+    ],
+    "see": [
+      "gc.modswitch"
+    ]
+  },
+  "gc.kern.menukey": {
+    "title": "Tast for GC Option",
+    "short": "En egen tast åpner og lukker menyen GC Option; uten en, gjør bare knappen det.",
+    "body": "For å stille den inn klikker du på verdien i menyen [[gc.option]] og trykker tasten du vil ha, også sammen med Shift, Ctrl eller Alt, eller en av museknappene 3 til 7; høyreklikk fjerner tildelingen, Esc avbryter. Tasten virker i hovedmenyen og i spillet, men ikke i chatten, konsollen eller andre tekstfelt. I enkeltspiller settes spillet på pause mens menyen er åpen. Tildelingen gjelder bare deg.",
+    "aliases": [
+      "Tast for GC Option"
+    ]
+  }
+}

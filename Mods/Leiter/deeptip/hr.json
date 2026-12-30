@@ -1,0 +1,19 @@
+{
+  "$locale": "hr",
+  "gc.leiter": {
+    "title": "Ljestve",
+    "short": "Okomite ljestve za gradnju: E te vodi do njihova gornjeg ili donjeg kraja, više komada može se slagati.",
+    "body": "Gradiš ih čekićem pod Ostalo kod [[valheim.station.workbench|radnog stola]]; svaki komad visok je 1 m, a komadi postavljeni jedan na drugi računaju se kao jedne duge ljestve. Penjanje je bez animacije: E na donjim prečkama vodi te posve gore, na gornjim posve dolje, Shift+E uvijek dolje. Gore sletiš na platformu iza ljestava, dolje ispred njih na slobodnoj strani, bez štete od pada i nikad u području tuđeg stražarskog kamena.\n\nMod pripada paketu GC Server ([[gc.kern.stufe|nivo]] 4 „GC lagano“), poslužitelj i svi igrači trebaju ga imati. Cijenu drva i udaljenost određuju njegove [[gc.leiter.ladder|postavke]].",
+    "aliases": [
+      "okomite ljestve"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Ljestve",
+    "short": "Pravilo poslužitelja: ljestve se mogu graditi i koristiti. Isključeno: ne mogu se graditi, izgrađene ostaju.",
+    "body": "Ovo [[gc.serverrules|pravilo poslužitelja]] trenutno je {gc_leiter_ladder}. Kad je isključeno, [[gc.leiter|ljestve]] nestaju iz čekića; izgrađene ljestve ostaju stajati, ali te nikamo ne vode.\n\n- Drvo po 2 m ljestava: {gc_leiter_ladder_cost}; komad od 1 m košta pola, zaokruženo prema gore (pravilo poslužitelja)\n- Udaljenost pri silasku: {gc_leiter_ladder_exit}, koliko ispred ili iza ljestava sletiš (vrijedi samo za tebe)"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "$locale": "zh",
+  "gc.seelenstein": {
+    "title": "灵魂石",
+    "short": "收取一只已驯养的动物，并将它召唤到你注视的位置；永远属于这只动物。",
+    "body": "灵魂石在[[valheim.station.magetable|古咒法台]]制作：需要[[valheim.biome.mistlands|迷雾之地]]的黑暗之核和埃达精华，以及之前每个生物群系的首领物品各一件（硬鹿角、沼泽密钥、愿望骨、龙之泪、裂魂）。拿在手中时，左键可捕获{gc_seelenstein_capturerange}以内一只[[valheim.tame.taming|已驯养]]的动物；从此[[gc.seelenstein.binding|这块灵魂石永远属于这只动物]]。\n\n动物在石中时，左键可将它召唤到你注视的位置，最远{gc_seelenstein_summonrange}。如果你注视着敌人，它会出现在敌人身旁并立即发起攻击，否则它会跟随你。左键点击这只动物或按鼠标右键（{gc_seelenstein_recallrange}以内）可将它召回。在石中它的时间静止：不会挨饿，不会成长，怀孕状态也保持原样。石中有动物时，灵魂石可以通过传送门。\n\n如果动物死亡，[[gc.seelenstein.return|它的灵魂会回到灵魂石中]]。本模组属于GC Server，服务器和所有玩家都需要安装。",
+    "aliases": [
+      "灵魂石",
+      "魂石"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "与一只动物绑定",
+    "short": "灵魂石只接纳它最先收取的那只动物，一只动物也只属于一块灵魂石。",
+    "body": "空的[[gc.seelenstein|灵魂石]]收取的第一只动物会与它永久绑定：此后它只接纳这只动物，而这只动物也无法用其他灵魂石捕获。野生动物、正被人乘骑的动物以及处于他人守护石范围内的动物无法捕获。动物在石中会保留一切：等级、星级、体型、名字、鞍具以及来自繁殖和经验的数值；牵绳会脱落。\n\n灵魂石与动物命运相连：如果灵魂石被毁坏或献祭，无论动物身在何处都会死亡。如果你用屠夫刀宰杀这只动物，灵魂石会碎裂。其他任何死亡都会让[[gc.seelenstein.return|灵魂回到石中]]。"
+  },
+  "gc.seelenstein.return": {
+    "title": "灵魂归来",
+    "short": "灵魂石的动物死亡后，灵魂会归来，并根据灵魂石的等级休憩10、8、6或5分钟。",
+    "body": "召唤出的动物死亡时，不会掉落任何战利品或鞍具：它的灵魂会回到[[gc.seelenstein|灵魂石]]中，即使灵魂石正放在宝箱里。灵魂在石中休憩：[[valheim.item.quality|等级]]1的石头需{gc_seelenstein_rest1}，等级2需{gc_seelenstein_rest2}，等级3需{gc_seelenstein_rest3}，等级4需{gc_seelenstein_rest4}（按世界时间计算）。缩短灵魂休憩时间的附魔最多可缩短 80%，但绝不会少于60秒。之后灵魂石可以再次召唤出满生命值的动物，状态与上次召唤时相同；此后学到的一切都会丢失。你可以在古咒法台使用符文台（等级2）和永恒之烛（等级3和4）升级灵魂石。"
+  },
+  "gc.seelenstein.enabled": {
+    "title": "灵魂石",
+    "short": "服务器规则：可以制作和使用灵魂石。",
+    "body": "此[[gc.serverrules|服务器规则]]当前设置为{gc_seelenstein_enabled}。若关闭，[[gc.seelenstein|灵魂石]]既不能制作也不能使用；动物会留在各自的灵魂石中，已召唤的动物会留在原地。"
+  },
+  "gc.seelenstein.rest1": {
+    "title": "等级1休憩时间",
+    "short": "服务器规则：死亡后灵魂在等级1的灵魂石中休憩的时长。",
+    "body": "当前为{gc_seelenstein_rest1}。死亡动物的灵魂在等级1的[[gc.seelenstein|灵魂石]]中[[gc.seelenstein.return|休憩]]这么久之后，才能再次被召唤。此设置是[[gc.serverrules|服务器规则]]。"
+  },
+  "gc.seelenstein.rest2": {
+    "title": "等级2休憩时间",
+    "short": "服务器规则：死亡后在等级2的灵魂石（符文台）中的休憩时间。",
+    "body": "当前为{gc_seelenstein_rest2}。灵魂在等级2的[[gc.seelenstein|灵魂石]]中[[gc.seelenstein.return|休憩]]这么久；这种灵魂石需在古咒法台通过符文台升级。此设置是[[gc.serverrules|服务器规则]]。"
+  },
+  "gc.seelenstein.rest3": {
+    "title": "等级3休憩时间",
+    "short": "服务器规则：死亡后在等级3的灵魂石（永恒之烛）中的休憩时间。",
+    "body": "当前为{gc_seelenstein_rest3}。灵魂在等级3的[[gc.seelenstein|灵魂石]]中[[gc.seelenstein.return|休憩]]这么久；这种灵魂石需在古咒法台通过永恒之烛升级。此设置是[[gc.serverrules|服务器规则]]。"
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "捕获范围",
+    "short": "服务器规则：用左键捕获或召回动物时，动物与你的最远距离。",
+    "body": "当前为{gc_seelenstein_capturerange}。在此距离内，手持[[gc.seelenstein|灵魂石]]按左键可捕获你注视的动物，或召回属于它的动物。此设置是[[gc.serverrules|服务器规则]]。"
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "召唤范围",
+    "short": "服务器规则：灵魂石能将动物召唤到你注视位置的最远距离。",
+    "body": "当前为{gc_seelenstein_summonrange}。在此距离内，[[gc.seelenstein|灵魂石]]中的动物会出现在你注视的位置；如果召唤到敌人身上，它会立即发起攻击。此设置是[[gc.serverrules|服务器规则]]。"
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "召回范围",
+    "short": "服务器规则：鼠标右键能从多远召回灵魂石的动物。",
+    "body": "当前为{gc_seelenstein_recallrange}。在此距离内，按鼠标右键可召回属于[[gc.seelenstein|灵魂石]]的动物，即使你没有注视它。此设置是[[gc.serverrules|服务器规则]]。"
+  },
+  "gc.seelenstein.rest4": {
+    "title": "等级4休憩时间",
+    "short": "服务器规则：在等级4灵魂石中死亡后的休憩时间。",
+    "body": "当前为{gc_seelenstein_rest4}。这是[[gc.seelenstein.return|灵魂]]在等级4[[gc.seelenstein|灵魂石]]中休憩的时长，有附魔时也绝不少于60秒。此设置是一项[[gc.serverrules|服务器规则]]。"
+  }
+}

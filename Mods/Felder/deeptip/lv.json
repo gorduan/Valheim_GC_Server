@@ -1,0 +1,22 @@
+{
+  "$locale": "lv",
+  "gc.felder": {
+    "title": "Lauki irdinātājam",
+    "short": "Iezīmē lauku ar irdinātāju: tajā priekšskatījums lec uz nākamo brīvo vietu, un E turēšana stāda rindu pa rindai.",
+    "body": "Irdinātāja būvniecības izvēlnē izvēlies “Iezīmēt lauku”: kreisais klikšķis liek stūra punktus, klikšķis uz sākuma punkta noslēdz lauku, labais klikšķis atceļ pēdējo punktu, un Esc atmet zīmējumu. Kad pēc tam izvēlies sēklu, priekšskatījums laukā lec uz nākamo brīvo vietu, kur augs var augt, rindās paralēli pirmajai malai un tik blīvi, cik Valheim pieļauj. E turēšana stāda vienu vietu pēc otras, arī ejot, ar paša Valheim klikšķi: izmaksas, [[valheim.stat.stamina|izturība]] un [[valheim.skill.farming|lauksaimniecība]] tiek ņemtas vērā kā parasti.\n\nLaukus redz ikviens, kam rokā ir irdinātājs; ar izvēlētu “Iezīmēt lauku” labais klikšķis uz lauka pēc apstiprinājuma to noņem, augi paliek. Modifikācija pieder pie GC Server ([[gc.kern.stufe|pakāpe]] 3 “Vanilla+”) un darbojas tikai tad, ja tā ir arī serverim; ar PlantEasily tā nestāda automātiski.",
+    "aliases": [
+      "Iezīmēt lauku"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Lauku ieslēgšana un atslēgšana",
+    "short": "Divi slēdži: servera noteikums atļauj laukus serverī, un tavs paša slēdzis tos rāda un izmanto pie tevis.",
+    "body": "“Lauki irdinātājam” ir [[gc.serverrules|servera noteikums]]: ja tas ir atslēgts, “Iezīmēt lauku” pazūd visiem, un lauki netiek ne rādīti, ne apstādīti. “Rādīt un apstādīt laukus” sadaļā “Lauki: attēlojums” attiecas tikai uz tevi, tāpat kā laukuma ({gc_felder_fields_fill}) un malas ({gc_felder_fields_line}) krāsa un necaurspīdīgums; naktī krāsa tiek pieklusināta.\n\nPārējos noteikumus nosaka serveris:\n- Kas drīkst noņemt laukus: visi, izveidotājs un administratori, izveidotājs kopā ar savas ģildes vadību un administratoriem vai tikai administratori; bez ģilžu modifikācijas ģildes vadība netiek ņemta vērā\n- ne vairāk kā {gc_felder_fields_points} stūra punkti vienam laukam un malas līdz {gc_felder_fields_edge} (0 = neierobežots)\n- stāda līdz {gc_felder_fields_reach} ap tevi, turot E, ik pēc {gc_felder_fields_interval}\n- atstatums augiem bez savas augšanas noteikuma: krūmiem {gc_felder_fields_bush}, sēnēm {gc_felder_fields_mushroom}, citam {gc_felder_fields_other}\n- vienmēr: malas nedrīkst krustoties, lauki nedrīkst pārklāties, un neviens stūris neatrodas tālāk par 100 m no vidus",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "$locale": "lv",
+  "gc.walkuerentransport": {
+    "title": "Valkīru transports (modifikācija)",
+    "short": "GC modifikācija: valkīra pa gaisu nes tavus piekrautos kravas ratus, arī kravu, ko nedrīkst vest cauri vārtejām.",
+    "body": "Nosvilpi ar [[gc.walkuerentransport.whistle|valkīru svilpi]] blakus kravas ratiem: valkīra tos [[gc.walkuerentransport.pickup|paņem]], un nākamais svilpiens tos [[gc.walkuerentransport.delivery|pasauc]] turp, kur tu stāvi. Pa vidu ir [[gc.walkuerentransport.courier_raid|reids]], un pēc izvēles arī [[gc.walkuerentransport.courier_easter|lieldienu ola]].\n\nModifikācijai vajadzīgs [[gc.tiere|GC_Tiere]], jo valkīru svilpe ir viena no dzīvnieku svilpēm. Visas vērtības ir [[gc.serverrules|servera noteikumi]]; [[gc.kern.stufe|pakāpe]] 5 “GC”.",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Valkīru transports",
+    "short": "Valkīru svilpe pie piekrautiem ratiem: valkīra tos paņem, nākamais svilpiens pasauc pie tevis. Pašlaik {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Paņemšana]]: ratos ir {gc_walkuerentransport_courier_meat} Loksu gaļas un {gc_walkuerentransport_courier_ymir} Īmira atlieku, un tu svilpj ne tālāk kā 1 m.\n- [[gc.walkuerentransport.courier_raid|Reids]] paņemšanas vietā: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Piegāde]]: nākamais svilpiens nomet ratus, kur vien tu stāvi brīvā dabā.\n\nTā ceļo arī krava, ko nedrīkst vest cauri vārtejām ([[valheim.item.noteleport]]). Katram spēlētājam var būt viens rati gaisā, un tos var pasaukt tikai tas, kas tos aizsūtīja. Atslēgts: nekādas paņemšanas, un valkīru svilpi vairs nevar uztaisīt.",
+    "aliases": [
+      "Valkīru transports"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Valkīru svilpe",
+    "short": "Trešā no četrām dzīvnieku svilpēm (Melnmetāls + Zibens akmens, kalve); tā arī pasauc valkīru tavam kravas ratam.",
+    "body": "Dzīvniekiem tā darbojas kā [[gc.tiere.whistle|dzīvnieku svilpe]] (komandu pauze −35 %, svilpjot +18 % ātrums); turklāt paklausīgie dzīvnieki 5 s nodara 5 % papildus kā [[valheim.damage.lightning|zibens bojājumu]] un 5 % mazāk parastā bojājuma. Ne tālāk kā 1 m no piekrautiem kravas ratiem vai ar kravas ratiem gaisā tā dzīvnieku vietā pasauc valkīru ([[gc.walkuerentransport.courier]]). Tā tā nesalūst; to var uztaisīt tikai tad, kamēr valkīru transports ir ieslēgts.",
+    "aliases": [
+      "valkīru svilpe",
+      "valkīru svilpes"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Paņemšana",
+    "short": "Nosvilpj ne tālāk kā 1 m no saviem kravas ratiem ar Loksu gaļu un Īmira atliekām: valkīra tos aiznes.",
+    "body": "Ratos jābūt {gc_walkuerentransport_courier_meat} Loksu gaļas un {gc_walkuerentransport_courier_ymir} Īmira atlieku; valkīra abus ņem kā samaksu, pārējā krava ierodas vēlāk. Ratus nedrīkst vilkt vai tie nedrīkst būt atvērti, uz tiem nedrīkst sēdēt neviens, un svešā aizsargātā zonā tas nedarbojas. Uz brīdi satumst, uzvelkas pērkona negaiss, un pēc 3 s zibens sper ratos un nodara bojājumu: pēc svilpiena attālinies. Ja valkīra tobrīd ved citus ratus, taviem jāgaida rindā.\n\nPēc tam paņemšanas vietā sākas [[gc.walkuerentransport.courier_raid|reids]]; tikai kad tas beidzies, ratus var likt [[gc.walkuerentransport.delivery|piegādāt]].",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Piegāde",
+    "short": "Nākamais svilpiens ar valkīru svilpi pasauc tavus kravas ratus: tie nokrīt no debesīm un sašķīst, krava nokrīt zemē.",
+    "body": "Tas darbojas jebkur brīvā dabā, ne pazemēs, un tikai tad, kad [[gc.walkuerentransport.courier_raid|reids]] pēc paņemšanas ir beidzies. Pēc svilpiena zīme uz zemes brīdina, pēc 3 s sper zibens, tad ratus nokrīt tieši tur: trieciens nodara [[valheim.damage.blunt|sitiena bojājumu]] ratu svara apmērā, ko mazina bruņas, [[valheim.combat.block|atvairīšana]] un izvairīšanās. Tāpēc pēc svilpiena dodies prom. Pieradināti dzīvnieki un ēkas tiek saudzētas; Loksu gaļu un Īmira atliekas valkīra ir paturējusi.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Reids pēc paņemšanas",
+    "short": "Pēc paņemšanas pie rata sākas pašlaik iespējams reids, arī bez ēkām. Pašlaik {gc_walkuerentransport_courier_raid}.",
+    "body": "Kādi reidi ir iespējami, nosaka Valheim pēc uzvarētajiem priekšniekiem un biomas. Valheim pazīst tikai vienu reidu vienlaikus: ja kāds jau notiek, šis gaida līdz 10 minūtēm; ja pie rata neviena vairs nav, tas atkrīt. Tikai kad reids ir beidzies, ratus var [[gc.walkuerentransport.delivery|piegādāt]]. Ar [[gc.walkuerentransport.courier_easter|lieldienu olu]] nāk kaujas vistas. Atslēgts: nav reida, un krava uzreiz ir brīva."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Lieldienu ola",
+    "short": "Pārmērīga izrāde paņemšanas laikā: sargi, kaija valkīras vietā un kaujas vistas. Pašlaik {gc_walkuerentransport_courier_easter}.",
+    "body": "Astoņas ainas ar troksni, zibeņiem, drebuļiem un uguni debesīs; tās izskatās bīstamas, bet bojājumu kā parasti nodara tikai viens zibens spēriens. Tad pieceļas trīs sargi ar priekšnieku joslām: Grejdvarfs, Bruņots Grejdvarfs un Grejdvarfu burvis, ar divām zvaigznēm un dubultām dzīvībām un bojājumu. Tikai kad visi trīs ir kritušies, kaija aiznes ratus, un reids pēc tam sastāv no kaujas vistām, kas sit kā mežacūkas, uzbrūk tikai spēlētājiem un neatstāj laupījumu. Piegāde paliek tāda pati.",
+    "aliases": [
+      "kaujas vista",
+      "kaujas vistas"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$locale": "is",
+  "gc.zuchtgrenze": {
+    "title": "Ræktunarmörk (Mod)",
+    "short": "GC mod: fleiri dýr á svæði áður en ræktun stöðvast; dýr í taumi telja minna.",
+    "body": "Valheim stöðvar [[valheim.tame.breeding|ræktun]] um leið og of mörg dýr af sömu tegund standa saman. Þetta mod hækkar mörkin ([[gc.zuchtgrenze.breed]]); með [[gc.tiere|GC_Tiere]] telja dýr í taumi eða við staur aðeins að hluta.\n\nÖll gildi eru [[gc.serverrules|netþjónareglur]]. [[gc.kern.stufe|Stig]] 4 „GC létt“; þegar kveikt er á því telur modið 1 % á hvern yfirmann til [[gc.kern.bossscale|framvindu yfirmanna]].",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Ræktunarmörk",
+    "short": "Hversu mörg dýr af sömu tegund mega standa nálægt áður en ekkert þeirra verður þungað. Núna {gc_zuchtgrenze_breed}.",
+    "body": "Valheim telur fullorðin og ung dýr af sömu tegund í nágrenninu, líka villt, og leyfir afkvæmi aðeins undir mörkum fyrir hverja tegund, til dæmis 4 úlfa innan 10 m. Hér gildir:\n\n- Mörk: {gc_zuchtgrenze_breed_factor} af gildi Valheim, svæði: {gc_zuchtgrenze_breed_radius} af gildi Valheim\n- Dýr í taumi eða við staur telur {gc_zuchtgrenze_breed_leashed} (með GC_Tiere).\n- Hjá hænsnum telja hænur og verpt egg, ekki hænuungar, með eigin gildum: mörk {gc_zuchtgrenze_breed_chicken_factor} og svæði {gc_zuchtgrenze_breed_chicken_radius} af gildi Valheim, hæna í taumi telur {gc_zuchtgrenze_breed_chicken_leashed}.\n\nSlökkt: nákvæmlega eins og í Valheim. Mörkin fyrir hverja tegund eru skrifuð í netþjónaskrána við ræsingu.",
+    "aliases": [
+      "ræktunarmörk"
+    ]
+  }
+}

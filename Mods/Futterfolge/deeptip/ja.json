@@ -1,0 +1,34 @@
+{
+  "$locale": "ja",
+  "gc.futterfolge": {
+    "title": "エサの順番（Mod）",
+    "short": "GC Mod：馴らした動物は離れたエサも見つけられるようになり、最もレベルの高い動物から先に食べます。",
+    "body": "このModは、エサが足りないときに最良の動物が満腹になって交配できるようにします（[[gc.futterfolge.enabled]]）。[[gc.tiere|GC_Tiere]]がある場合は[[gc.tiere.breedlevel|繁殖レベル]]が、ない場合はValheimの星が基準になります。GC_Tiereがある場合、繁殖では[[gc.futterfolge.partner|最良の交配相手]]も考慮されます。\n\nランク表示以外のすべての値は[[gc.serverrules|サーバールール]]です。[[gc.kern.stufe|レベル]]は4「GCライト」で、オンの間は、ボス1体につき1%が[[gc.kern.bossscale|ボス進行]]に加算されます。",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "エサの順番",
+    "short": "馴らした動物は、道がつながっていればValheimの{gc_futterfolge_range}の距離にあるエサを見つけます。最もレベルの高い動物から先に食べます。",
+    "body": "空腹で馴らした同じ種類の動物は、レベル順、同じレベルなら星の数順に列を作ります。幼獣は別の種類として扱われ、満腹の動物、戦闘中の動物、騎乗されている動物は列に並びません。順番に、各動物が手の届く最寄りのエサを1つずつ取ります。動物は、より上位の動物に最大{gc_futterfolge_wait}まで先を譲り、それを過ぎるとそのまま食べます。\n\n- 妊娠中の動物は最後：{gc_futterfolge_pregnant}\n- 馴らしている最中の野生動物も同じ距離のエサを見つけますが、順番はありません：{gc_futterfolge_wild}\n- リードにつながれた動物や杭につながれた動物は、そこで届くエサだけが対象です。\n\n現在は{gc_futterfolge_enabled}です。オフの場合はValheimと同じです。",
+    "aliases": [
+      "エサの順番",
+      "エサの順位"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "最良の交配相手",
+    "short": "GC_Tiereがある場合、子のレベルは妊娠時点で最も良い満腹の交配相手に基づきます。現在は{gc_futterfolge_partner}です。",
+    "body": "動物が妊娠すると、出産時に最も近い動物を使う代わりに、交配範囲内にいる同じ種類の満腹の交配相手の中で最も高い[[gc.tiere.breedlevel|繁殖レベル]]を記憶します。その値と自身のレベルから、GC_Tiereが子のレベルを抽選します。妊娠中の動物には「交配相手：Lv X」というヒントが表示されます。GC_Tiereがない場合は繁殖レベルがないため、この設定は表示されません。"
+  },
+  "gc.futterfolge.rank": {
+    "title": "エサの順位を表示",
+    "short": "空腹で馴らした動物に、エサの順番での現在位置を表示します。自分用の設定で、現在は{gc_futterfolge_rank}です。",
+    "body": "ヒントは「エサの順位 2/5」のように表示され、動物が待っている間は「上位の動物に先を譲っています」も加わります。この設定は自分にのみ適用され、サーバーには適用されません。順番そのものについては[[gc.futterfolge.enabled]]を参照してください。"
+  }
+}

@@ -1,0 +1,198 @@
+{
+  "$locale": "fi",
+  "gc.tierarten": {
+    "title": "Eläinlajit ja satulat",
+    "short": "GC-modi: lajikohtainen enimmäistaso, tähdet syntymässä, enemmän saalista, lisää kesytettäviä, karhunpennut, Kataluus ja karhunsatulat.",
+    "body": "Modi laajentaa [[gc.tiere|GC_Tiere]]a ja tarvitsee sen. Jokainen eläinlaji saa oman [[gc.tierarten.maxlevel|enimmäistasonsa]], poikasilla on pieni mahdollisuus saada [[gc.tierarten.stars|yksi tähti lisää]], ja tasolliset eläimet pudottavat [[gc.tierarten.loot|enemmän saalista]]. Valinnaisesti voit kesyttää [[gc.tierarten.species_tame_bjorn|karhun]], [[gc.tierarten.species_tame_neck|näkin]], [[gc.tierarten.species_tame_deer|peuran]], [[gc.tierarten.species_tame_hare|rusakon]] ja [[gc.tierarten.species_tame_seal|hylkeen]], kullakin omat poikasensa ([[gc.tierarten.bearcub|karhunpentu]] ja [[gc.tierarten.young|muut]]); karhun mukana tulevat [[gc.tierarten.unbjorn|Kataluus]] ja [[gc.tierarten.bearsaddle|satulat]]. Lisäksi [[gc.tierarten.species_young_fight|poikaset voivat taistella]], ja kesytetyt eläimet pitävät [[gc.tierarten.peace|rauhan oman lajinsa kanssa]].\n\nKaikki arvot ovat [[gc.serverrules|palvelimen sääntöjä]]. [[gc.kern.stufe|Taso]] 5 ”GC”; niin kauan kuin hihnat tai Eläinhoito ovat päällä, modi lisää [[gc.kern.bossscale|pomojen etenemiseen]] 5 % pomoa kohti.",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "Enimmäistaso lajeittain",
+    "short": "Tähän tasoon asti eläin nousee jalostuksella ja kokemuksella: myskilisko ja Kataluus 300, susi ja karhu 200, muut 150.",
+    "body": "Raja koskee [[gc.tiere.breedlevel|jalostustasoa]] syntymässä ja munassa, nousua [[gc.tiere.animalxp|eläinkokemuksella]] ja testikomentoa `gc_tierstufe`; poikaset lasketaan lajinsa mukaan. Korkeammat tasot tekevät eläimestä vahvemman, mutta vain hitaasti, ks. [[gc.tierarten.species_cap]]. Nykyiset arvot:\n\n- Susi {gc_tierarten_species_max_wolf}, myskilisko {gc_tierarten_species_max_lox}, villisika {gc_tierarten_species_max_boar}, kana {gc_tierarten_species_max_hen}\n- Asksviini {gc_tierarten_species_max_asksvin}, hirvi {gc_tierarten_species_max_moose}, karhu {gc_tierarten_species_max_bjorn}, Kataluus {gc_tierarten_species_max_unbjorn}\n- Näkki {gc_tierarten_species_max_neck}, peura {gc_tierarten_species_max_deer}, rusakko {gc_tierarten_species_max_hare}, hylje {gc_tierarten_species_max_seal}, muut eläimet {gc_tierarten_species_max_other}",
+    "aliases": [
+      "enimmäistaso"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "Oman tason ja hoitajan raja",
+    "short": "Bonuksissa eläimen puoli tasoa ja hoitajan Eläinhoito lasketaan yhteen korkeintaan tähän asti; nyt {gc_tierarten_species_cap}.",
+    "body": "Hoitaja on hihnassa olevan eläimen pitäjä, muuten lähellä oleva pelaaja, jolla on korkein [[gc.tiere.care|Eläinhoito]]. Mitä korkeampi eläimen oma [[gc.tiere.breedlevel|jalostustaso]], sitä vähemmän hoitaja tuo lisää: rajalla 150 ja eläimen tasolla 300 hän ei tuo mitään. Kaikki tasobonukset on laskettu kertoimella 5/12, jotta korkeat tasot eivät käy ylivoimaisiksi; [[gc.tiere.leashbonus|hihnabonus]] tulee sen lisäksi riippumatta."
+  },
+  "gc.tierarten.species_star1": {
+    "title": "Tähtimahdollisuus 0 → 1",
+    "short": "Mahdollisuus, että poikanen tai muna ilman tähteä saakin yhden; nyt {gc_tierarten_species_star1}.",
+    "body": "Arvotaan jokaisessa syntymässä ja munan munimisen yhteydessä. Kasvattaja saa siitä ilmoituksen. Lisää: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star2": {
+    "title": "Tähtimahdollisuus 1 → 2",
+    "short": "Mahdollisuus, että yhden tähden poikanen tai muna saa kaksi; nyt {gc_tierarten_species_star2}.",
+    "body": "Koskee yhden tähden emojen poikasia, myös munia munittaessa. Kasvattaja saa ilmoituksen. Lisää: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.stars": {
+    "title": "Tähdet syntymässä",
+    "short": "Poikaset perivät jopa kaksi emon tähteä; kolme–viisi tähteä vaatii paljon onnea ja vahvat vanhemmat.",
+    "body": "Valheim antaa poikaselle emon tähdet, mutta varmasti periytyy enintään kaksi. Jos emolla ei ole yhtään, poikanen saa yhden mahdollisuudella {gc_tierarten_species_star1}; jos emolla on yksi, se saa kaksi mahdollisuudella {gc_tierarten_species_star2}.\n\n**Kolme–viisi tähteä** on hyvin harvinaista, ja siihen lasketaan molemmat vanhemmat: emo ja paritumisen aikaan lähellä ollut kumppani, jolla on eniten tähtiä. Jos kummallakin on jo yhtä monta tähteä kuin poikasen on määrä saada, mahdollisuus on {gc_tierarten_species_star3} kolmelle, {gc_tierarten_species_star4} neljälle ja {gc_tierarten_species_star5} viidelle tähdelle; muuten se saa vähemmän. Jokaisesta vanhemmasta, jolta puuttuu yksi tähti, mahdollisuus laskee viidesosaan; jos siltä puuttuu kaksi, viideskymmenesosaan.\n\nKaikki nämä mahdollisuudet kasvavat kasvattajan [[gc.tiere.care|eläinhoidon]] myötä (kasvattaja on se, jonka ruoan emo söi viimeksi): kaksinkertaisiksi tasolta 50, {gc_tierarten_species_star_skill}-kertaisiksi tasolta 75. Lisäksi ne kaksinkertaistuvat jokaista 100 tasoa kohti, jotka poikasella on syntyessään ([[gc.tiere.breedlevel|jalostustaso]]). Molemmat kerrotaan keskenään, mikään mahdollisuus ei nouse yli 100 %:n. Munilla arvonta tehdään munittaessa. Jos poikanen syntyy odotettua useammalla tähdellä, kasvattaja saa ilmoituksen, muuten lähin pelaaja 30 m säteellä. Kolme–viisi tähteä voi esiintyä myös maailmassa: [[gc.tierarten.species_wild_stars]]. Mitä tähdet tuovat: [[valheim.tame.breeding]].\n\nTähdet tekevät näiden lajien eläimestä suuremman, mitattuna sen omaan kokoon, villinä ja kesynä sekä poikasenakin: yksi tähti 5 %, kaksi 15 %, kolme 30 %, neljä 50 %, viisi 75 %; väri muuttuu mukana. Väri kulkee tähtien mukana kiinteää polkua: jokainen tähti tekee turkista rikkaamman, kahdesta tähdestä alkaen se punertuu yhä enemmän, viidellä se on täysin punainen ja uhkaava. Kaikilla muilla olennoilla yksi ja kaksi tähteä pysyvät kuten Valheimissa, kolmesta alkaen pätee sama polku punaiseen. Komennolla tähtiä on jopa 15: kuudesta alkaen suuri palkki ylhäällä näyttää elämän kuten pomolla, väri kulkee keltaisesta vihreän, turkoosin ja sinisen kautta pinkkiin, ja 15 tähdellä eläin on kaksi kertaa niin suuri kuin viidellä. Elämä ja vahinko kasvavat edelleen jokaisella tasolla. Kaikki tähdet näkyvät elämäpalkin yläpuolella."
+  },
+  "gc.tierarten.loot": {
+    "title": "Enemmän saalista tason mukaan",
+    "short": "Jalostustasosta 50 alkaen eläin pudottaa kuollessaan 50 %:n mahdollisuudella kaksinkertaisen saaliin, tasosta 300 alkaen kolminkertaisen.",
+    "body": "Lasketaan [[gc.tiere.breedlevel|jalostustaso]]. Valheimin tähdet lasketaan mukaan kuten aina; saalismerkintää kohti putoaa enintään 100 kappaletta."
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "Poikaset taistelevat",
+    "short": "Kesytetyt poikaset hyökkäävät vihollisten kimppuun kuin aikuiset, myös hihnan ja pillin käskystä. Nyt {gc_tierarten_species_young_fight}.",
+    "body": "Koskee porsasta, sudenpentua, myskiliskon vasikkaa, asksviinin poikasta, hirvenvasikkaa ja [[gc.tierarten.bearcub|karhunpentua]], ei kananpoikia. Ne tekevät {gc_tierarten_species_young_damage} samantasoisen aikuisen vahingosta, mutta säilyttävät poikasen elämän ja nopeuden. Ne eivät koskaan hyökkää pelaajien tai kesytettyjen eläinten kimppuun. Pois päältä: ne eivät etsi vihollisia ja kieltäytyvät hyökkäyskäskyistä.",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "Suden enimmäistaso",
+    "short": "Tähän tasoon asti sudet ja sudenpennut nousevat jalostuksella ja kokemuksella; nyt {gc_tierarten_species_max_wolf}.",
+    "body": "Oletus 200, enemmän kuin useimmilla eläimillä. Mitä korkeampi taso tuo: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "Myskiliskon enimmäistaso",
+    "short": "Tähän tasoon asti myskiliskot ja niiden vasikat nousevat jalostuksella ja kokemuksella; nyt {gc_tierarten_species_max_lox}.",
+    "body": "Oletus 300, Kataluuden kanssa korkein raja. Mitä korkeampi taso tuo: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "Villisian enimmäistaso",
+    "short": "Tähän tasoon asti villisiat ja porsaat nousevat jalostuksella ja kokemuksella; nyt {gc_tierarten_species_max_boar}.",
+    "body": "Oletus 150. Mitä korkeampi taso tuo: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "Kanan enimmäistaso",
+    "short": "Tähän tasoon asti kanat ja kananpojat nousevat jalostuksella ja kokemuksella; nyt {gc_tierarten_species_max_hen}.",
+    "body": "Oletus 150. Munan taso rajataan tähän arvoon jo munittaessa. Mitä korkeampi taso tuo: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "Asksviinin enimmäistaso",
+    "short": "Tähän tasoon asti asksviinit ja niiden poikaset nousevat jalostuksella ja kokemuksella; nyt {gc_tierarten_species_max_asksvin}.",
+    "body": "Oletus 150. Mitä korkeampi taso tuo: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "Hirven enimmäistaso",
+    "short": "Tähän tasoon asti hirvet ja hirvenvasikat nousevat jalostuksella ja kokemuksella; nyt {gc_tierarten_species_max_moose}.",
+    "body": "Oletus 150. Mitä korkeampi taso tuo: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "Kataluuden enimmäistaso",
+    "short": "Tähän tasoon asti Kataluus nousee kokemuksella; nyt {gc_tierarten_species_max_unbjorn}.",
+    "body": "Oletus 300. [[gc.tierarten.unbjorn|Kataluus]] syntyy vain karhusta, säilyttää sen tason ja nousee sen jälkeen edelleen taisteluissa; sillä ei ole poikasia. Mitä korkeampi taso tuo: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "Muiden eläinten enimmäistaso",
+    "short": "Tähän tasoon asti kaikki muut kesytetyt eläimet nousevat, myös muiden modien; nyt {gc_tierarten_species_max_other}.",
+    "body": "Oletus 150. Mitä korkeampi taso tuo: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "Karhut kesytettäviä",
+    "short": "Karhut voi kesyttää, taluttaa ja ratsastaa, niillä on pentuja ja ne voivat muuttua Kataluudeksi. Nyt {gc_tierarten_species_tame_bjorn}.",
+    "body": "Karhut syövät hunajaa ja kaikenlaista raakaa lihaa, eivät marjoja. Kuten Valheimin [[valheim.tame.taming|kesytyksessä]] ne tarvitsevat 30 minuuttia ravittuina ja ilman pelkoa, [[gc.tiere.care|Eläinhoidolla]] vähemmän. Myös viimeksi syöty ruoka lasketaan: hunaja kesyttää kaksi kertaa nopeammin (15 minuuttia), myskiliskonliha puolitoista kertaa nopeammin (20 minuuttia); myskiliskonliha auttaa näin kaikkia lihansyöjiä, sutta myöten. Kesytetyt karhut pitävät villien karhujen kanssa [[gc.tierarten.peace|rauhan]], kunnes nämä hyökkäävät tai käsket niin. Enimmäistaso {gc_tierarten_species_max_bjorn}.\n\n- [[gc.tierarten.bearcub|Karhunpennut]] jalostuksesta\n- Mätä liha muuttaa karhun [[gc.tierarten.unbjorn|Kataluudeksi]]\n- [[gc.tierarten.bearsaddle|Karhun- ja Kataluuden satulat]] ahjolla\n\nPois päältä (oletus): karhut käyttäytyvät kuten Valheimissa, eikä satuloita voi valmistaa."
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "Näkit kesytettäviä",
+    "short": "Näkit syövät raakaa kalaa ja ne voi kesyttää 30 minuutissa, taluttaa ja jalostaa. Nyt {gc_tierarten_species_tame_neck}.",
+    "body": "Heitä raakaa kalaa näkin lähelle (enintään 10 m): niin kauan kuin se on nälkäinen ja kalaa on siellä, se ei pakene sinua eikä pelkää tulta, vaan menee syömään. Sen jälkeen se on taas arka, mutta kesytys jatkuu myös sen paetessa. Älä tule lähemmäs kuin 6 m, muuten se hyökkää ja kesytys tauolle. Ravittuna se kesyyntyy 30 minuutissa, [[gc.tiere.care|Eläinhoidolla]] nopeammin; kesynä se ei enää koskaan pakene. Kesyt näkit saavat [[gc.tierarten.young|poikasia]] (nuori näkki) ja ne voi taluttaa kuten minkä tahansa kesyn eläimen. Enimmäistaso {gc_tierarten_species_max_neck}. Pois päältä (oletus): kuten Valheimissa."
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "Peurat kesytettäviä",
+    "short": "Peurat syövät marjoja ja sieniä maasta ja ne voi kesyttää, taluttaa ja jalostaa. Nyt {gc_tierarten_species_tame_deer}.",
+    "body": "Ruoka: vadelmat, mustikat ja sienet. Peurat pakenevat sinua: laita ruoka maahan ja pidä etäisyyttä, niin ne syövät sen 10 m säteellä ja kesyyntyvät 30 minuutissa, [[gc.tiere.care|Eläinhoidolla]] nopeammin. Kesynä ne eivät enää pakene, etsivät nälkäisinä itse ruokaa ja saavat [[gc.tierarten.young|vasoja]]. Hyökätä ne eivät voi, ja hyökkäyskäskyt ne torjuvat. Enimmäistaso {gc_tierarten_species_max_deer}. Pois päältä (oletus): kuten Valheimissa."
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "Rusakot kesytettäviä",
+    "short": "Rusakot syövät Jotunintupsuja ja porkkanoita maasta ja ne voi kesyttää, taluttaa ja jalostaa. Nyt {gc_tierarten_species_tame_hare}.",
+    "body": "Ruoka: Jotunintupsut ja porkkanat, sekä kesytykseen että jalostukseen. Rusakot elävät [[valheim.biome.mistlands|Usvamailla]] ja pakenevat sinua: laita ruoka maahan ja pidä etäisyyttä, niin ne syövät sen 10 m säteellä ja kesyyntyvät, Jotunintupsuilla 30 minuutissa, porkkanoilla puolta hitaammin 60:ssä, [[gc.tiere.care|Eläinhoidolla]] nopeammin. Kesynä ne eivät enää pakene ja saavat [[gc.tierarten.young|jäniksenpoikasia]]; hyökätä ne eivät voi. Enimmäistaso {gc_tierarten_species_max_hare}. Pois päältä (oletus): kuten Valheimissa."
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "Hylkeet kesytettäviä",
+    "short": "Pohjolan hylkeet syövät raakaa kalaa maasta ja ne voi kesyttää, taluttaa ja jalostaa. Nyt {gc_tierarten_species_tame_seal}.",
+    "body": "Hylkeet elävät [[valheim.biome.deepnorth|Pohjolassa]] ja pakenevat sinua: laita kala maahan ja pidä etäisyyttä, niin ne syövät sen 10 m säteellä ja kesyyntyvät 30 minuutissa, [[gc.tiere.care|Eläinhoidolla]] nopeammin. Kesynä ne eivät enää pakene ja saavat [[gc.tierarten.young|hylkeenpoikasia]]; hyökätä ne eivät voi. Enimmäistaso {gc_tierarten_species_max_seal}. Pois päältä (oletus): kuten Valheimissa."
+  },
+  "gc.tierarten.bearcub": {
+    "title": "Karhunpentu",
+    "short": "Kesyjen karhujen poikanen: kolmasosa koosta, kolmasosa elämästä; 100 minuutin kuluttua se on karhu.",
+    "body": "Kesyt, ravitut karhut saavat poikasia kuten myskilisko, niin kauan kuin [[gc.tierarten.species_tame_bjorn|karhut ovat kesytettäviä]]. Pentu perii [[gc.tiere.breedlevel|jalostustasonsa]] kuten mikä tahansa eläin, sen voi taluttaa, ja niin kauan kuin [[gc.tierarten.species_young_fight|Poikaset taistelevat]] on päällä, se taistelee {gc_tierarten_species_young_damage} karhun vahingolla. Kun se kasvaa aikuiseksi, taso, nimi ja hihna säilyvät.",
+    "aliases": [
+      "karhunpentu",
+      "karhunpennut"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "Kataluus (Unbjørn)",
+    "short": "Jos karhu syö mätää lihaa, se kuolee siihen yleensä 30 minuutin kuluttua; vain muuten siitä tulee Kataluus, kesy tai villi.",
+    "body": "Tämä onnistuu vain, kun [[gc.tierarten.species_tame_bjorn|karhut ovat kesytettäviä]]. Mahdollisuudella {gc_tierarten_species_unbjorn_death} karhu ei selviä lihasta: se kuolee kuten taistelussa ja pudottaa saaliinsa. Muuten se muuttuu: taso, tähdet, nimi, hihna, paalu ja kesyyden tila säilyvät; karhunsatula putoaa pois, ja pelaajat 40 m säteellä saavat ilmoituksen. Jos lähellä ei ole ketään, karhu muuttuu heti, kun sen alue ladataan uudelleen. Kesy Kataluus hyökkää kaiken villin kimppuun itse, mutta ei koskaan pelaajien tai kesyjen eläinten. Kataluudet syövät kuten karhut hunajaa ja lihaa, niitä ei voi kesyttää eikä niillä ole poikasia; niiden enimmäistaso on {gc_tierarten_species_max_unbjorn}, ja niillä ratsastetaan [[gc.tierarten.bearsaddle|Kataluuden satulalla]].",
+    "aliases": [
+      "Unbjørn",
+      "Unbjorn"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "Karhunsatula",
+    "short": "Satulat kesyille karhuille ja Kataluuksille, valmistetaan ahjolla vain kun karhut ovat kesytettäviä; ratsastus kuin myskiliskolla.",
+    "body": "- Karhunsatula: 5 karhun taljaa, 10 pronssia\n- Kataluuden satula: 5 Kataluuden kylkiluuta, 5 karhun taljaa, 20 mustaametallia\n\nLaita satula kesylle karhulle tai Kataluudelle; sen jälkeen E ratsastaa eläimellä, vaikka katsoisit sen vartaloa satulan sijaan. Hihna kädessä E pysyy hihnalla. Jos satuloitu karhu muuttuu Kataluudeksi, satula putoaa pois. EpicLootin kanssa molemmat voi lumota kuten kaikki [[gc.tiere.saddle|satulat]].",
+    "aliases": [
+      "Karhunsatula",
+      "Kataluuden satula"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "Uusien lajien poikaset",
+    "short": "Kesyt peurat, rusakot, hylkeet ja näkit saavat poikasia: peuranvasa, jäniksenpoikanen, hylkeenpoikanen ja nuori näkki.",
+    "body": "Poikaset ovat puolet koosta, niillä on puolet elämästä, ja ne kasvavat eläimeksi 50 minuutissa, jäniksenpoikanen 25:ssä; kesyjä ne ovat kuten vanhempansa. Jalostetaan vain, kun laji on kesytettävä, ja [[gc.tiere.breedlevel|jalostustason]] ne perivät kuten mikä tahansa eläin. Taluttaa ne voi kuten kaikki [[gc.tiere.young|poikaset]].",
+    "aliases": [
+      "Peuranvasa",
+      "Jäniksenpoikanen",
+      "Hylkeenpoikanen",
+      "Nuori näkki"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "Kolme tähteä jalostuksesta",
+    "short": "Mahdollisuus kolmen tähden poikaseen, kun molemmilla vanhemmilla on kolme; nyt {gc_tierarten_species_star3}.",
+    "body": "Jos vanhemmalta puuttuu yksi tähti, mahdollisuus laskee viidesosaan; jos siltä puuttuu kaksi, viideskymmenesosaan. Lisää: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star4": {
+    "title": "Neljä tähteä jalostuksesta",
+    "short": "Mahdollisuus neljän tähden poikaseen, kun molemmilla vanhemmilla on neljä; nyt {gc_tierarten_species_star4}.",
+    "body": "Kaksi kolmen tähden vanhempaa saavat siitä kahdeskymmenesosan. Lisää: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star5": {
+    "title": "Viisi tähteä jalostuksesta",
+    "short": "Mahdollisuus viiden tähden poikaseen, kun molemmilla vanhemmilla on viisi; nyt {gc_tierarten_species_star5}.",
+    "body": "Kaksi neljän tähden vanhempaa saavat siitä kahdeskymmenesosan. Lisää: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "Kolme–viisi tähteä maailmassa",
+    "short": "Joka ilmestyy maailmaan kahdella tähdellä, sillä on kolme mahdollisuudella {gc_tierarten_species_wild_stars}.",
+    "body": "Koskee kaikkia eläimiä ja vihollisia pomoja lukuun ottamatta, kun ne ilmestyvät maailmaan (ei jalostuksessa). Kolmen tähden joukosta joka kymmenennellä on neljä, niistä joka kymmenennellä viisi. Valheim laskee tähtien mukaan: elämä kertaa tähdet plus yksi, vahinko plus 50 % tähteä kohti, saalis kertaa tähdet plus yksi; viiden tähden vihollisella on siis kuusinkertainen elämä, kolme ja puoli kertainen vahinko ja kuusinkertainen saalis. Lisää: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "Eläinhoito ja tähdet",
+    "short": "Eläinhoito 75 kertoo kaikki jalostuksen tähtimahdollisuudet {gc_tierarten_species_star_skill}-kertaisiksi.",
+    "body": "Eläinhoidosta 50 alkaen kaikki jalostuksen tähtimahdollisuudet kaksinkertaistuvat, arvosta 75 alkaen pätee tämä kerroin; mikään mahdollisuus ei nouse yli 100 %:n. Lasketaan kasvattaja eli se, jonka ruoan emo söi viimeksi. Lisää: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.peace": {
+    "title": "Rauha oman lajin kanssa",
+    "short": "Kesyt eläimet jättävät oman lajinsa villit rauhaan, kunnes ne hyökkäävät pelaajan tai kesyn eläimen kimppuun tai käsket hyökätä.",
+    "body": "Kesy eläin ei hyökkää oman lajinsa villien eläinten kimppuun itsestään, eivätkä villitkään koske siihen. Tämä pätee kaikkiin kesyihin eläimiin, myös susiin ja karhuihin; poikaset lasketaan lajinsa mukaan.\n\nJos villi eläin hyökkää pelaajan tai kesyn eläimen kimppuun, se on 30 sekunnin ajan vihollinen: lajinsa kesyt eläimet enintään 20 m päässä käyvät sen kimppuun. ”Hyökkää”-käskyllä [[gc.tiere.leash|hihnan]] tai [[gc.tiere.whistle|pillin]] kautta ne hyökkäävät milloin tahansa. Muiden lajien villit eläimet pysyvät vihollisina kuten Valheimissa.",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Luurangot ja harjoitusnuket",
+    "short": "Palvelimen sääntö: kutsutut luurangot hyökkäävät harjoitusnukkien kimppuun, kun lähellä ei ole vihollista.",
+    "body": "Tällä hetkellä {gc_tierarten_species_skeleton_dummy}. Kutsutut luurangot hyökkäävät enintään 15 m päässä olevien harjoitusnukkien kimppuun, kun lähellä ei ole vihollista; niiden osumat harjoittavat [[valheim.skill.bloodmagic|veritaikuuttasi]]. Vastapainoksi nukke osuu niihin kaksi kertaa kovemmin, eivätkä ne parannu 10 sekuntiin jokaisen nuken osuman jälkeen. Asetus on [[gc.serverrules|palvelimen sääntö]]."
+  }
+}

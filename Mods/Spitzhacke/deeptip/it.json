@@ -1,0 +1,19 @@
+{
+  "$locale": "it",
+  "gc.spitzhacke": {
+    "title": "Piccone come arma",
+    "short": "Il tasto centrale del mouse fa roteare qualsiasi piccone come una mazza; il clic sinistro continua a estrarre.",
+    "body": "Con il tasto centrale del mouse ogni piccone esegue l'attacco principale di una mazza di bronzo: stesso movimento, combo da tre colpi, portata e [[valheim.stat.stamina|resistenza]]. Il danno è quello del tuo piccone, {gc_spitzhacke_pickaxe_enemy} contro i nemici e {gc_spitzhacke_pickaxe_ore} contro minerale e roccia; il valore contro il minerale normalmente resta sotto il 100% in modo che il colpo da combattimento non sia un modo più rapido di estrarre. Il clic sinistro resta il normale colpo da estrazione.\n\nLa mod fa parte di GC Server ([[gc.kern.stufe|livello]] 4 “GC leggero”) e servono al server e a tutti i giocatori. Finché è attiva, conta con l'1% per boss per la modalità automatica della [[gc.kern.bossscale|progressione dei boss]].",
+    "aliases": [
+      "colpo di mazza"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Piccone: colpo di mazza",
+    "short": "Regola del server: colpo da combattimento del piccone sul tasto centrale. Disattivo: i picconi non hanno più un attacco secondario.",
+    "body": "Questa [[gc.serverrules|regola del server]] è {gc_spitzhacke_pickaxe}; come funziona il colpo è spiegato in [[gc.spitzhacke]]. Anche i valori li stabilisce il server, così tutti giocano con gli stessi numeri:\n\n- Danno contro i nemici: {gc_spitzhacke_pickaxe_enemy} del danno del piccone; l'ultimo colpo della combo conta doppio, come con una mazza\n- Danno contro minerale e roccia: {gc_spitzhacke_pickaxe_ore}, uguale per ogni colpo della combo"
+  }
+}

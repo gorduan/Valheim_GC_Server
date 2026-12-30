@@ -1,0 +1,24 @@
+{
+  "$locale": "sr",
+  "gc.palisaden": {
+    "title": "Velike palisade",
+    "short": "Velika palisada i kapija od jezgrenog drveta: duplo više i šire od Valheimovih originala, četiri puta izdržljivije.",
+    "body": "**Velika palisada od jezgrenog drveta** je Valheimova palisada duple visine i širine: široka 4 m, visoka skoro 7 m, 4000 trajnosti umesto 1000, za 12 umesto 4 jezgrenog drveta. **Velika kapija od jezgrenog drveta** je Valheimova drvena kapija duple veličine: jedno krilo široko skoro 3,4 m i visoko 6 m, 1600 trajnosti umesto 400, za 36 jezgrenog drveta. Kao u Valheimu, kapija je slabija od zida. Obe izgledaju kao originali, samo tamnije, a kočevi su duplo deblji.\n\nTu je i **polovina palisade od jezgrenog drveta** (upola niža i uža od velike, dakle Valheimove veličine, 2000 trajnosti, 6 jezgrenog drveta) i **kapija od jezgrenog drveta** (široka kao Valheimova drvena kapija, visoka kao polovina palisade, 800 trajnosti, 18 jezgrenog drveta), obe jednako tamne. Kapija od jezgrenog drveta sa polovinom palisade iznad nje visoka je kao veliki zid. Sva četiri imaju tačke spajanja na početku, sredini i kraju svake ivice, pa se dva polovična dela tačno uklapaju uz jedan veliki.\n\nGradiš ih čekićem kod [[valheim.station.workbench|radnog stola]], u istoj kategoriji kao originali. Mod je deo paketa GC Server ([[gc.kern.stufe|nivo]] 3 „Vanilla+“), a server i svi igrači ga moraju imati.",
+    "aliases": [
+      "velika palisada",
+      "palisada od jezgrenog drveta",
+      "kapija od jezgrenog drveta"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Velika palisada i velika kapija",
+    "short": "Pravilo servera: velika palisada i kapija mogu se graditi. Isključeno: ne mogu se graditi, sagrađeno ostaje.",
+    "body": "Ovo [[gc.serverrules|pravilo servera]] je podešeno na {gc_palisaden_enabled}. Kad je isključeno, obe [[gc.palisaden|velike palisade]] nestaju iz čekića; ono što već stoji ostaje i može se popravljati.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

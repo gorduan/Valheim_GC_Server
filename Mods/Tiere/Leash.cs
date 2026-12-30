@@ -115,6 +115,8 @@ internal static class Plugin
 	internal static ConfigEntry<float> CheckInterval = null!;
 	internal static ConfigEntry<int> DurabilityStep = null!;
 	internal static ConfigEntry<bool> PortalTravel = null!;
+	internal static ConfigEntry<bool> PortalCost = null!;
+	internal static ConfigEntry<string> PortalCosts = null!;
 	internal static ConfigEntry<float> ChaseDistance = null!;
 	internal static ConfigEntry<int> CommandMinLevel = null!;
 	internal static ConfigEntry<float> CommandCooldown = null!;
@@ -140,16 +142,18 @@ internal static class Plugin
 	// gleichen Schritten von 2,25 m, Mindestlänge gleichmäßig auf 0,1 m gerundet. Level bleibt die alte Nummer (gespeichert).
 	// Gorduan, 27.10.2026: „von der kleinsten Leine an min. ×1,25 pro Leine bei Haltbarkeit, Reichweite etc., aktuelle Werte
 	// niemals reduziert“: Höchstlänge auf Qualität 1 und 4 je für sich (×1,25 zur vorigen Leine, auf 0,25 m aufgerundet),
-	// Haltbarkeit Asksvin 6⅓ und Elch 8 statt 6 und 7 Stufen. Die Mindestlänge bleibt: Sie ist nur der Folgeabstand.
+	// Haltbarkeit Asksvin 6 (bis 30.12.2026 6⅓) und Elch 8 statt 6 und 7 Stufen. Die Mindestlänge bleibt: Sie ist nur der Folgeabstand.
+	// Gorduan, 30.12.2026: longest leash +100 %, shortest unchanged; the factor rises evenly with the rank (1, 1 1/6 … 2), rounded
+	// up to 0.25 m. The x1.25 rule still holds. MinLength (follow distance) stays.
 	internal static readonly Tier[] Tiers =
 	{
 		new() { Level = 2, Rank = 1, Material = "DeerHide", Amount = 5, Station = 1, MinLength = 2.0f, MaxLength = 5.0f, MaxLength4 = 6.5f, Durability = 1f, Color = new Color(0.72f, 0.54f, 0.34f) },
-		new() { Level = 3, Rank = 2, Material = "TrollHide", Amount = 4, Station = 2, MinLength = 3.2f, MaxLength = 7.25f, MaxLength4 = 8.75f, Durability = 2f, Color = new Color(0.40f, 0.50f, 0.62f) },
-		new() { Level = 5, Rank = 3, Material = "WolfPelt", Amount = 4, Bar = "Iron", BarAmount = 2, Station = 3, MinLength = 4.5f, MaxLength = 9.5f, MaxLength4 = 11.0f, Durability = 3f, Color = new Color(0.86f, 0.86f, 0.90f) },
-		new() { Level = 6, Rank = 4, Material = "LoxPelt", Amount = 3, Bar = "BlackMetal", BarAmount = 2, Station = 3, MinLength = 5.7f, MaxLength = 12.0f, MaxLength4 = 13.75f, Durability = 4f, Color = new Color(0.64f, 0.50f, 0.32f) },
-		new() { Level = 7, Rank = 5, Material = "ScaleHide", Amount = 4, Bar = "BlackMetal", BarAmount = 2, Station = 4, MinLength = 6.9f, MaxLength = 15.0f, MaxLength4 = 17.25f, Durability = 5f, Color = new Color(0.45f, 0.64f, 0.56f) },
-		new() { Level = 8, Rank = 6, Material = "AskHide", Amount = 4, Bar = "FlametalNew", BarAmount = 2, Station = 4, MinLength = 8.2f, MaxLength = 18.75f, MaxLength4 = 21.75f, Durability = 19f / 3f, Color = new Color(0.66f, 0.30f, 0.24f) },
-		new() { Level = 10, Rank = 7, Material = "MooseHide", Amount = 4, Bar = "Gold", BarAmount = 2, Station = 4, MinLength = 9.4f, MaxLength = 23.5f, MaxLength4 = 27.25f, Durability = 8f, Color = new Color(0.50f, 0.38f, 0.26f) },
+		new() { Level = 3, Rank = 2, Material = "TrollHide", Amount = 4, Station = 2, MinLength = 3.2f, MaxLength = 8.5f, MaxLength4 = 10.25f, Durability = 2f, Color = new Color(0.40f, 0.50f, 0.62f) },
+		new() { Level = 5, Rank = 3, Material = "WolfPelt", Amount = 4, Bar = "Iron", BarAmount = 2, Station = 3, MinLength = 4.5f, MaxLength = 12.75f, MaxLength4 = 14.75f, Durability = 3f, Color = new Color(0.86f, 0.86f, 0.90f) },
+		new() { Level = 6, Rank = 4, Material = "LoxPelt", Amount = 3, Bar = "BlackMetal", BarAmount = 2, Station = 3, MinLength = 5.7f, MaxLength = 18.0f, MaxLength4 = 20.75f, Durability = 4f, Color = new Color(0.64f, 0.50f, 0.32f) },
+		new() { Level = 7, Rank = 5, Material = "ScaleHide", Amount = 4, Bar = "BlackMetal", BarAmount = 2, Station = 4, MinLength = 6.9f, MaxLength = 25.0f, MaxLength4 = 28.75f, Durability = 5f, Color = new Color(0.45f, 0.64f, 0.56f) },
+		new() { Level = 8, Rank = 6, Material = "AskHide", Amount = 4, Bar = "FlametalNew", BarAmount = 2, Station = 4, MinLength = 8.2f, MaxLength = 34.5f, MaxLength4 = 40.0f, Durability = 6f, Color = new Color(0.66f, 0.30f, 0.24f) },
+		new() { Level = 10, Rank = 7, Material = "MooseHide", Amount = 4, Bar = "Gold", BarAmount = 2, Station = 4, MinLength = 9.4f, MaxLength = 47.0f, MaxLength4 = 54.5f, Durability = 8f, Color = new Color(0.50f, 0.38f, 0.26f) },
 	};
 
 	/// <summary>
@@ -281,7 +285,7 @@ internal static class Plugin
 	/// </summary>
 	internal static float SlipFrom(float maxLength) => DragFrom(maxLength) + SlipDistance.Value;
 
-	/// <summary>Größte Höchstlänge einer gewöhnlichen Leine (Elch-Leine, Qualität 4: 27,25 m), für Prüf-Umkreise.</summary>
+	/// <summary>Größte Höchstlänge einer gewöhnlichen Leine (Elch-Leine, Qualität 4: 54,5 m), für Prüf-Umkreise.</summary>
 	internal static readonly float LongestMaxLength = Tiers.Max(t => t.MaxLength4);
 
 	/// <summary>Im Tier: Mindest- und Höchstlänge der Leine, an der es hängt (aktiv oder angebunden), damit alle Spieler und der Besitzer sie kennen.</summary>
@@ -302,6 +306,8 @@ internal static class Plugin
 		// gilt, wo „DurabilityPerTier = 10“ schon in der Config steht
 		DurabilityStep = Gc.BindSynced(Config, section, "DurabilityPerLeashTier", 30, "Haltbarkeit pro Leinenstufe: Hirschleder 30, Trollleder 60, Wolfspelz 90 … Asksvin-Haut 190, Elchhaut 240 (Gorduan, 19.10.2026: eine Leine je Biom; 27.10.2026: je Leine mindestens ×1,25). Löst DurabilityPerTier ab.", new AcceptableValueRange<int>(1, 100));
 		PortalTravel = Gc.BindSynced(Config, section, "PortalTravel", true, "Angeleinte Tiere kommen bei Teleports mit: durch Portale und in Dungeons (hinein und hinaus).");
+		PortalCost = Gc.BindSynced(Config, section, "PortalCost", true, "Angeleinte Tiere durch ein Portal mitzunehmen kostet Ressourcen nach ihrer Heimat; das Portal fragt vorher. Dungeon-Eingänge, Jungtiere und Tiere im Seelenstein sind frei.");
+		PortalCosts = Gc.BindSynced(Config, section, "PortalCosts", PortalToll.DefaultCosts, "Portalkosten je Tier: Prefab=Item:Menge, durch Komma getrennt. Tiere, die hier nicht stehen, sind frei.");
 		ChaseDistance = Gc.BindSynced(Config, section, "ChaseDistance", 20f, "Angeleinte Tiere kämpfen, bis der Gegner tot oder weiter als so viele Meter von ihnen weg ist; dann folgen sie wieder dem Spieler.", new AcceptableValueRange<float>(5f, 60f));
 		CommandMinLevel = Gc.BindSynced(Config, section, "CommandMinLevel", 10, "Befehle mit der Leine in der Hand (Linksklick hinschicken, Rechtsklick angreifen) nimmt ein Tier erst ab dieser Stufe an (Stufe gezüchteter Tiere, Tierpflege; gezähmte Tiere haben Stufe 0). Gilt nur, wenn die Tierpflege an ist.", new AcceptableValueRange<int>(0, 150));
 		CommandCooldown = Gc.BindSynced(Config, section, "CommandCooldown", 60f, "Pause in Sekunden nach einem Befehl, je Tier. Sie wird um den Durchschnitt aus Tier-Stufe und halber Tierpflege-Stufe des Spielers in Prozent kürzer (Gorduan, 19.10.2026: Tierpflege zählt halb; 20 und 20: 15 % kürzer; ab 100 %: keine Pause).", new AcceptableValueRange<float>(0f, 600f));
@@ -873,6 +879,7 @@ internal sealed class Link
 {
 	public Player Holder = null!;
 	public string ItemId = "";
+	public long Owner; // owner of the animal while on this leash (Owners)
 	public ItemDrop.ItemData Item = null!;
 	public Tameable Tame = null!;
 	public Character Animal = null!;
@@ -1126,6 +1133,11 @@ internal static class Links
 			return;
 		}
 		ZNetView view = tame.m_nview;
+		if (!Owners.MayUse(player, view.GetZDO()))
+		{
+			player.Message(MessageHud.MessageType.Center, Owners.Refusal(view.GetZDO()));
+			return; // gehört jemand anderem (Gorduan, 30.12.2026)
+		}
 		if (Posts.IsTied(view.GetZDO()))
 		{
 			Posts.Take(player, tame); // angebunden: mit der Leine vom Pfosten an die eigene Hand nehmen
@@ -1415,6 +1427,18 @@ internal static class Links
 		{
 			Detach(link, "gcls_taken", false); // jemand anderes hat das Tier angeleint: nicht um den Besitz streiten
 			return;
+		}
+		long owner = Owners.OwnerOf(link.View.GetZDO());
+		if (owner != link.Owner)
+		{
+			// only on a change of owner: right after login the own guild may not be known yet
+			bool first = link.Owner == 0L;
+			link.Owner = owner;
+			if (!first && !Owners.MayUse(link.Holder, link.View.GetZDO()))
+			{
+				Detach(link, "gcls_detached"); // the animal has gone over to somebody else
+				return;
+			}
 		}
 		long rider = link.View.GetZDO().GetLong(ZDOVars.s_user);
 		bool ridden = rider != 0L && Plugin.FindPlayer(rider) != null; // direkt aus dem ZDO, HaveRider() ist vom letzten Physikschritt
@@ -2617,6 +2641,11 @@ internal static class Posts
 		if (Requested.TryGetValue(knot.Id, out float since) && Time.time - since < 5f)
 		{
 			return false; // Anfrage läuft schon
+		}
+		if (AnimalFor(knot.Id) is Tameable tied && tied.m_nview != null && tied.m_nview.IsValid() && !Owners.MayUse(player, tied.m_nview.GetZDO()))
+		{
+			player.Message(MessageHud.MessageType.Center, Owners.Refusal(tied.m_nview.GetZDO()));
+			return false; // gehört jemand anderem (Gorduan, 30.12.2026)
 		}
 		int pending = Requested.Values.Count(t => Time.time - t < 5f);
 		if (LeashBar.FreePlaces(player) <= pending) // Leinenleiste und eine Leine in der Schnellleiste (Gorduan, 24.10.2026)
@@ -3948,6 +3977,11 @@ internal static class InteractPatch
 			__result = false;
 			return false;
 		}
+		if (!hold && alt && user != null && user == Player.m_localPlayer && Care.InfoKeyHeld() && Owners.Gift((Player)user, __instance))
+		{
+			__result = false; // Alt + Umschalt + E: verschenken (Gorduan, 30.12.2026)
+			return false;
+		}
 		if (!hold && user != null && user == Player.m_localPlayer && Care.InfoKeyHeld() && Care.ShowInfo((Player)user, __instance))
 		{
 			__result = false; // Alt + E: nur die Boni anzeigen, nicht streicheln (auch keine Erfahrung, keine Animation)
@@ -4030,7 +4064,7 @@ internal static class HoverPatch
 			__result = __instance.GetHoverName() + "\n" + GcLoc.Get("gcls_illusion_hover"); // nichts zu tun an einem Trugbild
 			return;
 		}
-		__result = Care.WithLevel(__instance, __result);
+		__result = Care.WithLevel(__instance, __result) + Owners.Hover(__instance);
 		if (!Plugin.On)
 		{
 			return;

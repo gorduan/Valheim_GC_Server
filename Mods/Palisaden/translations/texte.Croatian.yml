@@ -1,0 +1,12 @@
+# texte.Croatian.yml - Croatian. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+gck_mod_palisaden: "Velike palisade"
+gcpa_wall: "Veliki zid od balvana od srčike drva"
+gcpa_wall_desc: "Dvostruko viši i širi od zida od balvana i četiri puta izdržljiviji."
+gcpa_gate: "Velika vrata od srčike drva"
+gcpa_gate_desc: "Dvostruko viša i šira od drvenih vrata i četiri puta izdržljivija. Sama ili kao par."
+gcpa_t_enabled_name: "Zidovi od balvana i vrata od srčike drva"
+gcpa_t_enabled_desc: "Veliki zid od balvana od srčike drva (12 komada srčike drva, 4000 izdržljivosti, 4 m širine, gotovo 7 m visine), velika vrata od srčike drva (36 komada srčike drva, 1600), pola zida od balvana od srčike drva (6 komada srčike drva, 2000) i vrata od srčike drva (18 komada srčike drva, 800) mogu se graditi čekićem na radnom stolu. Isključeno: više se ne mogu graditi, izgrađeni dijelovi ostaju."
+gcpa_wall_half: "Pola zida od balvana od srčike drva"
+gcpa_wall_half_desc: "Upola viši i širi od velikog zida od balvana, jednako taman. Stane povrh vrata od srčike drva."
+gcpa_gate_dark: "Vrata od srčike drva"
+gcpa_gate_dark_desc: "Široka kao drvena vrata, visoka kao pola zida od balvana. S pola zida od balvana povrh visoka kao veliki zid."

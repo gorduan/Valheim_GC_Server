@@ -1,0 +1,16 @@
+{
+  "$locale": "zh-tw",
+  "gc.parade": {
+    "title": "反彈招架",
+    "short": "完美招架會把箭矢、弩箭以及石頭等實心拋射物擲回給發射者。",
+    "body": "如果你[[valheim.combat.parry|招架]]一個拋射物，而且[[valheim.combat.block|格擋]]成功，就會有一個新的拋射物從你這裡飛向發射者當時所在的位置。它不會追蹤：閃避的人不會被擊中。箭矢與弩箭會飛回去，火焰、劇毒與冰霜箭矢也一樣（可調整），只造成物理傷害的實心拋射物，例如石頭與巨石也是；火球與其他魔法則絕不會。\n\n此模組屬於 GC Server（[[gc.kern.stufe|等級]] 4「GC 輕量」），伺服器與所有玩家都需要它。運作期間，它會在 [[gc.kern.bossscale|Boss 進程]]的自動模式中以每名 Boss 2 % 計算。",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "招架會把拋射物擲回",
+    "short": "伺服器規則：完美招架會把拋射物擲回。關閉：招架的作用與 Valheim 相同。",
+    "body": "這項[[gc.serverrules|伺服器規則]]目前為 {gc_parade_deflect}；擲回的運作方式請見[[gc.parade]]。下方的數值同樣由伺服器決定：\n\n- 箭矢與弩箭也包括：{gc_parade_deflect_arrows}。開啟時，它們一律會飛回去，包括火焰、劇毒與冰霜箭矢；關閉時，它們和其他拋射物一樣處理。\n- 對拋射物原始傷害的倍率：{gc_parade_deflect_damage}"
+  }
+}

@@ -1,0 +1,12 @@
+# texte.Latvian.yml - Latvian. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+gck_mod_palisaden: "Lieli mietu žogi"
+gcpa_wall: "Liels baļķkoka mietu žogs"
+gcpa_wall_desc: "Divreiz tik augsts un plats kā mietu žogs un četrreiz izturīgāks."
+gcpa_gate: "Lieli baļķkoka vārti"
+gcpa_gate_desc: "Divreiz tik augsti un plati kā koka vārti un četrreiz izturīgāki. Atsevišķi vai pārī."
+gcpa_t_enabled_name: "Baļķkoka mietu žogi un vārti"
+gcpa_t_enabled_desc: "Liels baļķkoka mietu žogs (12 baļķkoka, 4000 izturības, 4 m plats, gandrīz 7 m augsts), lieli baļķkoka vārti (36 baļķkoka, 1600), baļķkoka pusmietu žogs (6 baļķkoka, 2000) un baļķkoka vārti (18 baļķkoka, 800) ir būvējami ar āmuru pie darba galda. Atslēgts: vairs nav būvējami, uzbūvētais paliek."
+gcpa_wall_half: "Baļķkoka pusmietu žogs"
+gcpa_wall_half_desc: "Uz pusi zemāks un šaurāks par lielo mietu žogu, tikpat tumšs. Der virs baļķkoka vārtiem."
+gcpa_gate_dark: "Baļķkoka vārti"
+gcpa_gate_dark_desc: "Tikpat plati kā koka vārti, tikpat augsti kā pusmietu žogs. Ar pusmietu žogu virsū tikpat augsti kā lielā siena."

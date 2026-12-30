@@ -1,0 +1,22 @@
+{
+  "$locale": "sr",
+  "gc.portalnamen": {
+    "title": "Imena portala",
+    "short": "Pri preimenovanju portala pored njega se pojavljuje lista sačuvanih imena; klik preimenuje portal.",
+    "body": "Kad otvoriš dijalog za preimenovanje portala, na desnoj ivici ekrana pojavi se lista: gore tvoja sopstvena imena, ispod nje lista servera ako server ima mod. Klik na ime odmah preimenuje portal, „+ Sačuvaj ime iz polja“ preuzima ime koje si ukucao, a „×“ briše stavku. Pošto su portali sa istom oznakom međusobno povezani, na ovaj način uvek tačno pogodiš ime.\n\nTvoja lista ostaje samo na tvom računaru; lista servera je ista za sve, a [[gc.serverrules|pravilo servera]] određuje ko je sme menjati. Mod je deo paketa GC Server ([[gc.kern.stufe|nivo]] 1 „Veoma vanilla“).",
+    "aliases": [
+      "imena portala"
+    ],
+    "see": [
+      "gc.portalnamen.portalnames"
+    ]
+  },
+  "gc.portalnamen.portalnames": {
+    "title": "Uključivanje i isključivanje imena portala",
+    "short": "Dva prekidača: tvoja lista imena pri preimenovanju i zajednička lista servera.",
+    "body": "„Lista imena portala“ važi samo za tebe i prikazuje listu pored dijaloga. Kad je „Klik odmah preimenuje“ isključeno (trenutno {gc_portalnamen_portalnames_click}), klik samo upisuje ime u polje za unos; tvoja imena su u `BepInEx/config/gorduan.gc_client.portalnames.txt`.\n\n„Lista imena portala na serveru“ je [[gc.serverrules|pravilo servera]]: daje svim igračima istu listu do 200 imena, sačuvanu na serveru po svetu. Ispod nje stoji ko je sme menjati, samo admini ili svi; videti i koristiti je mogu uvek svi.",
+    "see": [
+      "gc.portalnamen"
+    ]
+  }
+}

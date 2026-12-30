@@ -1,0 +1,66 @@
+{
+  "$locale": "nl",
+  "gc.seelenstein": {
+    "title": "Zielensteen",
+    "short": "Neemt een getemd dier op en roept het op waar je naartoe kijkt; hoort voor altijd bij dat dier.",
+    "body": "Je maakt de zielensteen bij de [[valheim.station.magetable|Galdr-tafel]]: van Zwarte kern en Geraffineerde eitr uit de [[valheim.biome.mistlands|Mistlanden]] en één baasitem uit elk biome daarvoor (Hard gewei, Moerassleutel, Vorkbeen, Drakentraan, Gescheurde geest). In je hand vangt een linksklik een [[valheim.tame.taming|getemd]] dier tot {gc_seelenstein_capturerange} ver; vanaf dan [[gc.seelenstein.binding|hoort de steen voor altijd bij dat dier]].\n\nMet het dier in de steen roept een linksklik het op waar je naartoe kijkt, tot {gc_seelenstein_summonrange} ver. Kijk je naar een vijand, dan verschijnt het naast hem en valt het hem meteen aan, anders volgt het je. Een linksklik op het dier of de rechtermuisknop (tot {gc_seelenstein_recallrange}) roept het terug. In de steen staat zijn tijd stil: het verhongert niet, groeit niet en blijft drachtig zoals het was. Met een dier erin mag de steen door portalen.\n\nSterft het dier, dan [[gc.seelenstein.return|keert zijn ziel terug in de steen]]. De mod maakt deel uit van GC Server, en de server en alle spelers hebben hem nodig.",
+    "aliases": [
+      "Zielensteen",
+      "Zielenstenen"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Gebonden aan één dier",
+    "short": "Een zielensteen neemt alleen het dier dat hij als eerste opnam, en een dier hoort maar bij één steen.",
+    "body": "Het eerste dier dat een lege [[gc.seelenstein|zielensteen]] opneemt, bindt hem voorgoed: daarna neemt hij alleen nog dat dier, en het dier kan met geen andere steen worden gevangen. Wilde dieren, dieren waar iemand op rijdt en dieren binnen andermans verzegeling kunnen niet worden gevangen. In de steen blijft alles van het dier bewaard: level, sterren, grootte, naam, zadel en de waarden uit fokken en ervaring; een lijn gaat los.\n\nSteen en dier delen hun lot: wordt de steen vernietigd of geofferd, dan sterft het dier, waar het ook is. Slacht je het dier met het slagersmes, dan verbrokkelt de steen. Elke andere dood stuurt [[gc.seelenstein.return|de ziel terug in de steen]]."
+  },
+  "gc.seelenstein.return": {
+    "title": "Terugkeer van de ziel",
+    "short": "Sterft het dier van een zielensteen, dan keert de ziel terug en rust 10, 8, 6 of 5 minuten, naar gelang het niveau van de steen.",
+    "body": "Als een opgeroepen dier sterft, laat het geen buit en geen zadel vallen: de ziel keert terug in de [[gc.seelenstein|zielensteen]], ook als die in een kist ligt. Daar rust ze, in een steen van [[valheim.item.quality|niveau]] 1 {gc_seelenstein_rest1}, niveau 2 {gc_seelenstein_rest2}, niveau 3 {gc_seelenstein_rest3} en niveau 4 {gc_seelenstein_rest4} wereldtijd. De betovering voor een kortere zielenrust verkort dit met tot 80%, maar nooit onder 60 seconden. Daarna roept de steen het dier weer op met volle gezondheid, zoals het was bij de laatste oproep; wat het sindsdien heeft geleerd, is verloren. Je upgradet de steen aan de Galdr-tafel met een Runentafel (niveau 2) en Onvergankelijke kaarsen (niveau 3 en 4)."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Zielensteen",
+    "short": "Serverregel: zielenstenen kunnen worden gemaakt en gebruikt.",
+    "body": "Deze [[gc.serverrules|serverregel]] staat op {gc_seelenstein_enabled}. Staat hij uit, dan kun je [[gc.seelenstein|zielenstenen]] niet maken en niet gebruiken; dieren blijven in hun stenen, opgeroepen dieren blijven waar ze zijn."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Rusttijd niveau 1",
+    "short": "Serverregel: zo lang rust de ziel na de dood in een steen van niveau 1.",
+    "body": "Nu {gc_seelenstein_rest1}. Zo lang [[gc.seelenstein.return|rust de ziel]] van een gestorven dier in een [[gc.seelenstein|zielensteen]] van niveau 1 voordat het weer kan worden opgeroepen. De instelling is een [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Rusttijd niveau 2",
+    "short": "Serverregel: rusttijd na de dood in een steen van niveau 2 (Runentafel).",
+    "body": "Nu {gc_seelenstein_rest2}. Zo lang [[gc.seelenstein.return|rust de ziel]] in een [[gc.seelenstein|zielensteen]] van niveau 2, geüpgraded bij de Galdr-tafel met de Runentafel. De instelling is een [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Rusttijd niveau 3",
+    "short": "Serverregel: rusttijd na de dood in een steen van niveau 3 (Onvergankelijke kaarsen).",
+    "body": "Nu {gc_seelenstein_rest3}. Zo lang [[gc.seelenstein.return|rust de ziel]] in een [[gc.seelenstein|zielensteen]] van niveau 3, geüpgraded bij de Galdr-tafel met de Onvergankelijke kaarsen. De instelling is een [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Vangbereik",
+    "short": "Serverregel: zo ver mag een dier weg zijn om het met een linksklik te vangen of terug te roepen.",
+    "body": "Nu {gc_seelenstein_capturerange}. Tot deze afstand vangt een linksklik met de [[gc.seelenstein|zielensteen]] het dier waar je naar kijkt, of roept hij zijn dier terug. De instelling is een [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Oproepbereik",
+    "short": "Serverregel: zo ver roept de zielensteen een dier op naar waar je kijkt.",
+    "body": "Nu {gc_seelenstein_summonrange}. Tot deze afstand verschijnt het dier uit de [[gc.seelenstein|zielensteen]] waar je naartoe kijkt; opgeroepen bij een vijand valt het die meteen aan. De instelling is een [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Terugroepbereik",
+    "short": "Serverregel: van zo ver roept de rechtermuisknop het dier van de zielensteen terug.",
+    "body": "Nu {gc_seelenstein_recallrange}. Tot deze afstand roept de rechtermuisknop het dier van de [[gc.seelenstein|zielensteen]] terug, ook zonder dat je ernaar kijkt. De instelling is een [[gc.serverrules|serverregel]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "Rusttijd niveau 4",
+    "short": "Serverregel: rusttijd na de dood in een steen van niveau 4.",
+    "body": "Nu {gc_seelenstein_rest4}. Zo lang [[gc.seelenstein.return|rust de ziel]] in een [[gc.seelenstein|zielensteen]] van niveau 4, met betovering nooit onder 60 seconden. De instelling is een [[gc.serverrules|serverregel]]."
+  }
+}

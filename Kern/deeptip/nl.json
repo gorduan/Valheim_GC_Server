@@ -1,0 +1,109 @@
+{
+  "$locale": "nl",
+  "gc.about": {
+    "title": "GC-mods",
+    "short": "De mods van de Gorduan Community: drie pakketten, elke functie een eigen mod, alles in te stellen in het GC Option-menu.",
+    "body": "De GC-mods zijn de Valheim-mods van de Gorduan Community. Ze komen in drie pakketten: **GC Server**, **GC Client** en **ValheimPlusPlus**. Elke functie daarin is een kleine mod op zich met een [[gc.kern.stufe|level]] van Heel vanilla tot GC; elke mod kan afzonderlijk [[gc.modswitch|worden uitgeschakeld]], en ze hebben allemaal de [[gc.kern]] nodig.\n\nAlles wordt ingesteld in het menu [[gc.option]]. De mods zijn gratis en vallen onder de MIT-licentie: iedereen mag ze gebruiken, wijzigen en opnieuw uploaden.",
+    "aliases": [
+      "GC-mods",
+      "GC-mod",
+      "Gorduan Community"
+    ],
+    "see": [
+      "gc.option",
+      "gc.kern"
+    ]
+  },
+  "gc.option": {
+    "title": "GC Option",
+    "short": "Het gedeelde instellingenmenu van alle GC-mods, met een knop in het pauzemenu en in het hoofdmenu.",
+    "body": "De knop “GC Option” vind je in het pauzemenu en in het hoofdmenu direct onder “Instellingen”; als je wilt, opent ook een [[gc.kern.menukey|eigen toets]] het menu. Het tabblad **Instellingen** toont de GC-mods gesorteerd op [[gc.kern.stufe|level]], gevolgd door de instellingen van alle andere mods, en het zoekveld filtert op naam, beschrijving en mod. In de tabbladen **Mods** en **Profielen** [[gc.modswitch|schakel je mods uit]].\n\nZonder vinkje bij “Serverregels tonen” zie je alleen je eigen instellingen; met vinkje zie je ook de [[gc.serverrules|serverregels]]. Wijzigingen gelden direct, sommige mods nemen ze pas na een herstart over; alle waarden staan ook in `BepInEx/config`.",
+    "aliases": [
+      "GC Option"
+    ],
+    "see": [
+      "gc.serverrules",
+      "gc.modswitch"
+    ]
+  },
+  "gc.serverrules": {
+    "title": "Serverregels",
+    "short": "Instellingen die de server voor iedereen bepaalt: altijd geldt zijn waarde, en alleen admins mogen ze wijzigen.",
+    "body": "Een serverregel is voor alle spelers gelijk. De server stuurt zijn waarde naar iedereen die verbinding maakt, en zolang je daar speelt, vervangt die de waarde uit je eigen config. In het menu [[gc.option]] verschijnen serverregels pas met het vinkje bij “Serverregels tonen”; in een wereld mag alleen een admin van de server ze wijzigen, en alleen als de server de mod heeft.\n\nIn een wereld die je zelf host, mag je ze wijzigen. In het hoofdmenu wijzig je je eigen config, die geldt zodra je zelf een wereld host.",
+    "aliases": [
+      "Serverregels",
+      "Serverregel"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.modswitch": {
+    "title": "Mods uitschakelen",
+    "short": "Elke mod kan afzonderlijk worden uitgeschakeld: op het tabblad “Mods” van GC Option, op een server via het bestand aus.txt.",
+    "body": "Op het tabblad **Mods** van het menu [[gc.option]] heeft elke geïnstalleerde mod een vinkje; haal je dat weg, dan wordt hij na de volgende herstart via r2modman niet meer geladen. Mods die een uitgeschakelde mod nodig hebben, gaan mee uit, en wat het menu zelf nodig heeft, zoals de [[gc.kern]], blijft altijd aan.\n\nDe lijst staat in `BepInEx/config/GC_Kern/aus.txt`, één GUID per regel; op een server voer je de mods daar met de hand in. Het schakelen heeft de voorlader GC_ModSchalter in `BepInEx/patchers` nodig; zonder die zijn de vinkjes vergrendeld. Onder **Profielen** onthoud je welke mods uit staan en laad je zulke samenstellingen later weer.",
+    "aliases": [
+      "Modprofiel",
+      "Modprofielen"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.kern": {
+    "title": "GC-kern",
+    "short": "De gemeenschappelijke basis van alle GC-mods: het GC Option-menu, teksten, het level van de server en de modcontrole.",
+    "body": "De GC-kern (GC_Kern) zit bij elk pakket, en elke [[gc.about|GC-mod]] heeft hem nodig; hij zelf heeft Jötunn en [[deeptip.about|DeepTip]] nodig. Hij levert het menu [[gc.option]], de teksten van alle GC-mods in het Duits en Engels en het [[gc.modswitch|uitschakelen van afzonderlijke mods]], en hij meldt de uitleg van elke mod aan bij DeepTip.\n\nZijn eigen instellingen zijn het [[gc.kern.stufe|level voor speler-mods]], de [[gc.kern.bossscale|baasvoortgang]], de [[gc.kern.modcheck|modcontrole]] en de [[gc.kern.menukey|toets voor GC Option]]. Je vindt ze in het gedeelte “GC-kern” onder de levels.",
+    "aliases": [
+      "GC-kern",
+      "GC_Kern"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.kern.stufe": {
+    "title": "Level",
+    "short": "Elke GC-mod heeft een level van 1 Heel vanilla tot 5 GC; de server bepaalt tot welk level speler-mods werken.",
+    "body": "De levels heten 1 **Heel vanilla**, 2 **Vanilla**, 3 **Vanilla+**, 4 **GC licht** en 5 **GC**; ze geven aan hoe ver een mod van het normale spel afwijkt, en bepalen de volgorde in het menu [[gc.option]].\n\nGC-mods die bij de speler draaien, schakelen zich op een server uit als hun level boven de grens ervan ligt; in hun regel staat dan “Uit op deze server”. De grens “Level voor speler-mods” is een [[gc.serverrules|serverregel]], ingesteld is {gc_kern_stufe}; 0 betekent automatisch, dus het hoogste level van de GC-mods op de server. Level 1 werkt altijd, net als elke mod met een serverdeel die de server zelf heeft, en een server zonder [[gc.kern|GC-kern]] stelt geen grens in. De regel in het menu toont welk level op dit moment geldt.",
+    "aliases": [
+      "Level voor speler-mods",
+      "Heel vanilla",
+      "GC licht"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.bossscale": {
+    "title": "Baasvoortgang",
+    "short": "Vijanden worden sterker met elke verslagen hoofdbaas; hoeveel hangt af van de actieve mods of van een vaste waarde.",
+    "body": "Voor elk van de acht hoofdbazen van Eikthyr tot Kall Fimbulbringer die je hebt verslagen, worden vijanden en bazen met een percentage sterker, bij elkaar opgeteld: ze slaan jou en je getemde dieren harder en krijgen minder schade, alsof ze meer gezondheid hadden. Je eigen voortgang telt, met World Advancement Progression of Guilds_Progress de stand daarvan, anders die van de wereld; dit geldt in je eigen wereld en op servers met de [[gc.kern|GC-kern]].\n\nDe automatiek is {gc_kern_bossscale}: hij neemt de hoogste compensatie van de actieve GC-mods, met EpicLoot minstens 10 %, zonder verlichtende mods 0 % zoals in Valheim. Staat hij uit, dan geldt een vaste waarde, nu {gc_kern_bossscale_percent} per baas; zolang hij aan staat, blijft die waarde vergrendeld. Beide zijn een [[gc.serverrules|serverregel]], en de regel in het menu toont wat op dit moment geldt.",
+    "aliases": [
+      "Baasvoortgang"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.modcheck": {
+    "title": "Modcontrole",
+    "short": "Vergelijkt bij het verbinden je mods met die van de server en toont wat je mist of wat afwijkt.",
+    "body": "Een server met de [[gc.kern|GC-kern]] stuurt bij het verbinden zijn modlijst. Mislukt de verbinding, dan toont het hoofdmenu een venster met de mods die je mist, die een andere versie hebben en die alleen bij jou draaien (meestal onschuldig); een knop kopieert de lijst, bijvoorbeeld voor Discord. Mis je na het binnenkomen mods van de server, dan verschijnt het venster één keer per sessie, en in het spel opent het consolecommando `modcheck` het.\n\nBeide weergaven kunnen afzonderlijk worden uitgeschakeld; de controle geldt alleen voor jou en is nu {gc_kern_modcheck}. Heeft de server hem uitgeschakeld, dan is er geen venster.",
+    "aliases": [
+      "Modcontrole",
+      "Modvergelijking"
+    ],
+    "see": [
+      "gc.modswitch"
+    ]
+  },
+  "gc.kern.menukey": {
+    "title": "Toets voor GC Option",
+    "short": "Een eigen toets opent en sluit het GC Option-menu; zonder toewijzing kan het alleen via de knop.",
+    "body": "Om hem toe te wijzen klik je in het menu [[gc.option]] op de waarde en druk je op de gewenste toets, ook samen met Shift, Ctrl of Alt, of op een van de muisknoppen 3 tot 7; rechtermuisklik wist de toewijzing, Esc annuleert. De toets werkt in het hoofdmenu en in het spel, maar niet in de chat, de console of andere tekstvelden. In singleplayer pauzeert het spel zolang het menu open is. De toewijzing geldt alleen voor jou.",
+    "aliases": [
+      "Toets voor GC Option"
+    ]
+  }
+}

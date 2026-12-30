@@ -31,12 +31,12 @@
   "gc.tierarten.stars": {
     "title": "Sterne bei der Geburt",
     "short": "Junge erben bis zu zwei Sterne der Mutter; drei bis fünf Sterne gibt es nur mit viel Glück und starken Eltern.",
-    "body": "Valheim gibt dem Jungen die Sterne der Mutter, sicher vererbt werden aber höchstens zwei. Hat die Mutter keinen, bekommt das Junge mit {gc_tierarten_species_star1} Chance einen; hat sie einen, mit {gc_tierarten_species_star2} Chance zwei.\n\n**Drei bis fünf Sterne** sind sehr selten, und dafür zählen beide Eltern: die Mutter und der Partner mit den meisten Sternen, der beim Trächtigwerden in der Nähe war. Haben beide drei Sterne, kommt ein Junges mit {gc_tierarten_species_star3} Chance mit drei Sternen zur Welt; sonst mit zwei. Jedes Elternteil mit einem Stern weniger nimmt die Chance mal 0,22, mit zwei weniger mal 0,02: Zwei Eltern mit zwei Sternen haben 0,25 %, drei und zwei Sterne 1,1 %, drei und ein Stern nur 0,1 %. Vier Sterne gibt es bei zwei Eltern mit vier mit {gc_tierarten_species_star4} Chance, bei zwei mit drei nur 0,05 %; fünf Sterne bei zwei Eltern mit fünf mit {gc_tierarten_species_star5}, bei zwei mit vier 0,01 %.\n\nAlle diese Chancen vervielfacht die [[gc.tiere.care|Tierpflege]] des Züchters (wessen Futter die Mutter zuletzt gefressen hat): bis {gc_tierarten_species_star_skill}-fach bei Stufe 100, erst langsam und gegen 100 steil (Stufe 50: 1,8-fach, 75: 4,3-fach, 90: 7,2-fach). Dazu zählt die GC-Stufe des Jungen bei der Geburt ([[gc.tiere.breedlevel|Zucht-Stufe]]): Lvl 50 1,33-fach, 100 doppelt, 150 dreifach, 200 4,33-fach, 300 achtfach (1 + Lvl/300 + Lvl²/15000). Beides wird malgenommen, keine Chance steigt über 100 %. Bei Eiern wird beim Legen gewürfelt. Kommt ein Junges mit mehr Sternen als erwartet, bekommt der Züchter eine Meldung, sonst der nächste Spieler bis 30 m. Auch in der Welt sind drei bis fünf Sterne möglich: [[gc.tierarten.species_wild_stars]]. Was Sterne bringen: [[valheim.tame.breeding]].\n\nSterne machen ein Tier dieser Arten größer, gemessen an seiner eigenen Größe, wild wie zahm und auch als Junges: ein Stern 5 %, zwei 15 %, drei 30 %, vier 50 %, fünf 75 %; die Farbe ändert sich mit. Die Farbe geht mit den Sternen einen festen Weg: Jeder Stern macht das Fell kräftiger, ab zwei Sternen wird es immer röter, mit fünf ist es ganz rot und bedrohlich. Bei allen anderen Kreaturen bleiben ein und zwei Sterne wie in Valheim, ab drei gilt derselbe Weg zu Rot. Per Befehl gibt es bis 15 Sterne: Ab sechs zeigt ein großer Balken oben das Leben wie bei einem Boss, die Farbe läuft von Gelb über Grün, Türkis und Blau bis Pink, und mit 15 ist das Tier doppelt so groß wie mit fünf. Leben und Schaden steigen mit jeder Stufe weiter. Über dem Lebensbalken stehen alle Sterne."
+    "body": "Valheim gibt dem Jungen die Sterne der Mutter, sicher vererbt werden aber höchstens zwei. Hat die Mutter keinen, bekommt das Junge mit {gc_tierarten_species_star1} Chance einen; hat sie einen, mit {gc_tierarten_species_star2} Chance zwei.\n\n**Drei bis fünf Sterne** sind sehr selten, und dafür zählen beide Eltern: die Mutter und der Partner mit den meisten Sternen, der beim Trächtigwerden in der Nähe war. Haben beide schon so viele Sterne, wie das Junge bekommen soll, ist die Chance {gc_tierarten_species_star3} bei drei, {gc_tierarten_species_star4} bei vier und {gc_tierarten_species_star5} bei fünf Sternen; sonst bleibt es bei weniger. Für jedes Elternteil, dem ein Stern fehlt, sinkt die Chance auf ein Fünftel; fehlen ihm zwei, auf ein Fünfzigstel.\n\nAlle diese Chancen steigen mit der [[gc.tiere.care|Tierpflege]] des Züchters (wessen Futter die Mutter zuletzt gefressen hat): ab Stufe 50 doppelt, ab Stufe 75 {gc_tierarten_species_star_skill}-fach. Außerdem verdoppeln sie sich mit je 100 Stufen des Jungen bei der Geburt ([[gc.tiere.breedlevel|Zucht-Stufe]]). Beides wird malgenommen, keine Chance steigt über 100 %. Bei Eiern wird beim Legen gewürfelt. Kommt ein Junges mit mehr Sternen als erwartet, bekommt der Züchter eine Meldung, sonst der nächste Spieler bis 30 m. Auch in der Welt sind drei bis fünf Sterne möglich: [[gc.tierarten.species_wild_stars]]. Was Sterne bringen: [[valheim.tame.breeding]].\n\nSterne machen ein Tier dieser Arten größer, gemessen an seiner eigenen Größe, wild wie zahm und auch als Junges: ein Stern 5 %, zwei 15 %, drei 30 %, vier 50 %, fünf 75 %; die Farbe ändert sich mit. Die Farbe geht mit den Sternen einen festen Weg: Jeder Stern macht das Fell kräftiger, ab zwei Sternen wird es immer röter, mit fünf ist es ganz rot und bedrohlich. Bei allen anderen Kreaturen bleiben ein und zwei Sterne wie in Valheim, ab drei gilt derselbe Weg zu Rot. Per Befehl gibt es bis 15 Sterne: Ab sechs zeigt ein großer Balken oben das Leben wie bei einem Boss, die Farbe läuft von Gelb über Grün, Türkis und Blau bis Pink, und mit 15 ist das Tier doppelt so groß wie mit fünf. Leben und Schaden steigen mit jeder Stufe weiter. Über dem Lebensbalken stehen alle Sterne."
   },
   "gc.tierarten.loot": {
     "title": "Mehr Beute nach Stufe",
-    "short": "Ein Tier mit Zucht-Stufe lässt beim Tod mit 50 % Chance mehr Beute fallen; je höher die Stufe, desto mehr.",
-    "body": "Das Höchstmaß ist 1 + Stufe ÷ 50: bei [[gc.tiere.breedlevel|Zucht-Stufe]] 50 das Doppelte, bei 100 bis zum Dreifachen, bei 300 bis zum Siebenfachen. Gewürfelt wird zwischen dem Doppelten (bei niedriger Stufe dem Höchstmaß) und dem Höchstmaß, Reste werden zufällig gerundet. Valheims Sterne zählen wie immer dazu; je Beute-Eintrag fallen höchstens 100 Stück."
+    "short": "Ein Tier ab Zucht-Stufe 50 lässt beim Tod mit 50 % Chance doppelte Beute fallen, ab Stufe 300 dreifache.",
+    "body": "Es zählt die [[gc.tiere.breedlevel|Zucht-Stufe]]. Valheims Sterne zählen wie immer dazu; je Beute-Eintrag fallen höchstens 100 Stück."
   },
   "gc.tierarten.species_young_fight": {
     "title": "Jungtiere kämpfen",
@@ -136,7 +136,7 @@
   "gc.tierarten.species_star3": {
     "title": "Drei Sterne aus der Zucht",
     "short": "Chance auf ein Junges mit drei Sternen, wenn beide Eltern drei haben; jetzt {gc_tierarten_species_star3}.",
-    "body": "Je Elternteil mit einem Stern weniger mal 0,22, mit zwei weniger mal 0,02. Mehr: [[gc.tierarten.stars]]."
+    "body": "Fehlt einem Elternteil ein Stern, sinkt die Chance auf ein Fünftel; fehlen ihm zwei, auf ein Fünfzigstel. Mehr: [[gc.tierarten.stars]]."
   },
   "gc.tierarten.species_star4": {
     "title": "Vier Sterne aus der Zucht",
@@ -155,13 +155,18 @@
   },
   "gc.tierarten.species_star_skill": {
     "title": "Tierpflege und Sterne",
-    "short": "Tierpflege 100 vervielfacht alle Stern-Chancen der Zucht {gc_tierarten_species_star_skill}-fach.",
-    "body": "Von 1-fach bei Tierpflege 0 bis zu diesem Faktor bei 100, erst langsam und gegen 100 steil (Stufe 50: 1,8-fach, 75: 4,3-fach, 90: 7,2-fach), für jede Stern-Chance der Zucht (0 → 1, 1 → 2 und drei bis fünf Sterne), höchstens 100 %. Es zählt der Züchter, also wessen Futter die Mutter zuletzt gefressen hat. Mehr: [[gc.tierarten.stars]]."
+    "short": "Tierpflege 75 vervielfacht alle Stern-Chancen der Zucht {gc_tierarten_species_star_skill}-fach.",
+    "body": "Ab Tierpflege 50 verdoppeln sich alle Stern-Chancen der Zucht, ab 75 gilt dieser Faktor; keine Chance steigt über 100 %. Es zählt der Züchter, also wessen Futter die Mutter zuletzt gefressen hat. Mehr: [[gc.tierarten.stars]]."
   },
   "gc.tierarten.peace": {
     "title": "Frieden mit der eigenen Art",
     "short": "Zahme Tiere lassen wilde Tiere ihrer Art in Ruhe, bis die einen Spieler oder ein zahmes Tier angreifen oder du es befiehlst.",
     "body": "Ein zahmes Tier greift wilde Tiere seiner eigenen Art nicht von selbst an, und die wilden lassen es ebenso in Ruhe. Das gilt für alle zahmen Tiere, auch Wolf und Bär; Jungtiere zählen zu ihrer Art.\n\nGreift ein wildes Tier einen Spieler oder ein zahmes Tier an, ist es 30 Sekunden lang ein Feind: Zahme Tiere seiner Art, die höchstens 20 m entfernt sind, gehen auf es los. Mit dem Befehl „Angreifen“ über die [[gc.tiere.leash|Leine]] oder die [[gc.tiere.whistle|Pfeife]] greifen sie jederzeit an. Wilde Tiere anderer Arten bleiben Feinde wie in Valheim.",
     "see": ["gc.tierarten", "gc.tiere.commands"]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Skelette und Trainingspuppen",
+    "short": "Server-Regel: Beschworene Skelette greifen Trainingspuppen an, wenn kein Gegner in der Nähe ist.",
+    "body": "Zurzeit {gc_tierarten_species_skeleton_dummy}. Beschworene Skelette greifen Trainingspuppen bis 15 m weit an, wenn kein Gegner in der Nähe ist; ihre Treffer trainieren deine [[valheim.skill.bloodmagic|Blutmagie]]. Dafür trifft die Puppe sie doppelt so hart, und nach jedem Treffer der Puppe heilen sie 10 Sekunden lang nicht. Die Einstellung ist eine [[gc.serverrules|Server-Regel]]."
   }
 }

@@ -1,0 +1,34 @@
+{
+  "$locale": "fr",
+  "gc.vorratsleiste": {
+    "title": "Barre de provisions",
+    "short": "Sous l'inventaire, {gc_vorratsleiste_slots} emplacements réservés à la nourriture, aux potions, aux hydromels et aux munitions.",
+    "body": "Dans l'écran d'inventaire, sous vos emplacements de sac à dos, se trouve la ligne **Provisions :** avec {gc_vorratsleiste_slots} emplacements (le serveur règle de 1 à 64, huit par rangée, pour le sac à dos et la penderie). Seuls peuvent y entrer la nourriture, les potions et les hydromels, les flèches, les carreaux et les appâts ; ni matériaux, ni armures, ni armes. Un clic droit mange ou boit comme dans l'inventaire, et les arcs et arbalètes prennent aussi leurs munitions ici lorsqu'aucune ne convient dans l'inventaire. La barre n'a pas de touches propres : ce qui doit aller vite au combat appartient à la barre de raccourcis.\n\nLa barre compte dans votre poids porté et va dans la tombe à votre mort ; lorsque vous la récupérez, tout retourne à son ancien emplacement. Les recettes ne prennent rien dans la barre, mettez les ingrédients dans l'inventaire pour fabriquer. À la [[gc.outfit.wardrobe|penderie]], les [[gc.outfit.sets|sets d'équipement]] échangent leurs provisions avec cette barre. Le mod fait partie de GC Server ([[gc.kern.stufe|niveau]] 1), et le serveur comme tous les joueurs en ont besoin.\n\nSous les emplacements se trouvent deux boutons. **Remplir** complète les piles de la barre, d'abord depuis le coffre ouvert, puis depuis les coffres à portée, le plus proche d'abord ; les emplacements vides ne sont remplis que depuis le coffre ouvert. **Ranger** dépose les provisions sur les piles identiques du coffre ouvert, puis dans les coffres à portée qui contiennent déjà l'objet, le reste dans le coffre ouvert. La portée et la vérification de balise viennent de ValheimPlus (Remplir comme *Craft from Chest*, Ranger comme *Auto Stack*, voir le [[gc.stackfix|correctif d'empilage automatique]]) ; sans ValheimPlus, seul le coffre ouvert compte. Un coffre que quelqu'un d'autre a ouvert est exclu. Les [[gc.schloesser.itemlock|objets verrouillés]] restent où ils sont, les piles verrouillées en rouge n'acceptent plus rien, et les [[gc.schloesser.chestlock|coffres verrouillés]] ne sont jamais touchés.",
+    "aliases": [
+      "provisions",
+      "barre de provisions"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Barre de provisions",
+    "short": "Règle du serveur : la barre de provisions accepte des provisions. Désactivé : on ne peut plus que la vider.",
+    "body": "Cette [[gc.serverrules|règle du serveur]] est réglée sur {gc_vorratsleiste_enabled}. Lorsqu'elle est désactivée, la [[gc.vorratsleiste|barre de provisions]] n'accepte plus rien et ne fournit plus de munitions ; ce qu'elle contient peut être retiré.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Remplir en laisse un dans le coffre",
+    "short": "Règle du serveur : Remplir prend dans chaque coffre au plus tout sauf un exemplaire de chaque sorte.",
+    "body": "Actuellement {gc_vorratsleiste_keepone}. Lors du remplissage de la [[gc.vorratsleiste|barre de provisions]], un exemplaire de chaque sorte reste dans chaque coffre, y compris le coffre ouvert. Ainsi, le coffre sait toujours ce qui lui appartient, et Ranger et le tri y remettent la sorte. Les objets verrouillés comptent comme cet exemplaire. Ce réglage est une [[gc.serverrules|règle du serveur]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Rangées de provisions visibles",
+    "short": "Combien de rangées de la barre de provisions l'inventaire affiche à la fois ; le reste via la barre de défilement.",
+    "body": "Actuellement {gc_vorratsleiste_visiblerows}. L'inventaire affiche ce nombre de rangées de la [[gc.vorratsleiste|barre de provisions]] à la fois ; vous accédez aux autres avec la barre de défilement à côté ou avec la molette de la souris. Si un coffre ouvert ne tenait sinon pas à l'écran, il en affiche moins, au minimum une rangée. Ce réglage ne vaut que pour vous."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$locale": "sv",
+  "gc.spitzhacke": {
+    "title": "Hacka som vapen",
+    "short": "Mellersta musknappen svingar vilken hacka som helst som en klubba; vänsterklick bryter fortfarande.",
+    "body": "Med mellersta musknappen utför varje hacka huvudattacken för en bronsklubba: samma rörelse, kombination med tre slag, räckvidd och [[valheim.stat.stamina|uthållighet]]. Skadan är din hackas, {gc_spitzhacke_pickaxe_enemy} mot fiender och {gc_spitzhacke_pickaxe_ore} mot malm och sten; malmvärdet ligger normalt under 100 % så att stridssvingen inte blir ett snabbare sätt att bryta. Vänsterklick förblir den vanliga brytsvingen.\n\nModden ingår i GC Server ([[gc.kern.stufe|nivå]] 4 ”GC lätt”), och servern och alla spelare behöver den. Medan den körs räknas den med 1 % per boss för det automatiska läget i [[gc.kern.bossscale|bossprogressionen]].",
+    "aliases": [
+      "klubbsving"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Hacka: klubbsving",
+    "short": "Serverregel: hackans stridssving på mellersta musknappen. Av: hackor har återigen ingen alternativ attack.",
+    "body": "Den här [[gc.serverrules|serverregeln]] är {gc_spitzhacke_pickaxe}; hur svingen fungerar förklaras under [[gc.spitzhacke]]. Servern bestämmer också värdena, så att alla spelar med samma siffror:\n\n- Skada mot fiender: {gc_spitzhacke_pickaxe_enemy} av hackans skada; det sista slaget i kombinationen räknas dubbelt, som med en klubba\n- Skada mot malm och sten: {gc_spitzhacke_pickaxe_ore}, densamma för varje slag i kombinationen"
+  }
+}

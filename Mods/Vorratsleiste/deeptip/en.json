@@ -17,5 +17,10 @@
     "title": "Fill leaves one in the chest",
     "short": "Server rule: Fill takes at most all but one of each kind from every chest.",
     "body": "Currently {gc_vorratsleiste_keepone}. When filling the [[gc.vorratsleiste|supply bar]], one of each kind stays in every chest, the open one too. That way the chest still knows what belongs in it, and Store and sorting put the kind back there. Locked items count as that one. The setting is a [[gc.serverrules|server rule]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Visible supply rows",
+    "short": "How many rows of the supply bar the inventory shows at once; the rest via the scrollbar.",
+    "body": "Currently {gc_vorratsleiste_visiblerows}. The inventory shows this many rows of the [[gc.vorratsleiste|supply bar]] at once; you reach the others with the scrollbar next to it or the mouse wheel. If an open chest would otherwise not fit on the screen, it shows fewer, at least one row. The setting is yours only."
   }
 }

@@ -1,0 +1,16 @@
+{
+  "$locale": "sv",
+  "gc.parade": {
+    "title": "Deflekterande parering",
+    "short": "En perfekt parering kastar pilar, armborstpilar och fasta projektiler som stenar tillbaka mot kastaren.",
+    "body": "Om du [[valheim.combat.parry|parerar]] en projektil och [[valheim.combat.block|blockeringen]] håller flyger en ny projektil från dig till den plats där kastaren stod just då. Den målsöker inte: den som viker undan träffas inte. Pilar och armborstpilar flyger tillbaka, även eld-, gift- och frostpilar (kan justeras), och det gör även fasta projektiler som bara ger fysisk skada, som stenar och stenblock; eldbollar och annan magi gör det aldrig.\n\nModden ingår i GC Server ([[gc.kern.stufe|nivå]] 4 ”GC lätt”), och servern och alla spelare behöver den. Medan den körs räknas den med 2 % per boss för det automatiska läget i [[gc.kern.bossscale|bossprogressionen]].",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "Parering kastar tillbaka projektiler",
+    "short": "Serverregel: perfekta pareringar kastar tillbaka projektiler. Av: pareringar fungerar som i Valheim.",
+    "body": "Den här [[gc.serverrules|serverregeln]] är {gc_parade_deflect}; hur deflektionen fungerar förklaras under [[gc.parade]]. Servern bestämmer också värdena nedan:\n\n- Även pilar och armborstpilar: {gc_parade_deflect_arrows}. På: de flyger alltid tillbaka, även eld-, gift- och frostpilar; av: de räknas som vilken annan projektil som helst.\n- Faktor på projektilens ursprungliga skada: {gc_parade_deflect_damage}"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$locale": "fi",
+  "gc.portalnamen": {
+    "title": "Portaalinimet",
+    "short": "Portaalia uudelleennimetessä sen viereen ilmestyy lista tallennetuista nimistä; napsautus nimeää portaalin uudelleen.",
+    "body": "Kun avaat portaalin uudelleennimeämisen valintaikkunan, ruudun oikeaan reunaan ilmestyy lista: ylhäällä omat nimesi, niiden alla palvelimen lista, jos palvelimella on modi. Nimen napsautus nimeää portaalin heti uudelleen, ”+ Tallenna nimi kentästä” ottaa kirjoittamasi nimen talteen, ja ”×” poistaa merkinnän. Koska portaalit, joilla on sama nimike, ovat yhteydessä toisiinsa, osut näin aina täsmälleen oikeaan nimeen.\n\nOma listasi pysyy vain tietokoneellasi; palvelimen lista on kaikille sama, ja kuka sitä saa muokata, määrää [[gc.serverrules|palvelimen sääntö]]. Modi kuuluu GC Serveriin ([[gc.kern.stufe|taso]] 1 ”Hyvin vanilja”).",
+    "aliases": [
+      "portaalinimet"
+    ],
+    "see": [
+      "gc.portalnamen.portalnames"
+    ]
+  },
+  "gc.portalnamen.portalnames": {
+    "title": "Portaalinimien kytkeminen päälle ja pois",
+    "short": "Kaksi kytkintä: oma nimilistasi uudelleennimettäessä ja yhteinen palvelimen lista.",
+    "body": "”Portaalinimilista” koskee vain sinua ja näyttää listan valintaikkunan vieressä. Kun ”Napsautus nimeää heti uudelleen” on pois päältä (nyt {gc_portalnamen_portalnames_click}), napsautus kirjoittaa nimen vain syöttökenttään; nimesi ovat tiedostossa `BepInEx/config/gorduan.gc_client.portalnames.txt`.\n\n”Portaalinimien palvelinlista” on [[gc.serverrules|palvelimen sääntö]]: se antaa kaikille pelaajille saman listan, jossa on enintään 200 nimeä, tallennettuna palvelimelle maailmakohtaisesti. Sen alla näkyy, kuka sitä saa muokata, vain ylläpitäjät vai kaikki; nähdä ja käyttää sitä saavat aina kaikki.",
+    "see": [
+      "gc.portalnamen"
+    ]
+  }
+}

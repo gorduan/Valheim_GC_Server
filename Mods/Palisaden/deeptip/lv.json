@@ -1,0 +1,24 @@
+{
+  "$locale": "lv",
+  "gc.palisaden": {
+    "title": "Lielie mietu žogi",
+    "short": "Liels baļķkoka mietu žogs un vārti: divreiz augstāki un platāki nekā Valheim oriģināli, četras reizes izturīgāki.",
+    "body": "**Lielais baļķkoka mietu žogs** ir Valheim mietu žogs divkāršā augstumā un platumā: 4 m plats, gandrīz 7 m augsts, 4000 izturības 1000 vietā, par 12 baļķkoka 4 vietā. **Lielie baļķkoka vārti** ir Valheim koka vārti divkāršā izmērā: viens spārns gandrīz 3,4 m plats un 6 m augsts, 1600 izturības 400 vietā, par 36 baļķkoka. Tāpat kā Valheim, vārti ir vājāki par sienu. Abi izskatās kā oriģināli, tikai tumšāki, un mieti ir divreiz resnāki.\n\nIr arī **pusizmēra baļķkoka mietu žogs** (uz pusi zemāks un šaurāks par lielo, tātad Valheim izmērā, 2000 izturības, 6 baļķkoka) un **baļķkoka vārti** (tikpat plati kā Valheim koka vārti, tikpat augsti kā pusizmēra mietu žogs, 800 izturības, 18 baļķkoka), abi tikpat tumši. Baļķkoka vārti ar pusizmēra mietu žogu virsū ir tikpat augsti kā lielā siena. Visiem četriem pie katras malas ir piesaistes punkti sākumā, vidū un beigās, tāpēc divi pusizmēra gabali precīzi savienojas ar vienu lielo.\n\nTu tos būvē ar āmuru pie [[valheim.station.workbench|darba galda]], tajā pašā kategorijā kā oriģinālus. Modifikācija pieder pie GC Server ([[gc.kern.stufe|pakāpe]] 3 “Vanilla+”), un tā vajadzīga serverim un visiem spēlētājiem.",
+    "aliases": [
+      "liels mietu žogs",
+      "baļķkoka mietu žogs",
+      "baļķkoka vārti"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Lielais mietu žogs un vārti",
+    "short": "Servera noteikums: lielo mietu žogu un vārtus var būvēt. Atslēgts: vairs nav būvējami, uzbūvētais paliek.",
+    "body": "Šis [[gc.serverrules|servera noteikums]] ir {gc_palisaden_enabled}. Ja tas ir atslēgts, abi [[gc.palisaden|lielie mietu žogi]] pazūd no āmura; kas jau stāv, paliek un to var labot.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "$locale": "nl",
+  "gc.outfit": {
+    "title": "Outfit",
+    "short": "Draag het uiterlijk van andere uitrusting: je personage toont de outfit, terwijl waarden en aanvallen die van de echte stukken blijven.",
+    "body": "Bij de [[gc.outfit.wardrobe|kledingkast]] leg je harnas en wapens in je outfit. Draag je een stuk waarvan de [[gc.outfit.slots|plek]] in de outfit gevuld is, dan toont je personage het outfitstuk; waarden, aanvallen en effecten blijven die van het echte stuk. Een lege plek toont het echte stuk, een plek zonder gedragen stuk toont niets, en harnas kun je helemaal [[gc.outfit.hide|verbergen]].\n\nItems in de outfit zitten niet in je inventaris: ze voegen geen [[valheim.stat.carryweight|gewicht]] toe, blijven bij je als je sterft en kunnen alleen bij de kledingkast worden gewijzigd. Alle andere spelers zien je outfit, ook zonder de mod, omdat Valheim het uiterlijk net als normale uitrusting verstuurt; de mod maakt deel uit van GC Server ([[gc.kern.stufe|level]] 1 “Heel vanilla”).",
+    "aliases": [
+      "Outfit"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit.enabled"
+    ]
+  },
+  "gc.outfit.enabled": {
+    "title": "Outfits en kledingkast",
+    "short": "Serverregel voor outfits. Uit: iedereen ziet de echte uitrusting en de kledingkast kan niet worden gebouwd.",
+    "body": "Deze [[gc.serverrules|serverregel]] staat op {gc_outfit_enabled}. Staat hij uit, dan ziet iedereen de echte uitrusting, verdwijnt de [[gc.outfit.wardrobe|kledingkast]] uit de hamer en kun je bij een bestaande kledingkast alleen nog items eruit halen; het venster heet dan “Outfit (uit op deze server)”. Je [[gc.outfit|outfit]] blijft opgeslagen en wordt weer getoond zodra de regel aan staat.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.wardrobe": {
+    "title": "Kledingkast",
+    "short": "Meubelstuk waar je je outfit wijzigt; gebouwd met de hamer bij de werkbank van 10 fijn hout en 10 bronzen spijkers.",
+    "body": "Je bouwt hem met de hamer onder Meubilair bij de [[valheim.station.workbench|werkbank]]. E op de kledingkast opent de deuren en je inventaris; waar anders een kist staat, zie je de 18 [[gc.outfit.slots|plekken]] van je outfit in drie tabellen: harnas; eenhandige wapens; tweehandige wapens en afstandswapens. Slepen en neerleggen gaat zoals bij een kist, Shift+klik verplaatst een stuk naar zijn plek of terug naar de inventaris, en een stuk dat daar al lag, wisselt ermee. Het oog naast een plek of een rechtermuisklik erop [[gc.outfit.hide|verbergt het]].\n\nDe kledingkast zelf bevat niets, hij gaat niet open binnen de verzegeling van een ander, en loop je meer dan 4 m weg, dan sluit het venster. Het paneel van de kledingkast kun je aan de rand verslepen en het blijft daar staan; een dubbelklik op de rand zet het weer naast de inventaris.",
+    "aliases": [
+      "Kledingkast"
+    ],
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.slots": {
+    "title": "Outfitplekken",
+    "short": "18 plekken: zes voor harnasstukken van helm tot gordel, twaalf voor wapensoorten. Gereedschap hoort er niet in.",
+    "body": "De zes harnasplekken nemen alleen stukken van hun soort aan. De twaalf wapenplekken staan voor zwaard, bijl, strijdknots, mes, speer, paalwapen (atgeir), tweehandig zwaard, tweehandige bijl, tweehandige knots, boog, kruisboog en staf; er past elk wapen in, en het toont zich zodra je een wapen van die soort vasthoudt. Zo kan een zwaard in je hand eruitzien als een bijl.\n\nGereedschap zoals het houweel, de ploeg of de hengel heeft geen plek, en de toorts blijft altijd echt.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.hide": {
+    "title": "Stukken verbergen",
+    "short": "Het oog naast een plek bij de kledingkast verbergt dat stuk: je personage toont daar niets.",
+    "body": "Dit werkt voor elke plek: bij harnas toont je personage daar niets, bij wapens is een wapen van die soort onzichtbaar in je hand en op je rug. Een rechtermuisklik op de plek doet hetzelfde. Zolang een stuk verborgen is, is het oog doorgestreept en de rij grijs; een tweede klik toont het stuk weer. De waarden van het gedragen stuk blijven, alleen het uiterlijk verdwijnt.",
+    "see": [
+      "gc.outfit.wardrobe"
+    ]
+  },
+  "gc.outfit.sets": {
+    "title": "Uitrustingssets",
+    "short": "Vier sets bij de kledingkast: harnas, snelbalk, acht voorraadplekken en lijnbalk, met één klik gewisseld. Nu {gc_outfit_sets}.",
+    "body": "Bij de [[gc.outfit.wardrobe|kledingkast]] staan bovenaan de tabbladen **Stijl** (je [[gc.outfit|outfit]], alleen voor het uiterlijk) en vier **sets**. Eén daarvan draag je: het tabblad ervan (groen) toont live wat je op dit moment bij je hebt, en wat je daar neerlegt, komt direct bij jou terecht, harnas en wapens trek je meteen aan. De andere liggen in de kast. De eerste heet eerst “Dagelijks”, de andere “Set 2” tot “Set 4”. Elke set toont zijn **uitrusting** in twee tabellen (harnas: hoofd, borst, benen, mantel; handen en accessoires: rechter- en linkerhand, gordel, sieraad), daaronder de **snelbalk** voor wapens, gereedschap en voorraad en de **voorraad** (voedsel, drankjes en meden, munitie; evenveel plekken als je voorraadbalk, acht per rij). De snelbalk is de eerste inventarisrij van Valheim, de voorraad is je [[gc.vorratsleiste|voorraadbalk]]. Lege plekken tonen een vaag plaatje van wat daar hoort.\n\n**Uitrusten** wisselt: wat in je snelbalk en je voorraadbalk ligt en wat je draagt, gaat naar je vorige set, de gekozen komt op dezelfde plekken en wordt aangetrokken. Wat verder naar beneden ligt, blijft bij je, net als alles wat op zijn plek niet in de set mag. Met de [[gc.tiere.leashbar|lijnbalk]] heeft elke set een derde tabel met de vijf plekken ervan, alleen voor lijnen en fluiten; Uitrusten wisselt ze met de balk. Een lijn die op dat moment een dier vasthoudt, gaat in geen enkele set en blijft bij je. Is er niet genoeg ruimte, dan gebeurt er niets. Met **Hernoemen** geef je een set een naam, zoals “Melee” of “Magiër”.\n\nSets horen bij je personage, net als de outfit: elke kledingkast toont ze, ze wegen niets en blijven bestaan als je sterft. Materialen, erts en trofeeën gaan er nooit in, anders zou elke kledingkast een gewichtloze opslag zijn die bij elke andere kledingkast klaarstaat. Staat de [[gc.serverrules|serverregel]] uit, dan kun je sets alleen nog leegmaken.",
+    "aliases": [
+      "Set",
+      "Sets",
+      "Uitrustingsset"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit"
+    ]
+  }
+}

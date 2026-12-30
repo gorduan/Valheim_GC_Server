@@ -1,0 +1,22 @@
+{
+  "$locale": "cs",
+  "gc.zuchtgrenze": {
+    "title": "Hranice chovu (mod)",
+    "short": "GC mod: více zvířat na okruh, než se chov zastaví; zvířata na vodítku se počítají méně.",
+    "body": "Valheim zastaví [[valheim.tame.breeding|chov]], jakmile pohromadě stojí příliš mnoho zvířat jednoho druhu. Tento mod hranici zvyšuje ([[gc.zuchtgrenze.breed]]); s [[gc.tiere|GC_Tiere]] se zvířata na vodítku nebo u kůlu počítají jen poměrně.\n\nVšechny hodnoty jsou [[gc.serverrules|pravidla serveru]]. [[gc.kern.stufe|Úroveň]] 4 „GC lehká“; když je zapnutý, přičítá mod k [[gc.kern.bossscale|postupu bossů]] 1 % za bosse.",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Hranice chovu",
+    "short": "Kolik zvířat jednoho druhu smí stát v okruhu, než žádné další nezabřezne. Nyní {gc_zuchtgrenze_breed}.",
+    "body": "Valheim počítá v okruhu dospělá zvířata i mláďata stejného druhu, i divoká, a nechává potomky jen pod hranicí pro každý druh, například 4 vlky do 10 m. Zde platí:\n\n- Hranice: {gc_zuchtgrenze_breed_factor} hodnoty z Valheimu, okruh: {gc_zuchtgrenze_breed_radius} hodnoty z Valheimu\n- Zvíře na vodítku nebo u kůlu se počítá {gc_zuchtgrenze_breed_leashed} (s GC_Tiere).\n- U slepic se počítají samotné slepice a snesená vejce, ne kuřata, s vlastními hodnotami: hranice {gc_zuchtgrenze_breed_chicken_factor} a okruh {gc_zuchtgrenze_breed_chicken_radius} hodnoty z Valheimu, slepice na vodítku se počítá {gc_zuchtgrenze_breed_chicken_leashed}.\n\nVypnuto: přesně jako ve Valheimu. Hranice pro jednotlivé druhy se při startu serveru zapíšou do logu.",
+    "aliases": [
+      "hranice chovu"
+    ]
+  }
+}

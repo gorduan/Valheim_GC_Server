@@ -170,7 +170,7 @@ internal static class Species
 	/// Anteil eines Elternteils mit einem Stern weniger als das Junge bekommen soll (√0,05: zwei Eltern mit ★★ haben auf ★★★
 	/// 5 % × 0,05 = 0,25 %, Gorduan) bzw. mit zwei Sternen weniger (★ + ★★★ → 0,1 %, weniger als ★★ + ★★, Gorduan).
 	/// </summary>
-	private const float ShareOneBelow = 0.2236068f;
+	private const float ShareOneBelow = 0.2f; // Gorduan, 30.12.2026: a fifth (was 0.22)
 	private const float ShareTwoBelow = 0.02f;
 
 	/// <summary>Wild: von drei auf vier und von vier auf fünf Sterne je ein Zehntel.</summary>
@@ -574,19 +574,14 @@ internal static class Species
 
 	/// <summary>
 	/// Tierpflege des Züchters (Gorduan, 03.11.2026: „bei Stufe 100 gibt es eine 10× Chance, durch Züchtung einen Stern zu erhöhen“):
-	/// 1 + (SkillFactor − 1) × (Stufe/100)^SkillCurve, also 1-fach bei 0 und SkillFactor bei 100, dazwischen erst langsam und gegen
-	/// 100 steil (50 → 1,8, 75 → 4,3, 90 → 7,2). Gorduan, 03.11.2026: Zwei Lox mit Lvl 100 und zwei Sternen bei Tierpflege 55 sollen
-	/// nur 1 % Chance auf ein Kalb mit drei Sternen haben; mit gleichmäßigem Anstieg waren es 2,8 %, mit Exponent 3,5 sind es 1,0 %
-	/// (nachgerechnet mit der Zufallsstufe des Kalbs). Züchter ist, wessen Futter die Mutter zuletzt fraß.
+	/// Gorduan, 30.12.2026: in two steps, double from skill level 50, SkillFactor from 75. Züchter ist, wessen Futter die Mutter zuletzt fraß.
 	/// </summary>
 	private static float SkillBoost(Procreation? parent)
 	{
 		float skill = parent != null ? Mathf.Clamp(Care.BreederSkillOf(parent), 0f, 100f) : 0f;
-		return 1f + (SkillFactor.Value - 1f) * Mathf.Pow(skill / 100f, SkillCurve);
+		// Gorduan, 30.12.2026: two steps instead of a curve, never above it: skill 50 (counts 66.7) doubles, 75 (counts 100) gives everything
+		return skill >= 99.9f ? SkillFactor.Value : skill >= 66f ? Mathf.Min(2f, SkillFactor.Value) : 1f;
 	}
-
-	/// <summary>Exponent der Tierpflege-Kurve (siehe SkillBoost).</summary>
-	private const float SkillCurve = 3.5f;
 
 	/// <summary>
 	/// GC-Stufe des Jungen bei der Geburt (Gorduan, 03.11.2026: „Lvl 100 bedeutet die doppelte Chance, Lvl 150 die 3-fache, dazu eine
@@ -596,7 +591,7 @@ internal static class Species
 	internal static float LevelBoost(float level)
 	{
 		float l = Mathf.Max(0f, level);
-		return 1f + l / 300f + l * l / 15000f;
+		return Mathf.Pow(2f, Mathf.Floor(l / 100f)); // Gorduan, 30.12.2026: doubles per 100 levels, never above the old curve
 	}
 
 	private static float Keep(int stars) => stars switch
@@ -786,6 +781,35 @@ internal static class Species
 		return best != null && ai.HavePath(best.transform.position) ? best : null;
 	}
 
+	/// <summary>GC_Tiere (Futtertröge) (GcHooks.SpeciesFoods): das eigene Futter aller Arten (m_shared.m_name), das in Futtertröge darf.</summary>
+	internal static IEnumerable<string> AllFoodNames()
+	{
+		foreach (Kind kind in All)
+		{
+			foreach (string name in kind.FoodNames)
+			{
+				yield return name;
+			}
+		}
+	}
+
+	/// <summary>
+	/// GC_Tiere (Futtertröge) (GcHooks.GrazeFoods): Futter eines Tiers mit einfacher Tier-KI, solange es wie in GrazeUpdate selbst Futter
+	/// sucht (zuschaltbare Art, zähmbar, mit Futter); sonst null. Hunger und Alarm prüft der Futtertrog selbst.
+	/// </summary>
+	internal static ICollection<string>? GrazeFoods(Character character)
+	{
+		if (character == null || character.GetBaseAI() is not AnimalAI)
+		{
+			return null;
+		}
+		Kind kind = Of(character);
+		return kind.Optional && Enabled(kind) && kind.FoodNames.Count > 0 ? kind.FoodNames : null;
+	}
+
+	/// <summary>GC_Tiere (Futtertröge) (GcHooks.GrazeTarget): Läuft dieses Tier gerade zu Futter am Boden? Dann wartet der Futtertrog.</summary>
+	internal static bool HasGrazeTarget(BaseAI ai) => ai is AnimalAI animal && Grazing.TryGetValue(animal, out Graze graze) && graze.Target != null;
+
 	/// <summary>
 	/// Nixe (Gorduan, 04.11.2026: „Nixen essen den rohen Fisch nicht und lassen sich nicht zähmen“): Valheims Nixe flieht vor allem,
 	/// was sie sieht, solange es weiter weg ist als ihr Alarm-Abstand (MonsterAI.m_fleeIfNotAlerted; sie sieht 20 m weit und
@@ -882,6 +906,7 @@ internal static class Species
 		Game.instance.IncrementPlayerStat(PlayerStatType.CreatureTamed);
 		Player? closest = Player.GetClosestPlayer(character.transform.position, 30f);
 		closest?.Message(MessageHud.MessageType.Center, character.m_name + " $hud_tamedone");
+		Owners.OnTamed(character, view.GetZDO()); // Besitzer (Gorduan, 30.12.2026)
 		Care.Grant(Care.CaretakerOf(character, view.GetZDO(), 30f), Care.TameXp.Value);
 	}
 
@@ -1021,6 +1046,8 @@ internal static class Species
 		to.Set(AnimalExperience.XpHash, from.GetFloat(AnimalExperience.XpHash, 0f));
 		Young.CopyState(bear, unbjorn); // Name, Fütterer, Pfosten
 		Care.CopyFeederId(from, to); // Fütterer als Spieler-ID (Review 27.10.2026), CopyState kennt nur seine Sitzung
+		Owners.Copy(from, to); // Besitzer (Gorduan, 30.12.2026)
+		CopySoul(from, to); // Seelenstein (GC_Seelenstein)
 		Young.Relink(bear, unbjorn, "gcls_transformed"); // eigene Leine
 		if (from.GetBool(ZDOVars.s_haveSaddleHash))
 		{
@@ -1058,6 +1085,42 @@ internal static class Species
 		}
 		ZNetScene.instance.Destroy(bear.gameObject);
 		ServerPlugin.Log.LogInfo($"Tierarten: {name} hat sich in einen Unbjørn verwandelt (zahm: {tamed}).");
+	}
+
+	private static readonly int SoulHash = "gc_soul_id".GetStableHashCode();
+	private static readonly int[] SoulFloatHashes =
+	{
+		"gc_soul_fx_hp".GetStableHashCode(), "gc_soul_fx_dmg".GetStableHashCode(), "gc_soul_fx_res".GetStableHashCode(),
+		"gc_soul_fx_spd".GetStableHashCode(), "gc_soul_fx_regen".GetStableHashCode(),
+	};
+	private static readonly int SoulShieldHash = "gc_soul_fx_shield".GetStableHashCode();
+
+	/// <summary>
+	/// Gehörte der Bär zu einem Seelenstein (GC_Seelenstein, Review 07.11.2026), gehört jetzt der Unbjørn dazu, mit den Werten
+	/// des Steins; sonst bliebe der Stein für immer „draußen“. Nur die Schlüssel im Tier, GC_Seelenstein muss dafür nicht da sein.
+	/// </summary>
+	private static void CopySoul(ZDO from, ZDO to)
+	{
+		string soul = from.GetString(SoulHash, "");
+		if (soul.Length == 0)
+		{
+			return;
+		}
+		to.Set(SoulHash, soul);
+		foreach (int hash in SoulFloatHashes)
+		{
+			float value = from.GetFloat(hash, 0f);
+			if (value > 0f)
+			{
+				to.Set(hash, value);
+			}
+		}
+		long shield = from.GetLong(SoulShieldHash, 0L);
+		if (shield != 0L)
+		{
+			to.Set(SoulShieldHash, shield);
+		}
+		from.Set(SoulHash, ""); // der Bär verschwindet gleich und gehört zu keinem Stein mehr
 	}
 
 	/// <summary>
@@ -1241,21 +1304,15 @@ internal static class Species
 			return;
 		}
 		float level = view.GetZDO().GetFloat(Care.LevelHash, 0f);
-		if (level <= 0f || UnityEngine.Random.value >= 0.5f)
+		if (level < LootStep || UnityEngine.Random.value >= 0.5f)
 		{
 			return; // ohne Stufe oder die 1:1-Chance nicht getroffen: normale Beute
 		}
-		float max = 1f + level / LootStep;
-		float factor = UnityEngine.Random.Range(Mathf.Min(2f, max), max);
+		int factor = level >= 300f ? 3 : 2; // Gorduan, 30.12.2026: double from level 50, triple from 300 (before: rolled, up to seven times)
 		for (int i = 0; i < loot.Count; i++)
 		{
-			float amount = loot[i].Value * factor;
-			int whole = Mathf.FloorToInt(amount);
-			if (UnityEngine.Random.value < amount - whole)
-			{
-				whole++;
-			}
 			int vanilla = loot[i].Value;
+			int whole = vanilla * factor;
 			loot[i] = new KeyValuePair<GameObject, int>(loot[i].Key, Mathf.Clamp(whole, vanilla, Mathf.Max(vanilla, MaxLootPerEntry)));
 		}
 		LootStacks.Boosted = true;

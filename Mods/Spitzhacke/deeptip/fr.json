@@ -1,0 +1,19 @@
+{
+  "$locale": "fr",
+  "gc.spitzhacke": {
+    "title": "Pioche comme arme",
+    "short": "Le bouton central de la souris frappe avec n'importe quelle pioche comme une massue ; le clic gauche mine toujours.",
+    "body": "Avec le bouton central de la souris, toute pioche exécute l'attaque principale d'une massue de bronze : même mouvement, combo en trois coups, portée et [[valheim.stat.stamina|endurance]] identiques. Les dégâts sont ceux de votre pioche, {gc_spitzhacke_pickaxe_enemy} contre les ennemis et {gc_spitzhacke_pickaxe_ore} contre le minerai et la pierre ; la valeur contre le minerai reste normalement inférieure à 100 % pour que le coup de combat ne soit pas un moyen plus rapide de miner. Le clic gauche reste le coup de minage habituel.\n\nLe mod fait partie de GC Server ([[gc.kern.stufe|niveau]] 4 « GC léger »), et le serveur comme tous les joueurs en ont besoin. Tant qu'il fonctionne, il compte pour 1 % par boss dans le mode automatique de la [[gc.kern.bossscale|progression des boss]].",
+    "aliases": [
+      "coup de massue"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Pioche : coup de massue",
+    "short": "Règle du serveur : coup de combat de la pioche sur le bouton central. Désactivé : plus d'attaque secondaire pour les pioches.",
+    "body": "Cette [[gc.serverrules|règle du serveur]] est réglée sur {gc_spitzhacke_pickaxe} ; le fonctionnement du coup est expliqué sous [[gc.spitzhacke]]. Le serveur impose aussi les valeurs, afin que tout le monde joue avec les mêmes chiffres :\n\n- Dégâts contre les ennemis : {gc_spitzhacke_pickaxe_enemy} des dégâts de la pioche ; le dernier coup du combo compte double, comme avec une massue\n- Dégâts contre le minerai et la pierre : {gc_spitzhacke_pickaxe_ore}, identiques à chaque coup du combo"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "$locale": "is",
+  "gc.spitzhacke": {
+    "title": "Haki sem vopn",
+    "short": "Miðjuhnappur músar sveiflar hvaða haka sem er eins og kylfu; vinstri smellur grefur áfram.",
+    "body": "Með miðjuhnappi músar framkvæmir hver haki aðalárás bronskylfu: sama hreyfing, þriggja högga röð, drægni og [[valheim.stat.stamina|þol]]. Skaðinn er skaði hakans þíns, {gc_spitzhacke_pickaxe_enemy} gegn óvinum og {gc_spitzhacke_pickaxe_ore} gegn málmgrýti og hnullungum; gildið fyrir málmgrýti er venjulega undir 100 % svo bardagasveiflan sé ekki fljótlegri leið til að grafa. Vinstri smellur er áfram venjuleg grefti.\n\nModið er hluti af GC Server ([[gc.kern.stufe|stig]] 4 „GC létt“), og netþjónninn og allir spilarar þurfa það. Meðan það er í gangi telur það með 1 % á hvern yfirmann í sjálfvirka hamnum fyrir [[gc.kern.bossscale|framvindu yfirmanna]].",
+    "aliases": [
+      "kylfusveifla"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Haki: kylfusveifla",
+    "short": "Netþjónaregla: bardagasveifla hakans á miðjuhnappi músar. Slökkt: hakar hafa aftur enga aukaárás.",
+    "body": "Þessi [[gc.serverrules|netþjónaregla]] er {gc_spitzhacke_pickaxe}; hvernig sveiflan virkar er útskýrt undir [[gc.spitzhacke]]. Netþjónninn stillir líka gildin svo allir spili með sömu tölur:\n\n- Skaði gegn óvinum: {gc_spitzhacke_pickaxe_enemy} af skaða hakans; síðasta högg raðarinnar telur tvöfalt, eins og með kylfu\n- Skaði gegn málmgrýti og hnullungum: {gc_spitzhacke_pickaxe_ore}, sá sami fyrir hvert högg raðarinnar"
+  }
+}

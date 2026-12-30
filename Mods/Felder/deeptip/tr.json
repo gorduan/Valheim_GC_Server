@@ -1,0 +1,22 @@
+{
+  "$locale": "tr",
+  "gc.felder": {
+    "title": "Saban için tarlalar",
+    "short": "Sabanla bir tarlanın sınırını belirle: içinde önizleme bir sonraki boş yere atlar, E'ye basılı tutmak sıra sıra eker.",
+    "body": "Sabanın İnşaat Menüsünde “Tarla işaretle” seçeneğini seç: sol tık köşe noktaları koyar, başlangıç noktasına tıklamak tarlayı kapatır, sağ tık son noktayı geri alır ve Esc çizimi iptal eder. Ardından bir tohum seçtiğinde, tarlanın içindeki önizleme bitkinin büyüyebileceği bir sonraki boş yere atlar; ilk kenara paralel sıralar hâlinde ve Valheim'in izin verdiği kadar sık. E tuşuna basılı tutmak, yürürken bile, Valheim'in kendi tıklamasıyla yerleri birbiri ardına eker: maliyetler, [[valheim.stat.stamina|enerji]] ve [[valheim.skill.farming|Tarım]] her zamanki gibi sayılır.\n\nSaban tutan herkes tarlaları görür; “Tarla işaretle” seçiliyken bir tarlaya sağ tıklamak onu bir onaydan sonra kaldırır ve bitkiler kalır. Mod, GC Server'ın bir parçasıdır ([[gc.kern.stufe|seviye]] 3 “Vanilla+”) ve yalnızca sunucuda da varsa çalışır; PlantEasily ile otomatik ekmez.",
+    "aliases": [
+      "Tarla işaretle"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Tarlaları açma ve kapatma",
+    "short": "İki ayar: sunucu kuralı sunucuda tarlalara izin verir, kendi ayarın ise onları senin için gösterir ve kullanır.",
+    "body": "“Saban için tarlalar” bir [[gc.serverrules|sunucu kuralıdır]]: kapalıyken “Tarla işaretle” herkes için kaybolur ve tarlalar ne gösterilir ne de ekilir. “Tarlalar: görünüm” altındaki “Tarlaları göster ve ek” yalnızca senin için geçerlidir; alanın ({gc_felder_fields_fill}) ve kenarın ({gc_felder_fields_line}) rengi ile opaklığı da öyle; geceleri renk kısılır.\n\nDiğer kuralları sunucu belirler:\n- Tarlaları kimin kaldırabileceği: herkes, oluşturan ve yöneticiler, oluşturan ile lonca liderleri ve yöneticiler veya yalnızca yöneticiler; lonca modu yoksa lonca liderleri sayılmaz\n- tarla başına en fazla {gc_felder_fields_points} köşe noktası ve {gc_felder_fields_edge} uzunluğa kadar kenarlar (0 = sınırsız)\n- ekim çevrende {gc_felder_fields_reach} menzile ulaşır, E'ye basılı tuttuğun sürece her {gc_felder_fields_interval}\n- kendi büyüme kuralı olmayan bitkiler için aralık: çalılar {gc_felder_fields_bush}, mantarlar {gc_felder_fields_mushroom}, diğerleri {gc_felder_fields_other}\n- her zaman: kenarlar kesişemez, tarlalar çakışamaz ve hiçbir köşe ortadan 100 m'den uzakta olamaz",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

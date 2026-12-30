@@ -1,0 +1,22 @@
+{
+  "$locale": "pl",
+  "gc.zuchtgrenze": {
+    "title": "Limit hodowli (mod)",
+    "short": "Mod GC: więcej zwierząt w promieniu, zanim hodowla się zatrzyma; zwierzęta na smyczach liczą się mniej.",
+    "body": "Valheim zatrzymuje [[valheim.tame.breeding|hodowlę]], gdy zbyt wiele zwierząt jednego gatunku stoi razem. Ten mod podnosi limit ([[gc.zuchtgrenze.breed]]); z [[gc.tiere|GC_Tiere]] zwierzęta na smyczy lub przy słupku liczą się tylko częściowo.\n\nWszystkie wartości to [[gc.serverrules|reguły serwera]]. [[gc.kern.stufe|Poziom]] 4 „GC lekki”; gdy mod jest włączony, dolicza po 1 % za bossa do [[gc.kern.bossscale|postępu bossów]].",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Limit hodowli",
+    "short": "Ile zwierząt jednego gatunku może stać w pobliżu, zanim żadne nie zajdzie w ciążę. Obecnie {gc_zuchtgrenze_breed}.",
+    "body": "Valheim liczy w promieniu dorosłe i młode tego samego gatunku, także dzikie, i dopuszcza potomstwo tylko poniżej limitu dla danego gatunku, na przykład 4 wilki w promieniu 10 m. Tutaj obowiązuje:\n\n- Limit: {gc_zuchtgrenze_breed_factor} wartości z Valheima, promień: {gc_zuchtgrenze_breed_radius} wartości z Valheima\n- Zwierzę na smyczy lub przy słupku liczy się jako {gc_zuchtgrenze_breed_leashed} (z GC_Tiere).\n- U kurczaków liczą się kury i zniesione jajka, nie pisklęta, z własnymi wartościami: limit {gc_zuchtgrenze_breed_chicken_factor} i promień {gc_zuchtgrenze_breed_chicken_radius} wartości z Valheima, kura na smyczy liczy się jako {gc_zuchtgrenze_breed_chicken_leashed}.\n\nWył.: dokładnie jak w Valheimie. Limity dla poszczególnych gatunków są zapisywane w logu serwera przy starcie.",
+    "aliases": [
+      "limit hodowli"
+    ]
+  }
+}

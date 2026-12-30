@@ -44,7 +44,10 @@ internal sealed class WhistleTier
 	public int Tone => SoundLevel > 0 ? SoundLevel : Level;
 
 	/// <summary>Befehlspause kürzer um diesen Anteil: Edelholz 6,25 %, Eisen 20,8 %, Walküre 35,4 %, Flammenmetall 50 % (Gorduan: beste Pfeife 50 %).</summary>
-	public float Reduction => Strength * 0.0625f;
+	public float Reduction => Mathf.Floor(Strength * 1.25f + 0.001f) * 0.05f; // 5, 20, 35, 50 % (Gorduan, 30.12.2026: round numbers)
+
+	/// <summary>So weit hören Tiere ohne Leine den Pfiff: 20, 30, 40, 50 m (Gorduan, 30.12.2026).</summary>
+	public float Range => 10f + 10f * Level;
 
 	/// <summary>Tempo beim Pfiff in Prozent: Edelholz 3,1, Eisen 10,4, Walküre 17,7, Flammenmetall 25 (Gorduan: beste Pfeife 25 %).</summary>
 	public float Speed => Strength * 3.125f;
@@ -86,6 +89,7 @@ internal static class Whistles
 	private static readonly Dictionary<long, float> LastHeard = new();
 	private static readonly List<Link> Mine = new();
 	private static readonly List<Link> Willing = new();
+	private static readonly List<Tameable> WillingFree = new();
 	private static readonly List<Link> Obeyed = new();
 	private static readonly List<Character> Near = new();
 	private static readonly HashSet<Character> Burned = new();
@@ -434,7 +438,9 @@ internal static class Whistles
 		}
 		bool woke = WhistleUniqueEffects.Wake(player, item); // Hermóðs Weckruf (Gorduan, 27.10.2026): Ohnmächtige hängen an keiner Leine
 		List<Link> links = MyAnimals(player);
-		if (links.Count == 0)
+		List<Tameable> free = FreeOrders.InRange(player, tier.Range); // ohne Leine, in Reichweite (Gorduan, 30.12.2026)
+		int total = links.Count + free.Count;
+		if (total == 0)
 		{
 			if (!woke)
 			{
@@ -461,14 +467,27 @@ internal static class Whistles
 				refusal ??= why;
 			}
 		}
+		WillingFree.Clear();
+		foreach (Tameable tame in free)
+		{
+			if (Control.Ready(tame, tame.GetHoverName(), out string why))
+			{
+				WillingFree.Add(tame);
+			}
+			else
+			{
+				refusal ??= why;
+			}
+		}
 		Obeyed.Clear();
-		float radius = SpreadRadius(Willing.Count);
+		int places = Willing.Count + WillingFree.Count;
+		float radius = SpreadRadius(places);
 		Vector3 holder = player.transform.position;
 		for (int i = 0; i < Willing.Count; i++)
 		{
 			// Mitte erst in die Reichweite dieser Leine (abzüglich Kreis), dann verteilen: sonst drängen sich am Leinenende alle auf einem Fleck
 			Vector3 centre = Control.Within(holder, point, Mathf.Max(1f, Control.FreeReach(Willing[i]) - radius));
-			if (Control.TrySend(player, Willing[i], Spread(centre, i, Willing.Count, radius), 1f - tier.Reduction, out string message))
+			if (Control.TrySend(player, Willing[i], Spread(centre, i, places, radius), 1f - tier.Reduction, out string message))
 			{
 				Obeyed.Add(Willing[i]);
 				Buff(Willing[i], item, tier);
@@ -478,8 +497,20 @@ internal static class Whistles
 				refusal ??= message;
 			}
 		}
+		int obeyed = Obeyed.Count;
+		for (int i = 0; i < WillingFree.Count; i++)
+		{
+			if (FreeOrders.TrySend(WillingFree[i], Spread(point, Willing.Count + i, places, radius), tier, out string message))
+			{
+				obeyed++;
+			}
+			else
+			{
+				refusal ??= message;
+			}
+		}
 		Mythic(player, item, Obeyed);
-		Gc.TopLeft(Obeyed.Count > 0 ? GcLoc.Get("gcwh_go", Obeyed.Count, links.Count) : GcLoc.Get("gcwh_refused", refusal ?? ""));
+		Gc.TopLeft(obeyed > 0 ? GcLoc.Get("gcwh_go", obeyed, total) : GcLoc.Get("gcwh_refused", refusal ?? ""));
 	}
 
 	/// <summary>Rechtsklick mit der Pfeife: alle Tiere an deinen Leinen greifen das anvisierte Ziel an.</summary>
@@ -496,7 +527,9 @@ internal static class Whistles
 		}
 		bool woke = WhistleUniqueEffects.Wake(player, item);
 		List<Link> links = MyAnimals(player);
-		if (links.Count == 0)
+		List<Tameable> free = FreeOrders.InRange(player, tier.Range); // ohne Leine, in Reichweite (Gorduan, 30.12.2026)
+		int total = links.Count + free.Count;
+		if (total == 0)
 		{
 			if (!woke)
 			{
@@ -519,8 +552,20 @@ internal static class Whistles
 				refusal ??= message;
 			}
 		}
+		int obeyed = Obeyed.Count;
+		foreach (Tameable tame in free)
+		{
+			if (FreeOrders.TrySic(tame, target, tier, out string message))
+			{
+				obeyed++;
+			}
+			else
+			{
+				refusal ??= message;
+			}
+		}
 		Mythic(player, item, Obeyed);
-		Gc.TopLeft(Obeyed.Count > 0 && target != null ? GcLoc.Get("gcwh_attack", Obeyed.Count, links.Count, target.GetHoverName()) : GcLoc.Get("gcwh_refused", refusal ?? ""));
+		Gc.TopLeft(obeyed > 0 && target != null ? GcLoc.Get("gcwh_attack", obeyed, total, target.GetHoverName()) : GcLoc.Get("gcwh_refused", refusal ?? ""));
 	}
 
 	/// <summary>
@@ -802,6 +847,10 @@ internal static class WhistleTooltipPatch
 		if (item == null || !Whistles.IsWhistle(item, out WhistleTier tier))
 		{
 			return;
+		}
+		if (Owners.Enabled.Value)
+		{
+			__result += "\n" + GcLoc.Get("gcwh_tooltip_range", Rounded(tier.Range));
 		}
 		__result += "\n" + GcLoc.Get("gcwh_tooltip_pause", Rounded(tier.Reduction * 100f));
 		__result += "\n" + GcLoc.Get("gcwh_tooltip_buff", Rounded(tier.Speed), Rounded(Whistles.BuffSeconds));

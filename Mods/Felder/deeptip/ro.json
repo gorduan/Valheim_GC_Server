@@ -1,0 +1,22 @@
+{
+  "$locale": "ro",
+  "gc.felder": {
+    "title": "Câmpuri pentru plug",
+    "short": "Delimitează un câmp cu plugul: înăuntru, previzualizarea sare la următorul loc liber, iar ținând apăsat E plantezi rând cu rând.",
+    "body": "Alege „Marchează câmp” din meniul de construit al plugului: clic stânga fixează puncte de colț, un clic pe punctul de start închide câmpul, clic dreapta ia înapoi ultimul punct, iar Esc anulează desenul. Când apoi alegi o sămânță, previzualizarea din interiorul câmpului sare la următorul loc liber unde planta poate crește, în rânduri paralele cu prima margine și cât de dens permite Valheim. Ținând apăsat E, plantezi un loc după altul, chiar și în mers, cu propriul clic al lui Valheim: costurile, [[valheim.stat.stamina|energia]] și [[valheim.skill.farming|Agricultura]] contează ca de obicei.\n\nToți cei care țin un plug văd câmpurile; cu „Marchează câmp” selectat, un clic dreapta pe un câmp îl șterge după o confirmare, iar plantele rămân. Modul face parte din GC Server ([[gc.kern.stufe|nivel]] 3 „Vanilla+”) și funcționează doar dacă îl are și serverul; cu PlantEasily nu plantează automat.",
+    "aliases": [
+      "Marchează câmp"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Pornirea și oprirea câmpurilor",
+    "short": "Două comutatoare: regula de server permite câmpuri pe server, iar comutatorul tău le afișează și le folosește pentru tine.",
+    "body": "„Câmpuri pentru plug” este [[gc.serverrules|regula de server]]: când este oprită, „Marchează câmp” dispare pentru toți, iar câmpurile nu mai sunt nici afișate, nici plantate. „Afișează și plantează câmpuri” de la „Câmpuri: afișare” se aplică doar ție, la fel ca și culoarea și opacitatea suprafeței ({gc_felder_fields_fill}) și a marginii ({gc_felder_fields_line}); noaptea culoarea este atenuată.\n\nServerul stabilește celelalte reguli:\n- Cine poate șterge câmpuri: toți, creatorul și adminii, creatorul cu liderii gildei lui și adminii, sau doar adminii; fără un mod de gilde, liderii de gilde nu contează\n- cel mult {gc_felder_fields_points} puncte de colț pe câmp și margini de până la {gc_felder_fields_edge} (0 = nelimitat)\n- plantarea ajunge la {gc_felder_fields_reach} în jurul tău, la fiecare {gc_felder_fields_interval} cât ții apăsat E\n- distanța dintre plante fără regulă proprie de creștere: tufișuri {gc_felder_fields_bush}, ciuperci {gc_felder_fields_mushroom}, restul {gc_felder_fields_other}\n- mereu: marginile nu se pot încrucișa, câmpurile nu se pot suprapune, iar niciun colț nu se află la mai mult de 100 m de mijloc",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

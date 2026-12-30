@@ -1,0 +1,22 @@
+{
+  "$locale": "lv",
+  "gc.zuchtgrenze": {
+    "title": "Vairošanās robeža (modifikācija)",
+    "short": "GC modifikācija: vairāk dzīvnieku apkārtnē, pirms vairošanās apstājas; dzīvnieki pavadā skaitās mazāk.",
+    "body": "Valheim aptur [[valheim.tame.breeding|vairošanos]], tiklīdz kopā stāv pārāk daudz viena veida dzīvnieku. Šī modifikācija paaugstina robežu ([[gc.zuchtgrenze.breed]]); ar [[gc.tiere|GC_Tiere]] dzīvnieki pavadā vai pie staba skaitās tikai daļēji.\n\nVisas vērtības ir [[gc.serverrules|servera noteikumi]]. [[gc.kern.stufe|Pakāpe]] 4 “GC light”; kamēr modifikācija ir ieslēgta, tā [[gc.kern.bossscale|priekšnieku progresijai]] pieskaita 1 % par katru priekšnieku.",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Vairošanās robeža",
+    "short": "Cik viena veida dzīvnieku drīkst stāvēt tuvumā, pirms neviens vairs nepaliek grūts. Pašlaik {gc_zuchtgrenze_breed}.",
+    "body": "Valheim saskaita tuvumā esošos viena veida pieaugušos un mazuļus, arī savvaļas, un pieļauj pēcnācējus tikai zem robežas katrai sugai, piemēram, 4 vilki 10 m rādiusā. Šeit:\n\n- Robeža: {gc_zuchtgrenze_breed_factor} no Valheim vērtības, rādiuss: {gc_zuchtgrenze_breed_radius} no Valheim vērtības\n- Dzīvnieks pavadā vai pie staba skaitās {gc_zuchtgrenze_breed_leashed} (ar GC_Tiere).\n- Vistām skaitās vistas un izdētās olas, nevis cāļi, ar savām vērtībām: robeža {gc_zuchtgrenze_breed_chicken_factor} un rādiuss {gc_zuchtgrenze_breed_chicken_radius} no Valheim vērtības, vista pavadā skaitās {gc_zuchtgrenze_breed_chicken_leashed}.\n\nAtslēgts: tieši kā Valheim. Robežas katrai sugai tiek ierakstītas servera žurnālā startēšanas brīdī.",
+    "aliases": [
+      "vairošanās robeža"
+    ]
+  }
+}

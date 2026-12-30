@@ -1,0 +1,326 @@
+{
+  "$locale": "tr",
+  "gc.tiere": {
+    "title": "Hayvanlar: tasmalar, düdükler, Hayvan Bakımı, yemlikler",
+    "short": "Evcil hayvanlar için GC modu: tasmayla gezdir, tıklayarak veya düdükle komut ver ve Hayvan Bakımı ile güçlendir.",
+    "body": "Evcil hayvanları [[gc.tiere.leash|tasmayla]] gezdirirsin, tıklayarak veya [[gc.tiere.whistle|hayvan düdüğü]] ile [[gc.tiere.commands|komut]] verirsin ve [[gc.tiere.care|Hayvan Bakımı]] becerisiyle onları güçlendirirsin. Üretilen hayvanlar, [[gc.tiere.animalxp|hayvan deneyimi]] ile yükselmeye devam eden bir [[gc.tiere.breedlevel|üreme seviyesi]] alır. Hayvanların ve yumurtaların üstündeki geri sayımlar (20 m içinde) bir hayvanın ne zaman evcilleşeceğini, doğacağını, büyüyeceğini veya yumurtadan çıkacağını gösterir.\n\n- Tasmalar: {gc_tiere_leash}, Hayvan Bakımı: {gc_tiere_care}\n- Karnı aç hayvanların yediği üç boyda [[gc.futtertrog|yemlikler]]\n- EpicLoot ile: [[gc.tiere.magic|büyüler]] ve [[gc.tiere.unique|eşsiz parçalar]]\n- Bunun üzerine kurulanlar: [[gc.tierarten]], [[gc.walkuerentransport|Valkür taşımacılığı]], [[gc.futterfolge|Beslenme sırası]], [[gc.zuchtgrenze|Üreme sınırı]]\n\nTüm değerler [[gc.serverrules|sunucu kurallarıdır]]. [[gc.kern.stufe|Seviye]] 5 “GC”; tasmalar veya Hayvan Bakımı açık olduğu sürece mod, [[gc.kern.bossscale|boss ilerlemesine]] boss başına %5 ekler.",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Hayvanlar için geçit bedeli",
+    "short": "Tasmalı hayvanları geçitten geçirmek biyomlarına göre kaynak ister; şu an {gc_tiere_leash_portal_cost}.",
+    "body": "Geçitte bir pencere, [[gc.tiere.leash|tasmalarındaki]] tüm hayvanların toplam bedelini gösterir; yalnızca Evet dersen öder ve geçersin. Bir şey eksikse geçit ne olduğunu söyler ve olduğun yerde kalırsın. Kırmızı kilitli eşyalar asla ödemede kullanılmaz.\n\nSunucu farklı bir şey belirlemediyse hayvan başına:\n\n- Çayır (yaban domuzu, tavuk, geyik (Deer), Neck): 1 Sert çatal boynuz\n- Kara Orman (ayı): 1 Alaz çekirdeği\n- Dağ (kurt): 1 Donmuş beze\n- Ova (lox, Menfur): 1 Karademir\n- Sisli Topraklar (yabantavşanı): 1 Kara çekirdek\n- Kül Diyarı (Kül Domuzu): 1 Eriyik Çekirdek\n- Kara Kuzey (geyik (Moose), fok): 1 Kan Altını\n\nYavrular, zindan girişleri ve ruh taşının içindeki hayvanlar ücretsizdir.",
+    "aliases": [
+      "geçit bedeli"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Tasmalar",
+    "short": "Elinde tasma varken evcil bir hayvana E: seni tasmada takip eder, güçlenir ve tıklama emirlerini alır.",
+    "body": "Her biyom için bir tasma vardır ve [[valheim.station.workbench|tezgâhta]] yapılır: Geyik derisi, Trol derisi, Kurt postu, Lox postu, Pullu deri, Kül Domuzu Derisi ve Geyik Postu; Kurt postundan itibaren metal külçelerle. Onu arayüz çubuğuna ya da [[gc.tiere.leashbar|tasma çubuğuna]] koy ve tuşuyla ele al: evcil bir hayvana E tasmayı takar ya da çıkarır, sol ve sağ tık [[gc.tiere.commands|emirler]] verir. Her tasma bir hayvanı tutar ve arayüz çubuğunda yalnızca bir tasma bir hayvanı tutar.\n\n- Tasmalı hayvanlar [[gc.tiere.leashbonus|tasma bonusunu]] alır.\n- Hayvanın ne kadar uzağa gidebileceği ve tasmanın ne zaman yıprandığı: [[gc.tiere.length|tasma uzunluğu]] ve [[gc.tiere.leashload|tasma yükü]].\n- Hayvanları direklere, çitlere ve duvarlara [[gc.tiere.post|bağla]]; [[gc.tiere.young|yavru hayvanlar]] da tasmaya alınabilir.\n- Hayvan geçitlerden geçerek ve zindanlara da seninle gelir: {gc_tiere_leash_portal}.\n- Tasmalı hayvanına binersen tasma takılı kalır.\n\nŞu an {gc_tiere_leash}. Kapalı: tasmalar ve düdükler artık üretilemez ve bir işe yaramaz; mevcut olanlar saklanır.",
+    "aliases": [
+      "tasma",
+      "tasmalar"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Hayvan Bakımı",
+    "short": "Yeni beceri: yakınındaki evcil hayvanlar güçlenir, evcilleştirme hızlanır, yavrular daha çok şey alır. Şu an {gc_tiere_care}.",
+    "body": "Attığın veya topladığın yiyecekle beslediğinde ({gc_tiere_care_feed}, hayvan başına her {gc_tiere_care_feed_cd}), elinde tasma yokken sevdiğinde ({gc_tiere_care_pet}, hayvan başına her {gc_tiere_care_pet_cd}), evcilleştirdiğinde ({gc_tiere_care_tame}), ürettiğinde ({gc_tiere_care_breed}) ve tasmandaki bir hayvan bir şey öldürdüğünde (kurbanın her seviyesi için {gc_tiere_care_kill}) deneyim kazanırsın.\n\n{gc_tiere_care_radius} içindeki evcil hayvanlar daha fazla sağlık, hasar, hız ve iyileşme kazanır, evcilleştirme de hızlanır. 75. seviyeden itibaren bu +%20 sağlık, +%10 hasar, +%5 hız, 5 sağlık + saniyede %0,4 ve üç kat evcilleştirme hızıdır. Hayvan Bakımı en yüksek olan oyuncu sayılır; tasmalı bir hayvan tutanın bonusunu alır. Beceri listesi bonuslarını gösterir, evcil bir hayvanda Alt+E o hayvanın bonuslarını gösterir.\n\n- **İyileşme** yalnızca savaş dışında işler: hayvanın hedefi yoksa ve 10 saniye boyunca ne darbe almış ne de bir şeye vurmuşsa.\n- **Bosslara karşı** bir hayvanın tüm bonusları hem hasarda hem savunmada yalnızca yarı sayılır: seviyeler, tasma, büyüler, ruh taşı ve ikinin üzerindeki yıldızlar.\n\nHayvan Bakımı ayrıca [[gc.tiere.leashbar|tasma çubuğunda]] yuvalar açar ve yavruların [[gc.tiere.breedlevel|üreme seviyesini]] yükseltir. Kapalı: deneyim, bonus ve üreme seviyesi yoktur.",
+    "aliases": [
+      "Hayvan Bakımı"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Tasma uzunluğu",
+    "short": "Her tasmanın bir asgari ve bir azami uzunluğu vardır; ötesinde gerilir, yıpranır ve sonunda hayvanı sürükler.",
+    "body": "Sen yürürken hayvan asgari uzunlukta durur; sen dururken azami uzunluğun %90'ına kadar serbestçe dolaşır. Azami uzunluğa kadar, savaş dahil, hiçbir şey [[valheim.item.durability|sağlamlığa]] mal olmaz. Ötesinde %15'e kadar (çekme sınırı) tasma gerilir ve {gc_tiere_leash_interval} başına, hayvanın [[gc.tiere.leashload|tasma yükü]] kadar sağlamlık kaybeder. Bunun ötesinde hayvanı sürüklersin ama yarı hızla hareket edersin; tasma onu çekemezse, örneğin derin bir çıkıntının üzerinde, çekme sınırını {gc_tiere_leash_slip} aşınca elinden kayar.\n\n- Asgari ve azami uzunluk 2 ve 5 m (Geyik derisi) ile 10 ve 54,5 m (Geyik Postu, [[valheim.item.quality|kalite]] 4) arasındadır; ipucu bunları uzunluk olarak gösterir.\n- Shift + fare tekerleği elindeki tasmayı 1 m'ye kadar kısaltır ve tüm bölgeler onunla küçülür. Kısaltılmışken hayvan asılınca daha hızlı yıpranır ve emirler için normal uzunluğuna kadar esner.\n- Tasma kopunca hayvan kaçmıştır: başka bir ya da onarılmış tasmayla yeniden yakalayana kadar kimseyi dinlemez.",
+    "aliases": [
+      "tasma uzunluğu",
+      "asgari uzunluk",
+      "azami uzunluk",
+      "çekme sınırı"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Tasma yükü",
+    "short": "Bir hayvanın tasmayı ne kadar sert çektiği: aşırı gerilmiş bir tasma kontrol başına bu kadar sağlamlık kaybeder.",
+    "body": "Hayvanın boyutuna, gücüne ve ağırlığına bağlıdır: tavuk 0,5, yaban domuzu 1, kurt 1,5, Kül Domuzu 2,5, geyik (Moose) 3, lox 3,5, yavru hayvanlar yarısı. [[gc.tierarten|GC_Tierarten]] ile: Neck ve yabantavşanı 0,5, geyik 1,5, fok 2, ayı 3, Menfur 3,5. Yalnızca tasma azami uzunluğunun ötesinde gerilirken ([[gc.tiere.length|tasma uzunluğu]]) sağlamlığa mal olur, o zaman {gc_tiere_leash_interval} başına bir kez.\n\nDiğer modlardaki hayvanlar oyun verilerinden tahmin edilir; yöneticiler yapılandırmada (`AnimalRules`) kendi değerlerini ayarlayabilir. EpicLoot ile Tasma yükü büyüsü değeri 0,5'lik adımlarla düşürür, en fazla 0,5'e kadar.",
+    "aliases": [
+      "tasma yükü"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Tasma bonusu",
+    "short": "Tasmalı hayvanların sağlığı ve hasarı daha fazladır: +%10'dan (Geyik derisi) +%120'ye (Geyik Postu, kalite 4).",
+    "body": "Her tasma bir öncekinin en az 1,25 katını verir ve her [[valheim.item.quality|kalite]] seviyesi biraz daha fazlasını; tasma ipucu değeri gösterir. Bonus, hayvan çalışan bir tasmada asılıyken ya da onunla [[gc.tiere.post|bağlıyken]] geçerlidir ve [[gc.tiere.care|Hayvan Bakımı]] bonuslarına eklenir. Sağlık gerçek azami sağlık olarak artar ve mevcut sağlık oranı aynı kalır, yani tasmaya almak iyileştirmez.",
+    "aliases": [
+      "tasma bonusu"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Tasma emirleri",
+    "short": "Tasma elindeyken sol tık hayvanı bir noktaya gönderir, sağ tık bir düşmana saldırtır.",
+    "body": "Bir hayvan ancak {gc_tiere_leash_cmd_level}. seviyeden itibaren emir alır ([[gc.tiere.leash_cmd_level|en düşük seviye]]); her emirden sonra en fazla {gc_tiere_leash_cmd_cooldown} süren bir [[gc.tiere.leash_cmd_cooldown|komut molası]] vardır. Tasmasını tuttuğun sürece hayvanın üzerindeki ipucu hazır olup olmadığını gösterir.\n\n- Sol tık: hayvan nişan aldığın noktaya, en fazla tasmanın serbestçe dolaşmasına izin verdiği kadar uzağa gider ve orada bekler. Yolda dikkati dağılmaz.\n- Sağ tık: baktığın hedef bir düşmansa (oyuncular ve evcil hayvanlar değil), hayvandan en fazla {gc_tiere_leash_chase} uzakta ve tasmanın menzilindeyse hayvan ona saldırır. Düşman ölene ya da uzaklaşana kadar savaşır.\n\n[[gc.tiere.whistle|Hayvan düdüğü]] ile emirler yakındaki tüm hayvanların için geçerli olur. Yavru hayvanlar yalnızca [[gc.tierarten.species_young_fight|Yavru hayvanlar savaşır]] açıkken saldırır (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Bağlama",
+    "short": "Bir direğe, çite ya da duvara E, tasmalı hayvanını oraya bağlar; tasma yapı parçasında düğüm olarak asılı kalır.",
+    "body": "Elinde bir tasma varken parçaya E, onun hayvanını bağlar; elinde tasma yokken, erişimindeki tüm tasmalı hayvanlarını. Hayvan tasmasının menzilinde kalır ve [[gc.tiere.leashbonus|tasma bonusunu]] korur. Tasma düğümü yalnızca doğrudan hasardan, onun dörtte biri kadar sağlamlık kaybeder ve çekiçle onarılabilir; yok edilirse hayvan serbest kalır ve kopmuş tasma yerde yatar.\n\nTasmayı düğüme E ile ya da elinde tasma varken bağlı hayvana E ile geri al; parçada birden fazla hayvan asılıysa bir seçim çıkar. Tasma [[gc.tiere.leashbar|tasma çubuğunun]] açık bir yuvasına gider, orada henüz hayvan tutan tasma yoksa arayüz çubuğuna.",
+    "aliases": [
+      "tasma düğümü"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Tasma çubuğu",
+    "short": "Arayüz çubuğunun sağında tasmalar ve düdükler için beş ek yuva; Alt+1 ile Alt+5 onları ele alır.",
+    "body": "Yuvalar [[gc.tiere.care|Hayvan Bakımı]] 1, 20, 40, 60 ve 75. seviyelerinde açılır; Hayvan Bakımı kapalıysa hepsi açıktır. Tasmalar ve düdükler her yuvaya sığar ama yalnızca açık olanlarda çalışır: orada bir tasma hayvanını tutar ve Alt+sayı tasmayı ya da düdüğü ele alır. Arayüz çubuğundaki tek tasmayla birlikte altı hayvana kadar yönetebilirsin.\n\n- Bir hayvanı tutan tasma kilitli bir yuvaya konamaz. Hayvan Bakımın düşerse tasma yuvasında kalır, ama hayvanı serbest kalır.\n- Bir direkten alınan tasmalar yalnızca açık yuvalara gider.\n- Ölünce çubuk mezarına gider. Mezarı boşalttığında her parça eski yuvasına döner; orada şu an duran her şey envanterine taşınır.\n\nTasmaları envanter ekranında içeri ve dışarı sürükle; tezgâh onları orada da onarır. Envanterde çubuğu kenarından sürükleyebilirsin ve oyundaki gösterim onunla gider; kenara çift tık onu geri koyar.",
+    "aliases": [
+      "tasma çubuğu",
+      "tasma yuvası"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Hayvan düdüğü",
+    "short": "Düdük elindeyken sol ve sağ tık yakındaki tüm hayvanların için aynı anda geçerlidir.",
+    "body": "Dört düdük vardır: [[valheim.station.workbench|tezgâhta]] kaliteli odun, demir, [[gc.walkuerentransport.whistle|Valkür düdüğü]] (yalnızca Valkür taşımacılığıyla) ve [[valheim.station.forge|ocakta]] oddemir. Düdüğü tasmalarındaki hayvanlar ve menzildeki tüm [[gc.tiere.owner|kendi hayvanların]] duyar: kaliteli odun 20 m, demir 30 m, Valkür düdüğü 40 m, oddemir 50 m. Sol tık onları hedefe, çevresinde bir çember halinde yayarak gönderir; tasmasız hayvanlar orada kalır. Sağ tık hepsini saldırtır; sonra eskisi gibi devam ederler. Her hayvan için [[gc.tiere.commands|emir]] kuralları geçerlidir; bağlı ve binilen hayvanlar dinlemez.\n\n- [[gc.tiere.leash_cmd_cooldown|Komut molası]] kısalır: kaliteli odun −%5, demir −%20, Valkür düdüğü −%35, oddemir −%50.\n- Söz dinleyen her hayvan 5 sn boyunca daha hızlıdır (+%3 ile +%25) ve bu sürede tasması hasar almaz. Düdüğün [[gc.tiere.magic|büyüleri]] yalnızca tasmalı hayvanlara etki eder.\n- Her çalıştan sonra düdük 5 sn kilitlenir.\n\nDüdükler arayüz çubuğundan ve [[gc.tiere.leashbar|tasma çubuğunun]] açık yuvalarından çalışır. Hayvan düdükleri: {gc_tiere_leash_whistles}; tasmaların açık olması gerekir.",
+    "aliases": [
+      "hayvan düdüğü",
+      "hayvan düdükleri",
+      "düdük",
+      "düdükler"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Tasmada yavru hayvanlar",
+    "short": "Domuzcuk, Yavru kurt, Lox kalfı, civciv, Kül Domuzu Yavrusu ve Yavru Geyik tasmaya alınabilir, bağlanabilir ve sevilebilir.",
+    "body": "Valheim yavru hayvanlara buna izin vermez; bu modla yetişkinler gibi tasmada seni takip ederler, [[gc.tiere.leashload|tasma yükünün]] yarısıyla. Bir yavru hayvan tasmada ya da bir direkte büyürse yetişkin, adı dahil, onda kalır. Yalnızca GC_Tierarten'in [[gc.tierarten.species_young_fight|Yavru hayvanlar savaşır]] ayarı açıkken saldırırlar; aksi hâlde saldırı emirlerini reddederler.",
+    "aliases": [
+      "yavru hayvan",
+      "yavru hayvanlar"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Üreme seviyesi",
+    "short": "Evcil bir hayvanın seviyesi (adından sonra Sev.), üremeden ve savaş deneyiminden gelir; hayvanı kalıcı olarak güçlendirir.",
+    "body": "Bir yavru hayvan, ebeveynlerinin ortalamasının ¾'ü ile yüksek seviyeli ebeveynin seviyesi arasında rastgele bir seviye alır, ayrıca yetiştiricisinin [[gc.tiere.care|Hayvan Bakımı]] sayesinde 25 seviyeye kadar daha (25'in tamamı Hayvan Bakımı 75'ten itibaren). Yetiştirici, annenin yemeğini en son yediği kişidir, yere bırakılmış ya da alınmış; doğumda orada olması gerekmez. Yumurtalarda seviye zaten yumurtada saklıdır ve farklı seviyedeki yumurtalar yığınlanmaz.\n\n- Bir hayvanın her 10 seviyesi için, yakında oyuncu olmasa bile kalıcı olarak +%4 sağlık, +%2 hasar, +%1 hız ve biraz daha fazla iyileştirmesi vardır.\n- Seviye, [[gc.tiere.animalxp|hayvan deneyimi]] ile 150'lik azami değere ya da [[gc.tierarten.maxlevel|GC_Tierarten]] ile türünün azami değerine kadar yükselmeye devam eder.\n- Eş, türün en yakın evcil hayvanıdır; [[gc.futterfolge.partner|GC_Futterfolge]] ile en iyi beslenmiş eştir.\n- Test için `gc_tierstufe` (konsol, devcommands ile) nişangahın altındaki hayvanın seviyesini ayarlar.",
+    "aliases": [
+      "üreme seviyesi",
+      "hayvan seviyesi"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Hayvan deneyimi",
+    "short": "Evcil hayvanlar savaşta deneyim kazanır ve seviye atlar; üremeden gelenle aynı seviyedir.",
+    "body": "Bir düşmana isabet eden her saldırı 1 deneyim verir, bir öldürme kurbanın seviyesinin {gc_tiere_care_xp_kill} katını ekler (yıldızsız 1, bir yıldız 2, iki yıldız 3). Yalnızca canavarlar ve vahşi hayvanlar sayılır, antrenman mankenleri sayılmaz. Bir seviye, Valheim'in silah [[valheim.skill.overview|yetenekleri]] kadar tutar (seviye 1'de 1, 50'de 178, 100'de 501, 150'de 920) ve hayvanlar bunun {gc_tiere_care_xp_factor} hızında öğrenir; Valheim'in yetenekler için dünya ayarı da geçerlidir.\n\nSeviye atlayınca hayvanın üstünde “Sev. X!” belirir ve Alt+E ilerlemeyi gösterir. Loki'nin yanılsamaları deneyimlerini gerçek hayvanlarına aktarır, çağrılan yaratıklar hiç almaz. Şu an {gc_tiere_care_xp}; hayvan deneyimi [[gc.tiere.care|Hayvan Bakımı]] gerektirir.",
+    "aliases": [
+      "hayvan deneyimi"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Eyerler",
+    "short": "Tasmayla binme ve EpicLoot ile, binerken binek ve binici üzerinde işleyen etkileri olan büyülü eyerler.",
+    "body": "Tasmalı hayvanına binersen tasma takılı kalır ve [[gc.tiere.leashbonus|tasma bonusu]] çalışmaya devam eder; eyerde otururken tasma çekmez, yıpranmaz ve emir almaz. Başkası ona binerse tasma çıkarılır.\n\nEpicLoot ile Lox ve Kül Domuzu eyerleri ile [[gc.tierarten.bearsaddle|ayı eyerleri]], düdüklerin savaş etkilerini (parıltı ve saldırı hızı olmadan) ve bineğin [[valheim.stat.stamina|enerjisi]] için kendi etkilerini atar. [[valheim.skill.ride|Yolculuk]] sırasında hız, sağlık, koruma ve enerji bineğe, hasar, elementler, can çalma ve sersemletme ise vuruşlarına işler. Eyerlendiğinde büyüsüyle birlikte eyer eşyası hayvanın içine geçer ve eyer düştüğünde geri gelir. Eyerler ayrıca ganimet olarak düşer (yaratık başına %0,5) ve [[gc.tiere.unique|eşsiz eyerler]] vardır.",
+    "aliases": [
+      "eyer",
+      "eyerler"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Büyülü tasmalar, düdükler ve eyerler",
+    "short": "EpicLoot ile tasmalar, hayvan düdükleri ve eyerler büyülenebilir; silah etkileri yerine kendi hayvan etkilerini atarlar.",
+    "body": "Tüm EpicLoot yolları geçerlidir: büyüleme, güçlendirme, büyü bozma, kurban etme, rünler ve yuvalar. Ganimet olarak biyomun bir tasması yaratık başına %1 ile düşer, Çayır ve Kara Orman'da en fazla epik.\n\n- Tasmalar: tasma için (erişim, sağlamlık, [[gc.tiere.leashload|tasma yükü]] …), hayvan için (hasar, sağlık, hız, element ısırıkları, [[gc.tiere.obedience|İtaat]], [[gc.tiere.revive|Dönüş]] …) ve senin için etkiler. Tasma çalıştığı ve bir hayvan ona asılı olduğu sürece çalışırlar; düğümde yalnızca Yıkılmaz ve sağlamlık.\n- [[gc.tiere.whistle|Düdükler]]: yalnızca hayvanlar için savaş etkileri, düdüğü dinleyen her hayvanda 5 sn boyunca.\n- [[gc.tiere.saddle|Eyerler]]: yalnızca binerken.\n- Seviye, tasma, büyüler ve ruh taşından gelen hasar ve saldırı hızı toplanır. İyileşme savaşta durur, yalnızca Can çalma işlemeye devam eder. Element koruması en fazla %75 ile işler.\n\nNadir etkilerin kendi sabit yıldız ölçeği vardır: ★ Ateş ısırığı, Buz ısırığı, Zehir ısırığı, Ruh ısırığı, Gök gürültüsü, Can çalma, Aldatma peçesi, Caydırıcılık, Fenrir'in Gazabı ve Altın Kıllar; ★★ Sarsılmaz; ★★★ Dönüş ve Yıkılmaz. EpicLoot olmadan büyüler saklı kalır ama bir işe yaramaz.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Eşsiz parçalar",
+    "short": "Sabit özel etkileri olan efsanevi, mitik ve kadim tasmalar, düdükler ve eyerler, yalnızca EpicLoot ile.",
+    "body": "Her parça Kuzey mitolojisinden bir ad taşır, örneğin Gleipnir, Loki'nin Serabı veya Gjallarhorn, ve çoğu başka hiçbir yerde bulunmayan sabit etkiler. EpicLoot onu yalnızca bossunu yendikten sonra ve yalnızca o bossun gerektirdiği kadar iyi bir tasmada ya da düdükte, veya uygun eyerde ganimet olarak ya da büyülerken seçer. Tür tasmaları yalnızca kendi türlerinde çalışır, ayı tasması yalnızca [[gc.tierarten.species_tame_bjorn|ayılar evcilleştirilebilirken]].\n\nTest için `gc_einzigartig` konsol komutu (devcommands ile) envanterine bir parça koyar, örneğin kalite 4 için `gc_einzigartig gleipnir 4`; argümansız tüm parçaları listeler.",
+    "aliases": [
+      "tür tasması"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "İtaat",
+    "short": "Bir tasmanın EpicLoot etkisi: sen hareket ederken hayvan seninle yürür ve daha zor dikkati dağılır.",
+    "body": "%100'de hayvan yolda kimseye saldırmaz. Altında, yakındaki düşmanlara uzaktakilerden daha olası saldırır: şans (%100 − İtaat) × {gc_tiere_leash_chase} ÷ mesafedir ve her 2 sn'de yeniden atılır. Yürürken ayrıca itaati olasılığıyla yiyeceği yerde bırakır. Durduğunda normal savaşır ve bir saldırı emrini her zaman izler.",
+    "aliases": [
+      "İtaat"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Dönüş",
+    "short": "Bir tasmanın nadir EpicLoot etkisi: ölümcül bir vuruş hayvanı öldürmez, yalnızca bir süre bayılır.",
+    "body": "Baygınken hayvan görünmezdir, hareketsizdir, dokunulmazdır ve düşmanlar için hedef değildir; o zaman binilemez ya da tasmaya alınamaz. Sonra tam sağlıkla ayağa kalkar, ama tasma çıkarılır. Onu yeniden tasmaya al, Dönüş yeniden çalışır. Etki yalnızca efsanevi seviyeden itibaren atılır ve nadirlik ne kadar iyiyse baygınlık o kadar kısadır.",
+    "aliases": [
+      "baygın"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Loki'nin yanılsamaları",
+    "short": "Mitik tasma Loki'nin Serabı, birlikte savaşan hayvanın bir ya da iki yanılsamasını çağırır (yalnızca EpicLoot ile).",
+    "body": "Kaç tane olduğu, tasma oluşturulduğunda EpicLoot tarafından bir kez atılır. Bir yanılsama, hayvanın aynı yıldızlara ve aynı ada sahip bir kopyasıdır; seni takip eder ve tasmanın hayvan değerleriyle savaşır, hiçbir şey düşürmez, ne yer ne üretir ve tasmaya alınamaz ya da komut verilemez. Deneyimi gerçek hayvana gider.\n\nÖldürülen bir yanılsama, hayvan tasmadayken {gc_tiere_leash_loki} sonra kendiliğinden geri döner. Süre, yeniden tasmaya alsan da tasmanın içinde işlemeye devam eder; Loki, hayvanı tasmaya aldığında ve bir yanılsama öldüğünde ne kadar süreceğini söyler. Tasma çıkarılırsa, bağlanırsa ya da kaldırılırsa yanılsamalar yok olur.",
+    "aliases": [
+      "Loki'nin yanılsamaları",
+      "Loki'nin yanılsaması"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Hayvan seviyesinden itibaren emirler",
+    "short": "Bir hayvan tasma ve düdük tıklama emirlerini yalnızca bu seviyeden itibaren alır; şu an {gc_tiere_leash_cmd_level} ve üstü.",
+    "body": "Bu, adından sonra Sev. olarak gösterilen [[gc.tiere.breedlevel|üreme seviyesidir]]. Yetiştirilen hayvanlar onu miras alır; yeni evcilleştirilenlerde 0'dır ve yalnızca savaştaki [[gc.tiere.animalxp|hayvan deneyimi]] ile yükselir. Sınır yalnızca [[gc.tiere.care|Hayvan Bakımı]] açıkken geçerlidir; reddedilen emirler mola başlatmaz."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Komut molası",
+    "short": "Bir emirden sonra hayvan bir sonraki emri almadan önce en fazla {gc_tiere_leash_cmd_cooldown} bekler.",
+    "body": "Mola hayvanın içinde saklanır, bu yüzden hayvanı yeniden tasmaya aldıktan sonra ve diğer oyuncular için de geçerlidir. Hayvanın her 2 seviyesi için %1 daha kısadır, 200. seviyeden itibaren mola yoktur. Bir [[gc.tiere.whistle|hayvan düdüğü]] onu daha da kısaltır, −%5'ten (Kaliteli Odun) −%50'ye (Oddemir).",
+    "aliases": [
+      "komut molası"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Tasma sağlamlığı",
+    "short": "Tasmaların temel sağlamlığı: Geyik derisi tasmasında {gc_tiere_leash_durability} vardır, daha iyi olanların her biri bunun katıdır.",
+    "body": "Trol derisi ×2, Kurt postu ×3, Lox postu ×4, Pullu deri ×5, Kül Domuzu Derisi ×6, Geyik Postu ×8. Her [[valheim.item.quality|kalite]] seviyesi temel sağlamlığın yarısını ekler, yani kalite 4 2,5 kat fazladır. Yalnızca aşırı gerilmiş bir tasma ([[gc.tiere.length|tasma uzunluğu]]) ya da doğrudan vurulan bir düğüm sağlamlık kaybeder; [[valheim.station.workbench|tezgâh]] tasmaları, çekiç düğümleri onarır."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Yola çıkarken tereddüt",
+    "short": "Yürümeye başlayınca tasmalı hayvan takip etmeden önce kısaca tereddüt eder: seviyesine göre en fazla {gc_tiere_care_delay}.",
+    "body": "Gecikme her seferinde yeniden atılır; bu sırada hayvan dolaşmaya devam eder ve tasma her zamanki gibi çeker. Hayvanın [[gc.tiere.breedlevel|seviyesi]] ne kadar yüksekse o kadar kısa tereddüt eder; {gc_tiere_care_delay_level} seviyesi ve üstünde hemen takip eder. Yeni bir gecikme yalnızca bir an durduktan sonra gelir. Hayvan Bakımı olmadan hiçbir hayvan tereddüt etmez."
+  },
+  "gc.tiere.ride": {
+    "title": "Binerken dövüş",
+    "short": "Sol, sağ ve orta tık bineğine saldırtır, A/D onu olduğu yerde döndürür. Şu an {gc_tiere_ride}.",
+    "body": "Lox, Kül Domuzu, ayı ve [[gc.tierarten.unbjorn|Menfur]] üzerinde: **sol tık** hafif, **sağ tık** ağır, **orta fare tuşu** üçüncü bir saldırıdır; baktığın düşmana, yoksa baktığın yere. Ayı ve Menfur ısırır, çarparak zıplar ve pençeleriyle vurur, lox ısırır ve ezer (üçüncü saldırısı yoktur), Kül Domuzu ısırır, atılır ve kafa atar. Her saldırının hayvanın bekleme süresi vardır ve binek enerjisine mal olur: hafif {gc_tiere_ride_stamina}, ağır {gc_tiere_ride_stamina_heavy} / 240. Hildisvíni eyeri (savaş bineği) enerjisiz saldırır ve iki kat hızlı yeniden hazır olur.\n\n**A/D** dururken bineği olduğu yerde döndürür, hareket ederken yönlendirir; W, S ve koşma Valheim'deki gibi kalır; yalnızca E ile inersin, fare tuşları, zıplama ve kaçınma artık seni indirmez. Binildiğinde ayı ve Menfur %{gc_tiere_ride_bear_speed} daha hızlıdır ve {gc_tiere_ride_bear_turn} kat hızlı döner; lox ağır kalır.\n\nKapalı: Valheim'deki gibi, sol tık, orta fare tuşu, zıplama ve kaçınma indirir ve sağ fare tuşu hayvanı döndürür.",
+    "aliases": [
+      "binerken dövüş",
+      "binek dövüşü"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Yemlikler",
+    "short": "GC_Tiere'nin parçası: karnı aç hayvanların yediği ve sandıklardan dolan üç boyda hayvan yemi yemliği.",
+    "body": "[[gc.futtertrog.trough|Yemlik]], yalnızca hayvan yemi için bir sandıktır. Yakındaki karnı aç hayvanlar, yiyecek yerde duruyormuş gibi ondan yer; hem evcil olanlar hem de evcilleştirilmekte olan vahşiler ([[valheim.tame.taming|evcilleştirme]]). Yerdeki yiyecek önceliklidir. Yemlik, [[gc.futtertrog.refill|yakındaki sandıklardan]] aynı yemle yeniden dolar.\n\n[[gc.tiere|GC_Tiere]] ile beslemenin deneyimini yemi koyan alır ([[gc.tiere.care|Hayvan Bakımı]]); [[gc.futterfolge|GC_Futterfolge]] ile onun sırası yemlikte de geçerlidir; [[gc.tierarten|GC_Tierarten]] ile ayı, Neck, geyik, yabantavşanı ve fok da buradan yer.\n\nTüm değerler [[gc.serverrules|sunucu kurallarıdır]]. Yemlikler [[gc.tiere|GC_Tiere]]'ye aittir ([[gc.kern.stufe|seviye]] 5 “GC”) ve orada ayrıca kapatılabilir; modun sunucuda ve tüm oyuncularda olması gerekir.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Yemlik",
+    "short": "Karnı aç hayvanların yediği, yalnızca hayvan yemi için sandık: küçük ve orta 2'şer, büyük 4 yuva.",
+    "body": "Onu [[valheim.station.workbench|tezgâhın]] yanında çekiçle, mobilya bölümünden inşa edersin. E ile sandık gibi açılır. İçine yalnızca bir hayvanın yediği şeyler sığar: et, balık, orman meyveleri, mantarlar, sebzeler, tohumlar, bal ve benzeri; diğer her şeyi reddeder, tümünü yığarken ve ValheimPlus'ın otomatik yığmasında da.\n\n**Boyutlar:** Küçük hayvanlar yalnızca küçük yemliğe, orta olanlar orta yemliğe de, büyükler ise hepsine ulaşır ([[gc.futtertrog.sizematch]]).\n- küçük, bir yalağın üstünde ahşap ot ızgarası: tüm hayvanlar için; 10 odun, 2 yuva\n- orta, takozlar üstünde bakır çemberli yarım fıçı: orta ve büyük hayvanlar için; 10 kaliteli odun, 3 bakır, 2 yuva\n- büyük, ahşap sehpalar üstünde demir çemberli iki yarım fıçı: yalnızca büyük hayvanlar için; 10 kaliteli odun, 4 tunç çivi, 4 yuva\n\n**Yeme:** Yerde yiyecek bulamayan karnı aç bir hayvan, menzilindeki ([[gc.futtertrog.search]]), yediği bir şey bulunan ve bir yolun gittiği en yakın yemliği arar. Oraya yürür, bir parça yer ve yerden yemiş gibi doyar: evcilleştirme, çiftleşme ve [[valheim.tame.breeding|üreme]] her zamanki gibi işler. Kilitli eşyaları ([[gc.schloesser.itemlock|kilitler]]) yemez, biri yemliği açık tuttuğu sürece de bekler. [[gc.tiere.leash|Tasmalı]] veya [[gc.tiere.post|kazığa]] bağlı hayvanlar yalnızca oradan ulaşabildikleri yemliklere gider.\n\n**Çok oyunculu:** Parçayı her zaman o an yemliğe sahip olan oyun alır ve hayvan ancak ondan sonra yer; böylece hiçbir şey kopyalanmaz ve kaybolmaz.",
+    "aliases": [
+      "yemlik",
+      "yemlikler",
+      "Küçük yemlik",
+      "Orta yemlik",
+      "Büyük yemlik"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Yemlikler",
+    "short": "Yemlikler için sunucu kuralı, şu an {gc_futtertrog_enabled}. Kapalı: artık inşa edilemez, mevcut yemlikler sıradan sandık olur.",
+    "body": "Bu [[gc.serverrules|sunucu kuralı]] kapalıysa tüm [[gc.futtertrog.trough|yemlikler]] çekiçten kaybolur. İnşa edilmiş yemlikler yerinde kalır ve içindekileri korur, ama sıradan sandıktır: hayvanlar onlardan yemez, hiçbir şey doldurulmaz ve her şey sığar.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "Hayvan boyutu yemliğe uyar",
+    "short": "Sunucu kuralı, şu an {gc_futtertrog_sizematch}: hayvan kendi boyundaki ve daha küçük tüm yemliklerde yer.",
+    "body": "Bu [[gc.serverrules|sunucu kuralı]] açıkken her hayvan her [[gc.futtertrog.trough|yemliğe]] ulaşamaz: kendi boyundaki ve daha küçük tüm yemliklerde yer.\\n- **küçük hayvanlar** yalnızca küçük yemlikte: tavuk, yabantavşanı, Neck ve büyüyene kadar tüm yavrular (civcivler, domuz yavruları, kurt yavruları, Lox buzağıları, ayı yavruları)\\n- **orta hayvanlar** küçük ve orta yemlikte: yaban domuzu, kurt, geyik, fok\\n- **büyük hayvanlar** üçünde de: Lox, Kül Domuzu, ayı, Vile\\n\\nDiğer modların hayvanları gövde boyutlarına göre sınıflandırılır. Kural kapalıyken her hayvan her yemlikte yer.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Hayvanların görüş mesafesi",
+    "short": "Karnı aç bir hayvanın yemliği ne kadar uzaktan gördüğü: Valheim'ın yiyecek yarıçapının {gc_futtertrog_search} katı.",
+    "body": "Valheim'da her hayvan, karnı açken her 10 saniyede bir kendi yarıçapı içinde yiyecek arar. 1 değerinde bir [[gc.futtertrog.trough|yemliği]] yerdeki yiyecek kadar uzaktan görür; daha yüksek değer daha uzaktaki yemlikleri bulmasını sağlar. [[gc.futterfolge.enabled|Beslenme sırası]] açıksa evcil hayvanlar için onun menzili de eklenir ve sırası yemlikte de geçerlidir: yemliğe ulaşabilen, aynı türden üst sıradaki hayvanlar önce birer parça alır. [[gc.tierarten|GC_Tierarten]] ile geyik, yabantavşanı ve fok, 10 m çarpı bu değer içinde arar. Oraya her zaman bir yol gitmelidir. Bu ayar bir [[gc.serverrules|sunucu kuralıdır]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Sandıklardan doldur",
+    "short": "Yemlikler her 10 saniyede {gc_futtertrog_refillrange} içindeki sandıklardan aynı yemle dolar. Şu an {gc_futtertrog_refill}.",
+    "body": "Bir [[gc.futtertrog.trough|yemliğin]] her yuvası yemini hatırlar. Hayvanlar onu bitirdiğinde, menzildeki ([[gc.futtertrog.refillrange]]) sandıklardan, en yakını önce olmak üzere, yığın dolana kadar tam olarak o yemle yeniden dolar. Bir yuvadaki her şeyi kendin alırsan yemini unutur; içine başka bir şey koyarsan onu hatırlar.\n\nKilitli eşyalara ([[gc.schloesser.itemlock|kilitler]]), [[gc.schloesser.chestlock|otomasyon kilitli]] sandıklara, birinin açık tuttuğu sandıklara, diğer yemliklere, arabalara ve gemilere, başkalarının özel sandıklarına ve yemliği inşa edenin erişimi olmayan koruma alanlarındaki sandıklara dokunulmaz. Besleme, o türü son koyan adına, yoksa inşa eden adına sayılır ([[gc.tiere.care|Hayvan Bakımı]]). Bu ayar bir [[gc.serverrules|sunucu kuralıdır]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Sandık yarıçapı",
+    "short": "Yemlikler, çevresinde {gc_futtertrog_refillrange} içindeki sandıklardan dolar.",
+    "body": "Bu [[gc.serverrules|sunucu kuralı]], her yemliğin [[gc.futtertrog.refill|doldurulmasında]] geçerlidir; yemliğin merkezinden sandığa kadar ölçülür, 2 ile 30 m arasındadır."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Bir tane sandıkta kalır",
+    "short": "Doldurma, her sandıkta her türden bir tane bırakır. Şu an {gc_futtertrog_keepone}.",
+    "body": "Böylece sandık içine ne ait olduğunu bilmeye devam eder; tümünü yığma ve sıralama, türü yine oraya koyar; GC_Kisten'deki [[gc.kisten.keepone|bir tane sandıkta kalır]] gibi. O türden kilitli bir parça bu tek parça sayılır. Bu ayar, [[gc.futtertrog.refill|doldurma]] için bir [[gc.serverrules|sunucu kuralıdır]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Hayvan sahipleri",
+    "short": "Her evcil hayvan bir oyuncuya aittir; tasma, düdük ve ruh taşı yalnızca kendi ve loncanın hayvanlarında işe yarar.",
+    "body": "Bir hayvan, kimin yemiyle evcilleştiyse onundur; yavru ise yetiştiricisinindir. Herkes onu besleyip sevebilir ve böylece sevgisini kazanır; oyuncu ve hayvan başına en fazla 100.\n\n- Besleme 5, sevme 10 kazandırır; [[gc.tiere.care|Hayvan Bakımı]] molaları geçerlidir.\n- 100'e ulaşınca hayvan yeni dostuna ait olur. Sahibi onunla kendisi ilgilenirse diğer herkesin sevgisi azalır.\n- Sahibi çevrimdışıyken hiçbir şey değişmez. Sahibinin loncasındakiler hayvanı kullanabilir ama asla sahiplenemez.\n- [[gc.seelenstein|Ruh taşı]] olan bir hayvan elden alınamaz; onu çağıran kimse onundur.\n- Kendi hayvanında Alt+Shift+E, onu yanındaki oyuncuya hediye eder.\n\nSahibi hayvanın üzerinde yazar, Alt+E sevgiyi gösterir. Sohbette /gc_tiere hayvanlarını listeler. Hayvan sahipleri: {gc_tiere_owner}.",
+    "aliases": [
+      "Hayvan sahipleri"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

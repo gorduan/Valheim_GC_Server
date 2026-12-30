@@ -1,0 +1,34 @@
+{
+  "$locale": "ro",
+  "gc.futterfolge": {
+    "title": "Ordinea hrănirii (mod)",
+    "short": "Mod GC: animalele îmblânzite văd hrana de mai departe, iar animalul cu cel mai înalt nivel mănâncă primul.",
+    "body": "Modul se asigură că, atunci când hrana este puțină, cele mai bune animale sunt hrănite și se împerechează ([[gc.futterfolge.enabled]]). Cu [[gc.tiere|GC_Tiere]] contează [[gc.tiere.breedlevel|nivelul de reproducere]], altfel stelele din Valheim; cu GC_Tiere contează la reproducere și [[gc.futterfolge.partner|cel mai bun partener]].\n\nToate valorile, în afară de afișarea rangului, sunt [[gc.serverrules|reguli de server]]. [[gc.kern.stufe|Nivel]] 4 „GC light”; cât timp este pornit, modul adaugă 1 % per boss la [[gc.kern.bossscale|progresia boșilor]].",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Ordinea hrănirii",
+    "short": "Animalele îmblânzite văd hrana de {gc_futterfolge_range} mai departe ca în Valheim, dacă duce un drum; cel mai înalt nivel mănâncă primul.",
+    "body": "Animalele îmblânzite flămânde de același fel stau la rând, după nivel și apoi după stele. Puii sunt un fel aparte; animalele hrănite și cele aflate în luptă sau sub un călăreț nu stau la rând. Pe rând, fiecare animal ia o bucată din cea mai apropiată hrană pe care o poate atinge. Un animal le lasă pe cele de rang mai înalt să mănânce primele cel mult {gc_futterfolge_wait}, apoi mănâncă oricum.\n\n- Cele gestante la urmă: {gc_futterfolge_pregnant}\n- Animalele sălbatice aflate în îmblânzire văd hrana la fel de departe, fără o ordine: {gc_futterfolge_wild}\n- Animalele pe lesă sau la un stâlp contează doar pentru hrana pe care o pot atinge acolo.\n\nAcum {gc_futterfolge_enabled}. Oprit: ca în Valheim.",
+    "aliases": [
+      "ordinea hrănirii",
+      "rangul la hrănire"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Cel mai bun partener",
+    "short": "Cu GC_Tiere, nivelul puiului folosește cel mai bine hrănit partener la concepție. Acum {gc_futterfolge_partner}.",
+    "body": "Când un animal rămâne gestant, își amintește cel mai înalt [[gc.tiere.breedlevel|nivel de reproducere]] dintre partenerii hrăniți de același fel aflați în raza de împerechere, în loc să ia cel mai apropiat animal la naștere. Din acesta și din propriul nivel, GC_Tiere stabilește la sorți nivelul puiului. Indiciul de pe animalul gestant arată „Partener: Niv. X”. Fără GC_Tiere nu există niveluri de reproducere, iar setarea nu este afișată."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Afișează rangul la hrănire",
+    "short": "Arată pe un animal îmblânzit flămând ce loc ocupă în ordinea hrănirii; setarea ta, acum {gc_futterfolge_rank}.",
+    "body": "Indiciul arată ca „Rang la hrănire 2 din 5”, plus „Lasă animalele de rang mai înalt să mănânce primele” cât timp animalul așteaptă. Această setare se aplică doar ție, nu serverului. Ordinea în sine: [[gc.futterfolge.enabled]]."
+  }
+}

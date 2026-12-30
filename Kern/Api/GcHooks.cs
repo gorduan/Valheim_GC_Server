@@ -1,4 +1,6 @@
 using System;
+using System.Collections.Generic;
+using UnityEngine;
 
 namespace GC.Shared;
 
@@ -113,6 +115,218 @@ public static class GcHooks
 		catch
 		{
 			return null;
+		}
+	}
+
+	// ------------------------------------------------------------------ Futtertrog ↔ Tiere, Tierarten, Futterfolge
+
+	/// <summary>
+	/// GC_Tiere: Ein Tier hat ein Stück aus einem Futtertrog gefressen (Futtertröge in GC_Tiere, beim Besitzer des Tiers). Wer es
+	/// hineingelegt hat (Sitzung, Spieler-ID, Tierpflege-Stufe beim Einlegen, −1 = unbekannt), wird sein Fütterer und bekommt
+	/// Erfahrung wie für hingeworfenes Futter. Ohne GC_Tiere passiert nichts.
+	/// </summary>
+	public static Action<Tameable, long, long, float>? TroughFed;
+
+	/// <summary>GC_Tiere: Tierpflege-Stufe des Spielers dieser Sitzung (beim Einlegen in einen Futtertrog). Ohne GC_Tiere −1.</summary>
+	public static Func<long, float>? CareSkillOfSession;
+
+	/// <summary>GC_Tierarten: Futter (m_shared.m_name), das Tiere über Valheims Futterlisten hinaus fressen (Bär, Nixe, Hirsch, Hase, Robbe).</summary>
+	public static Func<IEnumerable<string>>? SpeciesFoods;
+
+	/// <summary>
+	/// GC_Tierarten: Futter (m_shared.m_name) eines Tiers mit Valheims einfacher Tier-KI (Hirsch, Hase, Robbe), wenn es wie Tiere
+	/// mit Monster-KI selbst Futter sucht (Graze); null, wenn es keins sucht. Ohne GC_Tierarten fressen solche Tiere nie.
+	/// </summary>
+	public static Func<Character, ICollection<string>?>? GrazeFoods;
+
+	/// <summary>GC_Tierarten: Läuft dieses Tier mit einfacher Tier-KI gerade zu Futter am Boden (Graze)?</summary>
+	public static Func<BaseAI, bool>? GrazeTarget;
+
+	/// <summary>GC_Futterfolge: Faktor auf Valheims Futter-Suchradius für dieses Tier (1, wenn die Mod es nicht führt).</summary>
+	public static Func<MonsterAI, float>? FeedRangeFactor;
+
+	/// <summary>
+	/// GC_Futterfolge: Darf dieses Tier jetzt an einem Futterplatz fressen (Futtertrog: Stelle, Stücke, die es dort frisst), oder
+	/// lässt es ranghöheren Tieren seiner Sorte den Vortritt? Ohne GC_Futterfolge immer ja (der nächste Trog zuerst).
+	/// </summary>
+	public static Func<MonsterAI, Vector3, int, bool>? FeedTurn;
+
+	/// <summary>
+	/// GC_Tiere (Futtertröge): Ist dieser Behälter ein Futtertrog? Tröge sind keine Kisten zum Verbinden, für das Gebäude-Menü oder das
+	/// Automatik-Schloss (GcWard.IsPlayerChest). Ohne GC_Tiere (Futtertröge) gibt es keine Tröge.
+	/// </summary>
+	public static Func<Container, bool>? IsFeedTrough;
+
+	public static bool IsTrough(Container? container)
+	{
+		try
+		{
+			return container != null && IsFeedTrough != null && IsFeedTrough(container);
+		}
+		catch
+		{
+			return false;
+		}
+	}
+
+	public static void CreditTroughFeeder(Tameable tame, long session, long playerId, float skill)
+	{
+		try
+		{
+			TroughFed?.Invoke(tame, session, playerId, skill);
+		}
+		catch
+		{
+			// ohne Fütterer weiter: das Tier hat trotzdem gefressen
+		}
+	}
+
+	public static float GetCareSkill(long session)
+	{
+		try
+		{
+			return CareSkillOfSession != null ? CareSkillOfSession(session) : -1f;
+		}
+		catch
+		{
+			return -1f;
+		}
+	}
+
+	public static IEnumerable<string> GetSpeciesFoods()
+	{
+		try
+		{
+			return SpeciesFoods != null ? new List<string>(SpeciesFoods()) : new List<string>();
+		}
+		catch
+		{
+			return new List<string>();
+		}
+	}
+
+	public static ICollection<string>? GetGrazeFoods(Character animal)
+	{
+		try
+		{
+			return GrazeFoods?.Invoke(animal);
+		}
+		catch
+		{
+			return null;
+		}
+	}
+
+	public static bool HasGrazeTarget(BaseAI ai)
+	{
+		try
+		{
+			return GrazeTarget != null && GrazeTarget(ai);
+		}
+		catch
+		{
+			return false;
+		}
+	}
+
+	public static float GetFeedRangeFactor(MonsterAI ai)
+	{
+		try
+		{
+			return FeedRangeFactor != null ? Mathf.Max(1f, FeedRangeFactor(ai)) : 1f;
+		}
+		catch
+		{
+			return 1f;
+		}
+	}
+
+	public static bool MayFeedAt(MonsterAI ai, Vector3 place, int pieces)
+	{
+		try
+		{
+			return FeedTurn == null || FeedTurn(ai, place, pieces);
+		}
+		catch
+		{
+			return true;
+		}
+	}
+
+	// ------------------------------------------------------------------ Tiere → Seelenstein (Besitzer)
+
+	/// <summary>GC_Tiere: Meldung, wenn dieses Tier (ZDO) dem eigenen Spieler nicht gehört; null = er darf es benutzen.</summary>
+	public static Func<ZDO, string?>? AnimalRefusal;
+
+	/// <summary>GC_Tiere: Ein Spieler hat dieses Tier (ZDO) aus einem Stein beschworen.</summary>
+	public static Action<ZDO, Player>? AnimalSummoned;
+
+	/// <summary>GC_Tiere: Darf dieser Spieler das Tier (ZDO) benutzen (eigenes, Gilde, herrenlos)?</summary>
+	public static Func<Player, ZDO, bool>? AnimalAllowed;
+
+	public static bool MayUseAnimal(Player player, ZDO zdo)
+	{
+		try
+		{
+			return AnimalAllowed?.Invoke(player, zdo) ?? true;
+		}
+		catch
+		{
+			return true;
+		}
+	}
+
+	/// <summary>Ein Gegenstand wurde absichtlich vernichtet (GC_Vernichten): GC_Seelenstein lässt das Tier des Steins sterben.</summary>
+	public static Action<ItemDrop.ItemData>? ItemDestroyed;
+
+	/// <summary>GC_Seelenstein: Warnung, bevor dieser Gegenstand vernichtet wird; null = keine.</summary>
+	public static Func<ItemDrop.ItemData, string?>? DestroyWarning;
+
+	public static void TellItemDestroyed(ItemDrop.ItemData item)
+	{
+		try
+		{
+			ItemDestroyed?.Invoke(item);
+		}
+		catch
+		{
+			// der Gegenstand ist trotzdem weg
+		}
+	}
+
+	public static string? GetDestroyWarning(ItemDrop.ItemData item)
+	{
+		try
+		{
+			return DestroyWarning?.Invoke(item);
+		}
+		catch
+		{
+			return null;
+		}
+	}
+
+	public static string? GetAnimalRefusal(ZDO zdo)
+	{
+		try
+		{
+			return AnimalRefusal?.Invoke(zdo);
+		}
+		catch
+		{
+			return null;
+		}
+	}
+
+	public static void TellAnimalSummoned(ZDO zdo, Player player)
+	{
+		try
+		{
+			AnimalSummoned?.Invoke(zdo, player);
+		}
+		catch
+		{
+			// ohne Besitzer weiter
 		}
 	}
 

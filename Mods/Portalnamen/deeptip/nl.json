@@ -1,0 +1,22 @@
+{
+  "$locale": "nl",
+  "gc.portalnamen": {
+    "title": "Portaalnamen",
+    "short": "Als je een portaal hernoemt, verschijnt ernaast een lijst met opgeslagen namen; een klik hernoemt het portaal.",
+    "body": "Als je het dialoogvenster opent om een portaal te hernoemen, verschijnt er aan de rechterrand van het scherm een lijst: bovenaan je eigen namen, daaronder de serverlijst als de server de mod heeft. Een klik op een naam hernoemt het portaal meteen, “+ Naam uit het veld opslaan” neemt de naam over die je hebt getypt, en “×” verwijdert een item. Aangezien portalen met hetzelfde label met elkaar zijn verbonden, raak je op deze manier altijd precies de juiste naam.\n\nJe eigen lijst blijft op je pc; de serverlijst is voor iedereen hetzelfde, en een [[gc.serverrules|serverregel]] bepaalt wie hem mag bewerken. De mod maakt deel uit van GC Server ([[gc.kern.stufe|level]] 1 “Heel vanilla”).",
+    "aliases": [
+      "Portaalnamen"
+    ],
+    "see": [
+      "gc.portalnamen.portalnames"
+    ]
+  },
+  "gc.portalnamen.portalnames": {
+    "title": "Portaalnamen in- en uitschakelen",
+    "short": "Twee schakelaars: je eigen namenlijst bij het hernoemen en de gedeelde serverlijst.",
+    "body": "“Lijst met portaalnamen” geldt alleen voor jou en toont de lijst naast het dialoogvenster. Staat “Klik hernoemt meteen” uit (nu {gc_portalnamen_portalnames_click}), dan schrijft een klik de naam alleen in het invoerveld; je namen staan in `BepInEx/config/gorduan.gc_client.portalnames.txt`.\n\n“Serverlijst met portaalnamen” is een [[gc.serverrules|serverregel]]: ze geeft alle spelers dezelfde lijst met maximaal 200 namen, per wereld op de server opgeslagen. Daaronder staat wie de lijst mag bewerken, alleen admins of iedereen; zien en gebruiken kan iedereen altijd.",
+    "see": [
+      "gc.portalnamen"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "$locale": "fi",
+  "gc.walkuerentransport": {
+    "title": "Valkyyriakuljetus (modi)",
+    "short": "GC-modi: valkyyria kantaa lastatut kärrysi ilmojen halki, myös lastin, jota ei voi viedä portaalin läpi.",
+    "body": "Vihellä [[gc.walkuerentransport.whistle|valkyyriapillillä]] kärryjen vieressä: valkyyria [[gc.walkuerentransport.pickup|noutaa ne]], ja seuraava vihellyksesi [[gc.walkuerentransport.delivery|kutsuu ne]] sinne, missä seisot. Välissä on [[gc.walkuerentransport.courier_raid|hyökkäys]], ja halutessasi myös [[gc.walkuerentransport.courier_easter|pääsiäismuna]].\n\nModi tarvitsee [[gc.tiere|GC_Tiere]]n, sillä valkyyriapilli on yksi eläinpilleistä. Kaikki arvot ovat [[gc.serverrules|palvelimen sääntöjä]]; [[gc.kern.stufe|taso]] 5 ”GC”.",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Valkyyriakuljetus",
+    "short": "Valkyyriapilli lastatuilla kärryillä: valkyyria noutaa ne, seuraava vihellys kutsuu ne luoksesi. Nyt {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Nouto]]: kärryissä on {gc_walkuerentransport_courier_meat} myskiliskonlihaa ja {gc_walkuerentransport_courier_ymir} Ymirin lihaa, ja viheltää saat enintään 1 m päästä.\n- [[gc.walkuerentransport.courier_raid|Hyökkäys]] noutopaikalla: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Toimitus]]: seuraava vihellys pudottaa kärryt sinne, missä seisot ulkona.\n\nNäin kulkee myös lasti, jota ei voi viedä portaalin läpi ([[valheim.item.noteleport]]). Jokaisella pelaajalla voi olla yhdet kärryt ilmassa, ja vain lähettäjä voi kutsua ne. Pois päältä: ei noutoja, eikä valkyyriapilliä voi enää valmistaa.",
+    "aliases": [
+      "Valkyyriakuljetus"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Valkyyriapilli",
+    "short": "Neljästä eläinpillistä kolmas (Mustaametallia + Myrskykivi, ahjo); se kutsuu myös valkyyrian kärryillesi.",
+    "body": "Eläimille se toimii kuten [[gc.tiere.whistle|eläinpilli]] (käskytauko −35 %, +18 % nopeus vihellettäessä); lisäksi tottelevat eläimet tekevät 5 sekunnin ajan 5 % lisää [[valheim.damage.lightning|salamavahinkoa]] ja 5 % vähemmän normaalia vahinkoa. Enintään 1 m päässä lastatuista kärryistä tai kun kärryt ovat ilmassa, se kutsuu eläinten sijaan valkyyrian ([[gc.walkuerentransport.courier]]). Se ei mene siinä rikki; sen voi valmistaa vain niin kauan kuin valkyyriakuljetus on päällä.",
+    "aliases": [
+      "valkyyriapilli",
+      "valkyyriapillit"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Nouto",
+    "short": "Vihellä enintään 1 m päässä kärryistäsi, joissa on myskiliskonlihaa ja Ymirin lihaa: valkyyria kantaa ne pois.",
+    "body": "Kärryissä täytyy olla {gc_walkuerentransport_courier_meat} myskiliskonlihaa ja {gc_walkuerentransport_courier_ymir} Ymirin lihaa; valkyyria ottaa molemmat palkkioksi, loppu lasti saapuu myöhemmin. Kärryjä ei saa vetää eikä ne saa olla auki, kukaan ei saa istua niillä, eikä se onnistu muiden suojatulla alueella. Taivas tummuu ukkosmyrskyn myötä, ja 3 sekunnin kuluttua salama iskee kärryihin ja tekee vahinkoa: astu pois vihellettyäsi. Jos valkyyria on hakemassa toisia kärryjä, omasi odottavat jonossa.\n\nSen jälkeen noutopaikalla alkaa [[gc.walkuerentransport.courier_raid|hyökkäys]]; vasta kun se on ohi, voit antaa kärryjen [[gc.walkuerentransport.delivery|toimittaa]].",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Toimitus",
+    "short": "Seuraava vihellys valkyyriapillillä kutsuu kärrysi: ne putoavat taivaalta siihen ja hajoavat, lasti tipahtaa maahan.",
+    "body": "Tämä onnistuu missä tahansa ulkona, ei luolastoissa, ja vasta kun noudon jälkeinen [[gc.walkuerentransport.courier_raid|hyökkäys]] on ohi. Vihellyksen jälkeen merkki maassa varoittaa, 3 sekunnin kuluttua salama iskee, sitten kärryt putoavat täsmälleen siihen: törmäys tekee [[valheim.damage.blunt|tylppää vahinkoa]] kärryjen painon verran, jota panssari, [[valheim.combat.block|torjuminen]] ja väistö vähentävät. Astu siis pois tieltä vihellettyäsi. Kesytetyt eläimet ja rakennukset säästyvät; myskiliskonlihan ja Ymirin lihan valkyyria on pitänyt.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Hyökkäys noudon jälkeen",
+    "short": "Noudon jälkeen kärryillä alkaa juuri mahdollinen hyökkäys, vaikka ei olisi rakennuksia. Nyt {gc_walkuerentransport_courier_raid}.",
+    "body": "Mitkä hyökkäykset ovat mahdollisia, päättää Valheim kukistettujen pomojen ja biomin perusteella. Valheim tuntee vain yhden hyökkäyksen kerrallaan: jos yksi on jo käynnissä, tämä odottaa jopa 10 minuuttia; jos kärryjen luona ei ole enää ketään, se peruuntuu. Kärryt voi [[gc.walkuerentransport.delivery|toimittaa]] vasta, kun hyökkäys on ohi. [[gc.walkuerentransport.courier_easter|Pääsiäismunan]] kanssa tulevat taistelukanat. Pois päältä: ei hyökkäystä, ja lasti vapautuu heti."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Pääsiäismuna",
+    "short": "Ylimitoitettu show noudossa: vartijat, lokki valkyyrian tilalla ja taistelukanat. Nyt {gc_walkuerentransport_courier_easter}.",
+    "body": "Kahdeksan kohtausta melua, salamoita, jyrähdyksiä ja tulta taivaalla; ne näyttävät vaarallisilta, mutta vahinkoa tekee kuten muulloinkin vain se yksi salama. Sitten nousee kolme vartijaa pomopalkkeineen: Harmaakääpiö, Harmaakääpiöjätti ja Harmaakääpiöshamaani, kahdella tähdellä sekä kaksinkertaisella elämällä ja vahingolla. Vasta kun kaikki kolme ovat kaatuneet, lokki kantaa kärryt pois, ja sen jälkeinen hyökkäys koostuu taistelukanoista, jotka iskevät kuin villisiat, hyökkäävät vain pelaajien kimppuun eivätkä jätä saalista. Toimitus pysyy samana.",
+    "aliases": [
+      "taistelukana",
+      "taistelukanat"
+    ]
+  }
+}

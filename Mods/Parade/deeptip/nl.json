@@ -1,0 +1,16 @@
+{
+  "$locale": "nl",
+  "gc.parade": {
+    "title": "Terugwerpend pareren",
+    "short": "Perfect pareren slingert pijlen, bouten en vaste projectielen zoals stenen terug naar de werper.",
+    "body": "Als je een projectiel [[valheim.combat.parry|pareert]] en het [[valheim.combat.block|blokkeren]] standhoudt, vliegt er een nieuw projectiel van jou uit naar de plek waar de werper op dat moment stond. Het zoekt geen doel: wie ontwijkt, wordt niet geraakt. Pijlen en bouten vliegen terug, ook vuur-, gif- en vorstpijlen (instelbaar), net als vaste projectielen die alleen fysieke schade doen, zoals stenen en rotsblokken; vuurballen en andere magie nooit.\n\nDe mod maakt deel uit van GC Server ([[gc.kern.stufe|level]] 4 “GC licht”), en de server en alle spelers hebben hem nodig. Zolang hij draait, telt hij mee met 2 % per baas voor de automatische modus van de [[gc.kern.bossscale|baasvoortgang]].",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "Pareren werpt projectielen terug",
+    "short": "Serverregel: perfect pareren werpt projectielen terug. Uit: pareren werkt zoals in Valheim.",
+    "body": "Deze [[gc.serverrules|serverregel]] staat op {gc_parade_deflect}; hoe het terugwerpen werkt, wordt uitgelegd onder [[gc.parade]]. De waarden hieronder worden ook door de server bepaald:\n\n- Ook pijlen en bouten: {gc_parade_deflect_arrows}. Aan: ze vliegen altijd terug, ook vuur-, gif- en vorstpijlen; uit: ze tellen als elk ander projectiel.\n- Factor op de oorspronkelijke schade van het projectiel: {gc_parade_deflect_damage}"
+  }
+}

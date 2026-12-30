@@ -56,10 +56,10 @@ internal static class Coils
 		const string section = "1 - Blitzspule";
 		Enabled = Gc.BindSynced(config, section, "Enabled", true, "Blitzspulen baubar und wirksam (vom Server vorgegeben).");
 		Range = Gc.BindSynced(config, section, "Range", 5f, "Abstand in Metern, in dem eine Spule zu einem Vernichter gehört (wie Werkbank-Aufwertungen).", new AcceptableValueRange<float>(2f, 20f));
-		float[] defaults = { 25f, 55f, 85f };
+		float[] defaults = { 25f, 50f, 75f }; // Gorduan, 30.12.2026: 25 % per coil (was 25/55/85), under new keys so that existing configs follow
 		for (int i = 0; i < 3; i++)
 		{
-			Rates[i] = Gc.BindSynced(config, section, "RateCoil" + (i + 1), defaults[i], $"Prozent der Baumaterialien, die Vernichtetes zurückgibt, wenn die Spulen-Kette am Vernichter (I, I+II, I+II+III) bis Blitzspule {Roman(i + 1)} reicht (immer abgerundet).", new AcceptableValueRange<float>(0f, 100f));
+			Rates[i] = Gc.BindSynced(config, section, i == 0 ? "RateCoil1" : i == 1 ? "RateTwoCoils" : "RateAllCoils", defaults[i], $"Prozent der Baumaterialien, die Vernichtetes zurückgibt, wenn die Spulen-Kette am Vernichter (I, I+II, I+II+III) bis Blitzspule {Roman(i + 1)} reicht (immer abgerundet).", new AcceptableValueRange<float>(0f, 100f));
 			Rates[i].SettingChanged += (_, _) => ApplyTexts();
 		}
 		EpicMin = Gc.BindSynced(config, section, "EpicLootMin", 50f, "EpicLoot-Items geben zusätzlich zufällig zwischen EpicLootMin und EpicLootMax Prozent ihrer Opfer-Produkte zurück (abgerundet). Spule II hebt die Untergrenze auf die Mitte, Handwerk anteilig.", new AcceptableValueRange<float>(0f, 100f));

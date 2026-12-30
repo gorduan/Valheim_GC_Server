@@ -136,11 +136,11 @@ internal static partial class LeashMagic
 	/// </summary>
 	private static readonly (string Id, string Kind, string Key, string Boss, string Species, (string Type, float Min, float Max)[] Effects)[] MoreUniques =
 	{
-		("GC_DraupnirsChain", "Legendary", "draupnir", "defeated_queen", "", new[] { ("GC_LeashFertility", 25f, 25f), ("GC_LeashAnimalHealth", 40f, 70f), ("GC_LeashAnimalRegen", 3f, 4f) }),
+		("GC_DraupnirsChain", "Legendary", "draupnir", "defeated_queen", "", new[] { ("GC_LeashFertility", 25f, 25f), ("GC_LeashAnimalHealth", 40f, 60f), ("GC_LeashAnimalRegen", 3f, 4f) }),
 		("GC_RatatoskrsBand", "Legendary", "ratatoskr", "defeated_fader", "", new[] { ("GC_LeashFetch", 1f, 1f), ("GC_LeashAnimalSpeed", 50f, 80f), ("GC_LeashRange", 4f, 8f) }),
-		("GC_TyrsPledge", "Legendary", "tyr", "defeated_frozenking_p3", "", new[] { ("GC_LeashGuard", 25f, 25f), ("GC_LeashAnimalHealth", 50f, 80f), ("GC_LeashAnimalResist", 30f, 40f) }),
-		("GC_MimirsWell", "Mythic", "mimir", "defeated_queen", "", new[] { ("GC_LeashWisdom", 100f, 100f), ("GC_LeashAnimalHealth", 60f, 90f), ("GC_LeashAnimalDamage", 50f, 80f), ("GC_LeashBondReveal", 35f, 35f), ("GC_LeashRange", 8f, 12f) }),
-		("GC_HelsChain", "Mythic", "hel", "defeated_frozenking_p3", "", new[] { ("GC_LeashReap", 10f, 10f), ("GC_LeashSpiritBite", 12f, 12f), ("GC_LeashAnimalDamage", 60f, 90f), ("GC_LeashLifeSteal", 8f, 8f), ("GC_LeashFearless", 1f, 1f) }),
+		("GC_TyrsPledge", "Legendary", "tyr", "defeated_frozenking_p3", "", new[] { ("GC_LeashGuard", 25f, 25f), ("GC_LeashAnimalHealth", 45f, 65f), ("GC_LeashAnimalResist", 30f, 40f) }),
+		("GC_MimirsWell", "Mythic", "mimir", "defeated_queen", "", new[] { ("GC_LeashWisdom", 100f, 100f), ("GC_LeashAnimalHealth", 55f, 75f), ("GC_LeashAnimalDamage", 45f, 65f), ("GC_LeashBondReveal", 35f, 35f), ("GC_LeashRange", 8f, 12f) }),
+		("GC_HelsChain", "Mythic", "hel", "defeated_frozenking_p3", "", new[] { ("GC_LeashReap", 10f, 10f), ("GC_LeashSpiritBite", 12f, 12f), ("GC_LeashAnimalDamage", 55f, 75f), ("GC_LeashLifeSteal", 8f, 8f), ("GC_LeashFearless", 1f, 1f) }),
 		("GC_NornsThread", "Ancient", "norns", "defeated_frozenking_p3", "", new[] { ("GC_LeashFate", 1f, 1f), ("GC_LeashUnbreakable", 1f, 1f), ("GC_LeashRange", 19f, 25f), ("GC_LeashRevive", 12f, 12f), ("GC_LeashEvade", 31f, 31f), ("GC_LeashObedience", 100f, 100f) }),
 		// Arten-Leinen: wirken nur bei ihrer Art (Arten-Bonus und Sonderfähigkeit), sonst nur die übrigen Werte
 		("GC_GeriAndFreki", "Legendary", "geri", "defeated_dragon", "Wolf", new[] { ("GC_LeashKinWolf", 40f, 60f), ("GC_LeashPackPeace", 1f, 1f), ("GC_LeashAnimalAttackSpeed", 30f, 50f) }),
@@ -171,7 +171,7 @@ internal static partial class LeashMagic
 		("GC_GranisSaddle", "Legendary", "grani", "defeated_dragon", "", new[] { ("GC_SaddleJump", 1f, 1f), ("GC_SaddleStamina", 40f, 60f) }),
 		("GC_GullfaxisSaddle", "Legendary", "gullfaxi", "defeated_goblinking", "", new[] { ("GC_SaddleFreeRun", 25f, 25f), ("GC_SaddleStaminaRegen", 40f, 60f) }),
 		("GC_BlodughofisSaddle", "Legendary", "blodughofi", "defeated_fader", "", new[] { ("GC_SaddleFireproof", 1f, 1f), ("GC_SaddleStaminaSave", 20f, 35f) }),
-		("GC_HildisvinisSaddle", "Mythic", "hildisvini", "defeated_queen", "", new[] { ("GC_SaddleWarMount", 1f, 1f), ("GC_SaddleStamina", 55f, 80f), ("GC_LeashAnimalHealth", 50f, 80f) }),
+		("GC_HildisvinisSaddle", "Mythic", "hildisvini", "defeated_queen", "", new[] { ("GC_SaddleWarMount", 1f, 1f), ("GC_SaddleStamina", 55f, 80f), ("GC_LeashAnimalHealth", 45f, 65f) }),
 		("GC_SvadilfarisSaddle", "Mythic", "svadilfari", "defeated_fader", "", new[] { ("GC_SaddleTrample", 60f, 60f), ("GC_LeashSteadfast", 1f, 1f), ("GC_SaddleStaminaSave", 30f, 45f) }),
 		("GC_AllfathersSaddle", "Ancient", "allfather", "defeated_frozenking_p3", "", new[] { ("GC_SaddleSkyRide", 1f, 1f), ("GC_LeashAnimalSpeed", 30f, 30f), ("GC_SaddleStamina", 75f, 100f) }),
 		("GC_HerdSaddle", "Legendary", "herdsaddle", "defeated_goblinking", "SaddleLox", new[] { ("GC_SaddleHerdPeace", 1f, 1f), ("GC_SaddleStamina", 40f, 60f) }),
@@ -196,9 +196,12 @@ internal static partial class LeashMagic
 	/// <summary>Bedingungen, Effekte und Stücke anmelden (aus Register). Zählt in die Zahlen der Logzeile.</summary>
 	private static void RegisterUniques(ref int effects, ref int uniques, ref int whistles, out int saddles)
 	{
+		// Jede Bedingung nur einmal anmelden: Mehrere Stücke teilen sich Boss und Art bzw. Sattel (Blodughofi und Svadilfari
+		// beide „nach Fader, jeder Sattel“). EpicLoot lehnt die zweite Anmeldung ab und schreibt das seit 0.16.0 immer ins Log.
+		HashSet<string> registered = new(StringComparer.Ordinal);
 		foreach ((string _, string _, string _, string boss, string species, (string, float, float)[] _) in MoreUniques)
 		{
-			if (species.Length == 0)
+			if (species.Length == 0 || !registered.Add(KinRequirement(boss, species)))
 			{
 				continue;
 			}
@@ -210,6 +213,10 @@ internal static partial class LeashMagic
 		}
 		foreach ((string _, string _, string _, string boss, string saddle, (string, float, float)[] _) in SaddleUniques)
 		{
+			if (!registered.Add(SaddleBossRequirement(boss, saddle)))
+			{
+				continue;
+			}
 			string bossKey = boss;
 			string saddleName = saddle;
 			Func<ItemDrop.ItemData, object, string, bool, bool, bool, bool> afterBoss = (item, magicItem, effectType, lootRoll, augmentRoll, runeRoll)

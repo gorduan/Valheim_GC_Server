@@ -1,0 +1,41 @@
+{
+  "$locale": "hr",
+  "gc.blitzspule": {
+    "title": "Zavojnice munje",
+    "short": "Do tri zavojnice uz Uništavač preusmjeravaju njegovu munju i uništeni predmeti vraćaju materijale za izradu.",
+    "body": "Uništavač munjom uništava sve što leži u njemu. Ako uz njega čekićem pod Izrada kod [[valheim.station.forge|kovačnice]] izgradiš zavojnice munje, svaki stupanj [[gc.blitzspule.chain|lanca zavojnica]] preuzima trećinu štete od munje, a sa sve tri ne pogađa više ništa. Istodobno Uništavač [[gc.blitzspule.recycling|vraća]] dio materijala za izradu, to više što je lanac duži, a uz EpicLoot i produkte žrtvovanja.\n\nZavojnica I treba Zmajevu suzu od Modera ([[valheim.biome.mountain]]), zavojnica II Kap kraljice ([[valheim.biome.mistlands]]) i zavojnica III Žrtvenu krv od Kalla Fimbulbringera ([[valheim.biome.deepnorth]]). Mod pripada paketu GC Server ([[gc.kern.stufe|nivo]] 4 „GC lagano“), poslužitelj i svi igrači trebaju ga imati.",
+    "aliases": [
+      "Zavojnica munje",
+      "Zavojnice munje"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Zavojnice munje",
+    "short": "Pravilo poslužitelja: zavojnice munje mogu se graditi i djeluju. Isključeno: ne mogu se graditi, izgrađene ostaju ali ne djeluju.",
+    "body": "Ovo [[gc.serverrules|pravilo poslužitelja]] trenutno je {gc_blitzspule_enabled}; što zavojnice rade objašnjeno je pod [[gc.blitzspule]]. Vrijednosti ispod također zadaje poslužitelj:\n\n- Domet: {gc_blitzspule_range}, toliko blizu Uništavača mora stajati zavojnica\n- Povrat sa zavojnicom I, sa I i II te sa sve tri: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} i {gc_blitzspule_rate3} materijala za izradu\n- EpicLoot najmanje i najviše: {gc_blitzspule_epicmin} i {gc_blitzspule_epicmax} produkata žrtvovanja; ovi redovi pojavljuju se samo uz EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Lanac zavojnica",
+    "short": "Djeluje samo neprekinuti lanac od zavojnice I: I, I+II ili I+II+III; njegov najviši stupanj određuje učinak.",
+    "body": "Zavojnica pripada Uništavaču ako stoji najviše {gc_blitzspule_range} od njega. Zavojnica II može se izgraditi samo tamo gdje već stoji zavojnica I, zavojnica III samo uz I i II, a druga zavojnica istog stupnja nikako. Ako srušiš zavojnicu, zavojnice iznad nje prestaju djelovati dok se praznina opet ne zatvori.\n\nSvaki stupanj lanca preuzima trećinu štete od munje, a najviši određuje [[gc.blitzspule.recycling|povrat]]. Same zavojnice ne primaju štetu od munje ni od vatre.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Povrat kod Uništavača",
+    "short": "Sa zavojnicama munje Uništavač vraća dio materijala za izradu, a uz EpicLoot i produkte žrtvovanja.",
+    "body": "Vraćaju se sastojci recepata, i oni nadogradnji do najviše normalne kvalitete, za hrpe razmjerno: {gc_blitzspule_rate1} sa zavojnicom I, {gc_blitzspule_rate2} sa I i II, {gc_blitzspule_rate3} sa sve tri, po vrsti zaokruženo prema dolje preko cijelog tovara. EpicLoot predmeti uz to nasumično vraćaju {gc_blitzspule_epicmin} do {gc_blitzspule_epicmax} svojih produkata žrtvovanja; zavojnica II podiže donju granicu na sredinu, vještina [[valheim.skill.crafting|Izrada]] igrača na ručici to čini razmjerno, a sa sve tri zavojnice ili Izradom 100 uvijek vrijedi najviša vrijednost. Povrat završava u Uništavaču, što ne stane pada pred njega, a igrač na ručici dobiva poruku.\n\nMaterijali za izradu ne vraćaju se za recepte koji uzimaju jedan od više sastojaka (npr. Sirova riba), za nadogradnje preko normalne kvalitete i u svjetovima bez troškova izrade.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

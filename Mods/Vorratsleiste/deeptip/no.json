@@ -1,0 +1,34 @@
+{
+  "$locale": "no",
+  "gc.vorratsleiste": {
+    "title": "Forsyningslinje",
+    "short": "Under inventaret, {gc_vorratsleiste_slots} plasser bare for mat, eliksirer, mjød og ammunisjon.",
+    "body": "I inventarvisningen, under ryggsekkplassene dine, ligger raden **Forsyninger:** med {gc_vorratsleiste_slots} plasser (serveren setter 1 til 64, åtte per rad, likt for ryggsekk og garderobeskap). Bare mat, eliksirer og mjød, piler, bolter og agn kommer inn; ingen materialer, rustning eller våpen. Et høyreklikk spiser eller drikker som i inventaret, og buer og armbrøster tar ammunisjon herfra også når det ikke finnes noe passende i inventaret. Linjen har ingen egne taster: det som må gå raskt i en kamp, hører hjemme i hurtigtastlinjen.\n\nLinjen teller med i bærevekten din og havner i graven når du dør; når du plyndrer den, går alt tilbake til sin gamle plass. Oppskrifter tar ingenting fra linjen, legg ingrediensene i inventaret for å lage ting. Ved [[gc.outfit.wardrobe|garderobeskapet]] bytter [[gc.outfit.sets|utstyrssettene]] forsyningene sine med denne linjen. Modden er en del av GC Server ([[gc.kern.stufe|nivå]] 1), serveren og alle spillere trenger den.\n\nUnder plassene er det to knapper. **Fyll på** fyller opp stablene i linjen, først fra den åpne kisten, så fra kister innen rekkevidde, de nærmeste først; tomme plasser fylles bare fra den åpne kisten. **Legg inn** legger forsyningene på passende stabler i den åpne kisten, deretter i kister innen rekkevidde som allerede har gjenstanden, resten i den åpne kisten. Rekkevidde og vergesjekk kommer fra ValheimPlus (Fyll på som *Craft from Chest*, Legg inn som *Auto Stack*, se [[gc.stackfix|stabelfiksen]]); uten ValheimPlus teller bare den åpne kisten. En kiste noen andre har åpen, utelates. [[gc.schloesser.itemlock|Låste gjenstander]] blir der de er, rødlåste stabler tar ikke imot mer, og [[gc.schloesser.chestlock|låste kister]] røres aldri.",
+    "aliases": [
+      "forsyninger",
+      "forsyningslinje"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Forsyningslinje",
+    "short": "Serverregel: forsyningslinjen tar imot forsyninger. Av: kan bare tømmes.",
+    "body": "Denne [[gc.serverrules|serverregelen]] er satt til {gc_vorratsleiste_enabled}. Er den av, tar [[gc.vorratsleiste|forsyningslinjen]] ikke imot mer og gir ingen ammunisjon; det som ligger i den, kan tas ut.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Fyll på lar ett stå igjen i kisten",
+    "short": "Serverregel: Fyll på tar høyst alle unntatt ett av hver sort fra hver kiste.",
+    "body": "For øyeblikket {gc_vorratsleiste_keepone}. Når [[gc.vorratsleiste|forsyningslinjen]] fylles, blir ett stykke av hver sort igjen i hver kiste, også den åpne. På den måten vet kisten fortsatt hva som hører hjemme i den, og Legg inn og sortering legger sorten tilbake dit. Låste gjenstander teller som det ene. Innstillingen er en [[gc.serverrules|serverregel]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Synlige forsyningsrader",
+    "short": "Hvor mange rader av forsyningslinjen inventaret viser om gangen; resten med rullefeltet.",
+    "body": "Akkurat nå {gc_vorratsleiste_visiblerows}. Inventaret viser så mange rader av [[gc.vorratsleiste|forsyningslinjen]] om gangen; de andre når du med rullefeltet ved siden av eller med musehjulet. Hvis en åpen kiste ellers ikke ville fått plass på skjermen, vises det færre, minst én rad. Innstillingen gjelder bare for deg."
+  }
+}

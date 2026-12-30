@@ -1,0 +1,66 @@
+{
+  "$locale": "fr",
+  "gc.seelenstein": {
+    "title": "Pierre d'âme",
+    "short": "Accueille un animal apprivoisé et l'invoque là où vous regardez ; appartient à cet animal pour toujours.",
+    "body": "Vous fabriquez la pierre d'âme à la [[valheim.station.magetable|table de galdr]] : avec du noyau noir et de l'eitr raffiné des [[valheim.biome.mistlands|Terres brumeuses]] et un trophée de boss de chacun des biomes précédents (bois dur, clé des cryptes, bréchet, larme de dragon, esprit déchiré). En main, un clic gauche capture un animal [[valheim.tame.taming|apprivoisé]] situé à {gc_seelenstein_capturerange} au plus ; dès lors, [[gc.seelenstein.binding|la pierre appartient à cet animal pour toujours]].\n\nUne fois l'animal dans la pierre, un clic gauche l'invoque là où vous regardez, jusqu'à {gc_seelenstein_summonrange}. Si vous visez un ennemi, l'animal apparaît à côté de lui et l'attaque aussitôt ; sinon, il vous suit. Un clic gauche sur l'animal ou le clic droit (jusqu'à {gc_seelenstein_recallrange}) le rappelle. Dans la pierre, son temps s'arrête : il n'a pas faim, ne grandit pas et reste gestant, tel qu'il était. Avec un animal à l'intérieur, la pierre peut traverser les portails.\n\nSi l'animal meurt, [[gc.seelenstein.return|son âme retourne dans la pierre]]. Ce mod fait partie de GC Server : le serveur et tous les joueurs en ont besoin.",
+    "aliases": [
+      "Pierre d'âme",
+      "Pierres d'âme"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Lien avec un animal",
+    "short": "Une pierre d'âme ne prend que l'animal accueilli en premier, et un animal n'appartient qu'à une seule pierre.",
+    "body": "Le premier animal qu'une [[gc.seelenstein|pierre d'âme]] vide accueille la lie pour toujours : elle ne prend ensuite plus que cet animal, et il ne peut être capturé par aucune autre pierre. Les animaux sauvages, les animaux que quelqu'un chevauche et les animaux dans la balise d'autrui ne peuvent pas être capturés. Dans la pierre, tout est conservé : niveau, étoiles, taille, nom, selle et les valeurs issues de la reproduction et de l'expérience ; la laisse, elle, se détache.\n\nLa pierre et l'animal partagent le même destin : si la pierre est détruite ou sacrifiée, l'animal meurt où qu'il soit. Si vous abattez l'animal au couteau de boucher, la pierre s'effrite. Toute autre mort renvoie [[gc.seelenstein.return|l'âme dans la pierre]]."
+  },
+  "gc.seelenstein.return": {
+    "title": "Retour de l'âme",
+    "short": "Si l'animal d'une pierre d'âme meurt, son âme revient et se repose 10, 8, 6 ou 5 minutes selon le niveau de la pierre.",
+    "body": "Un animal invoqué qui meurt ne laisse ni butin ni selle : son âme retourne dans la [[gc.seelenstein|pierre d'âme]], même si celle-ci se trouve dans un coffre. Elle s'y repose, en temps du monde, {gc_seelenstein_rest1} dans une pierre de [[valheim.item.quality|niveau]] 1, {gc_seelenstein_rest2} au niveau 2, {gc_seelenstein_rest3} au niveau 3 et {gc_seelenstein_rest4} au niveau 4. L'enchantement qui raccourcit le repos de l'âme réduit cette durée jusqu'à 80 %, mais jamais en dessous de 60 secondes. Ensuite, la pierre invoque de nouveau l'animal avec toute sa vie, tel qu'il était à la dernière invocation ; ce qu'il a appris depuis est perdu. Vous améliorez la pierre à la table de galdr avec une table runique (niveau 2) et des bougies éternelles (niveaux 3 et 4)."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Pierre d'âme",
+    "short": "Règle du serveur : les pierres d'âme peuvent être fabriquées et utilisées.",
+    "body": "Cette [[gc.serverrules|règle du serveur]] est réglée sur {gc_seelenstein_enabled}. Si elle est désactivée, les [[gc.seelenstein|pierres d'âme]] ne peuvent être ni fabriquées ni utilisées ; les animaux restent dans leurs pierres et les animaux invoqués restent où ils sont."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Temps de repos niveau 1",
+    "short": "Règle du serveur : durée du repos de l'âme après la mort dans une pierre de niveau 1.",
+    "body": "Actuellement {gc_seelenstein_rest1}. C'est la durée pendant laquelle [[gc.seelenstein.return|l'âme se repose]] d'un animal mort dans une [[gc.seelenstein|pierre d'âme]] de niveau 1 avant de pouvoir être invoqué de nouveau. Ce réglage est une [[gc.serverrules|règle du serveur]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Temps de repos niveau 2",
+    "short": "Règle du serveur : temps de repos après la mort dans une pierre de niveau 2 (table runique).",
+    "body": "Actuellement {gc_seelenstein_rest2}. C'est la durée pendant laquelle [[gc.seelenstein.return|l'âme se repose]] dans une [[gc.seelenstein|pierre d'âme]] de niveau 2, améliorée à la table de galdr avec une table runique. Ce réglage est une [[gc.serverrules|règle du serveur]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Temps de repos niveau 3",
+    "short": "Règle du serveur : temps de repos après la mort dans une pierre de niveau 3 (bougies éternelles).",
+    "body": "Actuellement {gc_seelenstein_rest3}. C'est la durée pendant laquelle [[gc.seelenstein.return|l'âme se repose]] dans une [[gc.seelenstein|pierre d'âme]] de niveau 3, améliorée à la table de galdr avec des bougies éternelles. Ce réglage est une [[gc.serverrules|règle du serveur]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Portée de capture",
+    "short": "Règle du serveur : distance maximale d'un animal pour le capturer ou le rappeler d'un clic gauche.",
+    "body": "Actuellement {gc_seelenstein_capturerange}. Jusqu'à cette distance, un clic gauche avec la [[gc.seelenstein|pierre d'âme]] capture l'animal que vous regardez ou rappelle son animal. Ce réglage est une [[gc.serverrules|règle du serveur]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Portée d'invocation",
+    "short": "Règle du serveur : distance jusqu'à laquelle la pierre d'âme invoque un animal là où vous regardez.",
+    "body": "Actuellement {gc_seelenstein_summonrange}. Jusqu'à cette distance, l'animal de la [[gc.seelenstein|pierre d'âme]] apparaît là où vous regardez ; invoqué sur un ennemi, il l'attaque aussitôt. Ce réglage est une [[gc.serverrules|règle du serveur]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Portée de rappel",
+    "short": "Règle du serveur : distance jusqu'à laquelle le clic droit rappelle l'animal de la pierre d'âme.",
+    "body": "Actuellement {gc_seelenstein_recallrange}. Jusqu'à cette distance, le clic droit rappelle l'animal de la [[gc.seelenstein|pierre d'âme]], même sans le regarder. Ce réglage est une [[gc.serverrules|règle du serveur]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "Temps de repos niveau 4",
+    "short": "Règle du serveur : temps de repos après la mort dans une pierre de niveau 4.",
+    "body": "Actuellement {gc_seelenstein_rest4}. C'est la durée pendant laquelle [[gc.seelenstein.return|l'âme se repose]] dans une [[gc.seelenstein|pierre d'âme]] de niveau 4, avec un enchantement jamais moins de 60 secondes. Ce réglage est une [[gc.serverrules|règle du serveur]]."
+  }
+}

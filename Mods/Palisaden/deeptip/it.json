@@ -1,0 +1,24 @@
+{
+  "$locale": "it",
+  "gc.palisaden": {
+    "title": "Grandi palizzate",
+    "short": "Grande picchetto e grande cancello di legno nucleo: alti e larghi il doppio degli originali di Valheim, quattro volte più resistenti.",
+    "body": "Il **grande picchetto di legno nucleo** è il picchetto di Valheim con altezza e larghezza doppie: largo 4 m, alto quasi 7 m, 4000 di durabilità invece di 1000, per 12 invece di 4 legno nucleo. Il **grande cancello di legno nucleo** è il cancello di legno di Valheim di dimensioni doppie: un'anta larga quasi 3,4 m e alta 6 m, 1600 di durabilità invece di 400, per 36 legno nucleo. Come in Valheim, il cancello è più debole del muro. Entrambi sembrano gli originali, solo più scuri, e i pali sono spessi il doppio.\n\nCi sono anche il **mezzo picchetto di legno nucleo** (alto e largo la metà del grande, cioè le dimensioni di Valheim, 2000 di durabilità, 6 legno nucleo) e il **cancello di legno nucleo** (largo come il cancello di legno di Valheim, alto come il mezzo picchetto, 800 di durabilità, 18 legno nucleo), entrambi altrettanto scuri. Un cancello di legno nucleo con sopra un mezzo picchetto è alto quanto il grande muro. Tutti e quattro hanno punti di aggancio all'inizio, al centro e alla fine di ogni bordo, così due mezzi pezzi si allineano esattamente a uno grande.\n\nLi costruisci con il martello al [[valheim.station.workbench|banco di lavoro]], nella stessa categoria degli originali. La mod fa parte di GC Server ([[gc.kern.stufe|livello]] 3 “Vanilla+”) e servono al server e a tutti i giocatori.",
+    "aliases": [
+      "grande picchetto",
+      "picchetto di legno nucleo",
+      "cancello di legno nucleo"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Grande picchetto e grande cancello",
+    "short": "Regola del server: grande picchetto e grande cancello si possono costruire. Disattivo: non più costruibili, i pezzi costruiti restano.",
+    "body": "Questa [[gc.serverrules|regola del server]] è impostata su {gc_palisaden_enabled}. Quando è disattivata, entrambe le [[gc.palisaden|grandi palizzate]] scompaiono dal martello; ciò che è già in piedi resta e può essere riparato.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$locale": "es",
+  "gc.felder": {
+    "title": "Campos para el cultivador",
+    "short": "Marca un campo con el cultivador: dentro, la vista previa salta al siguiente hueco libre y mantener E planta fila a fila.",
+    "body": "Elige “Marcar campo” en el menú de construcción del cultivador: el clic izquierdo coloca puntos de esquina, un clic en el punto de inicio cierra el campo, el clic derecho deshace el último punto y Esc descarta el dibujo. Cuando después eliges una semilla, la vista previa dentro del campo salta al siguiente lugar libre donde la planta puede crecer, en filas paralelas al primer borde y tan juntas como Valheim permite. Si mantienes E, plantas un lugar tras otro, incluso caminando, con el propio clic de Valheim: los costes, el [[valheim.stat.stamina|vigor]] y [[valheim.skill.farming|Cultivo]] cuentan como siempre.\n\nTodo el que lleve un cultivador en la mano ve los campos; con “Marcar campo” seleccionado, un clic derecho sobre un campo lo elimina tras una confirmación, y las plantas se quedan. El mod forma parte de GC Server ([[gc.kern.stufe|nivel]] 3 “Vanilla+”) y solo funciona si el servidor también lo tiene; con PlantEasily no planta automáticamente.",
+    "aliases": [
+      "Marcar campo"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Activar y desactivar campos",
+    "short": "Dos interruptores: la regla del servidor permite campos en el servidor, y tu propio interruptor los muestra y usa en tu juego.",
+    "body": "“Campos para el cultivador” es la [[gc.serverrules|regla del servidor]]: cuando está desactivada, “Marcar campo” desaparece para todos, y los campos ni se muestran ni se plantan. “Mostrar y plantar campos”, en “Campos: visualización”, solo se aplica a ti, y lo mismo vale para el color y la opacidad de la superficie ({gc_felder_fields_fill}) y del borde ({gc_felder_fields_line}); de noche el color se atenúa.\n\nEl servidor fija el resto de reglas:\n- Quién puede eliminar campos: todos, el creador y los administradores, el creador con los líderes de su gremio y los administradores, o solo los administradores; sin un mod de gremios, los líderes de gremio no cuentan\n- como máximo {gc_felder_fields_points} puntos de esquina por campo y bordes de hasta {gc_felder_fields_edge} (0 = ilimitado)\n- se planta en un radio de {gc_felder_fields_reach} a tu alrededor, cada {gc_felder_fields_interval} mientras mantienes E\n- separación para plantas sin regla de crecimiento propia: arbustos {gc_felder_fields_bush}, setas {gc_felder_fields_mushroom}, otras {gc_felder_fields_other}\n- siempre: los bordes no pueden cruzarse, los campos no pueden solaparse y ninguna esquina está a más de 100 m del centro",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

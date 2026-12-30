@@ -1,0 +1,24 @@
+{
+  "$locale": "hu",
+  "gc.palisaden": {
+    "title": "Nagy karófalak",
+    "short": "Nagy alapfa karófal és kapu: kétszer olyan magas és széles, mint a Valheim eredetijei, négyszer olyan erős.",
+    "body": "A **nagy alapfa karófal** a Valheim karófala kétszeres magassággal és szélességgel: 4 m széles, majdnem 7 m magas, 4000 tartósságú 1000 helyett, 12 alapfából 4 helyett. A **nagy alapfa kapu** a Valheim fakapuja kétszeres méretben: egy szárnya majdnem 3,4 m széles és 6 m magas, 1600 tartósságú 400 helyett, 36 alapfából. A Valheimhez hasonlóan a kapu gyengébb a falnál. Mindkettő az eredetire hasonlít, csak sötétebb, és a karók kétszer olyan vastagok.\n\nVan még a **fél alapfa karófal** (fele olyan magas és széles, mint a nagy, azaz a Valheim mérete, 2000 tartósság, 6 alapfa) és az **alapfa kapu** (olyan széles, mint a Valheim fakapuja, olyan magas, mint a fél karófal, 800 tartósság, 18 alapfa), mindkettő ugyanilyen sötét. Egy alapfa kapu egy fél karófallal a tetején olyan magas, mint a nagy fal. Mind a négynek vannak illesztési pontjai minden él elején, közepén és végén, így két fél darab pontosan illeszkedik egy nagyhoz.\n\nA kalapáccsal építed őket a [[valheim.station.workbench|munkaasztalnál]], ugyanabban a kategóriában, mint az eredetiket. A mod a GC Server része ([[gc.kern.stufe|szint]] 3 „Vanilla+”), és a szervernek és minden játékosnak szüksége van rá.",
+    "aliases": [
+      "nagy karófal",
+      "alapfa karófal",
+      "alapfa kapu"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Nagy karófal és kapu",
+    "short": "Szerverszabály: a nagy karófal és kapu építhető. Ki: nem építhető tovább, a megépítettek maradnak.",
+    "body": "Ez a [[gc.serverrules|szerverszabály]] erre van állítva: {gc_palisaden_enabled}. Ha ki van kapcsolva, mindkét [[gc.palisaden|nagy karófal]] eltűnik a kalapácsból; ami már áll, az marad, és javítható.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

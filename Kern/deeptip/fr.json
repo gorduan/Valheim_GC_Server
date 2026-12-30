@@ -1,0 +1,109 @@
+{
+  "$locale": "fr",
+  "gc.about": {
+    "title": "Mods GC",
+    "short": "Les mods de la Gorduan Community : trois paquets, chaque fonction son propre mod, tout se règle dans le menu GC Option.",
+    "body": "Les mods GC sont les mods Valheim de la Gorduan Community. Ils existent en trois paquets : **GC Server**, **GC Client** et **ValheimPlusPlus**. Chaque fonction qu'ils contiennent est un petit mod à part, doté d'un [[gc.kern.stufe|niveau]] allant de Très vanilla à GC ; chacun peut être [[gc.modswitch|désactivé]] séparément, et tous ont besoin du [[gc.kern]].\n\nTout se règle dans le menu [[gc.option]]. Les mods sont gratuits et sous licence MIT : chacun peut les utiliser, les modifier et les republier.",
+    "aliases": [
+      "mods GC",
+      "mod GC",
+      "Gorduan Community"
+    ],
+    "see": [
+      "gc.option",
+      "gc.kern"
+    ]
+  },
+  "gc.option": {
+    "title": "GC Option",
+    "short": "Le menu de paramètres commun à tous les mods GC, avec un bouton dans le menu pause et dans le menu principal.",
+    "body": "Vous trouvez le bouton « GC Option » dans le menu pause et dans le menu principal, juste sous « Paramètres » ; si vous le souhaitez, une [[gc.kern.menukey|touche personnelle]] ouvre aussi le menu. L'onglet **Paramètres** liste les mods GC classés par [[gc.kern.stufe|niveau]], suivis des paramètres de tous les autres mods, et le champ de recherche filtre par nom, description et mod. Dans les onglets **Mods** et **Profils**, vous [[gc.modswitch|désactivez des mods]].\n\nSans la coche sur « Afficher les règles du serveur », vous ne voyez que vos propres paramètres ; avec la coche, vous voyez aussi les [[gc.serverrules|règles du serveur]]. Les modifications s'appliquent aussitôt, certains mods ne les prennent en compte qu'après un redémarrage ; toutes les valeurs se trouvent aussi dans `BepInEx/config`.",
+    "aliases": [
+      "GC Option"
+    ],
+    "see": [
+      "gc.serverrules",
+      "gc.modswitch"
+    ]
+  },
+  "gc.serverrules": {
+    "title": "Règles du serveur",
+    "short": "Paramètres que le serveur impose à tous : sa valeur s'applique toujours, et seuls les admins peuvent les modifier.",
+    "body": "Une règle du serveur est identique pour tous les joueurs. Le serveur envoie sa valeur à toute personne qui se connecte, et tant que vous y jouez, elle remplace la valeur de votre propre config. Dans le menu [[gc.option]], les règles du serveur n'apparaissent qu'avec la coche sur « Afficher les règles du serveur » ; dans un monde, seul un admin du serveur peut les modifier, et seulement si le serveur a le mod.\n\nDans un monde que vous hébergez vous-même, vous pouvez les modifier. Dans le menu principal, vous modifiez votre propre config, qui s'applique dès que vous hébergez vous-même un monde.",
+    "aliases": [
+      "règles du serveur",
+      "règle du serveur"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.modswitch": {
+    "title": "Désactiver des mods",
+    "short": "Chaque mod peut être désactivé séparément : dans l'onglet « Mods » de GC Option, sur un serveur via le fichier aus.txt.",
+    "body": "Dans l'onglet **Mods** du menu [[gc.option]], chaque mod installé a une coche ; décochez-la, et il ne se charge plus après le prochain redémarrage depuis r2modman. Les mods qui ont besoin d'un mod désactivé se désactivent avec lui, et ce dont le menu lui-même a besoin, comme le [[gc.kern]], reste toujours activé.\n\nLa liste est conservée dans `BepInEx/config/GC_Kern/aus.txt`, un GUID par ligne ; sur un serveur, vous y saisissez les mods à la main. La désactivation nécessite le préchargeur GC_ModSchalter dans `BepInEx/patchers` ; sans lui, les coches sont verrouillées. Sous **Profils**, vous mémorisez quels mods sont désactivés et rechargez ensuite ces combinaisons.",
+    "aliases": [
+      "profil de mods",
+      "profils de mods"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.kern": {
+    "title": "Noyau GC",
+    "short": "La base commune de tous les mods GC : le menu GC Option, les textes, le niveau du serveur et la vérification des mods.",
+    "body": "Le noyau GC (GC_Kern) est fourni avec chaque paquet, et chaque [[gc.about|mod GC]] en a besoin ; lui-même a besoin de Jötunn et de [[deeptip.about|DeepTip]]. Il fournit le menu [[gc.option]], les textes de tous les mods GC en allemand et en anglais et la [[gc.modswitch|désactivation de mods individuels]], et il enregistre les explications de chaque mod auprès de DeepTip.\n\nSes propres paramètres sont le [[gc.kern.stufe|niveau pour les mods de joueur]], la [[gc.kern.bossscale|progression des boss]], la [[gc.kern.modcheck|vérification des mods]] et la [[gc.kern.menukey|touche pour GC Option]]. Vous les trouvez dans la section « Noyau GC » sous les niveaux.",
+    "aliases": [
+      "noyau GC",
+      "GC_Kern"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.kern.stufe": {
+    "title": "Niveau",
+    "short": "Chaque mod GC a un niveau de 1 Très vanilla à 5 GC ; le serveur décide jusqu'à quel niveau les mods de joueur fonctionnent.",
+    "body": "Les niveaux sont 1 **Très vanilla**, 2 **Vanilla**, 3 **Vanilla+**, 4 **GC léger** et 5 **GC** ; ils indiquent à quel point un mod s'écarte du jeu normal et ordonnent le menu [[gc.option]].\n\nLes mods GC qui s'exécutent chez le joueur se désactivent sur un serveur lorsque leur niveau dépasse sa limite ; leur ligne affiche alors « Désactivé sur ce serveur ». La limite « Niveau pour les mods de joueur » est une [[gc.serverrules|règle du serveur]], réglée actuellement sur {gc_kern_stufe} ; 0 signifie automatique, c'est-à-dire le niveau le plus haut des mods GC sur le serveur. Le niveau 1 fonctionne toujours, tout comme chaque mod avec une partie serveur que le serveur possède lui-même ; un serveur sans [[gc.kern|noyau GC]] ne fixe aucune limite. La ligne dans le menu indique quel niveau s'applique actuellement.",
+    "aliases": [
+      "Niveau pour les mods de joueur",
+      "Très vanilla",
+      "GC léger"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.bossscale": {
+    "title": "Progression des boss",
+    "short": "Les ennemis se renforcent à chaque boss principal vaincu ; l'ampleur dépend des mods actifs ou d'une valeur fixe.",
+    "body": "Pour chacun des huit boss principaux, d'Eikthyr à Kall Mandefimbul, que vous avez vaincu, les ennemis et les boss deviennent plus forts d'un pourcentage, cumulé : ils vous frappent, vous et vos animaux apprivoisés, plus fort et subissent moins de dégâts, comme s'ils avaient plus de vie. Votre propre progression compte, avec World Advancement Progression ou Guilds_Progress leur état, sinon celui du monde ; cela s'applique dans votre propre monde et sur les serveurs dotés du [[gc.kern|noyau GC]].\n\nLe mode automatique est {gc_kern_bossscale} : il prend la compensation la plus élevée des mods GC actifs, au moins 10 % avec EpicLoot, 0 % comme Valheim sans mods facilitant le jeu. Lorsqu'il est désactivé, une valeur fixe s'applique, actuellement {gc_kern_bossscale_percent} par boss ; tant qu'il est activé, cette valeur reste verrouillée. Les deux sont une [[gc.serverrules|règle du serveur]], et la ligne dans le menu indique ce qui s'applique actuellement.",
+    "aliases": [
+      "progression des boss"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.modcheck": {
+    "title": "Vérification des mods",
+    "short": "Compare vos mods à ceux du serveur lors de la connexion et montre ce qui vous manque ou diffère.",
+    "body": "Un serveur doté du [[gc.kern|noyau GC]] envoie sa liste de mods lors de la connexion. Si la connexion échoue, le menu principal affiche une fenêtre avec les mods qui vous manquent, ceux d'une autre version et ceux qui ne fonctionnent que de votre côté (généralement sans danger) ; un bouton copie la liste, par exemple pour Discord. S'il vous manque des mods du serveur après avoir rejoint, la fenêtre apparaît une fois par session, et en jeu, la commande de console `modcheck` l'ouvre.\n\nLes deux affichages peuvent être désactivés séparément ; la vérification ne vous concerne que vous et est actuellement {gc_kern_modcheck}. Si le serveur l'a désactivée, il n'y a pas de fenêtre.",
+    "aliases": [
+      "Vérification des mods",
+      "Comparaison des mods"
+    ],
+    "see": [
+      "gc.modswitch"
+    ]
+  },
+  "gc.kern.menukey": {
+    "title": "Touche pour GC Option",
+    "short": "Une touche personnelle ouvre et ferme le menu GC Option ; sans attribution, seul le bouton le fait.",
+    "body": "Pour l'attribuer, cliquez sur la valeur dans le menu [[gc.option]] et appuyez sur la touche voulue, aussi avec Maj, Ctrl ou Alt, ou sur l'un des boutons de souris 3 à 7 ; le clic droit supprime l'attribution, Échap annule. La touche fonctionne dans le menu principal et en jeu, mais pas dans le chat, la console ou d'autres champs de texte. En solo, le jeu se met en pause tant que le menu est ouvert. L'attribution ne vous concerne que vous.",
+    "aliases": [
+      "Touche pour GC Option"
+    ]
+  }
+}

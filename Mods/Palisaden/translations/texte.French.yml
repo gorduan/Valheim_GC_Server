@@ -1,0 +1,12 @@
+# texte.French.yml - French. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+gck_mod_palisaden: "Grandes palissades"
+gcpa_wall: "Grande palissade en bois robuste"
+gcpa_wall_desc: "Deux fois plus haute et large que la palissade, et quatre fois plus solide."
+gcpa_gate: "Grand portail en bois robuste"
+gcpa_gate_desc: "Deux fois plus haut et large que le portail en bois, et quatre fois plus solide. Seul ou en paire."
+gcpa_t_enabled_name: "Palissades et portails en bois robuste"
+gcpa_t_enabled_desc: "Grande palissade en bois robuste (12 bois robuste, 4000 de durabilité, 4 m de large, presque 7 m de haut), grand portail en bois robuste (36 bois robuste, 1600), demi-palissade en bois robuste (6 bois robuste, 2000) et portail en bois robuste (18 bois robuste, 800) se construisent avec le marteau à la table de fabrication. Désactivé : plus constructibles, les pièces construites restent."
+gcpa_wall_half: "Demi-palissade en bois robuste"
+gcpa_wall_half_desc: "Deux fois moins haute et large que la grande palissade, tout aussi sombre. S'adapte au-dessus du portail en bois robuste."
+gcpa_gate_dark: "Portail en bois robuste"
+gcpa_gate_dark_desc: "Aussi large que le portail en bois, aussi haut que la demi-palissade. Avec une demi-palissade au-dessus, aussi haut que le grand mur."

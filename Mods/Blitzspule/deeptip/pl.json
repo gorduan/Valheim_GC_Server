@@ -1,0 +1,41 @@
+{
+  "$locale": "pl",
+  "gc.blitzspule": {
+    "title": "Cewki piorunowe",
+    "short": "Maksymalnie trzy cewki obok Unicestwiacza odciągają jego piorun, a unicestwione przedmioty zwracają materiały do wyrobu.",
+    "body": "Unicestwiacz niszczy uderzeniem pioruna wszystko, co się w nim znajduje. Jeśli zbudujesz obok niego cewki piorunowe młotem w kategorii Wyrób przy [[valheim.station.forge|kuźni]], każdy stopień [[gc.blitzspule.chain|łańcucha cewek]] przejmuje jedną trzecią obrażeń od pioruna, a przy wszystkich trzech nie trafia już w nic. Jednocześnie Unicestwiacz [[gc.blitzspule.recycling|zwraca]] część materiałów do wyrobu, tym więcej, im dłuższy łańcuch, a z EpicLoot także produkty ofiarne.\n\nCewka I wymaga Smoczej łzy od Modera ([[valheim.biome.mountain]]), cewka II Przedmiotu królowej ([[valheim.biome.mistlands]]), a cewka III Krwi ofiarnej od Kalla Zwiastuna Mrozu ([[valheim.biome.deepnorth]]). Mod jest częścią GC Server ([[gc.kern.stufe|poziom]] 4 „GC lekki”), a potrzebują go serwer i wszyscy gracze.",
+    "aliases": [
+      "Cewka piorunowa",
+      "Cewki piorunowe"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Cewki piorunowe",
+    "short": "Reguła serwera: cewki piorunowe można budować i działają. Wył.: nie da się ich budować, zbudowane zostają, ale nic nie robią.",
+    "body": "Ta [[gc.serverrules|reguła serwera]] jest ustawiona na {gc_blitzspule_enabled}; co robią cewki, opisano w: [[gc.blitzspule]]. Wartości poniżej również narzuca serwer:\n\n- Zasięg: {gc_blitzspule_range}, tak blisko Unicestwiacza musi stać cewka\n- Zwrot przy cewce I, przy I i II oraz przy wszystkich trzech: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} i {gc_blitzspule_rate3} materiałów do wyrobu\n- EpicLoot minimalnie i maksymalnie: {gc_blitzspule_epicmin} i {gc_blitzspule_epicmax} produktów ofiarnych; te wiersze pojawiają się tylko z EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Łańcuch cewek",
+    "short": "Działa tylko nieprzerwany łańcuch od cewki I: I, I+II lub I+II+III; jego najwyższy stopień określa efekt.",
+    "body": "Cewka należy do Unicestwiacza, jeśli stoi nie dalej niż {gc_blitzspule_range} od niego. Cewkę II można zbudować tylko tam, gdzie już stoi cewka I, cewkę III tylko przy I i II, a drugiej cewki tego samego stopnia w ogóle nie. Jeśli rozbierzesz cewkę, cewki powyżej niej przestają działać, dopóki luka nie zostanie ponownie zamknięta.\n\nKażdy stopień łańcucha przejmuje jedną trzecią obrażeń od pioruna, a najwyższy określa [[gc.blitzspule.recycling|zwrot]]. Same cewki nie otrzymują obrażeń od pioruna ani od ognia.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Zwrot przy Unicestwiaczu",
+    "short": "Z cewkami piorunowymi Unicestwiacz zwraca część materiałów do wyrobu, z EpicLoot także produkty ofiarne.",
+    "body": "Odzyskujesz składniki przepisów, także tych na ulepszenia do najwyższej zwykłej jakości, a dla stosów proporcjonalnie: {gc_blitzspule_rate1} przy cewce I, {gc_blitzspule_rate2} przy I i II, {gc_blitzspule_rate3} przy wszystkich trzech, zaokrąglone w dół dla każdego rodzaju z całego ładunku. Przedmioty z EpicLoot zwracają ponadto losowo od {gc_blitzspule_epicmin} do {gc_blitzspule_epicmax} swoich produktów ofiarnych; cewka II podnosi dolną granicę do połowy, umiejętność [[valheim.skill.crafting|Wyrób]] gracza przy dźwigni robi to proporcjonalnie, a przy wszystkich trzech cewkach lub Wyrobie 100 zawsze obowiązuje maksimum. Zwrot trafia do Unicestwiacza, to, co się nie zmieści, spada przed nim, a gracz przy dźwigni dostaje komunikat.\n\nMateriałów do wyrobu nie zwracają przepisy, które wymagają jednego z kilku składników (na przykład Surowa ryba), ulepszenia ponad zwykłą jakość oraz światy bez kosztów wyrobu.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

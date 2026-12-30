@@ -1,0 +1,24 @@
+{
+  "$locale": "da",
+  "gc.palisaden": {
+    "title": "Store palisader",
+    "short": "Stor kernetræspalisade og -port: dobbelt så høj og bred som Valheims originaler, fire gange så robust.",
+    "body": "Den **store kernetræspalisade** er Valheims palisade i dobbelt højde og bredde: 4 m bred, næsten 7 m høj, 4000 holdbarhed i stedet for 1000, for 12 i stedet for 4 kernetræ. Den **store kernetræsport** er Valheims træport i dobbelt størrelse: én fløj næsten 3,4 m bred og 6 m høj, 1600 holdbarhed i stedet for 400, for 36 kernetræ. Som i Valheim er porten svagere end palisaden. Begge ligner originalerne, bare mørkere, og pælene er dobbelt så tykke.\n\nDer er også den **halve kernetræspalisade** (halvt så høj og bred som den store, altså Valheims størrelse, 2000 holdbarhed, 6 kernetræ) og **kernetræsporten** (lige så bred som Valheims træport, lige så høj som den halve palisade, 800 holdbarhed, 18 kernetræ), begge lige så mørke. En kernetræsport med en halv palisade ovenpå er lige så høj som den store palisade. Alle fire har fastgørelsespunkter ved begyndelsen, midten og enden af hver kant, så to halve stykker passer præcist til et stort.\n\nDu bygger dem med hammeren ved [[valheim.station.workbench|arbejdsbordet]], i samme kategori som originalerne. Modden er en del af GC Server ([[gc.kern.stufe|niveau]] 3 “Vanilla+”), og serveren og alle spillere har brug for den.",
+    "aliases": [
+      "stor palisade",
+      "kernetræspalisade",
+      "kernetræsport"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Stor palisade og port",
+    "short": "Serverregel: Den store palisade og port kan bygges. Fra: kan ikke længere bygges, byggede dele bliver stående.",
+    "body": "Denne [[gc.serverrules|serverregel]] er sat til {gc_palisaden_enabled}. Når den er slået fra, forsvinder begge [[gc.palisaden|store palisader]] fra hammeren; det, der allerede står, bliver stående og kan repareres.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

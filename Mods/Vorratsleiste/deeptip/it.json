@@ -1,0 +1,34 @@
+{
+  "$locale": "it",
+  "gc.vorratsleiste": {
+    "title": "Barra delle scorte",
+    "short": "Sotto l'inventario, {gc_vorratsleiste_slots} slot solo per cibo, pozioni, idromeli e munizioni.",
+    "body": "Nella schermata dell'inventario, sotto gli slot dello zaino, c'è la riga **Scorte:** con {gc_vorratsleiste_slots} slot (il server ne imposta da 1 a 64, otto per riga, sia per lo zaino sia per il guardaroba). Vi entrano solo cibo, pozioni e idromeli, frecce, dardi ed esche; niente materiali, armature o armi. Un clic destro mangia o beve come nell'inventario e archi e balestre prendono munizioni anche da qui quando nell'inventario non ce ne sono di adatte. La barra non ha tasti propri: ciò che deve essere rapido in combattimento va nella barra rapida.\n\nLa barra conta nel tuo peso trasportato e finisce nella tomba quando muori; quando la recuperi, tutto torna al suo vecchio slot. Le ricette non prendono nulla dalla barra: per creare, metti gli ingredienti nell'inventario. Al [[gc.outfit.wardrobe|guardaroba]] i [[gc.outfit.sets|set di equipaggiamento]] scambiano le loro scorte con questa barra. La mod fa parte di GC Server ([[gc.kern.stufe|livello]] 1) e servono al server e a tutti i giocatori.\n\nSotto gli slot ci sono due pulsanti. **Riempi** rifornisce le pile della barra, prima dallo scrigno aperto, poi dagli scrigni a portata, il più vicino per primo; gli slot vuoti vengono riempiti solo dallo scrigno aperto. **Deposita** mette le scorte sulle pile corrispondenti dello scrigno aperto, poi negli scrigni a portata che contengono già l'oggetto, il resto nello scrigno aperto. Portata e controllo della pietra guardiana provengono da ValheimPlus (Riempi come *Craft from Chest*, Deposita come *Auto Stack*, vedi [[gc.stackfix|correzione auto-stack]]); senza ValheimPlus conta solo lo scrigno aperto. Uno scrigno che qualcun altro ha aperto in quel momento viene escluso. Gli [[gc.schloesser.itemlock|oggetti bloccati]] restano dove sono, sulle pile bloccate in rosso non si aggiunge più nulla e gli [[gc.schloesser.chestlock|scrigni bloccati]] non vengono mai toccati.",
+    "aliases": [
+      "scorte",
+      "barra delle scorte"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Barra delle scorte",
+    "short": "Regola del server: la barra delle scorte accetta scorte. Disattivo: si può solo svuotare.",
+    "body": "Questa [[gc.serverrules|regola del server]] è impostata su {gc_vorratsleiste_enabled}. Quando è disattivata, la [[gc.vorratsleiste|barra delle scorte]] non accetta più nulla e non fornisce munizioni; ciò che contiene si può togliere.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Riempi ne lascia uno nello scrigno",
+    "short": "Regola del server: Riempi prende da ogni scrigno al massimo tutto tranne un pezzo per ogni tipo.",
+    "body": "Attualmente {gc_vorratsleiste_keepone}. Quando si riempie la [[gc.vorratsleiste|barra delle scorte]], un pezzo di ogni tipo resta in ogni scrigno, anche in quello aperto. In questo modo lo scrigno sa ancora cosa vi appartiene e Deposita e l'ordinamento rimettono quel tipo lì. Gli oggetti bloccati contano come quel pezzo. L'impostazione è una [[gc.serverrules|regola del server]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "File di scorte visibili",
+    "short": "Quante file della barra delle scorte mostra l'inventario alla volta; le altre con la barra di scorrimento.",
+    "body": "Al momento {gc_vorratsleiste_visiblerows}. L'inventario mostra alla volta questo numero di file della [[gc.vorratsleiste|barra delle scorte]]; le altre le raggiungi con la barra di scorrimento accanto o con la rotellina del mouse. Se uno scrigno aperto altrimenti non starebbe sullo schermo, ne vengono mostrate meno, almeno una fila. L'impostazione vale solo per te."
+  }
+}

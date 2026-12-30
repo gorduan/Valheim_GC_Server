@@ -1,0 +1,22 @@
+{
+  "$locale": "sr",
+  "gc.felder": {
+    "title": "Polja za kultivator",
+    "short": "Označi polje kultivatorom: unutar njega pregled skače na sledeće slobodno mesto, a držanje E sadi red po red.",
+    "body": "Izaberi „Označi polje“ u meniju gradnje kultivatora: levi klik postavlja tačke ugla, klik na početnu tačku zatvara polje, desni klik vraća poslednju tačku, a Esc odbacuje crtež. Kad zatim izabereš seme, pregled unutar polja skače na sledeće slobodno mesto gde biljka može da raste, u redovima paralelnim prvoj ivici i onoliko gusto koliko Valheim dozvoljava. Držanje E sadi mesto za mestom, čak i u hodu, Valheimovim sopstvenim klikom: troškovi, [[valheim.stat.stamina|izdržljivost]] i [[valheim.skill.farming|zemljoradnja]] računaju se kao i uvek.\n\nPolja vidi svako ko drži kultivator; kad je izabrano „Označi polje“, desni klik na polje uklanja ga nakon potvrde, a biljke ostaju. Mod je deo paketa GC Server ([[gc.kern.stufe|nivo]] 3 „Vanilla+“) i radi samo ako ga ima i server; uz PlantEasily ne sadi automatski.",
+    "aliases": [
+      "Označi polje"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Uključivanje i isključivanje polja",
+    "short": "Dva prekidača: pravilo servera dozvoljava polja na serveru, a tvoj prekidač ih prikazuje i koristi kod tebe.",
+    "body": "„Polja za kultivator“ je [[gc.serverrules|pravilo servera]]: kad je isključeno, „Označi polje“ nestaje za sve, a polja se ne prikazuju niti sade. „Prikaži polja i sadi“ pod „Polja: prikaz“ važi samo za tebe, kao i boja i neprozirnost površine ({gc_felder_fields_fill}) i ivice ({gc_felder_fields_line}); noću je boja prigušena.\n\nOstala pravila zadaje server:\n- Ko sme da ukloni polja: svi, tvorac i admini, tvorac sa vođama svoje gilde i admini, ili samo admini; bez moda za gilde vođe gilde se ne računaju\n- najviše {gc_felder_fields_points} tačaka ugla po polju i ivice do {gc_felder_fields_edge} (0 = neograničeno)\n- sadi se do {gc_felder_fields_reach} oko tebe, pri držanju E na svakih {gc_felder_fields_interval}\n- razmak za biljke bez sopstvenog pravila rasta: žbunje {gc_felder_fields_bush}, pečurke {gc_felder_fields_mushroom}, ostalo {gc_felder_fields_other}\n- uvek: ivice se ne smeju ukrštati, polja se ne smeju preklapati, i nijedan ugao nije dalje od 100 m od sredine",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

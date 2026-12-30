@@ -1,0 +1,34 @@
+{
+  "$locale": "sv",
+  "gc.vorratsleiste": {
+    "title": "Förrådsrad",
+    "short": "Under inventariet, {gc_vorratsleiste_slots} platser bara för mat, drycker, mjöd och ammunition.",
+    "body": "På inventarieskärmen, under dina ryggsäcksplatser, finns raden **Förråd:** med {gc_vorratsleiste_slots} platser (servern ställer in 1 till 64, åtta per rad, för ryggsäck och garderob lika). Bara mat, drycker och mjöd, pilar, armborstpilar och bete får plats; inga material, rustningar eller vapen. Ett högerklick äter eller dricker som i inventariet, och pilbågar och armborst tar också ammunition härifrån när det inte finns någon passande i inventariet. Raden har inga egna tangenter: det som måste gå snabbt i strid hör hemma i snabbfältet.\n\nRaden räknas in i din bärvikt och hamnar i graven när du dör; när du hämtar den återgår allt till sin gamla plats. Recept tar inget från raden, lägg ingredienserna i inventariet för att tillverka. Vid [[gc.outfit.wardrobe|garderoben]] byter [[gc.outfit.sets|utrustningsuppsättningarna]] ut sitt förråd mot den här raden. Modden ingår i GC Server ([[gc.kern.stufe|nivå]] 1), servern och alla spelare behöver den.\n\nUnder platserna finns två knappar. **Fyll på** fyller upp radens staplar, först från den öppna kistan, sedan från kistor inom räckhåll, närmast först; tomma platser fylls bara från den öppna kistan. **Lägg in** lägger förrådet på matchande staplar i den öppna kistan, sedan i kistor inom räckhåll som redan innehåller föremålet, resten i den öppna kistan. Räckvidd och gårdsvaktskontroll kommer från ValheimPlus (Fyll på som *Craft from Chest*, Lägg in som *Auto Stack*, se [[gc.stackfix|autostaplingsfixen]]); utan ValheimPlus räknas bara den öppna kistan. En kista som någon annan har öppen utelämnas. [[gc.schloesser.itemlock|Låsta föremål]] stannar där de är, röda låsta staplar tar inget mer, och [[gc.schloesser.chestlock|låsta kistor]] rörs aldrig.",
+    "aliases": [
+      "förråd",
+      "förrådsrad"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Förrådsrad",
+    "short": "Serverregel: förrådsraden tar emot förråd. Av: den kan bara tömmas.",
+    "body": "Den här [[gc.serverrules|serverregeln]] är satt till {gc_vorratsleiste_enabled}. När den är av tar [[gc.vorratsleiste|förrådsraden]] inte emot något mer och ger ingen ammunition; det som finns i den kan tas ut.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Fyll på lämnar ett kvar i kistan",
+    "short": "Serverregel: Fyll på tar högst alla utom ett av varje slag från varje kista.",
+    "body": "Just nu {gc_vorratsleiste_keepone}. När [[gc.vorratsleiste|förrådsraden]] fylls på stannar ett av varje slag kvar i varje kista, även den öppna. På så sätt vet kistan fortfarande vad som hör hemma i den, och Lägg in och sortering lägger tillbaka slaget där. Låsta föremål räknas som det ena. Inställningen är en [[gc.serverrules|serverregel]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Synliga förrådsrader",
+    "short": "Hur många rader av förrådsraden inventariet visar på en gång; resten via rullningslisten.",
+    "body": "Just nu {gc_vorratsleiste_visiblerows}. Inventariet visar så här många rader av [[gc.vorratsleiste|förrådsraden]] på en gång; de andra når du med rullningslisten bredvid eller med mushjulet. Om en öppen kista annars inte skulle få plats på skärmen visas färre, minst en rad. Inställningen gäller bara dig."
+  }
+}

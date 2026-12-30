@@ -1,0 +1,19 @@
+{
+  "$locale": "sr",
+  "gc.spitzhacke": {
+    "title": "Budak kao oružje",
+    "short": "Srednje dugme miša mlati bilo kojim budakom kao buzdovanom; levi klik i dalje kopa.",
+    "body": "Srednjim dugmetom miša svaki budak izvodi glavni napad bronzanog buzdovana: isti pokret, kombinacija od tri udarca, domet i [[valheim.stat.stamina|izdržljivost]]. Oštećenje je oštećenje tvog budaka, {gc_spitzhacke_pickaxe_enemy} protiv neprijatelja i {gc_spitzhacke_pickaxe_ore} protiv rude i stena; vrednost za rudu obično ostaje ispod 100 %, tako da borbeni udarac nije brži način kopanja. Levi klik ostaje običan udarac za kopanje.\n\nMod je deo paketa GC Server ([[gc.kern.stufe|nivo]] 4 „GC light“), a server i svi igrači ga moraju imati. Dok radi, računa se sa 1 % po bossu za automatski režim [[gc.kern.bossscale|napretka bossova]].",
+    "aliases": [
+      "udarac buzdovanom"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Budak: udarac buzdovanom",
+    "short": "Pravilo servera: borbeni udarac budaka na srednjem dugmetu miša. Isključeno: budaci opet nemaju sekundarni napad.",
+    "body": "Ovo [[gc.serverrules|pravilo servera]] je {gc_spitzhacke_pickaxe}; kako udarac radi objašnjeno je pod [[gc.spitzhacke]]. Vrednosti takođe zadaje server, da svi igraju sa istim brojevima:\n\n- Oštećenje protiv neprijatelja: {gc_spitzhacke_pickaxe_enemy} oštećenja budaka; poslednji udarac u nizu računa se dvostruko, kao kod buzdovana\n- Oštećenje protiv rude i stena: {gc_spitzhacke_pickaxe_ore}, isto za svaki udarac u nizu"
+  }
+}

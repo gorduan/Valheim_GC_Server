@@ -8,7 +8,7 @@ gcl_item_locked_red: "$1 fixiert (rot): bleibt auf seinem Platz, nicht zum Craft
 gcl_item_unlocked: "$1 gelöst"
 gcl_tooltip_white: "<color=#ffffff>Weißes Schloss</color>: wird nicht eingelagert oder sortiert, Platz bleibt nach dem Tod."
 gcl_tooltip_red: "<color=#ff6a5a>Rotes Schloss</color>: wie weiß, zusätzlich nie zum Craften oder Bauen verbraucht."
-gcl_grave_moved: "$1 fixierte Items wieder auf ihrem Platz, $2 andere Items umgeräumt."
+gcl_grave_moved: "$1 Items wieder auf ihrem Platz, $2 andere Items umgeräumt."
 gcl_grave_dropped: "$1 Items passten nicht mehr ins Inventar und liegen vor dir."
 gcl_chest_locked: "Kiste für Automatik gesperrt"
 gcl_chest_unlocked: "Kiste für Automatik freigegeben"

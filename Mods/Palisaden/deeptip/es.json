@@ -1,0 +1,24 @@
+{
+  "$locale": "es",
+  "gc.palisaden": {
+    "title": "Empalizadas grandes",
+    "short": "Empalizada y portón grandes de madera resistente: el doble de altos y anchos que los de Valheim, cuatro veces más duraderos.",
+    "body": "La **empalizada grande de madera resistente** es la empalizada de Valheim al doble de altura y anchura: 4 m de ancho, casi 7 m de alto, 4000 de resistencia en lugar de 1000, por 12 en lugar de 4 de madera resistente. El **portón grande de madera resistente** es el portón de madera de Valheim al doble de tamaño: una hoja de casi 3,4 m de ancho y 6 m de alto, 1600 de resistencia en lugar de 400, por 36 de madera resistente. Como en Valheim, el portón es más débil que el muro. Ambos se parecen a los originales, solo que más oscuros, y las estacas son el doble de gruesas.\n\nTambién existen la **media empalizada de madera resistente** (la mitad de alta y ancha que la grande, es decir, el tamaño de Valheim, 2000 de resistencia, 6 de madera resistente) y el **portón de madera resistente** (tan ancho como el portón de madera de Valheim, tan alto como la media empalizada, 800 de resistencia, 18 de madera resistente), ambos igual de oscuros. Un portón de madera resistente con una media empalizada encima es tan alto como el muro grande. Los cuatro tienen puntos de anclaje al principio, en el centro y al final de cada borde, de modo que dos piezas medianas encajan exactamente con una grande.\n\nLos construyes con el martillo en el [[valheim.station.workbench|banco de trabajo]], en la misma categoría que los originales. El mod forma parte de GC Server ([[gc.kern.stufe|nivel]] 3 “Vanilla+”), y el servidor y todos los jugadores lo necesitan.",
+    "aliases": [
+      "empalizada grande",
+      "empalizada de madera resistente",
+      "portón de madera resistente"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Empalizada y portón grandes",
+    "short": "Regla del servidor: la empalizada y el portón grandes se pueden construir. Desactivado: ya no, lo construido se queda.",
+    "body": "Esta [[gc.serverrules|regla del servidor]] está ajustada en {gc_palisaden_enabled}. Cuando está desactivada, las dos [[gc.palisaden|empalizadas grandes]] desaparecen del martillo; lo que ya está en pie sigue ahí y se puede reparar.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

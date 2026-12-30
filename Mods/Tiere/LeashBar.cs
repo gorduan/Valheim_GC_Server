@@ -14,8 +14,8 @@ namespace GC.Server.Leash;
 /// <summary>
 /// Leinenleiste (Gorduan, 24.10.2026): neben der Schnellleiste bis zu fünf eigene Plätze nur für Leinen, Schnellwahl Alt+1 bis
 /// Alt+5 (Gorduan: Alt, nicht Strg, das ist Ducken). Es wirken immer eine Leine der Schnellleiste und alle Leinen der Leiste.
-///  * Plätze nach Tierpflege: Stufe 0 keiner, ab 1 einer, ab 25 zwei, ab 50 drei, ab 75 vier, ab 90 fünf (Gorduan: „der letzte
-///    zwischen 90 und 100“). Ist Tierpflege aus, sind alle fünf offen.
+///  * Plätze nach Tierpflege: Stufe 0 keiner, ab 1 einer, ab 20 zwei, ab 40 drei, ab 60 vier, ab 75 fünf (Gorduan, 30.12.2026:
+///    volle Wirkung ab 75). Ist Tierpflege aus, sind alle fünf offen.
 ///  * Echte Plätze: Die Leine liegt in der Leiste, nicht im Inventar (eigenes Inventar 5×1, gespeichert mit dem Charakter in
 ///    Player.m_customData). Hineinziehen und Herausnehmen im Inventar-Bildschirm, rechts neben der Schnellleiste.
 ///  * Leinen und Pfeifen (Gorduan, 30.10.2026): Beide passen in jeden Platz, auch in gesperrte. Dort wirken sie nicht: Eine
@@ -34,7 +34,7 @@ internal static class LeashBar
 	internal const int Slots = 5;
 
 	/// <summary>Tierpflege-Stufe je Platz (Gorduan, 24.10.2026).</summary>
-	internal static readonly int[] Levels = { 1, 25, 50, 75, 90 };
+	internal static readonly int[] Levels = { 1, 20, 40, 60, 75 };
 
 	private const string DataKey = "gc_leashbar";
 	private const float Gap = 18f;

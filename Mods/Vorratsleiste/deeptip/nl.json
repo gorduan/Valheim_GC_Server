@@ -1,0 +1,34 @@
+{
+  "$locale": "nl",
+  "gc.vorratsleiste": {
+    "title": "Voorraadbalk",
+    "short": "Onder de inventaris {gc_vorratsleiste_slots} plekken alleen voor voedsel, drankjes, meden en munitie.",
+    "body": "In het inventarisscherm staat onder je rugzakplekken de rij **Voorraad:** met {gc_vorratsleiste_slots} plekken (de server stelt 1 tot 64 in, acht per rij, voor rugzak en kleerkast samen). Er mogen alleen voedsel, drankjes en meden, pijlen, bouten en aas in; geen materialen, harnas of wapens. Een rechtermuisklik eet of drinkt zoals in de inventaris, en bogen en kruisbogen halen ook hier munitie vandaan als er in de inventaris geen passende ligt. De balk heeft geen eigen toetsen: wat in een gevecht snel moet gaan, hoort in de snelbalk.\n\nDe balk telt mee in het gewicht dat je draagt (je draagcapaciteit) en gaat bij je dood mee in het graf; als je het ophaalt, keert alles terug naar zijn oude plek. Recepten nemen niets uit de balk; leg ingrediënten in de inventaris om iets te maken. Bij de [[gc.outfit.wardrobe|kleerkast]] wisselen de [[gc.outfit.sets|uitrustingssets]] hun voorraad met deze balk. De mod maakt deel uit van GC Server ([[gc.kern.stufe|level]] 1), en de server en alle spelers hebben hem nodig.\n\nOnder de plekken staan twee knoppen. **Aanvullen** vult de stapels van de balk aan, eerst uit de geopende kist, dan uit kisten binnen bereik, de dichtstbijzijnde eerst; lege plekken worden alleen uit de geopende kist gevuld. **Opbergen** legt de voorraad op passende stapels van de geopende kist, daarna in kisten binnen bereik die het item al bevatten, de rest in de geopende kist. Bereik en verzegelingscontrole komen van ValheimPlus (Aanvullen als *Craft from Chest*, Opbergen als *Auto Stack*, zie [[gc.stackfix|auto-stackfix]]); zonder ValheimPlus telt alleen de geopende kist. Een kist die iemand anders open heeft, blijft buiten beschouwing. [[gc.schloesser.itemlock|Vergrendelde items]] blijven waar ze zijn, rood vergrendelde stapels nemen niets meer aan, en [[gc.schloesser.chestlock|vergrendelde kisten]] worden nooit aangeraakt.",
+    "aliases": [
+      "Voorraad",
+      "Voorraadbalk"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Voorraadbalk",
+    "short": "Serverregel: de voorraadbalk neemt voorraad aan. Uit: alleen nog leeghalen.",
+    "body": "Deze [[gc.serverrules|serverregel]] staat op {gc_vorratsleiste_enabled}. Staat hij uit, dan neemt de [[gc.vorratsleiste|voorraadbalk]] niets meer aan en geeft hij geen munitie meer af; wat erin ligt, kan eruit worden gehaald.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Aanvullen laat er één in de kist",
+    "short": "Serverregel: Aanvullen neemt van elke soort hooguit alles op één stuk na uit elke kist.",
+    "body": "Nu {gc_vorratsleiste_keepone}. Bij het aanvullen van de [[gc.vorratsleiste|voorraadbalk]] blijft van elke soort één stuk in elke kist, ook in de geopende. Zo weet de kist nog wat erin hoort, en Opbergen en sorteren leggen de soort daar terug. Vergrendelde items tellen als dat ene stuk. De instelling is een [[gc.serverrules|serverregel]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Zichtbare voorraadrijen",
+    "short": "Hoeveel rijen van de voorraadbalk de inventaris tegelijk toont; de rest via de scrollbalk.",
+    "body": "Nu {gc_vorratsleiste_visiblerows}. Zoveel rijen van de [[gc.vorratsleiste|voorraadbalk]] toont de inventaris tegelijk; de andere bereik je met de scrollbalk ernaast of het muiswiel. Als een geopende kist anders niet op het scherm zou passen, worden het er minder, minstens één rij. De instelling geldt alleen voor jou."
+  }
+}

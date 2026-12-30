@@ -1,0 +1,62 @@
+{
+  "$locale": "pt",
+  "gc.walkuerentransport": {
+    "title": "Transporte da valquíria (mod)",
+    "short": "Mod GC: uma valquíria transporta pelo ar a tua carroça carregada, mesmo carga que não passa por portais.",
+    "body": "Assobia com o [[gc.walkuerentransport.whistle|apito da valquíria]] junto a uma carroça: uma valquíria [[gc.walkuerentransport.pickup|vai buscá-la]], e o teu próximo assobio [[gc.walkuerentransport.delivery|chama-a]] para onde estás. Pelo meio há um [[gc.walkuerentransport.courier_raid|ataque]] e, se quiseres, um [[gc.walkuerentransport.courier_easter|ovo de Páscoa]].\n\nA mod precisa de [[gc.tiere|GC_Tiere]], pois o apito da valquíria é um dos apitos de animais. Todos os valores são [[gc.serverrules|regras do servidor]]; [[gc.kern.stufe|nível]] 5 “GC”.",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Transporte da valquíria",
+    "short": "Apito da valquíria numa carroça carregada: uma valquíria leva-a, o próximo assobio chama-a. Atualmente {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Recolha]]: a carroça tem {gc_walkuerentransport_courier_meat} de carne de Lox e {gc_walkuerentransport_courier_ymir} de carne de Ymir, e assobias a não mais de 1 m.\n- [[gc.walkuerentransport.courier_raid|Ataque]] no local de recolha: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Entrega]]: o teu próximo assobio larga a carroça onde estiveres ao ar livre.\n\nAssim viaja também carga que não passa por portais ([[valheim.item.noteleport]]). Cada jogador pode ter uma carroça no ar, e só quem a enviou a pode chamar. Desligado: sem recolhas, e o apito da valquíria já não pode ser fabricado.",
+    "aliases": [
+      "Transporte da valquíria"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Apito da valquíria",
+    "short": "O terceiro dos quatro apitos de animais (Metal preto + Pedra do Trovão, forja); chama também a valquíria para a tua carroça.",
+    "body": "Para os animais funciona como um [[gc.tiere.whistle|apito de animais]] (pausa de comando −35 %, +18 % de velocidade ao assobiar); além disso, os animais que obedecem causam durante 5 s mais 5 % de [[valheim.damage.lightning|danos de relâmpago]] e 5 % menos de danos normais. A não mais de 1 m de uma carroça carregada, ou com uma carroça no ar, chama a valquíria em vez dos animais ([[gc.walkuerentransport.courier]]). Não parte ao fazê-lo; só pode ser fabricado enquanto o transporte da valquíria estiver ligado.",
+    "aliases": [
+      "apito da valquíria",
+      "apitos da valquíria"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Recolha",
+    "short": "Assobia a não mais de 1 m da tua carroça com carne de Lox e carne de Ymir: uma valquíria leva-a.",
+    "body": "A carroça tem de conter {gc_walkuerentransport_courier_meat} de carne de Lox e {gc_walkuerentransport_courier_ymir} de carne de Ymir; a valquíria fica com ambas como pagamento, o resto da carga chega mais tarde. A carroça não pode estar a ser puxada nem aberta, ninguém pode estar sentado nela, e não funciona na área de uma sentinela alheia. Escurece de repente com uma trovoada e, passados 3 s, um relâmpago atinge a carroça e causa danos: afasta-te depois de assobiar. Se a valquíria estiver a buscar outra carroça, a tua espera na fila.\n\nDepois começa um [[gc.walkuerentransport.courier_raid|ataque]] no local de recolha; só quando termina podes mandar [[gc.walkuerentransport.delivery|entregar]] a carroça.",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Entrega",
+    "short": "O teu próximo assobio com um apito da valquíria chama a carroça: cai do céu aí e despedaça-se, e a carga cai no chão.",
+    "body": "Isto funciona em qualquer lugar ao ar livre, não em masmorras, e apenas depois de terminar o [[gc.walkuerentransport.courier_raid|ataque]] que se segue à recolha. Depois do assobio, uma placa marca o chão, passados 3 s cai um relâmpago e depois a carroça cai exatamente aí: o impacto causa [[valheim.damage.blunt|danos embotados]] iguais ao peso da carroça, reduzidos pela armadura, pelo [[valheim.combat.block|bloqueio]] e por esquivas. Por isso sai do caminho depois de assobiar. Os animais domesticados e os edifícios são poupados; a carne de Lox e a carne de Ymir ficaram com a valquíria.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Ataque após a recolha",
+    "short": "Após a recolha, um ataque possível no momento começa na carroça, mesmo sem edifícios. Atualmente {gc_walkuerentransport_courier_raid}.",
+    "body": "Que ataques são possíveis é decidido por Valheim consoante os chefes derrotados e o bioma. Valheim só conhece um ataque de cada vez: se já estiver um a decorrer, este espera até 10 minutos; se já não houver ninguém junto da carroça, é cancelado. A carroça só pode ser [[gc.walkuerentransport.delivery|entregue]] quando o ataque terminar. Com o [[gc.walkuerentransport.courier_easter|ovo de Páscoa]], vêm galinhas de combate. Desligado: sem ataque, e a carga fica logo livre."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Ovo de Páscoa",
+    "short": "Espetáculo na recolha: guardiões, uma gaivota em vez da valquíria e galinhas de combate. Atualmente {gc_walkuerentransport_courier_easter}.",
+    "body": "Oito cenas com barulho, relâmpagos, tremores e fogo no céu; parecem perigosas, mas, como de costume, apenas o único relâmpago causa danos. Depois erguem-se três guardiões com barras de chefe: Anão Cinzento, Anão Cinzento bruto e Anão Cinzento xamã, com duas estrelas e o dobro de saúde e de danos. Só quando os três caírem é que uma gaivota leva a carroça, e o ataque que se segue consiste em galinhas de combate que atacam como javalis, só atacam jogadores e não deixam saque. A entrega continua igual.",
+    "aliases": [
+      "galinha de combate",
+      "galinhas de combate"
+    ]
+  }
+}

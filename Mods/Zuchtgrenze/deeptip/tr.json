@@ -1,0 +1,22 @@
+{
+  "$locale": "tr",
+  "gc.zuchtgrenze": {
+    "title": "Üreme sınırı (Mod)",
+    "short": "GC modu: üreme durmadan önce bölgede daha fazla hayvan olabilir; tasmadaki hayvanlar daha az sayılır.",
+    "body": "Valheim, aynı türden çok fazla hayvan bir arada durduğu anda [[valheim.tame.breeding|üremeyi]] durdurur. Bu mod sınırı yükseltir ([[gc.zuchtgrenze.breed]]); [[gc.tiere|GC_Tiere]] ile tasmadaki veya direğe bağlı hayvanlar yalnızca kısmen sayılır.\n\nTüm değerler [[gc.serverrules|sunucu kuralları]] olarak belirlenir. [[gc.kern.stufe|Seviye]] 4 “GC hafif”; açıkken mod, [[gc.kern.bossscale|boss ilerlemesine]] her boss için %1 katkı yapar.",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Üreme sınırı",
+    "short": "Yakında aynı türden kaç hayvan durabilir; sınır aşılınca hiçbiri gebe kalmaz. Şu an {gc_zuchtgrenze_breed}.",
+    "body": "Valheim yakındaki aynı türden yetişkinleri ve yavruları, vahşi olanlar dahil, sayar ve yavruya yalnızca tür başına belirli bir sınırın altında izin verir; örneğin 10 m içinde 4 kurt. Burada şu geçerlidir:\n\n- Sınır: {gc_zuchtgrenze_breed_factor} Valheim'in değeri, menzil: {gc_zuchtgrenze_breed_radius} Valheim'in değeri\n- Tasmadaki veya direğe bağlı bir hayvan {gc_zuchtgrenze_breed_leashed} sayılır (GC_Tiere ile).\n- Tavuklarda tavuklar ve yumurtlanmış yumurtalar sayılır, civcivler sayılmaz; kendi değerleri vardır: sınır {gc_zuchtgrenze_breed_chicken_factor} ve menzil {gc_zuchtgrenze_breed_chicken_radius} Valheim'in değeri, tasmadaki bir tavuk {gc_zuchtgrenze_breed_chicken_leashed} sayılır.\n\nKapalı: tam olarak Valheim'deki gibi. Tür başına sınırlar sunucu başlarken günlüğe yazılır.",
+    "aliases": [
+      "üreme sınırı"
+    ]
+  }
+}

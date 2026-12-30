@@ -1,0 +1,19 @@
+{
+  "$locale": "cs",
+  "gc.leiter": {
+    "title": "Žebřík",
+    "short": "Svislý žebřík ke stavbě: E tě přenese na jeho horní nebo dolní konec a víc kusů lze skládat na sebe.",
+    "body": "Stavíš ho kladivem v kategorii Ostatní u [[valheim.station.workbench|pracovního stolu]]; každý kus je vysoký 1 m a kusy postavené na sobě se počítají jako jeden dlouhý žebřík. Šplhá se bez animace: E na spodních příčkách tě přenese úplně nahoru, na horních úplně dolů, Shift+E vždy dolů. Nahoře dosedneš na plošinu za žebříkem, dole před něj na volné straně, bez zranění pádem a nikdy ne v oblasti cizího strážce.\n\nMod je součástí GC Server ([[gc.kern.stufe|úroveň]] 4 „GC lehká“) a potřebují ho server i všichni hráči. Cenu dřeva a vzdálenost určuje jeho [[gc.leiter.ladder|nastavení]].",
+    "aliases": [
+      "svislý žebřík"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Žebřík",
+    "short": "Pravidlo serveru: žebřík lze stavět a používat. Vypnuto: nelze ho stavět, postavené žebříky zůstanou.",
+    "body": "Toto [[gc.serverrules|pravidlo serveru]] je {gc_leiter_ladder}. Když je vypnuté, [[gc.leiter|žebřík]] zmizí z kladiva; postavené žebříky zůstanou stát, ale nikam tě nedostanou.\n\n- Dřevo na 2 m žebříku: {gc_leiter_ladder_cost}; kus dlouhý 1 m stojí polovinu, zaokrouhleno nahoru (pravidlo serveru)\n- Vzdálenost při sestupu: {gc_leiter_ladder_exit}, jak daleko před žebříkem nebo za ním dosedneš (platí jen pro tebe)"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "$locale": "fr",
+  "gc.blitzspule": {
+    "title": "Bobines de foudre",
+    "short": "Jusqu'à trois bobines près de l'Oblitérateur détournent sa foudre et font restituer des matériaux de fabrication.",
+    "body": "L'Oblitérateur détruit d'un coup de tonnerre tout ce qui se trouve dedans. Si vous construisez à côté des bobines de foudre avec le marteau, dans Fabrication, à la [[valheim.station.forge|forge]], chaque échelon de la [[gc.blitzspule.chain|chaîne de bobines]] absorbe un tiers des dégâts de foudre, et avec les trois il ne touche plus rien. En même temps, l'Oblitérateur [[gc.blitzspule.recycling|restitue]] une partie des matériaux de fabrication : plus la chaîne est longue, plus il en restitue, y compris les produits de sacrifice d'EpicLoot.\n\nLa bobine I nécessite une Larme de dragon de Moder ([[valheim.biome.mountain]]), la bobine II un Butin de la Reine ([[valheim.biome.mistlands]]) et la bobine III du Sang sacrificiel de Kall Mandefimbul ([[valheim.biome.deepnorth]]). Le mod fait partie de GC Server ([[gc.kern.stufe|niveau]] 4 « GC léger »), et le serveur comme tous les joueurs en ont besoin.",
+    "aliases": [
+      "bobine de foudre",
+      "bobines de foudre"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Bobines de foudre",
+    "short": "Règle du serveur : bobines de foudre constructibles et actives. Désactivé : plus constructibles, les bobines posées ne font rien.",
+    "body": "Cette [[gc.serverrules|règle du serveur]] est réglée sur {gc_blitzspule_enabled} ; ce que font les bobines est expliqué sous [[gc.blitzspule]]. Le serveur impose aussi les valeurs ci-dessous :\n\n- Portée : {gc_blitzspule_range}, une bobine doit se trouver aussi près de l'Oblitérateur\n- Restitution avec la bobine I, avec I et II et avec les trois : {gc_blitzspule_rate1}, {gc_blitzspule_rate2} et {gc_blitzspule_rate3} des matériaux de fabrication\n- EpicLoot au minimum et au maximum : {gc_blitzspule_epicmin} et {gc_blitzspule_epicmax} des produits de sacrifice ; ces lignes n'apparaissent qu'avec EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Chaîne de bobines",
+    "short": "Seule la chaîne ininterrompue depuis la bobine I agit : I, I+II ou I+II+III ; son échelon le plus haut détermine l'effet.",
+    "body": "Une bobine appartient à un Oblitérateur lorsqu'elle se trouve à {gc_blitzspule_range} au plus de celui-ci. La bobine II ne peut être construite que là où la bobine I se trouve déjà, la bobine III seulement avec I et II, et une seconde bobine du même échelon pas du tout. Si vous démolissez une bobine, celles au-dessus cessent d'agir tant que la brèche n'est pas comblée.\n\nChaque échelon de la chaîne absorbe un tiers des dégâts de foudre, et le plus haut détermine la [[gc.blitzspule.recycling|restitution]]. Les bobines elles-mêmes ne subissent ni dégâts de foudre ni dégâts de feu.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Restitution à l'Oblitérateur",
+    "short": "Avec des bobines de foudre, l'Oblitérateur restitue une partie des matériaux de fabrication et les produits de sacrifice EpicLoot.",
+    "body": "Vous récupérez les ingrédients des recettes, y compris ceux des améliorations jusqu'à la qualité normale la plus haute, proportionnellement pour les piles : {gc_blitzspule_rate1} avec la bobine I, {gc_blitzspule_rate2} avec I et II, {gc_blitzspule_rate3} avec les trois, arrondi à l'entier inférieur par sorte sur toute la charge. Les objets EpicLoot restituent en plus, au hasard, de {gc_blitzspule_epicmin} à {gc_blitzspule_epicmax} de leurs produits de sacrifice ; la bobine II relève la borne inférieure jusqu'au milieu, la compétence de [[valheim.skill.crafting|Fabrication]] du joueur au levier le fait proportionnellement, et avec les trois bobines ou une Fabrication de 100, le maximum s'applique toujours. La restitution arrive dans l'Oblitérateur, ce qui n'y tient pas tombe devant, et le joueur au levier reçoit un message.\n\nAucun matériau de fabrication n'est restitué pour les recettes qui demandent un ingrédient parmi plusieurs (comme le Poisson cru), pour les améliorations au-delà de la qualité normale, ni dans les mondes sans coût de fabrication.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

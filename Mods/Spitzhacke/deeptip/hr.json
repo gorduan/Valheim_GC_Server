@@ -1,0 +1,19 @@
+{
+  "$locale": "hr",
+  "gc.spitzhacke": {
+    "title": "Kramp kao oružje",
+    "short": "Srednja tipka miša mahne bilo kojim krampom kao togaljom; lijevi klik i dalje kopa.",
+    "body": "Srednjom tipkom miša svaki kramp izvodi glavni napad brončane togalje: isti pokret, kombinacija od tri udarca, domet i [[valheim.stat.stamina|izdržljivost]]. Šteta je od tvog kramp, {gc_spitzhacke_pickaxe_enemy} protiv neprijatelja i {gc_spitzhacke_pickaxe_ore} protiv rude i stijena; vrijednost za rudu obično je ispod 100 % da borbeni udarac ne bi bio brži način kopanja. Lijevi klik ostaje običan udarac za kopanje.\n\nMod pripada paketu GC Server ([[gc.kern.stufe|nivo]] 4 „GC lagano“), poslužitelj i svi igrači trebaju ga imati. Dok radi, za automatiku [[gc.kern.bossscale|napretka bossova]] računa se s 1 % po bossu.",
+    "aliases": [
+      "udarac togaljom"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Kramp: udarac togaljom",
+    "short": "Pravilo poslužitelja: borbeni udarac krampa na srednjoj tipki miša. Isključeno: krampovi opet nemaju sekundarni napad.",
+    "body": "Ovo [[gc.serverrules|pravilo poslužitelja]] trenutno je {gc_spitzhacke_pickaxe}; kako udarac funkcionira objašnjeno je pod [[gc.spitzhacke]]. Vrijednosti također zadaje poslužitelj, da svi igraju s istim brojevima:\n\n- Šteta protiv neprijatelja: {gc_spitzhacke_pickaxe_enemy} štete krampa; zadnji udarac kombinacije računa se dvostruko, kao kod togalje\n- Šteta protiv rude i stijena: {gc_spitzhacke_pickaxe_ore}, jednaka za svaki udarac kombinacije"
+  }
+}

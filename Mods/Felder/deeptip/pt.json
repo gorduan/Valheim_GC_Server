@@ -1,0 +1,22 @@
+{
+  "$locale": "pt",
+  "gc.felder": {
+    "title": "Campos para o cultivador",
+    "short": "Delimita um campo com o cultivador: lá dentro a pré-visualização salta para o próximo lugar livre, e manter E planta fila a fila.",
+    "body": "Escolhe “Marcar campo” no menu de construção do cultivador: o clique esquerdo define pontos de canto, um clique no ponto inicial fecha o campo, o clique direito anula o último ponto e Esc descarta o desenho. Quando depois escolhes uma semente, a pré-visualização dentro do campo salta para o próximo lugar livre onde a planta pode crescer, em filas paralelas à primeira aresta e tão juntas quanto Valheim permite. Manter E planta um lugar após o outro, mesmo a andar, com o clique do próprio Valheim: os custos, a [[valheim.stat.stamina|energia]] e a [[valheim.skill.farming|Agricultura]] contam como de costume.\n\nTodos os que tenham um cultivador na mão veem os campos; com “Marcar campo” selecionado, um clique direito num campo remove-o após uma confirmação, e as plantas ficam. A mod faz parte do GC Server ([[gc.kern.stufe|nível]] 3 “Vanilla+”) e só funciona se o servidor também a tiver; com PlantEasily não planta automaticamente.",
+    "aliases": [
+      "Marcar campo"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Ativar e desativar campos",
+    "short": "Dois interruptores: a regra do servidor permite campos no servidor, e o teu interruptor mostra-os e usa-os do teu lado.",
+    "body": "“Campos para o cultivador” é a [[gc.serverrules|regra do servidor]]: quando está desligada, “Marcar campo” desaparece para todos, e os campos não são mostrados nem plantados. “Mostrar e plantar campos”, em “Campos: apresentação”, aplica-se apenas a ti, tal como a cor e a opacidade da área ({gc_felder_fields_fill}) e da margem ({gc_felder_fields_line}); à noite a cor fica atenuada.\n\nO servidor define as restantes regras:\n- Quem pode remover campos: todos, o criador e os administradores, o criador com os líderes da sua guilda e os administradores, ou apenas os administradores; sem uma mod de guildas, os líderes de guilda não contam\n- no máximo {gc_felder_fields_points} pontos de canto por campo e arestas até {gc_felder_fields_edge} (0 = ilimitado)\n- planta-se até {gc_felder_fields_reach} à tua volta, a cada {gc_felder_fields_interval} enquanto manténs E\n- distância para plantas sem regra de crescimento própria: arbustos {gc_felder_fields_bush}, cogumelos {gc_felder_fields_mushroom}, outras {gc_felder_fields_other}\n- sempre: as arestas não podem cruzar-se, os campos não podem sobrepor-se, e nenhum canto fica a mais de 100 m do centro",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "$locale": "nl",
+  "gc.walkuerentransport": {
+    "title": "Valkyrie-transport (mod)",
+    "short": "GC-mod: een valkyrie draagt je geladen kar door de lucht, ook vracht die niet door portalen mag.",
+    "body": "Fluit met de [[gc.walkuerentransport.whistle|valkyriefluit]] naast een kar: een valkyrie [[gc.walkuerentransport.pickup|haalt hem op]], en je volgende fluitsignaal [[gc.walkuerentransport.delivery|roept hem]] naar de plek waar je staat. Daartussen zit een [[gc.walkuerentransport.courier_raid|raid]], en als je wilt een [[gc.walkuerentransport.courier_easter|easteregg]].\n\nDe mod heeft [[gc.tiere|GC_Tiere]] nodig, want de valkyriefluit is een van de dierenfluiten. Alle waarden zijn [[gc.serverrules|serverregels]]; [[gc.kern.stufe|level]] 5 “GC”.",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Valkyrie-transport",
+    "short": "Valkyriefluit bij een geladen kar: een valkyrie haalt hem op, je volgende fluit roept hem naar je toe. Nu {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Ophalen]]: de kar bevat {gc_walkuerentransport_courier_meat} Hossenvlees en {gc_walkuerentransport_courier_ymir} Ymirvlees, en je fluit hooguit 1 m ervandaan.\n- [[gc.walkuerentransport.courier_raid|Raid]] op de ophaalplek: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Afleveren]]: je volgende fluitsignaal laat de kar vallen waar je ook buiten staat.\n\nZo reist ook vracht die niet door portalen mag ([[valheim.item.noteleport]]). Elke speler kan één kar in de lucht hebben, en alleen wie hem heeft gestuurd, kan hem roepen. Uit: geen ophalingen, en de valkyriefluit kan niet meer worden gemaakt.",
+    "aliases": [
+      "Valkyrie-transport"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Valkyriefluit",
+    "short": "De derde van de vier dierenfluiten (Zwart metaal + Bliksemsteen, smidse); hij roept ook de valkyrie voor je kar.",
+    "body": "Voor dieren werkt hij als een [[gc.tiere.whistle|dierenfluit]] (bevelpauze −35 %, +18 % tempo tijdens het fluiten); daarnaast doen gehoorzamende dieren 5 s lang 5 % extra [[valheim.damage.lightning|bliksemschade]] en 5 % minder normale schade. Hooguit 1 m naast een geladen kar of met een kar in de lucht roept hij in plaats van de dieren de valkyrie ([[gc.walkuerentransport.courier]]). Hij gaat daarbij niet kapot; hij kan alleen worden gemaakt zolang het valkyrie-transport aan staat.",
+    "aliases": [
+      "Valkyriefluit",
+      "Valkyriefluiten"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Ophalen",
+    "short": "Fluit hooguit 1 m van je kar met Hossenvlees en Ymirvlees erin: een valkyrie draagt hem weg.",
+    "body": "In de kar moeten {gc_walkuerentransport_courier_meat} Hossenvlees en {gc_walkuerentransport_courier_ymir} Ymirvlees liggen; de valkyrie neemt beide als loon, de rest van de vracht komt later aan. De kar mag niet worden getrokken of open zijn, niemand mag erop zitten, en in het beschermde gebied van een ander werkt het niet. Het wordt kort donker, er trekt onweer op, en na 3 s slaat een bliksemschicht in de kar die schade doet: loop weg na het fluiten. Haalt de valkyrie op dat moment een andere kar op, dan wacht de jouwe in de rij.\n\nDaarna begint bij de ophaalplek een [[gc.walkuerentransport.courier_raid|raid]]; pas als die voorbij is, kun je de kar laten [[gc.walkuerentransport.delivery|afleveren]].",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Afleveren",
+    "short": "Je volgende fluitsignaal met een valkyriefluit roept je kar: hij stort daar uit de lucht en barst uiteen, de vracht valt op de grond.",
+    "body": "Dit werkt overal buiten, niet in dungeons, en pas als de [[gc.walkuerentransport.courier_raid|raid]] na het ophalen voorbij is. Na het fluiten waarschuwt een teken op de grond, na 3 s slaat de bliksem in, dan valt de kar precies daar: de inslag doet [[valheim.damage.blunt|botte schade]] ter hoogte van het gewicht van de kar, verminderd door harnas, [[valheim.combat.block|blokkeren]] en ontwijken. Stap dus na het fluiten opzij. Getemde dieren en gebouwen blijven gespaard; het Hossenvlees en Ymirvlees heeft de valkyrie gehouden.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Raid na het ophalen",
+    "short": "Na het ophalen begint bij de kar een raid die op dat moment mogelijk is, ook zonder gebouwen. Nu {gc_walkuerentransport_courier_raid}.",
+    "body": "Welke raids mogelijk zijn, bepaalt Valheim aan de hand van verslagen bazen en het biome. Valheim kent maar één raid tegelijk: loopt er al een, dan wacht deze tot 10 minuten; is er niemand meer bij de kar, dan vervalt hij. Pas als de raid voorbij is, kan de kar worden [[gc.walkuerentransport.delivery|afgeleverd]]. Met de [[gc.walkuerentransport.courier_easter|easteregg]] komen er gevechtskippen. Uit: geen raid, en de vracht is meteen vrij."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Easteregg",
+    "short": "Overdreven spektakel bij het ophalen: wachters, een meeuw i.p.v. de valkyrie en gevechtskippen. Nu {gc_walkuerentransport_courier_easter}.",
+    "body": "Acht scènes vol lawaai, bliksem, aardbevingen en vuur aan de hemel; ze zien er gevaarlijk uit, maar schade doet zoals gewoonlijk alleen die ene bliksemschicht. Dan verrijzen drie wachters met baasbalken: Greydwarf, Brute Greydwarf en Greydwarf Sjamaan, met twee sterren en dubbel zoveel gezondheid en schade. Pas als alle drie zijn gevallen, haalt een meeuw de kar op, en de raid daarna bestaat uit gevechtskippen die toeslaan als everzwijnen, alleen spelers aanvallen en geen buit achterlaten. Het afleveren blijft hetzelfde.",
+    "aliases": [
+      "Gevechtskip",
+      "Gevechtskippen"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+# texte.Danish.yml - Danish. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+gck_mod_palisaden: "Store palisader"
+gcpa_wall: "Stor Kernetræ-palisade"
+gcpa_wall_desc: "Dobbelt så høj og bred som palisaden og fire gange så robust."
+gcpa_gate: "Stor Kernetræport"
+gcpa_gate_desc: "Dobbelt så høj og bred som Træporten og fire gange så robust. Alene eller som par."
+gcpa_t_enabled_name: "Kernetræ-palisader og -porte"
+gcpa_t_enabled_desc: "Stor Kernetræ-palisade (12 Kernetræ, 4000 holdbarhed, 4 m bred, knap 7 m høj), stor Kernetræport (36 Kernetræ, 1600), halv Kernetræ-palisade (6 Kernetræ, 2000) og Kernetræport (18 Kernetræ, 800) kan bygges med hammeren ved arbejdsbordet. Fra: kan ikke længere bygges, byggede dele bliver stående."
+gcpa_wall_half: "Halv Kernetræ-palisade"
+gcpa_wall_half_desc: "Halvt så høj og bred som den store palisade, lige så mørk. Passer oven på Kernetræporten."
+gcpa_gate_dark: "Kernetræport"
+gcpa_gate_dark_desc: "Lige så bred som Træporten, lige så høj som den halve palisade. Med en halv palisade ovenpå lige så høj som den store væg."

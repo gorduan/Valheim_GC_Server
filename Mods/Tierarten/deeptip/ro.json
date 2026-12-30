@@ -1,0 +1,198 @@
+{
+  "$locale": "ro",
+  "gc.tierarten": {
+    "title": "Specii de animale și șei",
+    "short": "Mod GC: nivel maxim pe specie, stele la naștere, mai multă pradă, mai multe animale de îmblânzit, pui de urs, Bâhlit și șei de urs.",
+    "body": "Modul extinde [[gc.tiere|GC_Tiere]] și are nevoie de el. Fiecare specie primește propriul [[gc.tierarten.maxlevel|nivel maxim]], puii au o mică șansă la [[gc.tierarten.stars|încă o stea]], iar animalele cu nivel lasă [[gc.tierarten.loot|mai multă pradă]]. Opțional poți îmblânzi [[gc.tierarten.species_tame_bjorn|ursul]], [[gc.tierarten.species_tame_neck|nekul]], [[gc.tierarten.species_tame_deer|cerbul]], [[gc.tierarten.species_tame_hare|iepurele]] și [[gc.tierarten.species_tame_seal|foca]], fiecare cu proprii pui ([[gc.tierarten.bearcub|pui de urs]] și [[gc.tierarten.young|alții]]); ursul adaugă [[gc.tierarten.unbjorn|Bâhlitul]] și [[gc.tierarten.bearsaddle|șeile]]. [[gc.tierarten.species_young_fight|Puii]] pot lupta și ei, iar animalele îmblânzite păstrează [[gc.tierarten.peace|pacea cu propriul fel]].\n\nToate valorile sunt [[gc.serverrules|reguli de server]]. [[gc.kern.stufe|Nivel]] 5 „GC”; cât timp lesele sau Îngrijirea animalelor sunt pornite, modul adaugă 5 % per boss la [[gc.kern.bossscale|progresia boșilor]].",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "Nivel maxim pe specie",
+    "short": "Până la acest nivel urcă un animal prin reproducere și experiență: lox și Bâhlit 300, lup și urs 200, restul 150.",
+    "body": "Limita se aplică [[gc.tiere.breedlevel|nivelului de reproducere]] la naștere și în ouă, urcării de nivel prin [[gc.tiere.animalxp|experiența animalului]] și comenzii de test `gc_tierstufe`; puii contează ca specia lor. Niveluri mai înalte fac un animal mai puternic, dar doar încet, vezi [[gc.tierarten.species_cap]]. Valori actuale:\n\n- Lup {gc_tierarten_species_max_wolf}, lox {gc_tierarten_species_max_lox}, mistreț {gc_tierarten_species_max_boar}, găină {gc_tierarten_species_max_hen}\n- Asksvin {gc_tierarten_species_max_asksvin}, elan {gc_tierarten_species_max_moose}, urs {gc_tierarten_species_max_bjorn}, Bâhlit {gc_tierarten_species_max_unbjorn}\n- Nek {gc_tierarten_species_max_neck}, cerb {gc_tierarten_species_max_deer}, iepure {gc_tierarten_species_max_hare}, focă {gc_tierarten_species_max_seal}, alte animale {gc_tierarten_species_max_other}",
+    "aliases": [
+      "nivel maxim"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "Plafon nivel propriu + îngrijitor",
+    "short": "La bonusuri, jumătate din nivelul animalului plus Îngrijirea îngrijitorului contează până aici; acum {gc_tierarten_species_cap}.",
+    "body": "Îngrijitorul este cel care ține un animal pe lesă, altfel jucătorul cu cea mai mare [[gc.tiere.care|Îngrijire a animalelor]] din apropiere. Cu cât [[gc.tiere.breedlevel|nivelul de reproducere]] propriu al animalului este mai mare, cu atât adaugă mai puțin îngrijitorul: cu plafon 150 și nivelul animalului 300, nu adaugă nimic. Toate bonusurile de nivel sunt scalate cu 5/12, ca nivelurile înalte să nu devină prea puternice; [[gc.tiere.leashbonus|bonusul lesei]] vine oricum în plus."
+  },
+  "gc.tierarten.species_star1": {
+    "title": "Șansa de stea 0 → 1",
+    "short": "Șansa ca un pui sau un ou fără stea să primească totuși una; acum {gc_tierarten_species_star1}.",
+    "body": "Se aruncă zarul la fiecare naștere și când este depus un ou. Crescătorul află printr-un mesaj. Mai mult: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star2": {
+    "title": "Șansa de stea 1 → 2",
+    "short": "Șansa ca un pui sau un ou cu o stea să primească două; acum {gc_tierarten_species_star2}.",
+    "body": "Se aplică puilor de la mame cu o stea, inclusiv ouăle când sunt depuse. Crescătorul primește un mesaj. Mai mult: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.stars": {
+    "title": "Stele la naștere",
+    "short": "Puii moștenesc până la două dintre stelele mamei; trei până la cinci stele cer mult noroc și părinți puternici.",
+    "body": "Valheim dă puiului stelele mamei, dar cel mult două sunt moștenite sigur. Dacă ea nu are niciuna, puiul primește una cu o șansă de {gc_tierarten_species_star1}; dacă are una, primește două cu o șansă de {gc_tierarten_species_star2}.\n\n**Trei până la cinci stele** sunt foarte rare, iar ambii părinți contează: mama și partenerul cu cele mai multe stele care se afla aproape când ea a rămas gestantă. Dacă amândoi au deja atâtea stele câte trebuie să primească puiul, șansa este de {gc_tierarten_species_star3} pentru trei, {gc_tierarten_species_star4} pentru patru și {gc_tierarten_species_star5} pentru cinci stele; altfel primește mai puține. Pentru fiecare părinte căruia îi lipsește o stea, șansa scade la o cincime; dacă îi lipsesc două, la o cincizecime.\n\nToate aceste șanse cresc odată cu [[gc.tiere.care|Îngrijirea animalelor]] a crescătorului (crescătorul este cel a cărui mâncare a mâncat-o mama ultima dată): duble de la nivelul 50, de {gc_tierarten_species_star_skill} ori de la nivelul 75. De asemenea, se dublează la fiecare 100 de niveluri pe care puiul le are la naștere ([[gc.tiere.breedlevel|nivel de reproducere]]). Ambele se înmulțesc, nicio șansă nu trece de 100 %. La ouă, aruncarea are loc când sunt depuse. Dacă un pui are mai multe stele decât se aștepta, crescătorul primește un mesaj, altfel cel mai apropiat jucător aflat la până la 30 m. Trei până la cinci stele pot apărea și în lume: [[gc.tierarten.species_wild_stars]]. Ce fac stelele: [[valheim.tame.breeding]].\n\nStelele fac un animal din aceste specii mai mare, măsurat față de propria mărime, sălbatic sau îmblânzit și ca pui: o stea 5 %, două 15 %, trei 30 %, patru 50 %, cinci 75 %; culoarea se schimbă odată cu ele. Culoarea urmează un drum fix cu stelele: fiecare stea îmbogățește blana, de la două stele devine tot mai roșie, la cinci este complet roșie și amenințătoare. La toate celelalte creaturi, una și două stele rămân ca în Valheim, de la trei se aplică același drum spre roșu. Prin comandă există până la 15 stele: de la șase o bară mare sus arată viața ca la un boss, culoarea merge de la galben prin verde, turcoaz și albastru până la roz, iar la 15 animalul este de două ori mai mare ca la cinci. Viața și daunele cresc mai departe cu fiecare nivel. Toate stelele apar deasupra barei de viață."
+  },
+  "gc.tierarten.loot": {
+    "title": "Mai multă pradă după nivel",
+    "short": "Un animal de la nivelul de reproducere 50 are 50 % șansă să lase pradă dublă când moare, de la nivelul 300 triplă.",
+    "body": "Contează [[gc.tiere.breedlevel|nivelul de reproducere]]. Stelele din Valheim se adaugă ca de obicei; cel mult 100 de obiecte cad pe intrare de pradă."
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "Puii luptă",
+    "short": "Puii îmblânziți atacă dușmanii ca adulții îmblânziți, și la comenzile lesei și fluierului. Acum {gc_tierarten_species_young_fight}.",
+    "body": "Se aplică lui Porcușor, Pui de lup, Pui de Lox, Pui de asksvin, puiului de elan și [[gc.tierarten.bearcub|puiului de urs]], nu puilor de găină. Fac {gc_tierarten_species_young_damage} din daunele unui adult de același nivel, dar păstrează viața și viteza puiului. Nu atacă niciodată jucători sau animale îmblânzite. Oprit: nu caută dușmani și refuză comenzile de atac.",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "Nivel maxim lup",
+    "short": "Până la acest nivel urcă lupii și puii de lup prin reproducere și experiență; acum {gc_tierarten_species_max_wolf}.",
+    "body": "Implicit 200, mai mult decât la majoritatea animalelor. Ce aduce un nivel mai înalt: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "Nivel maxim lox",
+    "short": "Până la acest nivel urcă loxii și puii de Lox prin reproducere și experiență; acum {gc_tierarten_species_max_lox}.",
+    "body": "Implicit 300, cea mai înaltă limită împreună cu Bâhlitul. Ce aduce un nivel mai înalt: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "Nivel maxim mistreț",
+    "short": "Până la acest nivel urcă mistrețul și porcușorii prin reproducere și experiență; acum {gc_tierarten_species_max_boar}.",
+    "body": "Implicit 150. Ce aduce un nivel mai înalt: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "Nivel maxim găină",
+    "short": "Până la acest nivel urcă găinile și puii de găină prin reproducere și experiență; acum {gc_tierarten_species_max_hen}.",
+    "body": "Implicit 150. Nivelul unui ou este limitat la această valoare încă de la depunere. Ce aduce un nivel mai înalt: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "Nivel maxim asksvin",
+    "short": "Până la acest nivel urcă asksvinii și puii lor prin reproducere și experiență; acum {gc_tierarten_species_max_asksvin}.",
+    "body": "Implicit 150. Ce aduce un nivel mai înalt: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "Nivel maxim elan",
+    "short": "Până la acest nivel urcă elanii și puii de elan prin reproducere și experiență; acum {gc_tierarten_species_max_moose}.",
+    "body": "Implicit 150. Ce aduce un nivel mai înalt: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "Nivel maxim Bâhlit",
+    "short": "Până la acest nivel urcă un Bâhlit prin experiență; acum {gc_tierarten_species_max_unbjorn}.",
+    "body": "Implicit 300. Un [[gc.tierarten.unbjorn|Bâhlit]] provine doar dintr-un urs, își păstrează nivelul și continuă să urce prin lupte; nu are pui. Ce aduce un nivel mai înalt: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "Nivel maxim alte animale",
+    "short": "Până la acest nivel urcă toate celelalte animale îmblânzite, și cele din alte moduri; acum {gc_tierarten_species_max_other}.",
+    "body": "Implicit 150. Ce aduce un nivel mai înalt: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "Urși care pot fi îmblânziți",
+    "short": "Urșii pot fi îmblânziți, puși pe lesă și călăriți, au pui și se pot transforma în Bâhlit. Acum {gc_tierarten_species_tame_bjorn}.",
+    "body": "Urșii mănâncă Miere și orice fel de carne crudă, nu fructe de pădure. Ca la [[valheim.tame.taming|îmblânzirea]] din Valheim, au nevoie de 30 de minute hrăniți și fără frică, mai puțin cu [[gc.tiere.care|Îngrijirea animalelor]]. Contează și mâncarea pe care au mâncat-o ultima dată: Mierea îmblânzește de două ori mai repede (15 minute), Carnea de Lox de o dată și jumătate mai repede (20 de minute); Carnea de Lox ajută astfel orice mâncător de carne, și lupul. Urșii îmblânziți păstrează [[gc.tierarten.peace|pacea]] cu urșii sălbatici până când aceștia atacă sau o ordonezi tu. Nivel maxim {gc_tierarten_species_max_bjorn}.\n\n- [[gc.tierarten.bearcub|Pui de urs]] din reproducere\n- Carnea putredă transformă un urs într-un [[gc.tierarten.unbjorn|Bâhlit]]\n- [[gc.tierarten.bearsaddle|Șei de urs și de Bâhlit]] la forjă\n\nOprit (implicit): urșii se comportă ca în Valheim, iar șeile nu pot fi fabricate."
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "Nekii pot fi îmblânziți",
+    "short": "Nekii mănâncă Pește crud și pot fi îmblânziți în 30 de minute, puși pe lesă și crescuți. Acum {gc_tierarten_species_tame_neck}.",
+    "body": "Aruncă Pește crud lângă un nek (la până la 10 m): cât timp este flămând și peștele se află acolo, nu fuge de tine și nu se teme de foc, ci merge să mănânce. Apoi este din nou sfios, dar îmblânzirea continuă cât timp fuge. Nu te apropia la mai puțin de 6 m, altfel atacă, iar îmblânzirea se oprește. Hrănit, devine îmblânzit în 30 de minute, mai repede cu [[gc.tiere.care|Îngrijirea animalelor]]; odată îmblânzit nu mai fuge niciodată. Nekii îmblânziți au [[gc.tierarten.young|pui]] (pui de nek) și pot fi puși pe lesă ca orice animal îmblânzit. Nivel maxim {gc_tierarten_species_max_neck}. Oprit (implicit): ca în Valheim."
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "Cerbii pot fi îmblânziți",
+    "short": "Cerbii mănâncă fructe de pădure și ciuperci de pe jos și pot fi îmblânziți, puși pe lesă și crescuți. Acum {gc_tierarten_species_tame_deer}.",
+    "body": "Mâncare: Zmeură, Afine și Ciupercă. Cerbii fug de tine: pune mâncarea jos și păstrează distanța, apoi o mănâncă la până la 10 m și devin îmblânziți în 30 de minute, mai repede cu [[gc.tiere.care|Îngrijirea animalelor]]. Îmblânziți, nu mai fug, caută singuri mâncare când sunt flămânzi și au [[gc.tierarten.young|pui de cerb]]. Nu pot ataca și refuză comenzile de atac. Nivel maxim {gc_tierarten_species_max_deer}. Oprit (implicit): ca în Valheim."
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "Iepurii pot fi îmblânziți",
+    "short": "Iepurii mănâncă Bureți Jotun și morcovi de pe jos și pot fi îmblânziți, puși pe lesă și crescuți. Acum {gc_tierarten_species_tame_hare}.",
+    "body": "Mâncare: Bureți Jotun și morcovi, pentru îmblânzire și reproducere deopotrivă. Iepurii trăiesc în [[valheim.biome.mistlands|Tărâmurile Ceții]] și fug de tine: pune mâncarea jos și păstrează distanța, apoi o mănâncă la până la 10 m și devin îmblânziți, în 30 de minute cu Bureți Jotun, de două ori mai încet, în 60, cu morcovi, mai repede cu [[gc.tiere.care|Îngrijirea animalelor]]. Îmblânziți, nu mai fug și au [[gc.tierarten.young|pui de iepure]]; nu pot ataca. Nivel maxim {gc_tierarten_species_max_hare}. Oprit (implicit): ca în Valheim."
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "Focile pot fi îmblânzite",
+    "short": "Focile din Nordul Îndepărtat mănâncă Pește crud de pe jos; pot fi îmblânzite, puse pe lesă, crescute. Acum {gc_tierarten_species_tame_seal}.",
+    "body": "Focile trăiesc în [[valheim.biome.deepnorth|Nordul Îndepărtat]] și fug de tine: pune peștele jos și păstrează distanța, apoi îl mănâncă la până la 10 m și devin îmblânzite în 30 de minute, mai repede cu [[gc.tiere.care|Îngrijirea animalelor]]. Îmblânzite, nu mai fug și au [[gc.tierarten.young|pui de focă]]; nu pot ataca. Nivel maxim {gc_tierarten_species_max_seal}. Oprit (implicit): ca în Valheim."
+  },
+  "gc.tierarten.bearcub": {
+    "title": "Pui de urs",
+    "short": "Puiul ursului îmblânzit: o treime din mărime, cu o treime din viață; după 100 de minute este un urs.",
+    "body": "Urșii îmblânziți și hrăniți au pui ca loxul cât timp [[gc.tierarten.species_tame_bjorn|urșii pot fi îmblânziți]]. Puiul moștenește [[gc.tiere.breedlevel|nivelul de reproducere]] ca orice animal, poate fi pus pe lesă și, cât timp [[gc.tierarten.species_young_fight|Puii luptă]] este pornit, luptă cu {gc_tierarten_species_young_damage} din daunele unui urs. Când crește, nivelul, numele și lesa rămân.",
+    "aliases": [
+      "pui de urs",
+      "pui de urși"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "Bâhlit (Unbjørn)",
+    "short": "Dacă un urs mănâncă Carne putredă, de obicei moare din asta 30 de minute mai târziu; doar altfel devine un Bâhlit, îmblânzit sau sălbatic.",
+    "body": "Se întâmplă doar cât timp [[gc.tierarten.species_tame_bjorn|urșii pot fi îmblânziți]]. Cu o șansă de {gc_tierarten_species_unbjorn_death}, ursul nu supraviețuiește cărnii: moare ca într-o luptă și lasă prada. Altfel se transformă: nivelul, stelele, numele, lesa, stâlpul și starea de îmblânzit rămân; o șa de urs cade, iar jucătorii aflați la până la 40 m primesc un mesaj. Dacă nu e nimeni în apropiere, ursul se transformă de îndată ce zona lui este încărcată din nou. Un Bâhlit îmblânzit atacă singur tot ce e sălbatic, dar niciodată jucători sau animale îmblânzite. Bâhliții mănâncă Miere și carne ca urșii, nu pot fi îmblânziți și nu au pui; nivelul lor maxim este {gc_tierarten_species_max_unbjorn}, iar îi călărești cu [[gc.tierarten.bearsaddle|șaua de Bâhlit]].",
+    "aliases": [
+      "Unbjørn",
+      "Unbjorn"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "Șa de urs",
+    "short": "Șei pentru urși îmblânziți și Bâhliți, fabricate la forjă doar cât urșii pot fi îmblânziți; le călărești ca pe un lox.",
+    "body": "- Șa de urs: 5 Piele de urs, 10 Bronz\n- Șa de Bâhlit: 5 Coastele Bâhlitului, 5 Piele de urs, 20 Metal negru\n\nPune șaua pe un urs sau un Bâhlit îmblânzit; apoi E te urcă pe animal chiar dacă te uiți la corpul lui, nu la șa. Cu o lesă în mână, E rămâne la lesă. Dacă un urs înșeuat se transformă într-un Bâhlit, șaua cade. Cu EpicLoot, ambele pot fi vrăjite ca toate [[gc.tiere.saddle|șeile]].",
+    "aliases": [
+      "Șa de urs",
+      "Șa de Bâhlit"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "Puii noilor specii",
+    "short": "Cerbii, iepurii, focile și nekii îmblânziți au pui: pui de cerb, de iepure, de focă și de nek.",
+    "body": "Puii au jumătate din mărime și jumătate din viață și cresc în animal în 50 de minute, puiul de iepure în 25; sunt îmblânziți ca părinții lor. Sunt crescuți doar cât specia poate fi îmblânzită și moștenesc [[gc.tiere.breedlevel|nivelul de reproducere]] ca orice animal. Pot fi puși pe lesă ca toți [[gc.tiere.young|puii]].",
+    "aliases": [
+      "Pui de cerb",
+      "Pui de iepure",
+      "Pui de focă",
+      "Pui de nek"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "Trei stele din reproducere",
+    "short": "Șansa unui pui cu trei stele când ambii părinți au trei; acum {gc_tierarten_species_star3}.",
+    "body": "Dacă unui părinte îi lipsește o stea, șansa scade la o cincime; dacă îi lipsesc două, la o cincizecime. Mai mult: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star4": {
+    "title": "Patru stele din reproducere",
+    "short": "Șansa unui pui cu patru stele când ambii părinți au patru; acum {gc_tierarten_species_star4}.",
+    "body": "Doi părinți cu trei stele primesc o douăzecime din ea. Mai mult: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star5": {
+    "title": "Cinci stele din reproducere",
+    "short": "Șansa unui pui cu cinci stele când ambii părinți au cinci; acum {gc_tierarten_species_star5}.",
+    "body": "Doi părinți cu patru stele primesc o douăzecime din ea. Mai mult: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "Trei până la cinci stele în lume",
+    "short": "Cine apare în lume cu două stele are trei cu o șansă de {gc_tierarten_species_wild_stars}.",
+    "body": "Se aplică tuturor animalelor și dușmanilor, în afară de boși, când apar în lume (nu când sunt crescuți). Unul din zece dintre cei cu trei stele are patru, unul din zece dintre aceștia cinci. Valheim scalează cu stelele: viața înmulțită cu stele plus unu, daunele plus 50 % pe stea, prada înmulțită cu stele plus unu; un dușman cu cinci stele are de șase ori mai multă viață, de trei ori și jumătate mai multe daune și de șase ori mai multă pradă. Mai mult: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "Îngrijirea animalelor și stelele",
+    "short": "Îngrijirea animalelor 75 înmulțește toate șansele de stele din reproducere cu {gc_tierarten_species_star_skill}.",
+    "body": "De la Îngrijirea animalelor 50 toate șansele de stele din reproducere se dublează, de la 75 se aplică acest factor; nicio șansă nu trece de 100 %. Contează crescătorul, adică cel a cărui mâncare a mâncat-o mama ultima dată. Mai mult: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.peace": {
+    "title": "Pace cu propriul fel",
+    "short": "Animalele îmblânzite nu le ating pe cele sălbatice de felul lor până când acestea atacă ori ordonezi tu un atac.",
+    "body": "Un animal îmblânzit nu atacă singur animalele sălbatice de propriul fel, iar cele sălbatice îl lasă și ele în pace. Se aplică fiecărui animal îmblânzit, inclusiv lupilor și urșilor; puii contează ca felul lor.\n\nDacă un animal sălbatic atacă un jucător sau un animal îmblânzit, este dușman timp de 30 de secunde: animalele îmblânzite de felul lui aflate la până la 20 m se iau după el. Cu comanda „atacă” prin [[gc.tiere.leash|lesă]] sau [[gc.tiere.whistle|fluier]], atacă oricând. Animalele sălbatice de alte feluri rămân dușmani ca în Valheim.",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Schelete și manechine de antrenament",
+    "short": "Regulă de server: scheletele invocate atacă manechinele de antrenament când niciun inamic nu e aproape.",
+    "body": "În prezent {gc_tierarten_species_skeleton_dummy}. Scheletele invocate atacă manechinele de antrenament aflate la cel mult 15 m când niciun inamic nu e aproape; loviturile lor îți antrenează [[valheim.skill.bloodmagic|magia sângelui]]. În schimb, manechinul le lovește de două ori mai tare, iar după fiecare lovitură a manechinului nu se vindecă timp de 10 secunde. Setarea este o [[gc.serverrules|regulă de server]]."
+  }
+}

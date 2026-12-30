@@ -1,0 +1,16 @@
+{
+  "$locale": "da",
+  "gc.parade": {
+    "title": "Afvisende parering",
+    "short": "En perfekt parering slynger pile, bolte og faste projektiler som sten tilbage mod kasteren.",
+    "body": "Hvis du [[valheim.combat.parry|parerer]] et projektil, og [[valheim.combat.block|blokeringen]] holder, flyver et nyt projektil fra dig derhen, hvor kasteren stod i det øjeblik. Det søger ikke mål: Den, der viger udenom, rammes ikke. Pile og bolte flyver tilbage, også ild-, gift- og frostpile (kan indstilles), og det samme gør faste projektiler med udelukkende fysisk skade som sten og kampesten; ildkugler og anden magi aldrig.\n\nModden er en del af GC Server ([[gc.kern.stufe|niveau]] 4 “GC let”), og serveren og alle spillere har brug for den. Så længe den kører, tæller den med 2 % pr. boss i automatikken for [[gc.kern.bossscale|boss-fremskridt]].",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "Parering kaster projektiler tilbage",
+    "short": "Serverregel: Perfekte pareringer kaster projektiler tilbage. Fra: Pareringer virker som i Valheim.",
+    "body": "Denne [[gc.serverrules|serverregel]] er {gc_parade_deflect}; hvordan tilbagekastningen virker, står under [[gc.parade]]. Værdierne herunder bestemmes også af serveren:\n\n- Også pile og bolte: {gc_parade_deflect_arrows}. Til flyver de altid tilbage, også ild-, gift- og frostpile; fra tæller de som alle andre projektiler.\n- Faktor på projektilets oprindelige skade: {gc_parade_deflect_damage}"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$locale": "ro",
+  "gc.zuchtgrenze": {
+    "title": "Limită de înmulțire (mod)",
+    "short": "Mod GC: mai multe animale pe zonă înainte ca înmulțirea să se oprească; animalele pe lesă contează mai puțin.",
+    "body": "Valheim oprește [[valheim.tame.breeding|înmulțirea]] de îndată ce prea multe animale de același fel stau laolaltă. Acest mod ridică limita ([[gc.zuchtgrenze.breed]]); cu [[gc.tiere|GC_Tiere]], animalele pe lesă sau la un stâlp contează doar parțial.\n\nToate valorile sunt [[gc.serverrules|reguli de server]]. [[gc.kern.stufe|Nivel]] 4 „GC light”; cât timp este pornit, modul adaugă 1 % per boss la [[gc.kern.bossscale|progresia boșilor]].",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Limită de înmulțire",
+    "short": "Câte animale de același fel pot sta în apropiere înainte ca niciunul să mai rămână gestant. Acum {gc_zuchtgrenze_breed}.",
+    "body": "Valheim numără adulții și puii de același fel din apropiere, inclusiv cei sălbatici, și permite descendenți doar sub o limită per specie, de exemplu 4 lupi pe o rază de 10 m. Aici:\n\n- Limita: {gc_zuchtgrenze_breed_factor} din valoarea Valheim, raza: {gc_zuchtgrenze_breed_radius} din valoarea Valheim\n- Un animal pe lesă sau la un stâlp contează {gc_zuchtgrenze_breed_leashed} (cu GC_Tiere).\n- La găini se numără găinile și ouăle depuse, nu puii mici, cu valori proprii: limita {gc_zuchtgrenze_breed_chicken_factor} și raza {gc_zuchtgrenze_breed_chicken_radius} din valoarea Valheim, o găină pe lesă contează {gc_zuchtgrenze_breed_chicken_leashed}.\n\nOprit: exact ca în Valheim. Limitele pe specie sunt scrise în jurnalul serverului la pornire.",
+    "aliases": [
+      "limită de înmulțire"
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "$locale": "hr",
+  "gc.outfit": {
+    "title": "Outfit",
+    "short": "Nosi izgled druge opreme: lik prikazuje outfit, a vrijednosti i napadi ostaju oni stvarnih dijelova.",
+    "body": "Kod [[gc.outfit.wardrobe|ormara]] stavljaš oklop i oružje u svoj outfit. Ako nosiš dio čije je [[gc.outfit.slots|mjesto]] u outfitu popunjeno, tvoj lik prikazuje dio outfita; vrijednosti, napadi i učinci ostaju oni stvarnog dijela. Prazno mjesto prikazuje stvarni dio, mjesto bez nošenog dijela ne prikazuje ništa, a oklop možeš posve [[gc.outfit.hide|sakriti]].\n\nDijelovi u outfitu nisu u ruksaku: ne dodaju [[valheim.stat.carryweight|težinu]], ostaju s tobom kad umreš i mogu se mijenjati samo kod ormara. Svi ostali igrači vide tvoj outfit, čak i bez moda, jer Valheim izgled šalje kao običnu opremu; mod pripada paketu GC Server ([[gc.kern.stufe|nivo]] 1 „Vrlo Vanilla“).",
+    "aliases": [
+      "Outfit"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit.enabled"
+    ]
+  },
+  "gc.outfit.enabled": {
+    "title": "Outfiti i ormar",
+    "short": "Pravilo poslužitelja za outfite. Isključeno: svi vide stvarnu opremu, a ormar se ne može izgraditi.",
+    "body": "Ovo [[gc.serverrules|pravilo poslužitelja]] trenutno je {gc_outfit_enabled}. Kad je isključeno, svi vide stvarnu opremu, [[gc.outfit.wardrobe|ormar]] nestaje iz čekića, a kod postojećeg ormara dijelove možeš samo vaditi; prozor se tada zove „Outfit (isključeno na ovom poslužitelju)“. Tvoj [[gc.outfit|outfit]] ostaje spremljen i opet se prikazuje čim je pravilo uključeno.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.wardrobe": {
+    "title": "Ormar",
+    "short": "Komad namještaja gdje mijenjaš outfit; gradi se čekićem kod radnog stola od 10 finog drva i 10 brončanih čavala.",
+    "body": "Gradiš ga čekićem pod Namještaj kod [[valheim.station.workbench|radnog stola]]. E na ormaru otvara njegova vrata i tvoj ruksak; gdje bi inače bila škrinja, vidiš 18 [[gc.outfit.slots|mjesta]] svog outfita u tri tablice: oklop, jednoručno oružje, dvoručno i daljinsko. Povlačenje i ispuštanje radi kao kod škrinje, Shift+klik premješta dio na njegovo mjesto ili natrag u ruksak, a dio koji je već bio tamo mijenja se s njim. Oko pokraj mjesta ili desni klik na njega [[gc.outfit.hide|sakriva ga]].\n\nSam ormar ništa ne sadrži, ne otvara se u području tuđeg stražarskog kamena, a ako odeš dalje od 4 m, prozor se zatvara. Ploču ormara možeš povući za rub i ostaje tamo; dvoklik na rub vraća je pokraj ruksaka.",
+    "aliases": [
+      "Ormar"
+    ],
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.slots": {
+    "title": "Mjesta outfita",
+    "short": "18 mjesta: šest za dijelove oklopa od kacige do pojasa, dvanaest za vrste oružja. Alati ne idu unutra.",
+    "body": "Šest mjesta za oklop prima samo dijelove svoje vrste. Dvanaest mjesta za oružje predstavlja mač, sjekiru, togalju, nož, koplje, dugo oružje (atgeir), dvoručni mač, dvoručnu sjekiru, dvoručnu toljagu, luk, samostrel i štap; unutra stane svako oružje, a prikazuje se čim držiš oružje te vrste. Tako mač u tvojoj ruci može izgledati kao sjekira.\n\nAlati poput krampa, kultivatora ili štapa za pecanje nemaju mjesto, a baklja uvijek ostaje stvarna.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.hide": {
+    "title": "Skrivanje dijelova",
+    "short": "Oko pokraj mjesta kod ormara sakriva taj dio: tvoj lik tamo ne prikazuje ništa.",
+    "body": "To radi za svako mjesto: kod oklopa tvoj lik tamo ne prikazuje ništa, kod oružja je oružje te vrste nevidljivo u ruci i na leđima. Desni klik na mjesto djeluje isto. Dok je dio skriven, oko je precrtano, a red je siv; drugi klik opet prikazuje dio. Vrijednosti nošenog dijela ostaju, nestaje samo njegov izgled.",
+    "see": [
+      "gc.outfit.wardrobe"
+    ]
+  },
+  "gc.outfit.sets": {
+    "title": "Setovi opreme",
+    "short": "Četiri seta kod ormara: oklop, brza traka, osam zaliha i traka uzica, mijenjaju se jednim klikom. Trenutno {gc_outfit_sets}.",
+    "body": "Kod [[gc.outfit.wardrobe|ormara]] gore su kartice **Stil** (tvoj [[gc.outfit|outfit]], samo za izgled) i četiri **seta**. Jedan od njih nosiš: njegova kartica (zelena) prikazuje uživo što trenutno imaš kod sebe, a što tamo staviš ide izravno k tebi, oklop i oružje odmah oblačiš. Ostali leže u ormaru. Prvi se u početku zove „Svakodnevni“, ostali „Set 2“ do „Set 4“. Svaki set prikazuje svoju **opremu** u dvije tablice (oklop: glava, prsa, noge, plašt; ruke i dodaci: desna i lijeva ruka, pojas, ukras), ispod njih **brzu traku** za oružje, alate i zalihe te **zalihe** (hrana, napitci i medovine, streljivo; toliko mjesta koliko tvoja traka zaliha, osam po redu). Brza traka je Valheimov prvi red ruksaka, zalihe su tvoja [[gc.vorratsleiste|traka zaliha]]. Prazna mjesta prikazuju blijedu sliku onoga što tamo pripada.\n\n**Obuci** mijenja: što leži u tvojoj brzoj traci i traci zaliha te što nosiš ide u tvoj dosadašnji set, odabrani dolazi na ista mjesta i oblači se. Što leži niže, ostaje kod tebe, kao i sve što na svom mjestu ne smije u set. Uz [[gc.tiere.leashbar|traku uzica]] svaki set ima treću tablicu s njezinih pet mjesta, samo za uzice i zviždaljke; Obuci ih mijenja s trakom. Uzica koja trenutno drži životinju ne ide ni u jedan set i ostaje kod tebe. Ako nema dovoljno mjesta, ništa se ne događa. **Preimenuj** daje setu ime, npr. „Blizu“ ili „Mag“.\n\nSetovi pripadaju tvom liku kao outfit: svaki ormar ih prikazuje, ne teže ništa i ostaju kad umreš. Materijali, ruda i trofeji nikad ne ulaze, inače bi svaki ormar bio skladište bez težine dostupno kod svakog drugog ormara. Ako je [[gc.serverrules|pravilo poslužitelja]] isključeno, setove možeš samo prazniti.",
+    "aliases": [
+      "set",
+      "setovi",
+      "set opreme"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit"
+    ]
+  }
+}

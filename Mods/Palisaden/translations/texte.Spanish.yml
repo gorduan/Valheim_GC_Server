@@ -1,0 +1,12 @@
+# texte.Spanish.yml - Spanish. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+gck_mod_palisaden: "Grandes empalizadas"
+gcpa_wall: "Empalizada grande de madera resistente"
+gcpa_wall_desc: "El doble de alta y ancha que la empalizada y cuatro veces más resistente."
+gcpa_gate: "Portón grande de madera resistente"
+gcpa_gate_desc: "El doble de alto y ancho que el portón de madera y cuatro veces más resistente. Solo o en pareja."
+gcpa_t_enabled_name: "Empalizadas y portones de madera resistente"
+gcpa_t_enabled_desc: "Empalizada grande de madera resistente (12 madera resistente, 4000 de resistencia, 4 m de ancho, casi 7 m de alto), portón grande de madera resistente (36 madera resistente, 1600), media empalizada de madera resistente (6 madera resistente, 2000) y portón de madera resistente (18 madera resistente, 800) se pueden construir con el martillo en el banco de trabajo. No: ya no se pueden construir, lo ya construido se queda."
+gcpa_wall_half: "Media empalizada de madera resistente"
+gcpa_wall_half_desc: "La mitad de alta y ancha que la empalizada grande, igual de oscura. Encaja encima del portón de madera resistente."
+gcpa_gate_dark: "Portón de madera resistente"
+gcpa_gate_dark_desc: "Tan ancho como el portón de madera, tan alto como la media empalizada. Con una media empalizada encima, tan alto como el gran muro."

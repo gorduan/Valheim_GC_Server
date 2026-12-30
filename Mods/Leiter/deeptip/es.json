@@ -1,0 +1,19 @@
+{
+  "$locale": "es",
+  "gc.leiter": {
+    "title": "Escalera",
+    "short": "Escalera vertical para construir: E te lleva a su extremo superior o inferior y se pueden apilar varias piezas.",
+    "body": "Se construye con el martillo, en Misceláneo, junto al [[valheim.station.workbench|banco de trabajo]]; cada pieza mide 1 m de alto, y las piezas colocadas una encima de otra cuentan como una escalera larga. No hay animación de trepar: E en los peldaños inferiores te lleva hasta arriba del todo, en los superiores hasta abajo del todo, y Mayús+E siempre hacia abajo. Arriba aterrizas en la plataforma detrás de la escalera, abajo delante de ella, en el lado libre, sin daño por caída y nunca dentro del área de una estatua guardiana ajena.\n\nEl mod forma parte de GC Server ([[gc.kern.stufe|nivel]] 4 “GC ligero”), y el servidor y todos los jugadores lo necesitan. El coste de madera y la distancia se regulan en sus [[gc.leiter.ladder|ajustes]].",
+    "aliases": [
+      "escalera vertical"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Escalera",
+    "short": "Regla del servidor: la escalera se puede construir y usar. Desactivado: ya no se puede construir; las construidas se quedan.",
+    "body": "Esta [[gc.serverrules|regla del servidor]] está en {gc_leiter_ladder}. Cuando está desactivada, la [[gc.leiter|escalera]] desaparece del martillo; las escaleras construidas siguen en pie, pero no te llevan a ningún sitio.\n\n- Madera por cada 2 m de escalera: {gc_leiter_ladder_cost}; una pieza de 1 m cuesta la mitad, redondeada hacia arriba (regla del servidor)\n- Distancia al bajar: {gc_leiter_ladder_exit}, a qué distancia delante o detrás de la escalera aterrizas (solo se aplica a ti)"
+  }
+}

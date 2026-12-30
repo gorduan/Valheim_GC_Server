@@ -42,7 +42,7 @@ Gorduan, 24.10.2026: Es bleiben die vier Pakete **GC_Server**, **GC_Client**, **
 
 | Paket | Inhalt |
 |---|---|
-| GC_Server | Funktionen für Server und alle Spieler: Tiere, Tierarten, Walküren-Transport, Futter-Reihenfolge, Zuchtgrenze, Leiter, Spitzhacke, Parade, Felder, Portalnamen |
+| GC_Server | Funktionen für Server und alle Spieler: Tiere, Tierarten, Walküren-Transport, Futter-Reihenfolge, Futtertröge, Zuchtgrenze, Leiter, Spitzhacke, Parade, Felder, Portalnamen |
 | GC_Client | nur beim Spieler: Ausrüstungs-Vergleich, Kompass, Portalschutz, Sortieren, Kiste leeren, Traglimit, Vernichten, Türen, Umkreis-Ernte, Einsammeln, Dungeon-Karte |
 | ValheimPlusPlus | Ergänzungen zu ValheimPlus: Schlösser, Auto-Stack-Fix, Kisten, Bäume, Basis-Essen |
 
@@ -188,6 +188,7 @@ Beispiele:
 - `GcHooks.SpeciesMaxLevel` (Tierarten → Tiere, sonst 150)
 - `GcHooks.CourierWhistle` (Walküren-Transport → Walkürenpfeife in Tiere)
 - `GcHooks.MateLevel` (Futterfolge → Tiere: Stufe des besten Partners beim Trächtigwerden, sonst das nächste Tier)
+- Futtertrog (10.11.2026): `TroughFed`, `CareSkillOfSession` (Tiere: Fütterer und Erfahrung), `SpeciesFoods`, `GrazeFoods`, `GrazeTarget` (Tierarten: Futter, Hirsch/Hase/Robbe), `FeedRangeFactor`, `FeedTurn` (Futterfolge: Reichweite und Reihenfolge am Trog), `IsFeedTrough` (Futtertrog → `GcWard.IsPlayerChest`: Tröge sind keine Kisten für GC_Kisten und GC_Schloesser)
 
 Gemeinsame Schlüssel ohne Abhängigkeit stehen in `GcKeys`, z. B. `LeashHolder`, `LeashTied`, `LeashPost`, `LeashMax` und `CareLevel` von GC_Tiere. Ohne GC_Tiere sind sie nie gesetzt.
 
@@ -229,6 +230,9 @@ Bei harter Abhängigkeit (`GcBraucht`) im selben Paket darf eine Mod die andere 
 - **Flags an fremden Objekten** (Kisten, Tiere) per Besitzer-RPC setzen, nicht per `ClaimOwnership` und sofortigem Schreiben: Zwei Stände mit gleicher DataRevision verwirft Valheim, eine Änderung ginge verloren.
 - **`Container`:** vor jeder Änderung als Besitzer `Load()` aufrufen. `CheckForChanges` lädt nur einmal je Sekunde, sonst überschreibt eine alte lokale Kopie die neueren ZDO-Daten.
 - **`ItemDrop.SetStack`** kappt bei `m_maxStackSize`; **`Inventory.AddItem`** fügt teils hinzu und liefert trotzdem false. Immer vorher und nachher zählen und nur abziehen, was angekommen ist.
+- **`Inventory.MoveItemToThis(von, item, menge, x, y)`** (das private `AddItem(item, menge, x, y)`) meldet die Änderung am Ziel nur, wenn es einen eigenen Spieler gibt (`Player.m_localPlayerExists`). Auf dem dedizierten Server speichert sich ein Ziel-Container dann nie: danach selbst `ziel.Changed()` aufrufen (Futtertrog, 10.11.2026).
+- **Inhalt eines Behälters sperren** (nur bestimmte Items): `Inventory.Load` legt gespeicherte Items über dasselbe private `AddItem(item, menge, x, y)` an, und ein dort abgelehntes Item zerstört Valheim. Während `Container.m_loading` nie ablehnen, sonst verschwindet Gespeichertes beim Laden (Review 10.11.2026).
+- **ValheimPlus entnimmt aus Kisten, ohne sie zu besitzen** (`InventoryAssistant.RemoveItemFromChest` + `Save`), und die Kochstelle legt ein neues Stück auf, auch wenn `RemoveItemFromChest` 0 liefert. Behälter, aus denen V+ nie nehmen darf, schon aus `GetNearbyChests`/`GetNearbyChestsForMachine` entfernen (Futtertrog: VPlus.cs, außer beim Auto-Stapeln).
 - **Umschalt-RPCs** wie `UseDoor` schalten beim Besitzer um: nie wiederholt senden, bis sich die DataRevision geändert hat.
 - **Postfix auf `Player.Interact`** läuft auch, wenn Valheim wegen des 0,2-s-Takts abbricht (`m_lastHoverInteractTime`).
 - **Esc in eigenen Fenstern** öffnet im selben Bild Valheims Pause-Menü (`Menu.Update`), wenn man es nicht abfängt.

@@ -1,0 +1,24 @@
+{
+  "$locale": "fi",
+  "gc.palisaden": {
+    "title": "Suuret paaluaidat",
+    "short": "Suuri sydänpuupaaluaita ja -portti: kaksi kertaa korkeampia ja leveämpiä kuin Valheimin alkuperäiset, nelinkertaisesti kestävämpiä.",
+    "body": "**Suuri sydänpuupaaluaita** on Valheimin paaluaita kaksinkertaisella korkeudella ja leveydellä: 4 m leveä, lähes 7 m korkea, kestävyys 4000 eikä 1000, 12 sydänpuusta eikä 4. **Suuri sydänpuuportti** on Valheimin puuportti kaksinkertaisessa koossa: yksi siipi lähes 3,4 m leveä ja 6 m korkea, kestävyys 1600 eikä 400, 36 sydänpuusta. Kuten Valheimissa, portti on heikompi kuin seinä. Molemmat näyttävät alkuperäisiltä, vain tummemmilta, ja paalut ovat kaksi kertaa paksummat.\n\nLisäksi on **puolikas sydänpuupaaluaita** (puolet suuren korkeudesta ja leveydestä eli Valheimin kokoinen, kestävyys 2000, 6 sydänpuuta) ja **sydänpuuportti** (yhtä leveä kuin Valheimin puuportti, yhtä korkea kuin puolikas paaluaita, kestävyys 800, 18 sydänpuuta), molemmat yhtä tummia. Sydänpuuportti ja sen päällä puolikas paaluaita ovat yhtä korkeita kuin suuri seinä. Kaikissa neljässä on kiinnityskohdat jokaisen reunan alussa, keskellä ja lopussa, joten kaksi puolikasta osaa asettuu täsmälleen suuren osan kohdalle.\n\nRakennat ne vasaralla [[valheim.station.workbench|työpöydän]] ääressä, samassa luokassa kuin alkuperäiset. Modi kuuluu GC Serveriin ([[gc.kern.stufe|taso]] 3 ”Vanilja+”), ja palvelin sekä kaikki pelaajat tarvitsevat sen.",
+    "aliases": [
+      "suuri paaluaita",
+      "sydänpuupaaluaita",
+      "sydänpuuportti"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Suuri paaluaita ja portti",
+    "short": "Palvelimen sääntö: suuren paaluaidan ja portin voi rakentaa. Pois: ei voi rakentaa, rakennetut jäävät.",
+    "body": "Tämä [[gc.serverrules|palvelimen sääntö]] on {gc_palisaden_enabled}. Kun se on pois päältä, molemmat [[gc.palisaden|suuret paaluaidat]] katoavat vasarasta; mikä jo seisoo, jää paikoilleen ja sitä voi korjata.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

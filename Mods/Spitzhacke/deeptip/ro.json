@@ -1,0 +1,19 @@
+{
+  "$locale": "ro",
+  "gc.spitzhacke": {
+    "title": "Târnăcop ca armă",
+    "short": "Butonul din mijloc al mouse-ului învârte orice târnăcop ca pe un buzdugan; clicul stânga tot minează.",
+    "body": "Cu butonul din mijloc al mouse-ului, orice târnăcop execută atacul principal al unui buzdugan de bronz: aceeași mișcare, combo din trei lovituri, rază și [[valheim.stat.stamina|energie]]. Daunele sunt cele ale târnăcopului tău, {gc_spitzhacke_pickaxe_enemy} împotriva dușmanilor și {gc_spitzhacke_pickaxe_ore} împotriva minereului și a pietrei; valoarea pentru minereu rămâne de obicei sub 100 %, așa că lovitura de luptă nu este o cale mai rapidă de a mina. Clicul stânga rămâne lovitura normală de minat.\n\nModul face parte din GC Server ([[gc.kern.stufe|nivel]] 4 „GC light”), iar serverul și toți jucătorii au nevoie de el. Cât timp rulează, contează cu 1 % per boss pentru modul automat al [[gc.kern.bossscale|progresiei boșilor]].",
+    "aliases": [
+      "lovitură de buzdugan"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Târnăcop: lovitură de buzdugan",
+    "short": "Regulă de server: lovitură de luptă a târnăcopului pe butonul din mijloc. Oprit: târnăcoapele nu mai au atac secundar.",
+    "body": "Această [[gc.serverrules|regulă de server]] este {gc_spitzhacke_pickaxe}; cum funcționează lovitura este explicat la [[gc.spitzhacke]]. Serverul stabilește și valorile, ca toți să joace cu aceleași cifre:\n\n- Daune împotriva dușmanilor: {gc_spitzhacke_pickaxe_enemy} din daunele târnăcopului; ultima lovitură din combo contează dublu, ca la un buzdugan\n- Daune împotriva minereului și a pietrei: {gc_spitzhacke_pickaxe_ore}, aceleași pentru fiecare lovitură din combo"
+  }
+}

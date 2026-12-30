@@ -1,0 +1,22 @@
+{
+  "$locale": "no",
+  "gc.felder": {
+    "title": "Åkre for dyrkeren",
+    "short": "Stikk ut en åker med dyrkeren: inni den hopper forhåndsvisningen til neste ledige plass, og å holde inne E planter rad for rad.",
+    "body": "Velg «Marker åker» i byggemenyen til dyrkeren: venstreklikk setter hjørnepunkter, et klikk på startpunktet lukker åkeren, høyreklikk tar tilbake det siste punktet, og Esc forkaster tegningen. Når du så velger et frø, hopper forhåndsvisningen inni åkeren til neste ledige plass der planten kan vokse, i rader parallelt med den første kanten og så tett som Valheim tillater. Å holde inne E planter én plass etter en annen, også mens du går, med Valheims eget klikk: kostnader, [[valheim.stat.stamina|utholdenhet]] og [[valheim.skill.farming|Jordbruk]] teller som vanlig.\n\nAlle som holder en dyrker, ser åkrene; med «Marker åker» valgt fjerner et høyreklikk på en åker den etter en bekreftelse, og plantene blir stående. Modden er en del av GC Server ([[gc.kern.stufe|nivå]] 3 «Vanilla+») og virker bare hvis serveren har den også; med PlantEasily planter den ikke automatisk.",
+    "aliases": [
+      "Marker åker"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Slå åkre av og på",
+    "short": "To brytere: serverregelen tillater åkre på serveren, og din egen bryter viser og bruker dem for deg.",
+    "body": "«Åkre for dyrkeren» er [[gc.serverrules|serverregelen]]: er den av, forsvinner «Marker åker» for alle, og åkre blir verken vist eller plantet. «Vis og plant åkre» under «Åkre: visning» gjelder bare deg, og det samme gjør farge og gjennomsiktighet for flaten ({gc_felder_fields_fill}) og kanten ({gc_felder_fields_line}); om natten dempes fargen.\n\nServeren setter de andre reglene:\n- Hvem som kan fjerne åkre: alle, skaperen og administratorer, skaperen med gildelederne sine og administratorer, eller bare administratorer; uten en gildemodd teller ikke gildeledere\n- høyst {gc_felder_fields_points} hjørnepunkter per åker og kanter opptil {gc_felder_fields_edge} (0 = uendelig)\n- planting rekker {gc_felder_fields_reach} rundt deg, hvert {gc_felder_fields_interval} mens du holder inne E\n- avstand for planter uten egen vekstregel: busker {gc_felder_fields_bush}, sopp {gc_felder_fields_mushroom}, annet {gc_felder_fields_other}\n- alltid: kanter kan ikke krysse hverandre, åkre kan ikke overlappe, og ingen hjørner ligger mer enn 100 m fra midten",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

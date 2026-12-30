@@ -72,21 +72,21 @@ public static class GcDeepTip
 	}
 
 	/// <summary>
-	/// Wert einer Einstellung für {gc_…}: an/aus in der Sprache des Glossars, Zahlen mit Einheit, Auswahlwerte mit ihrem Text
-	/// aus dem Menü („enum_&lt;Wert&gt;“ der Mod; ohne Text der Name des Werts, wie im Menü).
+	/// Wert einer Einstellung für {gc_…}: an/aus und Tastennamen in der Sprache des Spiels (gck_dt_* in den Kern-Texten; DeepTip
+	/// folgt derselben Sprache), Zahlen mit dem Dezimalzeichen der Glossar-Sprache und Einheit, Auswahlwerte mit ihrem Text aus
+	/// dem Menü („enum_&lt;Wert&gt;“ der Mod; ohne Text der Name des Werts, wie im Menü).
 	/// </summary>
 	internal static string Format(ConfigEntryBase entry, string unit, Func<string, string>? choiceText = null)
 	{
-		bool german = DeepTip.Api.Locale.StartsWith("de", StringComparison.OrdinalIgnoreCase);
 		object value = entry.BoxedValue;
 		string text = value switch
 		{
-			bool b => german ? (b ? "an" : "aus") : (b ? "on" : "off"),
-			float f => Number(f, german),
-			double d => Number(d, german),
+			bool b => GcLoc.Get(b ? "gck_dt_on" : "gck_dt_off"),
+			float f => Number(f),
+			double d => Number(d),
 			int i => i.ToString(CultureInfo.InvariantCulture),
-			KeyboardShortcut shortcut => Shortcut(shortcut, german),
-			KeyCode code => Key(code, german),
+			KeyboardShortcut shortcut => Shortcut(shortcut),
+			KeyCode code => Key(code),
 			_ => value?.ToString() ?? "",
 		};
 		if ((value is Enum || value is string) && choiceText != null && text.Length > 0)
@@ -98,39 +98,39 @@ public static class GcDeepTip
 	}
 
 	/// <summary>Tasten lesbar, Zusatztasten vorn: „Alt+L“ statt BepInEx' „L + LeftAlt“.</summary>
-	private static string Shortcut(KeyboardShortcut shortcut, bool german)
+	private static string Shortcut(KeyboardShortcut shortcut)
 	{
 		if (shortcut.MainKey == KeyCode.None)
 		{
-			return Key(KeyCode.None, german);
+			return Key(KeyCode.None);
 		}
 		List<string> parts = new();
 		foreach (KeyCode modifier in shortcut.Modifiers)
 		{
-			parts.Add(Key(modifier, german));
+			parts.Add(Key(modifier));
 		}
-		parts.Add(Key(shortcut.MainKey, german));
+		parts.Add(Key(shortcut.MainKey));
 		return string.Join("+", parts);
 	}
 
-	private static string Key(KeyCode code, bool german)
+	private static string Key(KeyCode code)
 	{
 		switch (code)
 		{
-			case KeyCode.None: return german ? "keine" : "none";
+			case KeyCode.None: return GcLoc.Get("gck_dt_key_none");
 			case KeyCode.LeftAlt:
 			case KeyCode.RightAlt: return "Alt";
 			case KeyCode.LeftShift:
-			case KeyCode.RightShift: return german ? "Umschalt" : "Shift";
+			case KeyCode.RightShift: return GcLoc.Get("gck_dt_key_shift");
 			case KeyCode.LeftControl:
-			case KeyCode.RightControl: return german ? "Strg" : "Ctrl";
-			case KeyCode.Mouse0: return german ? "linke Maustaste" : "left mouse button";
-			case KeyCode.Mouse1: return german ? "rechte Maustaste" : "right mouse button";
-			case KeyCode.Mouse2: return german ? "mittlere Maustaste" : "middle mouse button";
-			case KeyCode.Delete: return german ? "Entf" : "Delete";
+			case KeyCode.RightControl: return GcLoc.Get("gck_dt_key_ctrl");
+			case KeyCode.Mouse0: return GcLoc.Get("gck_dt_key_mouse_left");
+			case KeyCode.Mouse1: return GcLoc.Get("gck_dt_key_mouse_right");
+			case KeyCode.Mouse2: return GcLoc.Get("gck_dt_key_mouse_middle");
+			case KeyCode.Delete: return GcLoc.Get("gck_dt_key_delete");
 			case KeyCode.Escape: return "Esc";
-			case KeyCode.Space: return german ? "Leertaste" : "Space";
-			case KeyCode.Return: return german ? "Eingabe" : "Enter";
+			case KeyCode.Space: return GcLoc.Get("gck_dt_key_space");
+			case KeyCode.Return: return GcLoc.Get("gck_dt_key_enter");
 		}
 		if (code >= KeyCode.Alpha0 && code <= KeyCode.Alpha9)
 		{
@@ -138,14 +138,26 @@ public static class GcDeepTip
 		}
 		if (code >= KeyCode.Mouse3 && code <= KeyCode.Mouse6)
 		{
-			return (german ? "Maustaste " : "mouse button ") + ((int)(code - KeyCode.Mouse0) + 1).ToString(CultureInfo.InvariantCulture);
+			return GcLoc.Get("gck_dt_key_mouse_n", ((int)(code - KeyCode.Mouse0) + 1).ToString(CultureInfo.InvariantCulture));
 		}
 		return code.ToString();
 	}
 
-	private static string Number(double value, bool german)
+	/// <summary>
+	/// Sprachen (Codes wie in DeepTip, ohne Region) mit Dezimalkomma; alle anderen (en, ja, ko, zh, th, hi, ar …) schreiben einen
+	/// Punkt. Fest statt CultureInfo, weil Monos Kulturdaten für neutrale Kulturen („de“) nicht verlässlich sind.
+	/// </summary>
+	private static readonly HashSet<string> DecimalComma = new(StringComparer.OrdinalIgnoreCase)
 	{
+		"de", "fr", "es", "it", "pt", "ru", "pl", "cs", "sk", "hu", "ro", "bg", "el", "tr", "uk", "sv", "no", "nb", "da", "fi", "is",
+		"nl", "et", "lv", "lt", "hr", "sr", "sl", "mk", "ka", "vi", "id",
+	};
+
+	private static string Number(double value)
+	{
+		string locale = DeepTip.Api.Locale ?? "en";
+		int dash = locale.IndexOf('-');
 		string text = value.ToString("0.##", CultureInfo.InvariantCulture);
-		return german ? text.Replace('.', ',') : text;
+		return DecimalComma.Contains(dash > 0 ? locale.Substring(0, dash) : locale) ? text.Replace('.', ',') : text;
 	}
 }

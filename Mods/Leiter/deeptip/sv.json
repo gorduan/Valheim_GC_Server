@@ -1,0 +1,19 @@
+{
+  "$locale": "sv",
+  "gc.leiter": {
+    "title": "Stege",
+    "short": "En lodrät stege att bygga: E tar dig till dess topp eller botten, och flera delar kan staplas.",
+    "body": "Du bygger den med hammaren under Övrigt vid [[valheim.station.workbench|arbetsbänken]]; varje del är 1 m hög, och delar som placeras ovanpå varandra räknas som en lång stege. Det finns ingen klättringsanimation: E på de nedre pinnarna tar dig hela vägen upp, på de övre pinnarna hela vägen ner, Skift+E alltid ner. Högst upp landar du på plattformen bakom stegen, längst ner framför den på den lediga sidan, utan fallskada och aldrig inom området för någon annans gårdsvakt.\n\nModden ingår i GC Server ([[gc.kern.stufe|nivå]] 4 ”GC lätt”), och servern och alla spelare behöver den. Träkostnad och avstånd ställs in i dess [[gc.leiter.ladder|inställningar]].",
+    "aliases": [
+      "lodrät stege"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Stege",
+    "short": "Serverregel: stegen kan byggas och användas. Av: den kan inte längre byggas, byggda stegar står kvar.",
+    "body": "Den här [[gc.serverrules|serverregeln]] är {gc_leiter_ladder}. När den är av försvinner [[gc.leiter|stegen]] från hammaren; byggda stegar står kvar men tar dig ingenstans.\n\n- Trä per 2 m stege: {gc_leiter_ladder_cost}; en del på 1 m kostar hälften, avrundat uppåt (serverregel)\n- Avstånd när du går av: {gc_leiter_ladder_exit}, hur långt framför eller bakom stegen du landar (gäller bara dig)"
+  }
+}

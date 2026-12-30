@@ -1,0 +1,12 @@
+# texte.Hungarian.yml - Hungarian. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+gck_mod_palisaden: "Nagy karófalak"
+gcpa_wall: "Nagy alapfa karófal"
+gcpa_wall_desc: "Kétszer olyan magas és széles, mint a karófal, és négyszer olyan tartós."
+gcpa_gate: "Nagy alapfa kapu"
+gcpa_gate_desc: "Kétszer olyan magas és széles, mint a fakapu, és négyszer olyan tartós. Egyedül vagy párban."
+gcpa_t_enabled_name: "Alapfa karófalak és kapuk"
+gcpa_t_enabled_desc: "A nagy alapfa karófal (12 alapfa, 4000 tartósság, 4 m széles, majdnem 7 m magas), a nagy alapfa kapu (36 alapfa, 1600), a fél alapfa karófal (6 alapfa, 2000) és az alapfa kapu (18 alapfa, 800) a kalapáccsal építhető a munkaasztalnál. Ki: már nem építhető, a megépített darabok megmaradnak."
+gcpa_wall_half: "Fél alapfa karófal"
+gcpa_wall_half_desc: "Fele olyan magas és széles, mint a nagy karófal, ugyanolyan sötét. Illeszkedik az alapfa kapu fölé."
+gcpa_gate_dark: "Alapfa kapu"
+gcpa_gate_dark_desc: "Olyan széles, mint a fakapu, olyan magas, mint a fél karófal. Egy fél karófallal fölötte olyan magas, mint a nagy fal."

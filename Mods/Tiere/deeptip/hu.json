@@ -1,0 +1,327 @@
+{
+  "$locale": "hu",
+  "gc.tiere": {
+    "title": "Állatok: pórázok, sípok, állatgondozás, etetővályúk",
+    "short": "GC mod a szelíd állatokhoz: póráz, parancsok kattintással vagy síppal, az Állatgondozás képzettséggel erősebbek lesznek.",
+    "body": "A szelíd állatokat [[gc.tiere.leash|pórázon]] vezeted, kattintással vagy [[gc.tiere.whistle|állatsípal]] [[gc.tiere.commands|parancsokat]] adsz nekik, és az [[gc.tiere.care|Állatgondozás]] képzettséggel erősebbé teszed őket. A tenyésztett állatok [[gc.tiere.breedlevel|tenyésztési szintet]] kapnak, amely az [[gc.tiere.animalxp|állattapasztalattal]] tovább emelkedik. Az állatok és tojások fölötti visszaszámlálók (20 m-ig) mutatják, mikor szelídül meg egy állat, mikor születik meg, nő fel vagy kel ki.\n\n- Pórázok: {gc_tiere_leash}, Állatgondozás: {gc_tiere_care}\n- [[gc.futtertrog|Etetővályúk]] három méretben, amelyekből az éhes állatok esznek\n- EpicLoot esetén: [[gc.tiere.magic|varázslatok]] és [[gc.tiere.unique|egyedi darabok]]\n- Erre épülnek: [[gc.tierarten]], [[gc.walkuerentransport|Valkűrszállítás]], [[gc.futterfolge|Etetési sorrend]], [[gc.zuchtgrenze|Tenyésztési határ]]\n\nMinden érték [[gc.serverrules|szerverszabály]]. [[gc.kern.stufe|Szint]] 5 „GC”; amíg a pórázok vagy az Állatgondozás be vannak kapcsolva, a mod bossonként 5 %-kal számít bele a [[gc.kern.bossscale|boss-előrehaladásba]].",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Portáldíj az állatokért",
+    "short": "A pórázon lévő állatok átvitele a biómjuk szerint nyersanyagba kerül; jelenleg {gc_tiere_leash_portal_cost}.",
+    "body": "A portálnál egy ablak mutatja a [[gc.tiere.leash|pórázaidon]] lévő összes állat teljes díját; csak akkor fizetsz és lépsz át, ha az Igen lehetőséget választod. Ha valami hiányzik, a portál megnevezi, és ott maradsz, ahol vagy. A piros lakattal zárt tárgyakból sosem fizet.\n\nÁllatonként, hacsak a szerver mást nem állít be:\n\n- Mező (vaddisznó, tyúk, szarvas, nekk): 1 Kemény szarv\n- Fekete erdő (medve): 1 Surtfatty mag\n- Hegyvidék (farkas): 1 Fagymirigy\n- Síkság (lox, Vadóc): 1 Feketefém\n- Ködvidék (nyúl): 1 Fekete mag\n- Hamuvidék (Asksvin): 1 Olvadt mag\n- Mély észak (jávorszarvas, fóka): 1 Bloodgold\n\nA kölyök állatok, a kazamaták bejáratai és a lélekkőben lévő állatok ingyenesek.",
+    "aliases": [
+      "portáldíj"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Pórázok",
+    "short": "Póráz a kezedben, E egy megszelídített állaton: követ a pórázon, megerősödik és fogadja a kattintásos parancsokat.",
+    "body": "Biomonként egy póráz van, a [[valheim.station.workbench|munkaasztalnál]] készül: Szarvasbőr, Trollbőr, Farkasbőr, Loxbőr, Pikkelyirha, Asksvin irha és Jávorszarvasbőr, a Farkasbőrtől kezdve fémrudakkal. Tedd a gyorssávodba vagy a [[gc.tiere.leashbar|pórázsávba]], és vedd a kezedbe a billentyűjével: az E egy megszelídített állaton rátűzi vagy leveszi, a bal és jobb kattintás [[gc.tiere.commands|parancsokat]] ad. Minden póráz egy állatot tart, és a gyorssávban csak egy póráz tarthat állatot.\n\n- A pórázra kötött állatok megkapják a [[gc.tiere.leashbonus|pórázbónuszt]].\n- Meddig mehet az állat, és mikor kopik a póráz: [[gc.tiere.length|pórázhossz]] és [[gc.tiere.leashload|pórázterhelés]].\n- Az állatokat cövekekhez, kerítésekhez és falakhoz [[gc.tiere.post|kiköthetsz]]; a [[gc.tiere.young|kölyök állatok]] is pórázra köthetők.\n- Az állat veled jön a portálokon át és a dungeonökbe: {gc_tiere_leash_portal}.\n- Ha a pórázra kötött állatodon lovagolsz, a póráz rajta marad.\n\nJelenleg {gc_tiere_leash}. Ki: a pórázokat és a sípokat már nem lehet barkácsolni, és nem csinálnak semmit; a meglévők megmaradnak.",
+    "aliases": [
+      "póráz",
+      "pórázok"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Állatgondozás",
+    "short": "Új képzettség: a közeledben lévő szelíd állatok erősebbek, a szelídítés gyorsabb, a kicsinyek többet örökölnek. Most {gc_tiere_care}.",
+    "body": "Tapasztalatot kapsz az eldobott vagy leszedett eledellel való etetésért ({gc_tiere_care_feed}, állatonként {gc_tiere_care_feed_cd} időközönként), a póráz nélküli simogatásért ({gc_tiere_care_pet}, állatonként {gc_tiere_care_pet_cd} időközönként), a szelídítésért ({gc_tiere_care_tame}), a tenyésztésért ({gc_tiere_care_breed}), valamint azért, ha a pórázodon lévő állat megöl valamit ({gc_tiere_care_kill} az áldozat szintjenként).\n\nA {gc_tiere_care_radius} sugarú körben lévő szelíd állatok több életerőt, sebzést, sebességet és gyógyítást kapnak, a szelídítés pedig gyorsabb. A 75. szinttől ez +20 % életerő, +10 % sebzés, +5 % sebesség, másodpercenként 5 életerő + 0,4 % és háromszoros szelídítési sebesség. A legmagasabb Állatgondozású játékos számít; a pórázon vezetett állat a gazdájáét kapja. A képzettséglista mutatja a bónuszaidat, az Alt+E egy szelíd állaton annak bónuszait.\n\n- **A gyógyítás** csak harcon kívül hat: amikor az állatnak nincs célpontja, és 10 másodperce sem őt nem érte találat, sem ő nem talált el semmit.\n- **Főellenségek ellen** az állat minden bónusza csak félig számít, sebzésnél és védekezésnél egyaránt: szintek, póráz, varázslatok, lélekkő és a kettő feletti csillagok.\n\nAz Állatgondozás ezenkívül megnyitja a [[gc.tiere.leashbar|pórázsáv]] helyeit, és emeli a kicsinyek [[gc.tiere.breedlevel|tenyésztési szintjét]]. Ki: nincs tapasztalat, nincsenek bónuszok és nincsenek tenyésztési szintek.",
+    "aliases": [
+      "Állatgondozás"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Pórázhossz",
+    "short": "Minden pórázhoz tartozik egy minimális és egy maximális hossz; azon túl megfeszül, kopik, végül magával rántja az állatot.",
+    "body": "Amíg jársz, az állat a minimális hosszon belül marad; amíg állsz, szabadon kószál a maximális hossz 90 %-áig. A maximális hosszig semmi sem kerül [[valheim.item.durability|tartósságba]], a harcot is beleértve. Azon túl 15 %-ig (a húzási határ) a póráz megfeszül, és {gc_tiere_leash_interval} időközönként annyi tartósságot veszít, amennyi az állat [[gc.tiere.leashload|pórázterhelése]]. Ezen túl magaddal rántod az állatot, de fél sebességgel haladsz; ha a póráz nem tudja húzni, például egy mély párkány fölött, a húzási határ átlépése után {gc_tiere_leash_slip} kicsúszik a kezedből.\n\n- A minimális és maximális hossz 2 és 5 m (Szarvasbőr) és 10 és 54,5 m (Jávorszarvasbőr, 4-es [[valheim.item.quality|minőség]]) között van; a leírás hosszként mutatja.\n- A Shift + egérgörgő a kezedben lévő pórázt 1 m-ig rövidíti, és vele együtt minden zóna zsugorodik. Megrövidítve gyorsabban kopik, ha az állat rángat, és a parancsoknál a normál hosszáig enged.\n- Ha a póráz elpattan, az állat megszökött: addig nem hallgat senkire, amíg újra el nem fogod egy másik vagy megjavított pórázzal.",
+    "aliases": [
+      "pórázhossz",
+      "minimális hossz",
+      "maximális hossz",
+      "húzási határ"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Pórázterhelés",
+    "short": "Mennyire rángatja az állat a pórázt: a túlfeszített póráz ennyi tartósságot veszít ellenőrzésenként.",
+    "body": "Az állat méretétől, erejétől és súlyától függ: tyúk 0,5, vaddisznó 1, farkas 1,5, asksvin 2,5, jávorszarvas 3, lox 3,5, a kölykök fele. A [[gc.tierarten|GC_Tierarten]] mellett: nekk és nyúl 0,5, szarvas 1,5, fóka 2, medve 3, Vadóc 3,5. Csak akkor kerül tartósságba, ha a póráz a maximális hosszán ([[gc.tiere.length|pórázhossz]]) túl van megfeszítve, ilyenkor {gc_tiere_leash_interval} időközönként egyszer.\n\nMás modok állatait a játékadataik alapján becsüli; az adminok a konfigban (`AnimalRules`) saját értékeket adhatnak meg. Az EpicLoottal a Pórázterhelés varázslat 0,5-ös lépésekben csökkenti az értéket, legfeljebb 0,5-ig.",
+    "aliases": [
+      "pórázterhelés"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Pórázbónusz",
+    "short": "A pórázon lévő állatoknak több életerejük és sebzésük van: +10 %-tól (Szarvasbőr) +120 %-ig (Jávorszarvasbőr, 4-es minőség).",
+    "body": "Minden póráz legalább 1,25-szer annyit ad, mint az előző, és minden [[valheim.item.quality|minőségi]] szint egy kicsivel többet; a póráz leírása mutatja az értéket. A bónusz addig érvényes, amíg az állat egy működő pórázon lóg vagy vele [[gc.tiere.post|ki van kötve]], és hozzáadódik az [[gc.tiere.care|Állatgondozás]] bónuszaihoz. Az életerő valódi maximális életerőként nő, és az aktuális életerő aránya változatlan marad, így a pórázra kötés nem gyógyít.",
+    "aliases": [
+      "pórázbónusz"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Pórázparancsok",
+    "short": "Pórázzal a kezedben a bal kattintás egy helyre küldi az állatot, a jobb kattintás ellenségre uszítja.",
+    "body": "Az állat csak {gc_tiere_leash_cmd_level}. szinttől fogad parancsot ([[gc.tiere.leash_cmd_level|minimális szint]]); minden parancs után legfeljebb {gc_tiere_leash_cmd_cooldown} [[gc.tiere.leash_cmd_cooldown|parancsszünet]] következik. Ha a pórázát tartod, az állatnál megjelenő jelzés mutatja, hogy kész-e.\n\n- Bal kattintás: az állat a megcélzott helyre megy, legfeljebb addig, ameddig a póráz szabadon engedi, és ott vár. Útközben nem hagyja magát elterelni.\n- Jobb kattintás: az állat megtámadja a nézett célpontot, ha az ellenség (nem játékos és nem szelíd állat), legfeljebb {gc_tiere_leash_chase} távolságra az állattól és a póráz hatókörén belül. Addig harcol, amíg az ellenség meg nem hal vagy el nem távolodik.\n\n[[gc.tiere.whistle|Állatsíppal]] a parancsok a közeledben lévő összes állatodra vonatkoznak. A kölykök csak akkor támadnak, ha [[gc.tierarten.species_young_fight|A kölykök harcolnak]] be van kapcsolva (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Kikötés",
+    "short": "Az E egy cöveken, kerítésen vagy falon kiköti a pórázra kötött állatodat; a póráz ott csomóként lóg az épületelemen.",
+    "body": "Pórázzal a kezedben az E az elemen kiköti annak az állatát; póráz nélkül a kezedben az összes elérhető, pórázra kötött állatodat. Az állat a pórázának hatókörén belül marad, és megtartja a [[gc.tiere.leashbonus|pórázbónuszt]]. A póráz csomója csak közvetlen sebzéstől veszít tartósságot, annak negyedét, és kalapáccsal javítható; ha megsemmisül, az állat szabad, és a szakadt póráz a földön fekszik.\n\nA pórázt az E-vel veheted vissza a csomónál, vagy póráz a kezedben az E-vel a kikötött állatnál; ha több állat lóg az elemen, választás jelenik meg. A póráz a [[gc.tiere.leashbar|pórázsáv]] egy nyitott helyére kerül, vagy a gyorssávba, ha ott még egy póráz sem tart állatot.",
+    "aliases": [
+      "pórázcsomó"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Pórázsáv",
+    "short": "Öt extra hely a gyorssávtól jobbra pórázoknak és sípoknak; az Alt+1–Alt+5 a kezedbe veszi őket.",
+    "body": "A helyek az [[gc.tiere.care|Állatgondozással]] nyílnak meg az 1., 20., 40., 60. és 75. szinten; ha az Állatgondozás ki van kapcsolva, mind nyitott. A pórázok és sípok minden helyre elférnek, de csak a nyitottakban működnek: ott egy póráz tartja az állatát, és az Alt+szám a kezedbe veszi a pórázt vagy a sípot. A gyorssávban lévő egy pórázzal együtt legfeljebb hat állatot vezethetsz.\n\n- Az állatot tartó pórázt nem lehet zárolt helyre tenni. Ha az Állatgondozásod csökken, a póráz a helyén marad, de az állata szabad.\n- A cövekről elvett pórázok csak nyitott helyekre kerülnek.\n- Ha meghalsz, a sáv a sírba kerül. Ha kifosztod a sírt, minden darab a régi helyére kerül vissza; ami most ott fekszik, a leltáradba kerül.\n\nA pórázokat a leltárképernyőn húzhatod be és ki; a munkaasztal ott is javítja őket. A leltárban a sávot az élénél fogva elhúzhatod, és a játékbeli kijelzés vele mozog; az élre duplán kattintva visszakerül.",
+    "aliases": [
+      "pórázsáv",
+      "pórázhely"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Állatsíp",
+    "short": "Síppal a kezedben a bal és a jobb kattintás a közeledben lévő összes állatodra egyszerre vonatkozik.",
+    "body": "Négy síp van: remek fából a [[valheim.station.workbench|munkaasztalnál]], vasból, a [[gc.walkuerentransport.whistle|valkűrsíp]] (csak a valkűrszállítással) és lángfémből a [[valheim.station.forge|kohóban]]. A sípszóra a pórázaidon lévő állatok és a hatótávon belüli összes [[gc.tiere.owner|saját állatod]] hallgat: remek fa 20 m, vas 30 m, valkűrsíp 40 m, lángfém 50 m. Bal kattintásra a célponthoz mennek, és körben elosztva állnak köré; a póráz nélküli állatok ott maradnak. Jobb kattintásra mind támadnak; utána folytatják, amit addig csináltak. Minden állatra a [[gc.tiere.commands|parancsok]] szabályai érvényesek; a kikötött és meglovagolt állatok nem hallgatnak rá.\n\n- A [[gc.tiere.leash_cmd_cooldown|parancsszünet]] rövidebb lesz: remek fa −5%, vas −20%, valkűrsíp −35%, lángfém −50%.\n- Minden engedelmeskedő állat 5 mp-ig gyorsabb (+3%-tól +25%-ig), a póráza pedig ezalatt nem sérül. A síp [[gc.tiere.magic|varázslatai]] csak a pórázon lévő állatokra hatnak.\n- Minden sípszó után a síp 5 mp-ig nem használható.\n\nA sípok a gyorssávról és a [[gc.tiere.leashbar|pórázsáv]] nyitott helyeiről is működnek. Állatsípok: {gc_tiere_leash_whistles}; a pórázoknak bekapcsolva kell lenniük.",
+    "aliases": [
+      "Állatsíp",
+      "Állatsípok",
+      "síp",
+      "sípok",
+      "sípszó"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Kölyök állatok a pórázon",
+    "short": "A Vadmalac, a Farkaskölyök, a Lóxfióka, a csibe, az Asksvin fatty és a Jávorszarvasborjú pórázra köthető, kiköthető és simogatható.",
+    "body": "A Valheim ezt nem engedi kölyök állatoknál; ezzel a moddal a felnőttekhez hasonlóan követnek a pórázon, a [[gc.tiere.leashload|pórázterhelés]] felével. Ha egy kölyök a pórázon vagy egy cövekhez kötve nő fel, a felnőtt rajta marad, a nevével együtt. Csak a GC_Tierarten [[gc.tierarten.species_young_fight|Kölykök harcolnak]] beállításával támadnak; egyébként megtagadják a támadási parancsokat.",
+    "aliases": [
+      "kölyök állat",
+      "kölyök állatok"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Tenyésztési szint",
+    "short": "Egy megszelídített állat szintje (a neve után látható szám) a tenyésztési és harci tapasztalatból; tartósan erősebbé teszi.",
+    "body": "Egy kölyök állat véletlenszerű szintet kap a szülei átlagának ¾-e és a magasabb szintű szülő szintje között, plusz legfeljebb 25 szintet a tenyésztője [[gc.tiere.care|Állatgondozásából]] (a teljes 25-öt a 75-ös Állatgondozástól). A tenyésztő az, akinek az ételét az anya utoljára megette, eldobva vagy felvéve; nem kell ott lennie a születésnél. A tojásoknál a szint már a tojásban van tárolva, és a különböző szintű tojások nem halmozódnak.\n\n- Az állatnak minden 10 szint után tartósan +4 % életereje, +2 % sebzése, +1 % sebessége és valamivel több gyógyulása van, játékosok nélkül a közelben is.\n- A szint az [[gc.tiere.animalxp|állattapasztalat]] révén tovább emelkedik, a 150-es maximumig vagy a [[gc.tierarten.maxlevel|GC_Tierarten]] mellett a fajáéig.\n- A pár a fajhoz tartozó legközelebbi megszelídített állat, a [[gc.futterfolge.partner|GC_Futterfolge]] mellett a legjobb jóllakott pár.\n- Teszteléshez a `gc_tierstufe` (konzol, devcommands mellett) beállítja a célkereszt alatti állat szintjét.",
+    "aliases": [
+      "tenyésztési szint",
+      "állatszint"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Állattapasztalat",
+    "short": "A megszelídített állatok harcban tapasztalatot szereznek és szintet lépnek; ez ugyanaz a szint, mint a tenyésztésből.",
+    "body": "Minden ellenséget eltaláló támadás 1 tapasztalatot ad, egy ölés hozzáad az áldozat szintjének {gc_tiere_care_xp_kill}-szeresét (csillag nélkül 1, egy csillaggal 2, két csillaggal 3). Csak szörnyek és vad állatok számítanak, edzőbábuk nem. Egy szint annyiba kerül, mint a Valheim fegyveres [[valheim.skill.overview|képzettségei]] (1 az 1. szinten, 178 az 50.-en, 501 a 100.-on, 920 a 150.-en), az állatok pedig {gc_tiere_care_xp_factor} olyan gyorsan tanulnak; a Valheim képzettségekre vonatkozó világbeállítása is érvényes.\n\nSzintlépéskor az állat fölött megjelenik az „X. szint!”, és az Alt+E mutatja az előrehaladást. Loki illúziói továbbadják a tapasztalatukat a valódi állatnak, az idézett lények nem kapnak semmit. Jelenleg {gc_tiere_care_xp}; az állattapasztalathoz [[gc.tiere.care|Állatgondozás]] kell.",
+    "aliases": [
+      "állattapasztalat"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Nyergek",
+    "short": "Lovaglás pórázzal és, EpicLoottal, varázsolt nyergek, amelyek hatásai lovaglás közben a hátasra és a lovasra hatnak.",
+    "body": "Ha a pórázra kötött állatodon lovagolsz, a póráz rajta marad, és a [[gc.tiere.leashbonus|pórázbónusz]] tovább működik; amíg a nyeregben ülsz, a póráz nem húz, nem kopik és nem fogad parancsot. Ha valaki más lovagolja meg, a póráz leesik.\n\nAz EpicLoottal a Lox- és Asksvin-nyergek és a [[gc.tierarten.bearsaddle|medvenyergek]] a sípok harci hatásait (ragyogás és támadási sebesség nélkül), valamint a hátas [[valheim.stat.stamina|kitartására]] vonatkozó saját hatásaikat kapják. Míg [[valheim.skill.ride|lovagolsz]], a sebesség, életerő, védelem és kitartás a hátasra hat, a sebzés, elemek, életlopás és tántorítás a te találataidra. Amikor nyeregbe szállsz, a varázsolt nyereg tárgya az állatba kerül, és visszajön, amikor a nyereg leesik. A nyergek zsákmányként is hullanak (lényenként 0,5 %), és vannak [[gc.tiere.unique|egyedi nyergek]].",
+    "aliases": [
+      "nyereg",
+      "nyergek"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Varázsolt pórázok, sípok és nyergek",
+    "short": "Az EpicLoottal a pórázok, állatsípok és nyergek elvarázsolhatók; a fegyverhatások helyett saját állathatásokat kapnak.",
+    "body": "Az EpicLoot minden útja érvényes: elvarázsolás, fokozás, varázstalanítás, feláldozás, rúnák és foglalatok. Zsákmányként a biom pórázai lényenként 1 %-kal hullanak, a Mezőben és a Fekete erdőben legfeljebb epikusan.\n\n- Pórázok: hatások a pórázra (hatótáv, tartósság, [[gc.tiere.leashload|pórázterhelés]] …), az állatra (sebzés, életerő, sebesség, elemi harapások, [[gc.tiere.obedience|Engedelmesség]], [[gc.tiere.revive|Visszatérés]] …) és rád. Addig működnek, amíg a póráz működik, és egy állat lóg rajta; a csomónál csak az Elpusztíthatatlan és a tartósság.\n- [[gc.tiere.whistle|Sípok]]: csak harci hatások az állatoknak, 5 s-ig minden, a sípnak engedelmeskedő állatra.\n- [[gc.tiere.saddle|Nyergek]]: csak lovaglás közben.\n- A szintből, a pórázból, a varázslatokból és a lélekkőből származó sebzés és támadási sebesség összeadódik. A gyógyítás harcban szünetel, csak az Életlopás hat tovább. Az elemi védelem legfeljebb 75 %-kal hat.\n\nA ritka hatásoknak saját, rögzített csillagskálájuk van: ★ Tűzharapás, Fagyharapás, Mérges harapás, Lélekharapás, Mennydörgés, Életlopás, A megtévesztés fátyla, Elrettentés, Fenrir haragja és Aranysörték; ★★ Állhatatos; ★★★ Visszatérés és Elpusztíthatatlan. EpicLoot nélkül a varázslatok tárolva maradnak, de nem csinálnak semmit.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Egyedi darabok",
+    "short": "Legendás, mitikus és ősi pórázok, sípok és nyergek rögzített különleges hatásokkal, csak EpicLoottal.",
+    "body": "Minden darab északi mondabeli nevet visel, például Gleipnir, Loki káprázata vagy Gjallarhorn, és rögzített hatásokat, amelyek közül sok máshol nem található. Az EpicLoot csak akkor választja ki zsákmányként vagy varázsoláskor, ha legyőzted a hozzá tartozó bosst, és csak olyan pórázon vagy sípon, amely legalább olyan jó, mint amit az a boss megkövetel, vagy a megfelelő nyergen. A fajpórázok csak a fajukon működnek, a medvéé csak akkor, amíg a [[gc.tierarten.species_tame_bjorn|medvék szelídíthetők]].\n\nTeszteléshez a `gc_einzigartig` konzolparancs (devcommands mellett) egy darabot tesz a leltáradba, például a `gc_einzigartig gleipnir 4` a 4-es minőségűt; argumentumok nélkül felsorolja az összes darabot.",
+    "aliases": [
+      "fajpóráz"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Engedelmesség",
+    "short": "Egy póráz EpicLoot hatása: amíg mozogsz, az állat veled sétál, és nehezebben terelődik el.",
+    "body": "100 %-nál az állat senkit sem támad meg az úton. Alatta nagyobb eséllyel támad meg közeli ellenséget, mint távolit: az esély (100 % − Engedelmesség) × {gc_tiere_leash_chase} ÷ távolság, 2 másodpercenként újra kisorsolva. Amíg sétálsz, az engedelmessége valószínűségével az ételt is ott hagyja. Ha állsz, normálisan harcol, és egy támadási parancsot mindig követ.",
+    "aliases": [
+      "Engedelmesség"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Visszatérés",
+    "short": "Egy póráz ritka EpicLoot hatása: egy halálos találat nem öli meg az állatot, csak egy időre eszméletlenül esik össze.",
+    "body": "Eszméletlen állapotban az állat láthatatlan, mozdulatlan, sebezhetetlen, és nem célpont az ellenségeknek; ilyenkor nem lehet lovagolni vagy pórázra kötni. Utána teljes életerővel feláll, de a pórázt eltávolítják. Kösd újra pórázra, és a Visszatérés újra működik. A hatás csak legendástól kezdve sorsolódik, és minél jobb a ritkaság, annál rövidebb az eszméletlenség.",
+    "aliases": [
+      "eszméletlen"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Loki illúziói",
+    "short": "A mitikus Loki káprázata póráz az állat egy-két illúzióját idézi meg, amelyek vele harcolnak (csak EpicLoottal).",
+    "body": "Hány van, azt az EpicLoot egyszer sorsolja ki a póráz létrehozásakor. Egy illúzió az állat másolata ugyanazokkal a csillagokkal és ugyanazzal a névvel; követ téged, és a póráz állatértékeivel harcol, nem hagy hátra semmit, nem eszik és nem tenyészt, és nem köthető pórázra vagy irányítható. A tapasztalata a valódi állatnál gyűlik.\n\nA megölt illúzió {gc_tiere_leash_loki} után magától visszatér, amíg az állat a pórázon van. Az idő a pórázban tovább fut akkor is, ha újra pórázra köted; Loki megmondja, mennyi ideig tart, amikor az állatot pórázra kötöd, és amikor egy illúzió meghal. Ha a pórázt eltávolítják, kikötik vagy eltették, az illúziók eltűnnek.",
+    "aliases": [
+      "Loki illúziói",
+      "Loki illúziója"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Parancsok az állat szintjétől",
+    "short": "Egy állat csak ettől a szinttől fogad el kattintásos parancsokat pórázról és sípról; jelenleg {gc_tiere_leash_cmd_level}. szinttől.",
+    "body": "Ez a [[gc.tiere.breedlevel|tenyésztési szint]], amely a név után szintként látszik. A tenyésztett állatok öröklik; a frissen megszelídítetteké 0, és csak a harcban szerzett [[gc.tiere.animalxp|állattapasztalat]] révén emelkedik. A korlát csak akkor érvényes, ha az [[gc.tiere.care|Állatgondozás]] be van kapcsolva; az elutasított parancsok nem indítanak szünetet."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Parancsszünet",
+    "short": "Egy parancs után az állat legfeljebb {gc_tiere_leash_cmd_cooldown} várakozik, mielőtt a következőt elfogadja.",
+    "body": "A szünet az állatban van tárolva, így akkor is érvényes, ha újra pórázra veszed, és más játékosoknál is. Az állat minden 2 szintje után 1 %-kal rövidebb, a 200. szinttől nincs szünet. Egy [[gc.tiere.whistle|állatsíp]] még tovább rövidíti, −5 %-tól (Remek fa) −50 %-ig (Lángfém).",
+    "aliases": [
+      "parancsszünet"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Póráz tartóssága",
+    "short": "A pórázok alap tartóssága: a Szarvasbőr póráz {gc_tiere_leash_durability}, minden jobbé ennek többszöröse.",
+    "body": "Trollbőr ×2, Farkasbőr ×3, Loxbőr ×4, Pikkelyirha ×5, Asksvin irha ×6, Jávorszarvasbőr ×8. Minden [[valheim.item.quality|minőségi]] szint az alap tartósság felét adja hozzá, így a 4-es minőségnek 2,5-szer annyi van. Csak a túlfeszített póráz ([[gc.tiere.length|pórázhossz]]) vagy egy közvetlenül eltalált csomó veszít tartósságot; a [[valheim.station.workbench|munkaasztal]] javítja a pórázokat, a kalapács a csomókat."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Tétovázás induláskor",
+    "short": "Amikor elindulsz, a pórázra kötött állat röviden tétovázik, mielőtt követ: legfeljebb {gc_tiere_care_delay}, a szintjétől függően.",
+    "body": "A késleltetés minden alkalommal újra kisorsolódik; közben az állat tovább kószál, és a póráz a szokott módon húz. Minél magasabb az állat [[gc.tiere.breedlevel|szintje]], annál rövidebben tétovázik; a {gc_tiere_care_delay_level}. szinttől azonnal követ. Új késleltetés csak azután jön, hogy egy pillanatra megálltál. Állatgondozás nélkül egy állat sem tétovázik."
+  },
+  "gc.tiere.ride": {
+    "title": "Harc lovaglás közben",
+    "short": "A bal, jobb és középső kattintás támadásra készteti a hátasodat, az A/D helyben forgatja. Jelenleg {gc_tiere_ride}.",
+    "body": "Loxon, asksvinen, medvén és [[gc.tierarten.unbjorn|Vadócon]]: a **bal kattintás** könnyű, a **jobb kattintás** nehéz, a **középső egérgomb** egy harmadik támadás arra az ellenségre, amelyre nézel, különben arra, amerre nézel. A medve és a Vadóc harap, ugrik és lecsap, és karmol, a lox harap és tapos (nincs harmadik támadása), az asksvin harap, rávetődik és fejjel öklel. Minden támadásnak megvan az állat saját újratöltési ideje, és hátaskitartásba kerül: könnyű {gc_tiere_ride_stamina}, nehéz {gc_tiere_ride_stamina_heavy} a 240-ből. A Hildisvíni nyereg (harci hátas) kitartás nélkül támad, és kétszer olyan gyorsan áll újra készen.\n\nAz **A/D** állva helyben forgatja a hátast, mozgás közben kormányozza; a W, S és a futás úgy marad, mint a Valheimben; leszállni csak az E-vel lehet, az egérgombok, az ugrás és a kitérés már nem dobnak le. Lovagolva a medve és a Vadóc {gc_tiere_ride_bear_speed} %-kal gyorsabb, és {gc_tiere_ride_bear_turn}-szor olyan gyorsan fordul; a lox lomha marad.\n\nKi: mint a Valheimben, a bal kattintás, a középső egérgomb, az ugrás és a kitérés leszállít, a jobb egérgomb pedig fordítja az állatot.",
+    "aliases": [
+      "harc lovaglás közben",
+      "lovagolva harcolás"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Etetővályúk",
+    "short": "A GC_Tiere része: három méretű etetővályú állateledelnek, amelyből az éhes állatok esznek, és amely ládákból töltődik újra.",
+    "body": "Az [[gc.futtertrog.trough|etetővályú]] csak állateledelnek való láda. A közeli éhes állatok úgy esznek belőle, mintha az eledel a földön heverne, a szelídek és a most szelídített vadak is ([[valheim.tame.taming|szelídítés]]). A földön lévő eledel az első. A vályú ugyanazzal az eledellel töltődik újra a [[gc.futtertrog.refill|közeli ládákból]].\n\nA [[gc.tiere|GC_Tiere]] esetén az kapja az etetésért járó tapasztalatot, aki az eledelt beletette ([[gc.tiere.care|Állatgondozás]]); a [[gc.futterfolge|GC_Futterfolge]] esetén annak sorrendje a vályúnál is érvényes; a [[gc.tierarten|GC_Tierarten]] esetén a medve, a Nekk, a szarvas, a nyúl és a fóka is eszik belőle.\n\nMinden érték [[gc.serverrules|szerverszabály]]. Az etetővályúk a [[gc.tiere|GC_Tiere]] részei ([[gc.kern.stufe|szint]] 5 „GC”), és ott külön kikapcsolhatók; a szervernek és minden játékosnak szüksége van a modra.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Etetővályú",
+    "short": "Csak állateledelnek való láda, amelyből az éhes állatok esznek: a kicsi és a közepes 2, a nagy 4 helyes.",
+    "body": "A kalapáccsal építed a Bútor alatt a [[valheim.station.workbench|munkaasztalnál]]. Az E ládaként nyitja meg. Csak az fér bele, amit valamelyik állat megeszik: hús, hal, bogyók, gombák, zöldségek, magvak, méz és így tovább; mindent mást visszautasít, a mindent lerakásnál és a ValheimPlus automatikus halmozásánál is.\n\n**Méretek:** A kis állatok csak a kis vályúhoz férnek hozzá, a közepesek a közepeshez is, a nagyok mindegyikhez ([[gc.futtertrog.sizematch]]).\n- kicsi, egy faetető egy vályú fölött: minden állatnak; 10 fa, 2 hely\n- közepes, egy félhordó rézabroncsokkal ékeken: a közepes és a nagy állatoknak; 10 finom fa, 3 réz, 2 hely\n- nagy, két félhordó vasabroncsokkal faállványokon: csak a nagy állatoknak; 10 finom fa, 4 bronzszög, 4 hely\n\n**Evés:** Az éhes állat, amely a földön nem talál eledelt, megkeresi a hatósugarán belüli legközelebbi vályút ([[gc.futtertrog.search]]), amelyben van valami, amit megeszik, és amelyhez út vezet. Odasétál, megeszik egy darabot, és úgy lakik jól, mint a földről vett eledeltől: a szelídítés, a párzás és a [[valheim.tame.breeding|tenyésztés]] a szokott módon működik. A rögzített tárgyakat ([[gc.schloesser.itemlock|zárak]]) nem eszi meg, és amíg valaki nyitva tartja a vályút, vár. A [[gc.tiere.leash|pórázon]] vagy a [[gc.tiere.post|cölöpnél]] lévő állatok csak olyan vályúkhoz mennek, amelyeket ott elérnek.\n\n**Többjátékos mód:** A darabot mindig az a játék veszi ki, amelyé a vályú éppen, és csak ezután eszik az állat; így semmi sem duplázódik, és semmi sem vész el.",
+    "aliases": [
+      "etetővályú",
+      "etetővályúk",
+      "Kis etetővályú",
+      "Közepes etetővályú",
+      "Nagy etetővályú"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Etetővályúk",
+    "short": "Szerverszabály az etetővályúkhoz, most {gc_futtertrog_enabled}. Ki: már nem építhető, a meglévő vályúk közönséges ládák.",
+    "body": "Ha ez a [[gc.serverrules|szerverszabály]] ki van kapcsolva, az összes [[gc.futtertrog.trough|etetővályú]] eltűnik a kalapácsból. A már megépítettek megmaradnak és megtartják a tartalmukat, de közönséges ládák: az állatok nem esznek belőlük, semmi sem töltődik újra, és bármi belefér.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "Az állat mérete illik a vályúhoz",
+    "short": "Szerverszabály, most {gc_futtertrog_sizematch}: az állat a saját méretű és az összes kisebb etetővályúnál eszik.",
+    "body": "Amíg ez a [[gc.serverrules|szerverszabály]] be van kapcsolva, nem minden állat fér hozzá minden [[gc.futtertrog.trough|etetővályúhoz]]: a saját méretű és az összes kisebb vályúnál eszik.\\n- **kis állatok** csak a kis vályúnál: tyúk, nyúl, Nekk és az összes kölyökállat, amíg fel nem nőnek (csibék, malacok, kölykök, lox-borjú, medvebocs)\\n- **közepes állatok** a kicsinél és a közepesnél: vaddisznók, farkasok, szarvasok, fókák\\n- **nagy állatok** mindhárom vályúnál: loxok, asksvinek, medvék, Vile-ok\\n\\nA más modok állatait a mod a testméretük szerint sorolja be. Ha a szabály ki van kapcsolva, minden állat minden vályúnál eszik.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Az állatok látótávolsága",
+    "short": "Milyen messze lát egy éhes állat egy etetővályút: {gc_futtertrog_search} a Valheim eledelkeresési sugarából.",
+    "body": "A Valheimben minden állat a saját sugarán belül keres eledelt, 10 másodpercenként, amíg éhes. 1-nél olyan messze lát egy [[gc.futtertrog.trough|etetővályút]], mint a földön lévő eledelt; nagyobb értéknél távolabbi vályúkat is megtalál. Az [[gc.futterfolge.enabled|etetési sorrenddel]] a szelíd állatoknál annak hatótávja is hozzáadódik, és a sorrendje a vályúnál is érvényes: az azonos fajtájú, magasabb rangú állatok, amelyek elérik a vályút, előbb kapnak egy-egy darabot. A szarvas, a nyúl és a fóka a [[gc.tierarten|GC_Tierarten]] esetén 10 m-szer ennyi távolságon belül keres. Mindig kell, hogy út vezessen oda. Ez a beállítás [[gc.serverrules|szerverszabály]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Utántöltés ládákból",
+    "short": "A vályúk 10 másodpercenként ugyanazzal az eledellel töltődnek újra a {gc_futtertrog_refillrange} körzetű ládákból. Most {gc_futtertrog_refill}.",
+    "body": "Az [[gc.futtertrog.trough|etetővályú]] minden helye megjegyzi az eledelét. Ha az állatok kiürítik, pontosan ezzel az eledellel töltődik újra, amíg a köteg tele nem lesz, a hatósugáron belüli ládákból ([[gc.futtertrog.refillrange]]), a legközelebbivel kezdve. Ha te magad veszel ki mindent egy helyből, az elfelejti az eledelét; ha mást teszel bele, azt jegyzi meg.\n\nÉrintetlenek maradnak a rögzített tárgyak ([[gc.schloesser.itemlock|zárak]]), az [[gc.schloesser.chestlock|automatikazáras]] ládák, a valaki által nyitva tartott ládák, a többi vályú, a szekerek és hajók, mások privát ládái, valamint azok a ládák a védett területeken, amelyekhez a vályú építőjének nincs hozzáférése. Az etetés annak számít, aki utoljára tette bele az adott fajtát, egyébként az építőnek ([[gc.tiere.care|Állatgondozás]]). Ez a beállítás [[gc.serverrules|szerverszabály]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Ládák hatósugara",
+    "short": "A vályúk a körülöttük lévő, legfeljebb {gc_futtertrog_refillrange} távolságú ládákból töltődnek újra.",
+    "body": "Ez a [[gc.serverrules|szerverszabály]] minden etetővályú [[gc.futtertrog.refill|utántöltésére]] vonatkozik, a vályú közepétől a ládáig mérve, 2 és 30 m között."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Egy marad a ládában",
+    "short": "Az utántöltés minden ládában minden fajtából meghagy egy darabot. Most {gc_futtertrog_keepone}.",
+    "body": "Így a láda továbbra is tudja, mi tartozik bele, és a mindent lerakás meg a rendezés oda teszi vissza a fajtát, mint a GC_Kisten [[gc.kisten.keepone|egy darab marad a ládában]] funkciójánál. Az adott fajta egy rögzített darabja ennek az egynek számít. Ez a beállítás [[gc.serverrules|szerverszabály]] az [[gc.futtertrog.refill|utántöltéshez]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Állatok gazdái",
+    "short": "Minden szelídített állat egy játékosé; a póráz, a síp és a lélekkő csak a saját és a céhed állatain működik.",
+    "body": "Az állat azé, akinek az eledele megszelídítette, a kölyök pedig a tenyésztőé. Etetni és simogatni bárki szabadon tudja, és így ragaszkodást szerez, játékosonként és állatonként legfeljebb 100-at.\n\n- Az etetés 5, a simogatás 10 pontot ad, az [[gc.tiere.care|Állatgondozás]] szüneteivel.\n- 100-nál az állat az új barátjáé lesz. Ha a gazda maga törődik vele, mindenki más ragaszkodása csökken.\n- Amíg a gazda nincs online, semmi sem változik. A gazda céhének tagjai használhatják az állatot, de sosem veszik át.\n- A [[gc.seelenstein|lélekkővel]] rendelkező állatot nem lehet elcsábítani; azé, aki megidézi.\n- Alt+Shift+E a saját állatodon a melletted álló játékosnak ajándékozza.\n\nA gazda az állatnál látható, a ragaszkodást az Alt+E mutatja. A csevegésben a /gc_tiere felsorolja az állataidat. Állatok gazdái: {gc_tiere_owner}.",
+    "aliases": [
+      "Állatok gazdái"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$locale": "sk",
+  "gc.felder": {
+    "title": "Polia pre hrable",
+    "short": "Vyznač hrabľami pole: vnútri ukážka skáče na ďalšie voľné miesto a držanie E sadí riadok po riadku.",
+    "body": "V menu Stavby hrablí vyber „Označiť pole“: ľavý klik nastaví rohové body, klik na štartovací bod pole uzavrie, pravý klik vráti posledný bod späť a Esc kreslenie zahodí. Keď potom vyberieš semeno, ukážka vnútri poľa preskočí na ďalšie voľné miesto, kde rastlina môže rásť, v riadkoch rovnobežných s prvou hranou a tak husto, ako to Valheim dovolí. Držanie E sadí miesto po mieste, aj za chôdze, s vlastným klikom Valheimu: náklady, [[valheim.stat.stamina|výdrž]] a [[valheim.skill.farming|Poľnohospodárstvo]] sa počítajú ako vždy.\n\nPolia vidí každý, kto drží hrable; s vybraným „Označiť pole“ pravý klik na pole ho po potvrdení zruší, rastliny zostanú. Mod je súčasťou GC Server ([[gc.kern.stufe|úroveň]] 3 „Vanilla+“) a funguje, len ak ho má aj server; s PlantEasily nesadí automaticky.",
+    "aliases": [
+      "Označiť pole"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Zapnutie a vypnutie polí",
+    "short": "Dva vypínače: pravidlo servera povoľuje polia na serveri a tvoj vlastný ich u teba zobrazuje a používa.",
+    "body": "„Polia pre hrable“ je [[gc.serverrules|pravidlo servera]]: keď je vypnuté, „Označiť pole“ zmizne všetkým a polia sa nezobrazujú ani nesadia. „Zobraziť a obsadzovať polia“ pod „Polia: zobrazenie“ platí len pre teba, rovnako ako farba a krytie plochy ({gc_felder_fields_fill}) a okraja ({gc_felder_fields_line}); v noci je farba tlmená.\n\nOstatné pravidlá určuje server:\n- Kto smie polia zrušiť: všetci, tvorca a admini, tvorca s vedením svojej gildy a admini alebo len admini; bez modu gíld sa vedenie gildy nepočíta\n- najviac {gc_felder_fields_points} rohových bodov na pole a hrany do {gc_felder_fields_edge} (0 = neobmedzene)\n- sadí sa do {gc_felder_fields_reach} okolo teba, pri držaní E každých {gc_felder_fields_interval}\n- odstup pre rastliny bez vlastného pravidla rastu: kríky {gc_felder_fields_bush}, huby {gc_felder_fields_mushroom}, ostatné {gc_felder_fields_other}\n- vždy: hrany sa nesmú križovať, polia sa nesmú prekrývať a žiaden roh nesmie byť ďalej ako 100 m od stredu",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

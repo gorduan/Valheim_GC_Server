@@ -1,0 +1,16 @@
+{
+  "$locale": "lv",
+  "gc.parade": {
+    "title": "Atvairīšana ar atmešanu",
+    "short": "Ideāla atvairīšana atsviež bultas, šaujamstrēles un cietus šāviņus, piemēram, akmeņus, atpakaļ metējam.",
+    "body": "Ja tu [[valheim.combat.parry|atvairi]] šāviņu un [[valheim.combat.block|bloks]] noturas, no tevis uz vietu, kur metējs tobrīd stāvēja, aizlido jauns šāviņš. Tas neseko mērķim: kas izvairās, tam netrāpa. Atpakaļ lido bultas un šaujamstrēles, arī uguns, indes un sala bultas (regulējams), kā arī cieti šāviņi ar tikai fizisku bojājumu, piemēram, akmeņi un laukakmeņi; uguns lodes un cita maģija — nekad.\n\nModifikācija pieder pie GC Server ([[gc.kern.stufe|pakāpe]] 4 “GC light”), un tā vajadzīga serverim un visiem spēlētājiem. Kamēr tā darbojas, tā ar 2 % par katru priekšnieku tiek ieskaitīta [[gc.kern.bossscale|priekšnieku progresijas]] automātiskajā režīmā.",
+    "see": [
+      "gc.parade.deflect"
+    ]
+  },
+  "gc.parade.deflect": {
+    "title": "Atvairīšana atmet šāviņus",
+    "short": "Servera noteikums: ideāla atvairīšana atmet šāviņus. Atslēgts: atvairīšana darbojas kā Valheim.",
+    "body": "Šis [[gc.serverrules|servera noteikums]] ir {gc_parade_deflect}; kā darbojas atmešana, ir izskaidrots sadaļā [[gc.parade]]. Zemāk esošās vērtības arī nosaka serveris:\n\n- Arī bultas un šaujamstrēles: {gc_parade_deflect_arrows}. Ieslēgts — tās vienmēr lido atpakaļ, arī uguns, indes un sala bultas; atslēgts — tās tiek skaitītas kā jebkurš cits šāviņš.\n- Reizinātājs šāviņa sākotnējam bojājumam: {gc_parade_deflect_damage}"
+  }
+}

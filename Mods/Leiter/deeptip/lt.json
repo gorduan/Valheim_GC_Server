@@ -1,0 +1,19 @@
+{
+  "$locale": "lt",
+  "gc.leiter": {
+    "title": "Kopėčios",
+    "short": "Vertikalios pastatomos kopėčios: E nukelia į viršutinį ar apatinį galą, kelias dalis galima sukrauti.",
+    "body": "Jas statote plaktuku skiltyje Įvairūs prie [[valheim.station.workbench|darbo stalo]]; kiekviena dalis yra 1 m aukščio, o viena ant kitos pastatytos dalys skaičiuojamos kaip viena ilga kopėčių. Lipama be animacijos: E ant apatinių laiptelių nukelia iki pat viršaus, ant viršutinių – iki pat apačios, Shift+E visada žemyn. Viršuje nusileidžiate ant platformos už kopėčių, apačioje – prieš jas laisvoje pusėje, be kritimo žalos ir niekada svetimo apsauginio akmens zonoje.\n\nModifikacija priklauso GC Server ([[gc.kern.stufe|lygis]] 4 „GC lengvas“), jos reikia serveriui ir visiems žaidėjams. Medienos kainą ir atstumą nustato jos [[gc.leiter.ladder|nustatymai]].",
+    "aliases": [
+      "vertikalios kopėčios"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Kopėčios",
+    "short": "Serverio taisyklė: kopėčias galima statyti ir naudoti. Išjungta: statyti nebegalima, pastatytos kopėčios lieka.",
+    "body": "Ši [[gc.serverrules|serverio taisyklė]] yra {gc_leiter_ladder}. Kai ji išjungta, [[gc.leiter|kopėčios]] dingsta iš plaktuko; pastatytos kopėčios lieka stovėti, bet niekur nenukelia.\n\n- Medienos kiekis 2 m kopėčių: {gc_leiter_ladder_cost}; 1 m dalis kainuoja pusę, suapvalinus aukštyn (serverio taisyklė)\n- Atstumas nusileidžiant: {gc_leiter_ladder_exit}, kaip toli prieš kopėčias ar už jų nusileidžiate (taikoma tik jums)"
+  }
+}

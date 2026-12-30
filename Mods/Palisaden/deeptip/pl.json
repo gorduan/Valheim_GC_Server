@@ -1,0 +1,24 @@
+{
+  "$locale": "pl",
+  "gc.palisaden": {
+    "title": "Duże palisady",
+    "short": "Duża palisada i brama z twardego drewna: dwa razy wyższe i szersze niż oryginały z Valheima, cztery razy wytrzymalsze.",
+    "body": "**Duża palisada z twardego drewna** to palisada z Valheima w dwukrotnie większej wysokości i szerokości: 4 m szerokości, prawie 7 m wysokości, 4000 wytrzymałości zamiast 1000, koszt: 12 zamiast 4 sztuk twardego drewna. **Duża brama z twardego drewna** to drewniana brama z Valheima w dwukrotnie większym rozmiarze: jedno skrzydło ma prawie 3,4 m szerokości i 6 m wysokości, 1600 wytrzymałości zamiast 400, koszt: 36 sztuk twardego drewna. Tak jak w Valheimie, brama jest słabsza od ściany. Obie wyglądają jak oryginały, tylko ciemniej, a pale są dwa razy grubsze.\n\nJest też **połówkowa palisada z twardego drewna** (o połowę niższa i węższa od dużej, czyli rozmiaru z Valheima, 2000 wytrzymałości, 6 sztuk twardego drewna) oraz **brama z twardego drewna** (tak szeroka jak drewniana brama z Valheima, tak wysoka jak połówkowa palisada, 800 wytrzymałości, 18 sztuk twardego drewna), obie równie ciemne. Brama z twardego drewna z połówkową palisadą na górze jest tak wysoka jak duża ściana. Wszystkie cztery mają punkty zaczepienia na początku, w środku i na końcu każdej krawędzi, więc dwa połówkowe elementy dokładnie przylegają do jednego dużego.\n\nBudujesz je młotem przy [[valheim.station.workbench|warsztacie]], w tej samej kategorii co oryginały. Mod jest częścią GC Server ([[gc.kern.stufe|poziom]] 3 „Vanilla+”), a potrzebują go serwer i wszyscy gracze.",
+    "aliases": [
+      "duża palisada",
+      "palisada z twardego drewna",
+      "brama z twardego drewna"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Duża palisada i brama",
+    "short": "Reguła serwera: dużą palisadę i bramę można budować. Wył.: nie da się budować, zbudowane zostają.",
+    "body": "Ta [[gc.serverrules|reguła serwera]] jest ustawiona na {gc_palisaden_enabled}. Gdy jest wyłączona, obie [[gc.palisaden|duże palisady]] znikają z młota; to, co już stoi, zostaje i można to naprawiać.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

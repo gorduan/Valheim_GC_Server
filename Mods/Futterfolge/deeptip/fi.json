@@ -1,0 +1,34 @@
+{
+  "$locale": "fi",
+  "gc.futterfolge": {
+    "title": "Ruokajärjestys (modi)",
+    "short": "GC-modi: kesytetyt eläimet huomaavat ruoan kauempaa, ja korkeimman tason eläin syö ensin.",
+    "body": "Modi huolehtii siitä, että ruoan ollessa vähissä parhaat eläimet saavat syödyksi ja parittelevat ([[gc.futterfolge.enabled]]). [[gc.tiere|GC_Tiere]]n kanssa laskettavana on [[gc.tiere.breedlevel|jalostustaso]], muuten Valheimin tähdet; GC_Tiere huomioi jalostuksessa lisäksi [[gc.futterfolge.partner|parhaan parin]].\n\nKaikki arvot paitsi sijoituksen näyttö ovat [[gc.serverrules|palvelimen sääntöjä]]. [[gc.kern.stufe|Taso]] 4 ”GC-kevyt”; päällä ollessaan modi lisää [[gc.kern.bossscale|pomojen etenemiseen]] 1 % pomoa kohti.",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Ruokajärjestys",
+    "short": "Kesytetyt eläimet huomaavat ruoan {gc_futterfolge_range} kauempaa kuin Valheimissa, jos sinne vie reitti; korkein taso syö ensin.",
+    "body": "Nälissään olevat samanlajiset kesytetyt eläimet jonottavat tason ja sitten tähtien mukaan. Poikaset ovat oma lajinsa; ravitut eläimet sekä taistelussa tai ratsastajan alla olevat eläimet eivät jonota. Vuorollaan jokainen eläin ottaa palan lähimmästä ruoasta, jonka se tavoittaa. Eläin antaa korkeammalle sijoitetuille etuoikeuden enintään ajan {gc_futterfolge_wait}, minkä jälkeen se syö joka tapauksessa.\n\n- Tiineet viimeisenä: {gc_futterfolge_pregnant}\n- Kesytettävät villit eläimet huomaavat ruoan yhtä kauas, ilman järjestystä: {gc_futterfolge_wild}\n- Hihnassa tai paalussa olevat eläimet lasketaan vain ruoalle, jonka ne tavoittavat siellä.\n\nNyt {gc_futterfolge_enabled}. Pois päältä: kuten Valheimissa.",
+    "aliases": [
+      "ruokajärjestys",
+      "ruokasijoitus"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Paras pari",
+    "short": "GC_Tiere: poikasen tasoon vaikuttaa paras ravittu pari tiineeksi tullessa. Nyt {gc_futterfolge_partner}.",
+    "body": "Kun eläin tulee tiineeksi, se muistaa korkeimman [[gc.tiere.breedlevel|jalostustason]] lajinsa ravittujen parien joukosta paritteluetäisyydellä sen sijaan, että synnytyshetkellä otettaisiin lähin eläin. Siitä ja sen omasta tasosta GC_Tiere arpoo poikasen tason. Tiineen eläimen vihje näyttää ”Pari: Lvl X”. Ilman GC_Tierea jalostustasoja ei ole, eikä asetusta silloin näytetä."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Näytä ruokasijoitus",
+    "short": "Näyttää nälkäisellä kesytetyllä eläimellä sen paikan ruokajärjestyksessä; oma asetuksesi, nyt {gc_futterfolge_rank}.",
+    "body": "Vihje kuuluu esimerkiksi ”Ruokasijoitus 2/5”, lisäksi ”Antaa korkeammalle sijoitetuille etuoikeuden” niin kauan kuin eläin odottaa. Asetus koskee vain sinua, ei palvelinta. Itse järjestys: [[gc.futterfolge.enabled]]."
+  }
+}

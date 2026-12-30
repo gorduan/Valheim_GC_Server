@@ -1,0 +1,34 @@
+{
+  "$locale": "tr",
+  "gc.vorratsleiste": {
+    "title": "Erzak çubuğu",
+    "short": "Envanterin altında, yalnızca yiyecek, iksir, şarap ve cephane için {gc_vorratsleiste_slots} yuva.",
+    "body": "Envanter ekranında, sırt çantası yuvalarının altında, {gc_vorratsleiste_slots} yuvalı **Erzak:** satırı bulunur (sunucu 1 ile 64 arası, satır başına sekiz, sırt çantası ve dolap için aynı şekilde belirler). Yalnızca yiyecek, iksirler ve şaraplar, oklar, arbalet okları ve yem girer; malzeme, zırh ya da silah girmez. Sağ tık envanterdeki gibi yedirir ya da içirir ve yaylar ile arbaletler, envanterde uyan bir şey yokken cephaneyi buradan da alır. Çubuğun kendi tuşları yoktur: bir dövüşte hızlı olması gereken şey arayüz çubuğuna aittir.\n\nÇubuk taşıma ağırlığına sayılır ve öldüğünde mezarına gider; mezarı boşalttığında her şey eski yuvasına döner. Tarifler çubuktan hiçbir şey almaz, üretmek için malzemeleri envantere koy. [[gc.outfit.wardrobe|Dolapta]] [[gc.outfit.sets|ekipman setleri]] erzaklarını bu çubukla değiştirir. Mod GC Server'ın bir parçasıdır ([[gc.kern.stufe|seviye]] 1), sunucunun ve tüm oyuncuların buna ihtiyacı vardır.\n\nYuvaların altında iki düğme vardır. **Doldur**, çubuğun yığınlarını önce açık sandıktan, sonra erişimdeki sandıklardan en yakından başlayarak tamamlar; boş yuvalar yalnızca açık sandıktan doldurulur. **Depola**, erzakları açık sandığın eşleşen yığınlarına, sonra eşyayı zaten tutan erişimdeki sandıklara, kalanı açık sandığa koyar. Erişim ve nazarlık kontrolü ValheimPlus'tan gelir (Doldur, *Craft from Chest* gibi, Depola, *Auto Stack* gibi, bkz. [[gc.stackfix|otomatik yığınlama düzeltmesi]]); ValheimPlus olmadan yalnızca açık sandık sayılır. Başkasının açık tuttuğu bir sandık dışarıda bırakılır. [[gc.schloesser.itemlock|Kilitli eşyalar]] olduğu yerde kalır, kırmızı kilitli yığınlar artık hiçbir şey almaz ve [[gc.schloesser.chestlock|kilitli sandıklara]] asla dokunulmaz.",
+    "aliases": [
+      "erzak",
+      "erzak çubuğu"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Erzak çubuğu",
+    "short": "Sunucu kuralı: erzak çubuğu erzak alır. Kapalı: yalnızca boşaltılabilir.",
+    "body": "Bu [[gc.serverrules|sunucu kuralı]] {gc_vorratsleiste_enabled} olarak ayarlı. Kapalıyken [[gc.vorratsleiste|erzak çubuğu]] artık hiçbir şey almaz ve cephane vermez; içindekiler çıkarılabilir.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Doldur sandıkta bir tane bırakır",
+    "short": "Sunucu kuralı: Doldur her sandıktan her türün en fazla biri hariç hepsini alır.",
+    "body": "Şu an {gc_vorratsleiste_keepone}. [[gc.vorratsleiste|Erzak çubuğunu]] doldururken her sandıkta, açık olanda da, her türden bir tane kalır. Böylece sandık neyin kendisine ait olduğunu hâlâ bilir ve Depola ile sıralama o türü oraya geri koyar. Kilitli eşyalar o bir tane sayılır. Ayar bir [[gc.serverrules|sunucu kuralıdır]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Görünür erzak sıraları",
+    "short": "Envanterin erzak çubuğunun kaç sırasını aynı anda gösterdiği; kalanlar kaydırma çubuğuyla.",
+    "body": "Şu an {gc_vorratsleiste_visiblerows}. Envanter, [[gc.vorratsleiste|erzak çubuğunun]] bu kadar sırasını aynı anda gösterir; diğerlerine yanındaki kaydırma çubuğuyla veya fare tekerleğiyle ulaşırsın. Açık bir sandık aksi halde ekrana sığmayacaksa daha azı gösterilir, en az bir sıra. Bu ayar yalnızca senin için geçerlidir."
+  }
+}

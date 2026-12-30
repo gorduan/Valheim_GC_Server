@@ -1,0 +1,64 @@
+{
+  "$locale": "lt",
+  "gc.outfit": {
+    "title": "Apranga",
+    "short": "Dėvėkite kitos įrangos išvaizdą: veikėjas rodo aprangą, o vertės ir atakos lieka tikrųjų dalių.",
+    "body": "Prie [[gc.outfit.wardrobe|spintos]] šarvus ir ginklus dedate į savo aprangą. Jei dėvite dalį, kurios [[gc.outfit.slots|vieta]] aprangoje užimta, jūsų veikėjas rodo aprangos dalį; vertės, atakos ir efektai lieka tikrosios dalies. Tuščia vieta rodo tikrąją dalį, vieta be dėvimos dalies nerodo nieko, o šarvus galite visiškai [[gc.outfit.hide|paslėpti]].\n\nAprangos daiktų nėra inventoriuje: jie nepridės [[valheim.stat.carryweight|svorio]], mirus lieka pas jus ir keičiami tik prie spintos. Visi kiti žaidėjai mato jūsų aprangą net be modifikacijos, nes Valheim išvaizdą perduoda kaip įprastą įrangą; modifikacija priklauso GC Server ([[gc.kern.stufe|lygis]] 1 „Labai vanilla“).",
+    "aliases": [
+      "apranga"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit.enabled"
+    ]
+  },
+  "gc.outfit.enabled": {
+    "title": "Aprangos ir spinta",
+    "short": "Serverio taisyklė aprangoms. Išjungta: visi mato tikrąją įrangą, o spintos pastatyti negalima.",
+    "body": "Ši [[gc.serverrules|serverio taisyklė]] yra {gc_outfit_enabled}. Kai ji išjungta, visi mato tikrąją įrangą, [[gc.outfit.wardrobe|spinta]] dingsta iš plaktuko, o prie esamos spintos galima tik išimti daiktus; tuomet langas vadinasi „Apranga (šiame serveryje išjungta)“. Jūsų [[gc.outfit|apranga]] lieka išsaugota ir vėl pasirodo, vos taisyklė įjungiama.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.wardrobe": {
+    "title": "Spinta",
+    "short": "Baldas, kuriuo keičiate aprangą; statomas plaktuku prie darbo stalo iš 10 puikios medienos ir 10 bronzinių vinių.",
+    "body": "Ją statote plaktuku skiltyje Baldai prie [[valheim.station.workbench|darbo stalo]]. E prie spintos atidaro jos dureles ir jūsų inventorių; ten, kur kitaip būtų skrynia, matote 18 jūsų aprangos [[gc.outfit.slots|vietų]] trijose lentelėse: šarvai, vienarankiai ginklai, dvirankiai ir tolimojo nuotolio. Vilkimas ir padėjimas veikia kaip su skrynia, Shift+spustelėjimas perkelia dalį į jos vietą arba atgal į inventorių, o ten jau buvusi dalis su ja apsikeičia. Akis šalia vietos arba dešinysis spustelėjimas ant jos [[gc.outfit.hide|paslepia ją]].\n\nPati spinta nieko nelaiko, ji neatsidaro svetimo apsauginio akmens zonoje, o nutolus daugiau nei 4 m langas užsidaro. Spintos skydelį galima vilkti už krašto ir jis ten lieka; dukart spustelėjus kraštą jis grįžta šalia inventoriaus.",
+    "aliases": [
+      "spinta"
+    ],
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.slots": {
+    "title": "Aprangos vietos",
+    "short": "18 vietų: šešios šarvų dalims nuo šalmo iki diržo, dvylika ginklų rūšims. Įrankiai netelpa.",
+    "body": "Šešios šarvų vietos priima tik savo rūšies dalis. Dvylika ginklų vietų reiškia kardą, kirvį, kuoką, peilį, ietį, kotinį ginklą (atgeirą), dvirankį kardą, dvirankį kirvį, dvirankę buožę, lanką, arbaletą ir lazdą; į jas telpa bet koks ginklas, ir jis parodomas, vos paimate tos rūšies ginklą. Taip jūsų rankoje esantis kardas gali atrodyti kaip kirvis.\n\nĮrankiai, tokie kaip kirtiklis, kultivatorius ar meškerė, vietos neturi, o deglas visada lieka tikras.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.hide": {
+    "title": "Dalių slėpimas",
+    "short": "Akis šalia vietos prie spintos paslepia tą dalį: jūsų veikėjas ten nieko nerodo.",
+    "body": "Tai veikia kiekvienai vietai: šarvų atveju jūsų veikėjas ten nieko nerodo, ginklų atveju tos rūšies ginklas rankoje ir ant nugaros nematomas. Dešinysis spustelėjimas ant vietos daro tą patį. Kai dalis paslėpta, akis perbraukta, o eilutė pilka; antras spustelėjimas dalį vėl parodo. Dėvimos dalies vertės lieka, dingsta tik jos išvaizda.",
+    "see": [
+      "gc.outfit.wardrobe"
+    ]
+  },
+  "gc.outfit.sets": {
+    "title": "Įrangos komplektai",
+    "short": "Keturi komplektai prie spintos: šarvai, greitoji juosta, atsargos ir pavadėlių juosta, keičiami spustelėjimu. Dabar {gc_outfit_sets}.",
+    "body": "Prie [[gc.outfit.wardrobe|spintos]] viršuje yra skirtukai **Dizainas** (jūsų [[gc.outfit|apranga]], tik išvaizdai) ir keturi **komplektai**. Vieną iš jų dėvite: jo skirtukas (žalias) tiesiogiai rodo, ką dabar turite, o kas ten įdedama, patenka tiesiai pas jus, šarvus ir ginklus užsidedate iškart. Kiti lieka spintoje. Pirmasis iš pradžių vadinasi „Kasdienis“, kiti – „Komplektas 2“ iki „Komplektas 4“. Kiekvienas komplektas rodo savo **įrangą** dviejose lentelėse (šarvai: galva, krūtinė, kojos, apsiaustas; rankos ir priedai: dešinė ir kairė ranka, diržas, papuošalas), žemiau – **greitąją juostą** ginklams, įrankiams ir atsargoms bei **atsargas** (maistas, gėrimai ir midus, šaudmenys; tiek vietų, kiek turi jūsų atsargų juosta, aštuonios eilėje). Greitoji juosta yra pirmoji Valheim inventoriaus eilė, atsargos – jūsų [[gc.vorratsleiste|atsargų juosta]]. Tuščios vietos rodo blyškų savo vietos paveikslėlį.\n\n**Užsidėti** keičia: kas guli jūsų greitojoje ir atsargų juostoje bei ką dėvite, keliauja į ankstesnį komplektą, pasirinktasis ateina į tas pačias vietas ir užsidedamas. Kas guli žemiau, lieka pas jus, taip pat viskas, kas savo vietoje į komplektą negali. Su [[gc.tiere.leashbar|pavadėlių juosta]] kiekvienas komplektas turi trečią lentelę su jos penkiomis vietomis, tik pavadėliams ir švilpukams; Užsidėti jas sukeičia su juosta. Pavadėlis, kuris šiuo metu laiko gyvūną, į jokį komplektą nepatenka ir lieka pas jus. Jei vietos nepakanka, nieko nenutinka. Su **Pervadinti** komplektui suteikiate vardą, pavyzdžiui, „Artimoji kova“ ar „Magas“.\n\nKomplektai priklauso jūsų veikėjui kaip apranga: kiekviena spinta juos rodo, jie nieko nesveria ir mirus lieka. Medžiagos, rūda ir trofėjai niekada nededami, antraip kiekviena spinta būtų besvoris sandėlis, prieinamas prie kiekvienos kitos spintos. Jei [[gc.serverrules|serverio taisyklė]] išjungta, komplektus galite tik ištuštinti.",
+    "aliases": [
+      "komplektas",
+      "komplektai",
+      "įrangos komplektas"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit"
+    ]
+  }
+}

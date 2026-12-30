@@ -1,0 +1,66 @@
+{
+  "$locale": "de",
+  "gc.seelenstein": {
+    "title": "Seelenstein",
+    "short": "Nimmt ein gezähmtes Tier auf und beschwört es dorthin, wohin du schaust; gehört für immer zu diesem Tier.",
+    "body": "Den Seelenstein stellst du am [[valheim.station.magetable|Galdr-Tisch]] her: aus Schwarzem Kern und Verfeinertem Eitr der [[valheim.biome.mistlands|Nebellande]] und je einem Boss-Stück der Biome davor (Hartes Geweih, Sumpfiger Schlüssel, Wünschelrute, Drachenträne, Zwiespältiger Geist). In der Hand fängt ein Linksklick ein [[valheim.tame.taming|gezähmtes]] Tier bis {gc_seelenstein_capturerange} weit ein; ab dann [[gc.seelenstein.binding|gehört der Stein für immer zu diesem Tier]].\n\nMit dem Tier im Stein beschwört ein Linksklick es dorthin, wohin du schaust, bis {gc_seelenstein_summonrange} weit. Zeigst du auf einen Gegner, erscheint es neben ihm und greift ihn gleich an, sonst folgt es dir. Ein Linksklick auf das Tier oder die rechte Maustaste (bis {gc_seelenstein_recallrange}) holt es zurück. Im Stein steht seine Zeit still: Es hungert nicht, wächst nicht und bleibt trächtig, wie es war. Mit Tier darin darf der Stein durch Portale.\n\nStirbt das Tier, [[gc.seelenstein.return|kehrt seine Seele in den Stein zurück]]. Die Mod gehört zu GC Server, Server und alle Spieler brauchen sie.",
+    "aliases": [
+      "Seelenstein",
+      "Seelensteine"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Bindung an ein Tier",
+    "short": "Ein Seelenstein nimmt nur das Tier, das er zuerst aufgenommen hat, und ein Tier gehört nur zu einem Stein.",
+    "body": "Das erste Tier, das ein leerer [[gc.seelenstein|Seelenstein]] aufnimmt, bindet ihn für immer: Danach nimmt er nur noch dieses Tier, und das Tier lässt sich mit keinem anderen Stein einfangen. Nicht einfangen lassen sich wilde Tiere, Tiere, auf denen jemand reitet, und Tiere in einem fremden Ward. Im Stein bleibt alles am Tier erhalten: Stufe, Sterne, Größe, Name, Sattel und die Werte aus Zucht und Erfahrung; eine Leine löst sich dabei.\n\nStein und Tier teilen ihr Schicksal: Wird der Stein vernichtet oder geopfert, stirbt das Tier, wo es auch ist. Schlachtest du das Tier mit dem Metzgermesser, zerfällt der Stein. Jeder andere Tod schickt [[gc.seelenstein.return|die Seele zurück in den Stein]]."
+  },
+  "gc.seelenstein.return": {
+    "title": "Rückkehr der Seele",
+    "short": "Stirbt das Tier eines Seelensteins, kehrt seine Seele zurück und ruht je nach Stufe des Steins 10, 8, 6 oder 5 Minuten.",
+    "body": "Stirbt ein beschworenes Tier, lässt es weder Beute noch Sattel fallen: Seine Seele kehrt in den [[gc.seelenstein|Seelenstein]] zurück, auch wenn er gerade in einer Kiste liegt. Dort ruht sie, in einem Stein der [[valheim.item.quality|Stufe]] 1 {gc_seelenstein_rest1}, Stufe 2 {gc_seelenstein_rest2}, Stufe 3 {gc_seelenstein_rest3} und Stufe 4 {gc_seelenstein_rest4} Weltzeit. Die Verzauberung „Ruhezeit der Seele“ kürzt das um bis zu 80 %, aber nie unter 60 Sekunden. Danach beschwört der Stein das Tier wieder mit vollem Leben, so wie es beim letzten Beschwören war; was es seitdem dazugelernt hat, ist verloren. Aufwerten lässt sich der Stein am Galdr-Tisch mit Runentisch (Stufe 2) und Unvergänglichen Kerzen (Stufe 3 und 4)."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Seelenstein",
+    "short": "Server-Regel: Seelensteine lassen sich herstellen und benutzen.",
+    "body": "Diese [[gc.serverrules|Server-Regel]] steht auf {gc_seelenstein_enabled}. Ist sie aus, lassen sich [[gc.seelenstein|Seelensteine]] weder herstellen noch benutzen; Tiere bleiben in ihren Steinen, beschworene Tiere bleiben, wo sie sind."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Ruhezeit Stufe 1",
+    "short": "Server-Regel: So lange ruht die Seele nach dem Tod in einem Stein der Stufe 1.",
+    "body": "Zurzeit {gc_seelenstein_rest1}. So lange [[gc.seelenstein.return|ruht die Seele]] eines gestorbenen Tiers in einem [[gc.seelenstein|Seelenstein]] der Stufe 1, bevor es sich wieder beschwören lässt. Die Einstellung ist eine [[gc.serverrules|Server-Regel]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Ruhezeit Stufe 2",
+    "short": "Server-Regel: Ruhezeit nach dem Tod in einem Stein der Stufe 2 (Runentisch).",
+    "body": "Zurzeit {gc_seelenstein_rest2}. So lange [[gc.seelenstein.return|ruht die Seele]] in einem [[gc.seelenstein|Seelenstein]] der Stufe 2, aufgewertet am Galdr-Tisch mit Runentisch. Die Einstellung ist eine [[gc.serverrules|Server-Regel]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Ruhezeit Stufe 3",
+    "short": "Server-Regel: Ruhezeit nach dem Tod in einem Stein der Stufe 3 (Unvergängliche Kerzen).",
+    "body": "Zurzeit {gc_seelenstein_rest3}. So lange [[gc.seelenstein.return|ruht die Seele]] in einem [[gc.seelenstein|Seelenstein]] der Stufe 3, aufgewertet am Galdr-Tisch mit Unvergänglichen Kerzen. Die Einstellung ist eine [[gc.serverrules|Server-Regel]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Reichweite Einfangen",
+    "short": "Server-Regel: So weit darf ein Tier zum Einfangen und Zurückholen per Linksklick weg sein.",
+    "body": "Zurzeit {gc_seelenstein_capturerange}. Bis zu dieser Entfernung fängt ein Linksklick mit dem [[gc.seelenstein|Seelenstein]] das Tier ein, auf das du schaust, oder holt sein Tier zurück. Die Einstellung ist eine [[gc.serverrules|Server-Regel]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Reichweite Beschwören",
+    "short": "Server-Regel: So weit beschwört der Seelenstein ein Tier dorthin, wohin du schaust.",
+    "body": "Zurzeit {gc_seelenstein_summonrange}. Bis zu dieser Entfernung erscheint das Tier aus dem [[gc.seelenstein|Seelenstein]] dort, wohin du schaust; auf einen Gegner beschworen greift es ihn gleich an. Die Einstellung ist eine [[gc.serverrules|Server-Regel]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Reichweite Rückruf",
+    "short": "Server-Regel: So weit holt die rechte Maustaste das Tier des Seelensteins zurück.",
+    "body": "Zurzeit {gc_seelenstein_recallrange}. Bis zu dieser Entfernung holt die rechte Maustaste das Tier des [[gc.seelenstein|Seelensteins]] zurück, auch ohne dass du es ansiehst. Die Einstellung ist eine [[gc.serverrules|Server-Regel]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "Ruhezeit Stufe 4",
+    "short": "Server-Regel: Ruhezeit nach dem Tod in einem Stein der Stufe 4.",
+    "body": "Zurzeit {gc_seelenstein_rest4}. So lange [[gc.seelenstein.return|ruht die Seele]] in einem [[gc.seelenstein|Seelenstein]] der Stufe 4, mit Verzauberung nie unter 60 Sekunden. Die Einstellung ist eine [[gc.serverrules|Server-Regel]]."
+  }
+}

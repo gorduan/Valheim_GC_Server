@@ -1,0 +1,41 @@
+{
+  "$locale": "ro",
+  "gc.blitzspule": {
+    "title": "Bobine de fulger",
+    "short": "Până la trei bobine lângă Obliterator abat fulgerul lui și fac ca obiectele distruse să returneze materiale de fabricare.",
+    "body": "Obliteratorul distruge cu o lovitură de fulger tot ce se află în el. Dacă construiești bobine de fulger lângă el cu ciocanul, la categoria Fabricare, la [[valheim.station.forge|forjă]], fiecare treaptă a [[gc.blitzspule.chain|lanțului de bobine]] preia o treime din daunele fulgerului, iar cu toate trei nu mai lovește nimic. În același timp, Obliteratorul [[gc.blitzspule.recycling|returnează]] o parte din materialele de fabricare, cu atât mai multe cu cât lanțul este mai lung, inclusiv produsele de sacrificiu EpicLoot.\n\nBobina I necesită o Lacrimă de dragon de la Moder ([[valheim.biome.mountain]]), bobina II o Chestia Reginei ([[valheim.biome.mistlands]]), iar bobina III Sânge de sacrificiu de la Kall Fimbulbringer ([[valheim.biome.deepnorth]]). Modul face parte din GC Server ([[gc.kern.stufe|nivel]] 4 „GC light”), iar serverul și toți jucătorii au nevoie de el.",
+    "aliases": [
+      "Bobină de fulger",
+      "Bobine de fulger"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Bobine de fulger",
+    "short": "Regulă de server: bobinele pot fi construite și funcționează. Oprit: nu mai pot fi construite, cele existente nu fac nimic.",
+    "body": "Această [[gc.serverrules|regulă de server]] este {gc_blitzspule_enabled}; ce fac bobinele este explicat la [[gc.blitzspule]]. Serverul stabilește și valorile de mai jos:\n\n- Rază: {gc_blitzspule_range}, o bobină trebuie să stea la această distanță de Obliterator\n- Returnare cu bobina I, cu I și II și cu toate trei: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} și {gc_blitzspule_rate3} din materialele de fabricare\n- EpicLoot minim și maxim: {gc_blitzspule_epicmin} și {gc_blitzspule_epicmax} din produsele de sacrificiu; aceste rânduri apar doar cu EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Lanț de bobine",
+    "short": "Funcționează doar lanțul neîntrerupt de la bobina I: I, I+II sau I+II+III; treapta lui cea mai înaltă stabilește efectul.",
+    "body": "O bobină aparține unui Obliterator când stă la cel mult {gc_blitzspule_range} de el. Bobina II poate fi construită doar unde stă deja bobina I, bobina III doar cu I și II, iar o a doua bobină de aceeași treaptă deloc. Dacă demolezi o bobină, bobinele de deasupra ei nu mai funcționează până când golul este închis din nou.\n\nFiecare treaptă a lanțului preia o treime din daunele fulgerului, iar cea mai înaltă stabilește [[gc.blitzspule.recycling|returnarea]]. Bobinele în sine nu suferă daune de fulger sau de foc.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Returnare la Obliterator",
+    "short": "Cu bobine de fulger, Obliteratorul returnează o parte din materialele de fabricare, inclusiv produse de sacrificiu EpicLoot.",
+    "body": "Primești înapoi ingredientele rețetelor, inclusiv ale îmbunătățirilor până la cea mai înaltă calitate normală, proporțional pentru teancuri: {gc_blitzspule_rate1} cu bobina I, {gc_blitzspule_rate2} cu I și II, {gc_blitzspule_rate3} cu toate trei, rotunjit în jos pentru fiecare fel pe întreaga încărcătură. Obiectele EpicLoot returnează și ele, aleatoriu între {gc_blitzspule_epicmin} și {gc_blitzspule_epicmax}, din produsele lor de sacrificiu; bobina II ridică limita inferioară până la mijloc, la fel face proporțional abilitatea [[valheim.skill.crafting|Fabricare]] a jucătorului de la pârghie, iar cu toate trei bobinele sau cu Fabricare 100 se aplică mereu maximul. Returnarea ajunge în Obliterator, ce nu încape cade în fața lui, iar jucătorul de la pârghie primește un mesaj.\n\nNu se returnează materiale de fabricare pentru rețetele care iau unul dintre mai multe ingrediente (cum este Peștele crud), pentru îmbunătățiri peste calitatea normală sau în lumi fără costuri de fabricare.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

@@ -1,11 +1,17 @@
 {
   "$locale": "de",
   "gc.tiere": {
-    "title": "Tiere: Leinen, Pfeifen, Tierpflege",
+    "title": "Tiere: Leinen, Pfeifen, Tierpflege, Futtertröge",
     "short": "GC-Mod für zahme Tiere: an der Leine führen, per Klick oder Pfeife befehligen und mit Tierpflege stärker machen.",
-    "body": "Du führst zahme Tiere an der [[gc.tiere.leash|Leine]], gibst ihnen per Klick oder [[gc.tiere.whistle|Tierpfeife]] [[gc.tiere.commands|Befehle]] und machst sie mit dem Skill [[gc.tiere.care|Tierpflege]] stärker. Gezüchtete Tiere bekommen eine [[gc.tiere.breedlevel|Zucht-Stufe]], die durch [[gc.tiere.animalxp|Tier-Erfahrung]] weiter steigt. Countdowns über Tieren und Eiern (bis 20 m) zeigen, wann ein Tier zahm wird, zur Welt kommt, auswächst oder schlüpft.\n\n- Tierleinen: {gc_tiere_leash}, Tierpflege: {gc_tiere_care}\n- Mit EpicLoot: [[gc.tiere.magic|Verzauberungen]] und [[gc.tiere.unique|einzigartige Stücke]]\n- Darauf bauen auf: [[gc.tierarten]], [[gc.walkuerentransport|Walküren-Transport]], [[gc.futterfolge|Futter-Reihenfolge]], [[gc.zuchtgrenze|Zuchtgrenze]]\n\nAlle Werte sind [[gc.serverrules|Server-Regeln]]. [[gc.kern.stufe|Stufe]] 5 „GC“; solange Leinen oder Tierpflege an sind, zählt die Mod mit 5 % je Boss zum [[gc.kern.bossscale|Boss-Fortschritt]].",
+    "body": "Du führst zahme Tiere an der [[gc.tiere.leash|Leine]], gibst ihnen per Klick oder [[gc.tiere.whistle|Tierpfeife]] [[gc.tiere.commands|Befehle]] und machst sie mit dem Skill [[gc.tiere.care|Tierpflege]] stärker. Gezüchtete Tiere bekommen eine [[gc.tiere.breedlevel|Zucht-Stufe]], die durch [[gc.tiere.animalxp|Tier-Erfahrung]] weiter steigt. Countdowns über Tieren und Eiern (bis 20 m) zeigen, wann ein Tier zahm wird, zur Welt kommt, auswächst oder schlüpft.\n\n- Tierleinen: {gc_tiere_leash}, Tierpflege: {gc_tiere_care}\n- [[gc.futtertrog|Futtertröge]] in drei Größen, aus denen hungrige Tiere fressen\n- Mit EpicLoot: [[gc.tiere.magic|Verzauberungen]] und [[gc.tiere.unique|einzigartige Stücke]]\n- Darauf bauen auf: [[gc.tierarten]], [[gc.walkuerentransport|Walküren-Transport]], [[gc.futterfolge|Futter-Reihenfolge]], [[gc.zuchtgrenze|Zuchtgrenze]]\n\nAlle Werte sind [[gc.serverrules|Server-Regeln]]. [[gc.kern.stufe|Stufe]] 5 „GC“; solange Leinen oder Tierpflege an sind, zählt die Mod mit 5 % je Boss zum [[gc.kern.bossscale|Boss-Fortschritt]].",
     "aliases": ["GC_Tiere"],
     "see": ["gc.about", "gc.modswitch"]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Portalkosten für Tiere",
+    "short": "Angeleinte Tiere durch ein Portal mitzunehmen kostet Ressourcen nach ihrer Heimat; jetzt {gc_tiere_leash_portal_cost}.",
+    "body": "Vor dem Portal erscheint ein Fenster mit den Gesamtkosten für alle Tiere an deinen [[gc.tiere.leash|Leinen]]; erst mit Ja zahlst du und gehst hindurch. Fehlt etwas, nennt das Portal es, und du bleibst stehen. Rot fixierte Items zahlen nie.\n\nJe Tier, wenn der Server nichts anderes festlegt:\n\n- Wiesen (Wildschwein, Huhn, Hirsch, Nixe): 1 Hartes Geweih\n- Schwarzwald (Bär): 1 Surtling-Kern\n- Berge (Wolf): 1 Gefrorene Drüse\n- Ebenen (Lox, Aasbär): 1 Schwarzmetall\n- Nebellande (Hase): 1 Schwarzer Kern\n- Aschlande (Asksvin): 1 Geschmolzener Kern\n- Tiefer Norden (Elch, Robbe): 1 Blutgold\n\nFrei sind Jungtiere, Dungeon-Eingänge und Tiere in einem Seelenstein.",
+    "aliases": ["Portalkosten"]
   },
   "gc.tiere.leash": {
     "title": "Tierleinen",
@@ -17,14 +23,14 @@
   "gc.tiere.care": {
     "title": "Tierpflege",
     "short": "Neuer Skill: Zahme Tiere in deiner Nähe werden stärker, Zähmen geht schneller, und Junge erben mehr. Jetzt {gc_tiere_care}.",
-    "body": "Erfahrung gibt es fürs Füttern mit hingeworfenem oder gepflücktem Futter ({gc_tiere_care_feed}, je Tier alle {gc_tiere_care_feed_cd}), fürs Streicheln ohne Leine in der Hand ({gc_tiere_care_pet}, je Tier alle {gc_tiere_care_pet_cd}), fürs Zähmen ({gc_tiere_care_tame}) und Züchten ({gc_tiere_care_breed}) und wenn ein Tier an deiner Leine etwas tötet ({gc_tiere_care_kill} je Stufe des Opfers).\n\nZahme Tiere bis {gc_tiere_care_radius} um dich bekommen mehr Leben, Schaden, Tempo und Heilung, und Zähmen geht schneller; auf Stufe 100 sind es +42 % Leben, +21 % Schaden, +10 % Tempo, 5 Leben + 0,42 % je Sekunde und dreifaches Zähmtempo. Es zählt der Spieler mit der höchsten Stufe in der Nähe, ein angeleintes Tier bekommt die seines Halters. Die Skill-Liste zeigt deine Boni, Alt+E an einem zahmen Tier dessen Boni.\n\nAußerdem öffnet die Tierpflege Plätze der [[gc.tiere.leashbar|Leinenleiste]], verkürzt [[gc.tiere.leash_cmd_cooldown|Befehlspause]] und [[gc.tiere.care_delay|Zögern]] und hebt die [[gc.tiere.breedlevel|Zucht-Stufe]] der Jungen. Aus: keine Erfahrung, keine Boni und keine Zucht-Stufen.",
+    "body": "Erfahrung gibt es fürs Füttern mit hingeworfenem oder gepflücktem Futter ({gc_tiere_care_feed}, je Tier alle {gc_tiere_care_feed_cd}), fürs Streicheln ohne Leine in der Hand ({gc_tiere_care_pet}, je Tier alle {gc_tiere_care_pet_cd}), fürs Zähmen ({gc_tiere_care_tame}) und Züchten ({gc_tiere_care_breed}) und wenn ein Tier an deiner Leine etwas tötet ({gc_tiere_care_kill} je Stufe des Opfers).\n\nZahme Tiere im Umkreis von {gc_tiere_care_radius} bekommen mehr Leben, Schaden, Tempo und Heilung, und Zähmen geht schneller. Ab Stufe 75 sind es +20 % Leben, +10 % Schaden, +5 % Tempo, 5 Leben + 0,4 % je Sekunde und dreifaches Zähmtempo. Es zählt der Spieler mit der höchsten Tierpflege; ein angeleintes Tier bekommt die seines Halters. Die Skill-Liste zeigt deine Boni, Alt+E an einem zahmen Tier dessen Boni.\n\n- **Heilung** wirkt nur außerhalb des Kampfs: wenn das Tier kein Ziel hat und 10 Sekunden lang weder getroffen wurde noch selbst traf.\n- **Gegen Bosse** zählen alle Boni eines Tiers nur halb, beim Schaden und bei der Verteidigung: Stufen, Leine, Verzauberungen, Seelenstein und die Sterne über zwei.\n\nAußerdem öffnet die Tierpflege Plätze der [[gc.tiere.leashbar|Leinenleiste]] und hebt die [[gc.tiere.breedlevel|Zucht-Stufe]] der Jungen. Aus: keine Erfahrung, keine Boni und keine Zucht-Stufen.",
     "aliases": ["Tierpflege"],
     "see": ["gc.tiere.animalxp", "valheim.skill.overview", "valheim.tame.taming"]
   },
   "gc.tiere.length": {
     "title": "Leinenlänge",
     "short": "Jede Leine hat eine Mindest- und eine Höchstlänge; darüber dehnt sie sich, verschleißt und zieht das Tier am Ende mit.",
-    "body": "Läufst du, hält das Tier die Mindestlänge; stehst du, streift es frei bis 90 % der Höchstlänge um dich herum. Bis zur Höchstlänge kostet nichts [[valheim.item.durability|Haltbarkeit]], auch Kämpfen nicht. Bis 15 % darüber (die Zuggrenze) dehnt sich die Leine und verliert je {gc_tiere_leash_interval} so viel Haltbarkeit, wie das Tier [[gc.tiere.leashload|Leinenlast]] hat. Dahinter ziehst du das Tier mit, bist dabei aber nur halb so schnell; kann die Leine es nicht nachziehen, etwa über eine tiefe Kante, rutscht sie {gc_tiere_leash_slip} hinter der Zuggrenze aus der Hand.\n\n- Mindest- und Höchstlänge reichen von 2 und 5 m (Hirschfell) bis 10 und 27,25 m (Elchhaut, [[valheim.item.quality|Qualität]] 4); der Tooltip zeigt sie als Länge.\n- Umschalt + Mausrad kürzt die Leine in der Hand bis auf 1 m, alle Bereiche schrumpfen mit. Gekürzt verschleißt sie beim Zerren stärker und gibt bei Befehlen bis zur normalen Länge nach.\n- Reißt die Leine, ist das Tier entwischt: Es gehorcht niemandem, bis du es mit einer anderen oder reparierten Leine wieder einfängst.",
+    "body": "Läufst du, hält das Tier die Mindestlänge; stehst du, streift es frei bis 90 % der Höchstlänge um dich herum. Bis zur Höchstlänge kostet nichts [[valheim.item.durability|Haltbarkeit]], auch Kämpfen nicht. Bis 15 % darüber (die Zuggrenze) dehnt sich die Leine und verliert je {gc_tiere_leash_interval} so viel Haltbarkeit, wie das Tier [[gc.tiere.leashload|Leinenlast]] hat. Dahinter ziehst du das Tier mit, bist dabei aber nur halb so schnell; kann die Leine es nicht nachziehen, etwa über eine tiefe Kante, rutscht sie {gc_tiere_leash_slip} hinter der Zuggrenze aus der Hand.\n\n- Mindest- und Höchstlänge reichen von 2 und 5 m (Hirschfell) bis 10 und 54,5 m (Elchhaut, [[valheim.item.quality|Qualität]] 4); der Tooltip zeigt sie als Länge.\n- Umschalt + Mausrad kürzt die Leine in der Hand bis auf 1 m, alle Bereiche schrumpfen mit. Gekürzt verschleißt sie beim Zerren stärker und gibt bei Befehlen bis zur normalen Länge nach.\n- Reißt die Leine, ist das Tier entwischt: Es gehorcht niemandem, bis du es mit einer anderen oder reparierten Leine wieder einfängst.",
     "aliases": ["Leinenlänge", "Mindestlänge", "Höchstlänge", "Zuggrenze"],
     "see": ["gc.tiere.care_delay"]
   },
@@ -43,7 +49,7 @@
   "gc.tiere.commands": {
     "title": "Befehle an der Leine",
     "short": "Mit der Leine in der Hand schickt Linksklick das Tier an einen Ort, Rechtsklick lässt es einen Gegner angreifen.",
-    "body": "Befehle nimmt ein Tier erst ab Stufe {gc_tiere_leash_cmd_level} an ([[gc.tiere.leash_cmd_level|Mindeststufe]]); nach jedem Befehl folgt eine [[gc.tiere.leash_cmd_cooldown|Befehlspause]] von bis zu {gc_tiere_leash_cmd_cooldown}. Hältst du seine Leine, zeigt der Hinweis am Tier, ob es bereit ist.\n\n- Linksklick: Das Tier geht an die angezielte Stelle, höchstens so weit, wie die Leine es frei laufen lässt, und wartet dort. Unterwegs lässt es sich nicht ablenken.\n- Rechtsklick: Das Tier greift das anvisierte Ziel an, wenn das Ziel ein Gegner ist (keine Spieler, keine zahmen Tiere), höchstens {gc_tiere_leash_chase} vom Tier entfernt und in Reichweite der Leine. Es kämpft, bis der Gegner tot oder weiter weg ist.\n\nMit einer [[gc.tiere.whistle|Tierpfeife]] gelten die Befehle für alle Tiere an deinen Leinen. Jungtiere greifen nur an, wenn [[gc.tierarten.species_young_fight|Jungtiere kämpfen]] an ist (GC_Tierarten).",
+    "body": "Befehle nimmt ein Tier erst ab Stufe {gc_tiere_leash_cmd_level} an ([[gc.tiere.leash_cmd_level|Mindeststufe]]); nach jedem Befehl folgt eine [[gc.tiere.leash_cmd_cooldown|Befehlspause]] von bis zu {gc_tiere_leash_cmd_cooldown}. Hältst du seine Leine, zeigt der Hinweis am Tier, ob es bereit ist.\n\n- Linksklick: Das Tier geht an die angezielte Stelle, höchstens so weit, wie die Leine es frei laufen lässt, und wartet dort. Unterwegs lässt es sich nicht ablenken.\n- Rechtsklick: Das Tier greift das anvisierte Ziel an, wenn das Ziel ein Gegner ist (keine Spieler, keine zahmen Tiere), höchstens {gc_tiere_leash_chase} vom Tier entfernt und in Reichweite der Leine. Es kämpft, bis der Gegner tot oder weiter weg ist.\n\nMit einer [[gc.tiere.whistle|Tierpfeife]] gelten die Befehle für alle deine Tiere in der Nähe. Jungtiere greifen nur an, wenn [[gc.tierarten.species_young_fight|Jungtiere kämpfen]] an ist (GC_Tierarten).",
     "see": ["gc.tiere.obedience"]
   },
   "gc.tiere.post": {
@@ -55,13 +61,13 @@
   "gc.tiere.leashbar": {
     "title": "Leinenleiste",
     "short": "Fünf eigene Plätze rechts neben der Schnellleiste für Leinen und Pfeifen; Alt+1 bis Alt+5 nimmt sie in die Hand.",
-    "body": "Die Plätze öffnen sich mit der [[gc.tiere.care|Tierpflege]] ab Stufe 1, 25, 50, 75 und 90; ist die Tierpflege aus, sind alle offen. Leinen und Pfeifen passen in jeden Platz, wirken aber nur in offenen: Dort hält eine Leine ihr Tier, und Alt+Zahl nimmt Leine oder Pfeife in die Hand. Mit der einen Leine der Schnellleiste führst du so bis zu sechs Tiere.\n\n- Eine Leine mit Tier lässt sich nicht in einen gesperrten Platz legen. Sinkt deine Tierpflege, bleibt die Leine liegen, ihr Tier ist aber frei.\n- Leinen vom Pfosten kommen nur in offene Plätze.\n- Beim Tod kommt die Leiste mit ins Grab. Beim Einsammeln kehrt jedes Stück in seinen alten Platz zurück; was dort inzwischen liegt, wandert ins Inventar.\n\nIm Inventar ziehst du Leinen hinein und heraus; an der Werkbank werden sie mit repariert. Im Inventar lässt sich die Leiste am Rand ziehen, auch die Anzeige im Spiel wandert mit; ein Doppelklick auf den Rand legt sie zurück.",
+    "body": "Die Plätze öffnen sich mit der [[gc.tiere.care|Tierpflege]] ab Stufe 1, 20, 40, 60 und 75; ist die Tierpflege aus, sind alle offen. Leinen und Pfeifen passen in jeden Platz, wirken aber nur in offenen: Dort hält eine Leine ihr Tier, und Alt+Zahl nimmt Leine oder Pfeife in die Hand. Mit der einen Leine der Schnellleiste führst du so bis zu sechs Tiere.\n\n- Eine Leine mit Tier lässt sich nicht in einen gesperrten Platz legen. Sinkt deine Tierpflege, bleibt die Leine liegen, ihr Tier ist aber frei.\n- Leinen vom Pfosten kommen nur in offene Plätze.\n- Beim Tod kommt die Leiste mit ins Grab. Beim Einsammeln kehrt jedes Stück in seinen alten Platz zurück; was dort inzwischen liegt, wandert ins Inventar.\n\nIm Inventar ziehst du Leinen hinein und heraus; an der Werkbank werden sie mit repariert. Im Inventar lässt sich die Leiste am Rand ziehen, auch die Anzeige im Spiel wandert mit; ein Doppelklick auf den Rand legt sie zurück.",
     "aliases": ["Leinenleiste", "Leinenplatz"]
   },
   "gc.tiere.whistle": {
     "title": "Tierpfeife",
-    "short": "Mit der Pfeife in der Hand gelten Links- und Rechtsklick für alle Tiere an deinen Leinen auf einmal.",
-    "body": "Es gibt vier Pfeifen: Edelholz an der [[valheim.station.workbench|Werkbank]], Eisen, die [[gc.walkuerentransport.whistle|Walkürenpfeife]] (nur mit dem Walküren-Transport) und Flammenkern an der [[valheim.station.forge|Schmiede]]. Linksklick schickt alle Tiere an deinen Leinen zum Ziel, im Kreis darum verteilt; Rechtsklick lässt alle angreifen. Je Tier gelten die Regeln der [[gc.tiere.commands|Befehle]], angebundene und gerittene Tiere hören nicht darauf.\n\n- Die [[gc.tiere.leash_cmd_cooldown|Befehlspause]] wird kürzer: Edelholz −6 %, Eisen −21 %, Walkürenpfeife −35 %, Flammenkern −50 %.\n- Jedes Tier, das gehorcht, ist 5 s lang schneller (+3 % bis +25 %), seine Leine nimmt so lange keinen Schaden, und [[gc.tiere.magic|Verzauberungen]] der Pfeife wirken mit.\n- Nach jedem Pfiff ist die Pfeife 5 s gesperrt.\n\nPfeifen wirken aus der Schnellleiste und aus offenen Plätzen der [[gc.tiere.leashbar|Leinenleiste]]. Tierpfeifen: {gc_tiere_leash_whistles}; sie brauchen die Tierleinen.",
+    "short": "Mit der Pfeife in der Hand gelten Links- und Rechtsklick für alle deine Tiere in der Nähe auf einmal.",
+    "body": "Es gibt vier Pfeifen: Edelholz an der [[valheim.station.workbench|Werkbank]], Eisen, die [[gc.walkuerentransport.whistle|Walkürenpfeife]] (nur mit dem Walküren-Transport) und Flammenkern an der [[valheim.station.forge|Schmiede]]. Auf den Pfiff hören die Tiere an deinen Leinen und alle [[gc.tiere.owner|eigenen Tiere]] in Reichweite: Edelholz 20 m, Eisen 30 m, Walkürenpfeife 40 m, Flammenkern 50 m. Linksklick schickt sie zum Ziel, im Kreis darum verteilt; Tiere ohne Leine bleiben dort. Rechtsklick lässt alle angreifen; danach machen sie weiter wie vorher. Je Tier gelten die Regeln der [[gc.tiere.commands|Befehle]], angebundene und gerittene Tiere hören nicht darauf.\n\n- Die [[gc.tiere.leash_cmd_cooldown|Befehlspause]] wird kürzer: Edelholz −5 %, Eisen −20 %, Walkürenpfeife −35 %, Flammenkern −50 %.\n- Jedes Tier, das gehorcht, ist 5 s lang schneller (+3 % bis +25 %), und seine Leine nimmt so lange keinen Schaden. [[gc.tiere.magic|Verzauberungen]] der Pfeife wirken nur auf angeleinte Tiere.\n- Nach jedem Pfiff ist die Pfeife 5 s gesperrt.\n\nPfeifen wirken aus der Schnellleiste und aus offenen Plätzen der [[gc.tiere.leashbar|Leinenleiste]]. Tierpfeifen: {gc_tiere_leash_whistles}; sie brauchen die Tierleinen.",
     "aliases": ["Tierpfeife", "Tierpfeifen", "Pfeife", "Pfeifen", "Pfiff"]
   },
   "gc.tiere.young": {
@@ -73,7 +79,7 @@
   "gc.tiere.breedlevel": {
     "title": "Zucht-Stufe",
     "short": "Die Stufe eines zahmen Tiers (Lvl hinter dem Namen) aus Zucht und Kampf-Erfahrung; sie macht das Tier dauerhaft stärker.",
-    "body": "Ein Junges bekommt zufällig zwischen ¾ des Durchschnitts seiner Eltern und der Stufe des höheren Elternteils, dazu 0 bis ¼ der [[gc.tiere.care|Tierpflege]] seines Züchters. Züchter ist, wessen Futter die Mutter zuletzt gefressen hat, hingeworfen oder gepflückt; er muss bei der Geburt nicht da sein. Bei Eiern steht die Stufe schon im Ei, Eier verschiedener Stufe stapeln sich nicht.\n\n- Ein Tier mit Stufe hat dauerhaft mehr Leben, Schaden, Tempo und Heilung, auch ohne Spieler in der Nähe. Halbe Tier-Stufe und Tierpflege des Pflegers zählen zusammen höchstens 150 (mit GC_Tierarten einstellbar).\n- Weiter steigt die Stufe durch [[gc.tiere.animalxp|Tier-Erfahrung]], bis zur Höchststufe 150 oder mit [[gc.tierarten.maxlevel|GC_Tierarten]] der ihrer Art.\n- Als Partner zählt das nächste zahme Tier der Art, mit [[gc.futterfolge.partner|GC_Futterfolge]] der beste satte Partner.\n- Zum Testen setzt `gc_tierstufe` (Konsole, mit devcommands) die Stufe des Tiers unter dem Fadenkreuz.",
+    "body": "Ein Junges bekommt zufällig zwischen ¾ des Durchschnitts seiner Eltern und der Stufe des höheren Elternteils, dazu bis zu 25 Stufen durch die [[gc.tiere.care|Tierpflege]] seines Züchters (volle 25 ab Tierpflege 75). Züchter ist, wessen Futter die Mutter zuletzt gefressen hat, hingeworfen oder gepflückt; er muss bei der Geburt nicht da sein. Bei Eiern steht die Stufe schon im Ei, Eier verschiedener Stufe stapeln sich nicht.\n\n- Je 10 Stufen hat ein Tier dauerhaft +4 % Leben, +2 % Schaden, +1 % Tempo und etwas mehr Heilung, auch ohne Spieler in der Nähe.\n- Weiter steigt die Stufe durch [[gc.tiere.animalxp|Tier-Erfahrung]], bis zur Höchststufe 150 oder mit [[gc.tierarten.maxlevel|GC_Tierarten]] der ihrer Art.\n- Als Partner zählt das nächste zahme Tier der Art, mit [[gc.futterfolge.partner|GC_Futterfolge]] der beste satte Partner.\n- Zum Testen setzt `gc_tierstufe` (Konsole, mit devcommands) die Stufe des Tiers unter dem Fadenkreuz.",
     "aliases": ["Zucht-Stufe", "Tier-Stufe"],
     "see": ["valheim.tame.breeding"]
   },
@@ -93,7 +99,7 @@
   "gc.tiere.magic": {
     "title": "Verzauberte Leinen, Pfeifen und Sättel",
     "short": "Mit EpicLoot lassen sich Leinen, Tierpfeifen und Sättel verzaubern; sie würfeln eigene Tier-Effekte statt Waffen-Effekten.",
-    "body": "Alle EpicLoot-Wege gelten: Verzaubern, Aufwerten, Entzaubern, Opfern, Runen und Sockel. Als Beute fällt mit 1 % je Kreatur eine Leine des Bioms, in Grasland und Düsterwald höchstens episch.\n\n- Leinen: Effekte für die Leine (Reichweite, Haltbarkeit, [[gc.tiere.leashload|Leinenlast]] …), für das Tier (Schaden, Leben, Tempo, Bisse mit Elementen, [[gc.tiere.obedience|Gehorsam]], [[gc.tiere.revive|Wiederkehr]] …) und für dich. Sie wirken, solange die Leine wirkt und ein Tier daran hängt; am Knoten nur Unzerstörbar und Haltbarkeit.\n- [[gc.tiere.whistle|Pfeifen]]: nur Kampf-Effekte fürs Tier, beim Pfiff 5 s lang für jedes Tier, das gehorcht.\n- [[gc.tiere.saddle|Sättel]]: wirken nur beim Reiten.\n\nSeltene Effekte tragen eine feste eigene Sternstaffel: ★ Feuer-, Frost-, Gift- und Geisterbiss, Donnerschlag, Lebensraub, Trugschleier, Abschreckung, Fenrirs Wut und Goldborsten; ★★ Standfest; ★★★ Wiederkehr und Unzerstörbar. Ohne EpicLoot bleiben Verzauberungen gespeichert, wirken aber nicht.",
+    "body": "Alle EpicLoot-Wege gelten: Verzaubern, Aufwerten, Entzaubern, Opfern, Runen und Sockel. Als Beute fällt mit 1 % je Kreatur eine Leine des Bioms, in Grasland und Düsterwald höchstens episch.\n\n- Leinen: Effekte für die Leine (Reichweite, Haltbarkeit, [[gc.tiere.leashload|Leinenlast]] …), für das Tier (Schaden, Leben, Tempo, Bisse mit Elementen, [[gc.tiere.obedience|Gehorsam]], [[gc.tiere.revive|Wiederkehr]] …) und für dich. Sie wirken, solange die Leine wirkt und ein Tier daran hängt; am Knoten nur Unzerstörbar und Haltbarkeit.\n- [[gc.tiere.whistle|Pfeifen]]: nur Kampf-Effekte fürs Tier, beim Pfiff 5 s lang für jedes Tier, das gehorcht.\n- [[gc.tiere.saddle|Sättel]]: wirken nur beim Reiten.\n- Schaden und Angriffstempo aus Stufe, Leine, Verzauberungen und Seelenstein werden zusammengezählt. Heilung ruht im Kampf, nur Lebensraub wirkt weiter. Elementarschutz wirkt höchstens mit 75 %.\n\nSeltene Effekte tragen eine feste eigene Sternstaffel: ★ Feuer-, Frost-, Gift- und Geisterbiss, Donnerschlag, Lebensraub, Trugschleier, Abschreckung, Fenrirs Wut und Goldborsten; ★★ Standfest; ★★★ Wiederkehr und Unzerstörbar. Ohne EpicLoot bleiben Verzauberungen gespeichert, wirken aber nicht.",
     "see": ["gc.tiere.unique", "gc.tiere.leash_loki"]
   },
   "gc.tiere.unique": {
@@ -130,30 +136,79 @@
   "gc.tiere.leash_cmd_cooldown": {
     "title": "Befehlspause",
     "short": "Nach einem Befehl wartet ein Tier bis zu {gc_tiere_leash_cmd_cooldown}, bevor es den nächsten annimmt.",
-    "body": "Die Pause steht im Tier: Sie gilt auch nach neuem Anleinen und für andere Spieler. Sie wird kürzer um den Durchschnitt aus Tier-Stufe und deiner halben [[gc.tiere.care|Tierpflege]] in Prozent; Tier-Stufe 20 und Tierpflege 20 ergeben 15 % kürzer, ab 100 % gibt es keine Pause. Eine [[gc.tiere.whistle|Tierpfeife]] kürzt sie zusätzlich, von −6 % (Edelholz) bis −50 % (Flammenkern).",
+    "body": "Die Pause steht im Tier: Sie gilt auch nach neuem Anleinen und für andere Spieler. Je 2 Stufen des Tiers ist sie 1 % kürzer, ab Stufe 200 gibt es keine Pause. Eine [[gc.tiere.whistle|Tierpfeife]] kürzt sie zusätzlich, von −5 % (Edelholz) bis −50 % (Flammenkern).",
     "aliases": ["Befehlspause"]
   },
   "gc.tiere.leash_durability": {
     "title": "Haltbarkeit der Leinen",
     "short": "Grund-Haltbarkeit der Leinen: Die Hirschfell-Leine hat {gc_tiere_leash_durability}, jede bessere ein Vielfaches davon.",
-    "body": "Trollleder ×2, Wolfspelz ×3, Lox-Pelz ×4, Schuppenhaut ×5, Asksvin-Haut ×6⅓, Elchhaut ×8. Jede Stufe [[valheim.item.quality|Qualität]] bringt die Hälfte der Grund-Haltbarkeit dazu, Qualität 4 hat also das 2,5-Fache. Haltbarkeit verliert nur eine überdehnte Leine ([[gc.tiere.length|Leinenlänge]]) oder ein Knoten, der direkt getroffen wird; Leinen repariert die [[valheim.station.workbench|Werkbank]], Knoten der Hammer."
+    "body": "Trollleder ×2, Wolfspelz ×3, Lox-Pelz ×4, Schuppenhaut ×5, Asksvin-Haut ×6, Elchhaut ×8. Jede Stufe [[valheim.item.quality|Qualität]] bringt die Hälfte der Grund-Haltbarkeit dazu, Qualität 4 hat also das 2,5-Fache. Haltbarkeit verliert nur eine überdehnte Leine ([[gc.tiere.length|Leinenlänge]]) oder ein Knoten, der direkt getroffen wird; Leinen repariert die [[valheim.station.workbench|Werkbank]], Knoten der Hammer."
   },
   "gc.tiere.care_delay": {
     "title": "Zögern beim Losgehen",
-    "short": "Läufst du los, zögert ein Tier an der Leine kurz, bevor es folgt: bis zu {gc_tiere_care_delay}, je nach Mischstufe.",
-    "body": "Die Bedenkzeit wird jedes Mal neu gewürfelt; so lange streift das Tier weiter herum, und die Leine zieht wie immer. Sie wird kürzer mit der Mischstufe = (Tier-Stufe + 2 × halbe [[gc.tiere.care|Tierpflege]] des Halters) ÷ 3; ab Mischstufe {gc_tiere_care_delay_level} folgt das Tier sofort. Eine neue Bedenkzeit gibt es erst, wenn du kurz gestanden hast. Ohne Tierpflege zögert kein Tier.",
-    "aliases": ["Mischstufe"]
+    "short": "Läufst du los, zögert ein Tier an der Leine kurz, bevor es folgt: bis zu {gc_tiere_care_delay}, je nach seiner Stufe.",
+    "body": "Die Bedenkzeit wird jedes Mal neu gewürfelt; so lange streift das Tier weiter herum, und die Leine zieht wie immer. Je höher die [[gc.tiere.breedlevel|Stufe]] des Tiers, desto kürzer zögert es; ab Stufe {gc_tiere_care_delay_level} folgt es sofort. Eine neue Bedenkzeit gibt es erst, wenn du kurz gestanden hast. Ohne Tierpflege zögert kein Tier."
   },
   "gc.tiere.ride": {
     "title": "Kampf beim Reiten",
     "short": "Linksklick, Rechtsklick und mittlere Maustaste lassen dein Reittier angreifen, A/D dreht es auf der Stelle. Jetzt {gc_tiere_ride}.",
     "body": "Auf Lox, Asksvin, Bär und [[gc.tierarten.unbjorn|Aasbär]]: **Linksklick** ist ein leichter Angriff, **Rechtsklick** ein schwerer, die **mittlere Maustaste** ein dritter, auf den Gegner, den du anschaust, sonst in deine Blickrichtung. Bär und Aasbär beißen, springen mit Aufschlag und schlagen mit den Pranken, der Lox beißt und stampft (einen dritten Angriff hat er nicht), der Asksvin beißt, springt an und stößt mit dem Kopf. Jeder Angriff hat die Abklingzeit des Tiers und kostet Ausdauer des Reittiers: leicht {gc_tiere_ride_stamina}, schwer {gc_tiere_ride_stamina_heavy} von 240. Der Sattel Hildisvíni (Kriegsreittier) greift ohne Ausdauer an und ist doppelt so schnell wieder bereit.\n\n**A/D** dreht das Reittier im Stand auf der Stelle und lenkt es in der Fahrt; W, S und Rennen bleiben wie in Valheim; absteigen nur mit E, Maustasten, Sprung und Ausweichen werfen dich nicht mehr ab. Bär und Aasbär sind geritten {gc_tiere_ride_bear_speed} % schneller und wenden {gc_tiere_ride_bear_turn}-mal so schnell; der Lox bleibt schwerfällig.\n\nAus: wie in Valheim, Linksklick, mittlere Maustaste, Sprung und Ausweichen steigen ab und die rechte Maustaste wendet das Tier.",
-    "aliases": [
-      "Kampf beim Reiten",
-      "Reitkampf"
-    ],
-    "see": [
-      "gc.tiere.saddle"
-    ]
+    "aliases": ["Kampf beim Reiten", "Reitkampf"],
+    "see": ["gc.tiere.saddle"]
+  },
+  "gc.futtertrog": {
+    "title": "Futtertröge",
+    "short": "Teil von GC_Tiere: Futtertröge in drei Größen für Tierfutter, aus denen hungrige Tiere fressen und die sich aus Kisten nachfüllen.",
+    "body": "Ein [[gc.futtertrog.trough|Futtertrog]] ist eine Kiste nur für Tierfutter. Hungrige Tiere in der Nähe fressen daraus, als läge das Futter am Boden, zahme wie wilde, die gerade gezähmt werden ([[valheim.tame.taming|Zähmen]]). Futter am Boden geht vor. Ein Trog füllt sich aus [[gc.futtertrog.refill|Kisten in der Nähe]] mit demselben Futter nach.\n\nMit [[gc.tiere|GC_Tiere]] bekommt, wer das Futter hineinlegte, die Erfahrung fürs Füttern ([[gc.tiere.care|Tierpflege]]); mit [[gc.futterfolge|GC_Futterfolge]] gilt dessen Reihenfolge auch am Trog; mit [[gc.tierarten|GC_Tierarten]] fressen auch Bär, Nixe, Hirsch, Hase und Robbe daraus.\n\nAlle Werte sind [[gc.serverrules|Server-Regeln]]. Die Futtertröge gehören zu [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|Stufe]] 5 „GC“) und lassen sich dort einzeln abschalten; Server und alle Spieler brauchen die Mod.",
+    "aliases": ["GC_Futtertrog"],
+    "see": ["gc.tiere", "gc.futtertrog.trough", "gc.futtertrog.enabled"]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Futtertrog",
+    "short": "Kiste nur für Tierfutter, aus der hungrige Tiere fressen: klein und mittel je 2, groß 4 Plätze.",
+    "body": "Du baust ihn mit dem Hammer unter Möbel an der [[valheim.station.workbench|Werkbank]]. E öffnet ihn wie eine Kiste. Hinein passt nur, was irgendein Tier frisst: Fleisch, Fisch, Beeren, Pilze, Gemüse, Samen, Honig und so weiter; alles andere weist er ab, auch beim Stapel ablegen und beim Auto-Stapeln von ValheimPlus.\n\n**Größen:** Kleine Tiere kommen nur an den kleinen Trog, mittelgroße auch an den mittleren, große an alle ([[gc.futtertrog.sizematch]]).\n- klein, eine Holzraufe über einem Trog: für alle Tiere; 10 Holz, 2 Plätze\n- mittel, ein halbes Fass mit Kupferreifen auf Keilen: für mittelgroße und große Tiere; 10 Edelholz, 3 Kupfer, 2 Plätze\n- groß, zwei halbe Fässer mit Eisenreifen auf Holzböcken: nur für große Tiere; 10 Edelholz, 4 Bronzenägel, 4 Plätze\n\n**Fressen:** Ein hungriges Tier, das am Boden kein Futter findet, sucht den nächsten Trog in seinem Umkreis ([[gc.futtertrog.search]]), der etwas enthält, das es frisst, und zu dem ein Weg führt. Es läuft hin, frisst ein Stück und ist satt wie nach Futter vom Boden: Zähmen, Paarung und [[valheim.tame.breeding|Zucht]] laufen wie gewohnt. Fixierte Items ([[gc.schloesser.itemlock|Schlösser]]) frisst es nicht, und solange jemand den Trog offen hat, wartet es. Tiere an einer [[gc.tiere.leash|Leine]] oder am [[gc.tiere.post|Pfosten]] gehen nur zu Trögen, die sie dort erreichen.\n\n**Mehrspieler:** Das Stück nimmt immer das Spiel, dem der Trog gerade gehört, und erst danach frisst das Tier; so verdoppelt sich nichts und nichts geht verloren.",
+    "aliases": ["Futtertrog", "Futtertröge", "Kleiner Futtertrog", "Mittlerer Futtertrog", "Großer Futtertrog"],
+    "see": ["gc.futtertrog.sizematch", "gc.futtertrog.refill", "gc.futtertrog"]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Futtertröge",
+    "short": "Server-Regel für die Futtertröge, jetzt {gc_futtertrog_enabled}. Aus: nicht mehr baubar, vorhandene Tröge sind gewöhnliche Kisten.",
+    "body": "Ist diese [[gc.serverrules|Server-Regel]] aus, verschwinden alle [[gc.futtertrog.trough|Futtertröge]] aus dem Hammer. Was schon steht, bleibt stehen und behält seinen Inhalt, ist aber eine gewöhnliche Kiste: Tiere fressen nicht daraus, nichts wird nachgefüllt, und es passt alles hinein.",
+    "see": ["gc.futtertrog"]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "Tiergröße passt zum Trog",
+    "short": "Server-Regel, jetzt {gc_futtertrog_sizematch}: Ein Tier frisst am Futtertrog seiner Größe und an allen kleineren.",
+    "body": "Ist diese [[gc.serverrules|Server-Regel]] an, kommt nicht jedes Tier an jeden [[gc.futtertrog.trough|Futtertrog]]: Es frisst am Trog seiner Größe und an allen kleineren.\\n- **kleine Tiere** nur am kleinen Trog: Huhn, Hase, Nixe und alle Jungtiere, bis sie ausgewachsen sind (Küken, Ferkel, Welpen, Lox-Kalb, Bärenjunges)\\n- **mittelgroße Tiere** am kleinen und mittleren: Eber, Wolf, Hirsch, Robbe\\n- **große Tiere** an allen drei: Lox, Asksvin, Bär, Aasbär\\n\\nTiere anderer Mods ordnet die Mod nach ihrer Körpergröße ein. Ist die Regel aus, frisst jedes Tier an jedem Trog.",
+    "see": ["gc.futtertrog.trough", "gc.futtertrog"]
+  },
+  "gc.futtertrog.search": {
+    "title": "Sichtweite der Tiere",
+    "short": "So weit sieht ein hungriges Tier einen Futtertrog: {gc_futtertrog_search} Valheims Umkreis für Futter.",
+    "body": "Jedes Tier sucht in Valheim Futter in seinem eigenen Umkreis, alle 10 Sekunden, solange es hungrig ist. Bei 1 sieht es einen [[gc.futtertrog.trough|Futtertrog]] so weit wie Futter am Boden; mehr lässt es Tröge weiter entfernt finden. Mit der [[gc.futterfolge.enabled|Futter-Reihenfolge]] kommt deren Reichweite für zahme Tiere dazu, und ihre Reihenfolge gilt auch am Trog: Ranghöhere Tiere derselben Sorte, die den Trog erreichen, bekommen zuerst je ein Stück. Hirsch, Hase und Robbe mit [[gc.tierarten|GC_Tierarten]] suchen in 10 m mal diesem Wert. Ein Weg muss immer hinführen. Die Einstellung ist eine [[gc.serverrules|Server-Regel]].",
+    "see": ["gc.futtertrog.trough"]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Aus Kisten nachfüllen",
+    "short": "Tröge füllen sich alle 10 Sekunden aus Kisten in {gc_futtertrog_refillrange} mit demselben Futter nach. Jetzt {gc_futtertrog_refill}.",
+    "body": "Jeder Platz eines [[gc.futtertrog.trough|Futtertrogs]] merkt sich sein Futter. Fressen Tiere ihn leer, füllt er sich mit genau diesem Futter wieder auf, bis der Stapel voll ist, aus Kisten im Umkreis ([[gc.futtertrog.refillrange]]), die nächste zuerst. Nimmst du selbst alles von einem Platz heraus, vergisst er sein Futter; legst du etwas anderes hinein, merkt er sich das.\n\nUnberührt bleiben fixierte Items ([[gc.schloesser.itemlock|Schlösser]]), Kisten mit [[gc.schloesser.chestlock|Automatik-Schloss]], Kisten, die jemand offen hat, andere Tröge, Karren und Schiffe, private Kisten anderer und Kisten in Schutzbereichen, in denen der Erbauer des Trogs nichts darf. Gefüttert wird mit dem Futter dessen, der diese Sorte zuletzt hineinlegte, sonst des Erbauers ([[gc.tiere.care|Tierpflege]]). Die Einstellung ist eine [[gc.serverrules|Server-Regel]].",
+    "see": ["gc.futtertrog.keepone"]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Umkreis der Kisten",
+    "short": "Aus Kisten bis {gc_futtertrog_refillrange} um den Futtertrog wird nachgefüllt.",
+    "body": "Die [[gc.serverrules|Server-Regel]] gilt für das [[gc.futtertrog.refill|Nachfüllen]] jedes Futtertrogs, gemessen von seiner Mitte zur Kiste, von 2 bis 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Eins bleibt in der Kiste",
+    "short": "Nachfüllen lässt von jeder Sorte ein Stück in jeder Kiste. Jetzt {gc_futtertrog_keepone}.",
+    "body": "So weiß die Kiste weiter, was in sie gehört, und Stapel ablegen und Sortieren legen die Sorte wieder dorthin, wie bei [[gc.kisten.keepone|Ein Stück bleibt in der Kiste]] von GC_Kisten. Ein fixiertes Stück der Sorte zählt als dieses eine. Die Einstellung ist eine [[gc.serverrules|Server-Regel]] für das [[gc.futtertrog.refill|Nachfüllen]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Tierbesitzer",
+    "short": "Jedes zahme Tier gehört einem Spieler; Leine, Pfeife und Seelenstein wirken nur bei eigenen Tieren und denen der Gilde.",
+    "body": "Ein Tier gehört dem, dessen Futter es gezähmt hat, ein Junges dem Züchter. Füttern und Streicheln darf jeder und verdient so Zuneigung, höchstens 100 je Spieler und Tier.\n\n- Füttern gibt 5, Streicheln 10, mit den Pausen der [[gc.tiere.care|Tierpflege]].\n- Bei 100 gehört das Tier dem neuen Freund. Kümmert sich der Besitzer selbst, sinkt die Zuneigung aller anderen.\n- Ist der Besitzer offline, ändert sich nichts. Wer in seiner Gilde ist, darf das Tier benutzen, übernimmt es aber nie.\n- Ein Tier mit [[gc.seelenstein|Seelenstein]] lässt sich nicht abwerben; es gehört dem, der es beschwört.\n- Alt+Umschalt+E an einem eigenen Tier verschenkt es an den Mitspieler neben dir.\n\nDer Besitzer steht am Tier, die Zuneigung zeigt Alt+E. /gc_tiere im Chat listet deine Tiere auf. Tierbesitzer: {gc_tiere_owner}.",
+    "aliases": ["Tierbesitzer"],
+    "see": ["gc.tiere.whistle", "gc.tiere.leash"]
   }
 }

@@ -1,0 +1,19 @@
+{
+  "$locale": "pl",
+  "gc.spitzhacke": {
+    "title": "Kilof jako broń",
+    "short": "Środkowy przycisk myszy zamachuje dowolnym kilofem jak buławą; lewy przycisk nadal wydobywa.",
+    "body": "Środkowym przyciskiem myszy każdy kilof wykonuje główny atak buławy z brązu: ten sam ruch, kombo trzech ciosów, zasięg i [[valheim.stat.stamina|kondycja]]. Obrażenia są takie jak twojego kilofa, {gc_spitzhacke_pickaxe_enemy} wobec przeciwników i {gc_spitzhacke_pickaxe_ore} wobec rudy i skał; wartość wobec rudy zwykle jest poniżej 100 %, aby zamach bojowy nie był szybszym sposobem wydobycia. Lewy przycisk pozostaje zwykłym zamachem do wydobywania.\n\nMod jest częścią GC Server ([[gc.kern.stufe|poziom]] 4 „GC lekki”), a potrzebują go serwer i wszyscy gracze. Gdy działa, wlicza się po 1 % za bossa do trybu automatycznego [[gc.kern.bossscale|postępu bossów]].",
+    "aliases": [
+      "zamach buławą"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Kilof: zamach buławą",
+    "short": "Reguła serwera: bojowy zamach kilofem na środkowym przycisku myszy. Wył.: kilofy znów nie mają ataku dodatkowego.",
+    "body": "Ta [[gc.serverrules|reguła serwera]] jest ustawiona na {gc_spitzhacke_pickaxe}; jak działa zamach, wyjaśnia: [[gc.spitzhacke]]. Wartości także narzuca serwer, aby wszyscy grali na tych samych liczbach:\n\n- Obrażenia wobec przeciwników: {gc_spitzhacke_pickaxe_enemy} obrażeń kilofa; ostatni cios kombo liczy się podwójnie, tak jak przy buławie\n- Obrażenia wobec rudy i skał: {gc_spitzhacke_pickaxe_ore}, takie same przy każdym ciosie kombo"
+  }
+}

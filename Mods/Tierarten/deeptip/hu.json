@@ -1,0 +1,198 @@
+{
+  "$locale": "hu",
+  "gc.tierarten": {
+    "title": "Állatfajok és nyergek",
+    "short": "GC mod: fajonkénti max szint, csillagok születéskor, több zsákmány, több szelídíthető állat, medvekölykök, Vadóc és medvenyergek.",
+    "body": "A mod kiterjeszti a [[gc.tiere|GC_Tiere]] modot, és szüksége van rá. Minden fajnak megvan a saját [[gc.tierarten.maxlevel|maximális szintje]], a kölyök állatoknak kis esélyük van [[gc.tierarten.stars|egy további csillagra]], és a szinttel rendelkező állatok [[gc.tierarten.loot|több zsákmányt]] ejtenek. Opcionálisan megszelídíthető a [[gc.tierarten.species_tame_bjorn|medve]], a [[gc.tierarten.species_tame_neck|nekk]], a [[gc.tierarten.species_tame_deer|szarvas]], a [[gc.tierarten.species_tame_hare|nyúl]] és a [[gc.tierarten.species_tame_seal|fóka]], mindegyik saját kölykökkel ([[gc.tierarten.bearcub|medvekölyök]] és [[gc.tierarten.young|több]]); a medvék hozzáadják a [[gc.tierarten.unbjorn|Vadócot]] és a [[gc.tierarten.bearsaddle|nyergeket]]. A [[gc.tierarten.species_young_fight|kölyök állatok]] is harcolhatnak, és a megszelídített állatok [[gc.tierarten.peace|békét tartanak a saját fajtájukkal]].\n\nMinden érték [[gc.serverrules|szerverszabály]]. [[gc.kern.stufe|Szint]] 5 „GC”; amíg a pórázok vagy az Állatgondozás be vannak kapcsolva, a mod bossonként 5 %-ot ad a [[gc.kern.bossscale|boss-előrehaladáshoz]].",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "Maximális szint fajonként",
+    "short": "Eddig a szintig emelkedik egy állat tenyésztéssel és tapasztalattal: lox és Vadóc 300, farkas és medve 200, a többi 150.",
+    "body": "A korlát a születéskori és a tojásokban lévő [[gc.tiere.breedlevel|tenyésztési szintre]], az [[gc.tiere.animalxp|állattapasztalat]] általi szintlépésre és a `gc_tierstufe` tesztparancsra vonatkozik; a kölyök állatok a fajuk szerint számítanak. A magasabb szintek erősebbé teszik az állatot, de csak lassan, lásd [[gc.tierarten.species_cap]]. Jelenlegi értékek:\n\n- Farkas {gc_tierarten_species_max_wolf}, lox {gc_tierarten_species_max_lox}, vaddisznó {gc_tierarten_species_max_boar}, tyúk {gc_tierarten_species_max_hen}\n- Asksvin {gc_tierarten_species_max_asksvin}, jávorszarvas {gc_tierarten_species_max_moose}, medve {gc_tierarten_species_max_bjorn}, Vadóc {gc_tierarten_species_max_unbjorn}\n- Nekk {gc_tierarten_species_max_neck}, szarvas {gc_tierarten_species_max_deer}, nyúl {gc_tierarten_species_max_hare}, fóka {gc_tierarten_species_max_seal}, egyéb állatok {gc_tierarten_species_max_other}",
+    "aliases": [
+      "maximális szint"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "Korlát: saját szint + gondozó",
+    "short": "A bónuszoknál az állat szintjének fele és a gondozó Állatgondozása együtt eddig számít; jelenleg {gc_tierarten_species_cap}.",
+    "body": "A gondozó a pórázra kötött állat tartója, egyébként a közelben a legmagasabb [[gc.tiere.care|Állatgondozású]] játékos. Minél magasabb az állat saját [[gc.tiere.breedlevel|tenyésztési szintje]], annál kevesebbet ad hozzá a gondozó: 150-es korláttal és 300-as állatszinttel semmit sem ad hozzá. Az összes szintbónusz 5/12-del van skálázva, hogy a magas szintek ne legyenek túlerősek; a [[gc.tiere.leashbonus|pórázbónusz]] ettől függetlenül ráadásként jön."
+  },
+  "gc.tierarten.species_star1": {
+    "title": "Csillagesély 0 → 1",
+    "short": "Az esély, hogy egy csillag nélküli kölyök vagy tojás mégis kap egyet; jelenleg {gc_tierarten_species_star1}.",
+    "body": "Minden születésnél és tojásrakáskor kisorsolódik. A tenyésztő üzenetben értesül róla. Bővebben: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star2": {
+    "title": "Csillagesély 1 → 2",
+    "short": "Az esély, hogy egy egycsillagos kölyök vagy tojás kettőt kap; jelenleg {gc_tierarten_species_star2}.",
+    "body": "Az egycsillagos anyák kölykeire vonatkozik, a tojásokat is beleértve, amikor lerakják őket. A tenyésztő üzenetet kap. Bővebben: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.stars": {
+    "title": "Csillagok születéskor",
+    "short": "A kölykök az anya legfeljebb két csillagát öröklik; három-öt csillaghoz sok szerencse és erős szülők kellenek.",
+    "body": "A Valheim az anya csillagait adja a kölyöknek, de legfeljebb kettőt örökli biztosan. Ha az anyának nincs, a kölyök {gc_tierarten_species_star1} eséllyel kap egyet; ha neki van egy, a kölyök {gc_tierarten_species_star2} eséllyel kap kettőt.\n\n**Három-öt csillag** nagyon ritka, és mindkét szülő számít: az anya és a legtöbb csillagos pár, aki a közelben volt, amikor vemhes lett. Ha mindkettőnek már annyi csillaga van, amennyit a kölyöknek kapnia kell, az esély háromra {gc_tierarten_species_star3}, négyre {gc_tierarten_species_star4}, ötre pedig {gc_tierarten_species_star5}; egyébként kevesebbet kap. Minden szülő után, akinek egy csillag hiányzik, az esély az ötödére csökken; ha kettő hiányzik, az ötvenedére.\n\nMindezek az esélyek a tenyésztő [[gc.tiere.care|Állatgondozásával]] nőnek (a tenyésztő az, akinek az ételét az anya utoljára megette): az 50. szinttől kétszeres, a 75. szinttől {gc_tierarten_species_star_skill}-szoros. A kölyök születéskori minden 100 szintjével is megduplázódnak ([[gc.tiere.breedlevel|tenyésztési szint]]). Mindkettő összeszorzódik, egy esély sem megy 100 % fölé. A tojásoknál a sorsolás a lerakáskor történik. Ha egy kölyöknek a vártnál több csillaga van, a tenyésztő üzenetet kap, egyébként a legközelebbi játékos 30 m-en belül. Három-öt csillag a világban is megjelenhet: [[gc.tierarten.species_wild_stars]]. Mit tesznek a csillagok: [[valheim.tame.breeding]].\n\nA csillagok ezeknek a fajoknak az állatait nagyobbá teszik, a saját méretükhöz mérve, vadon vagy megszelídítve, kölyökként is: egy csillag 5 %, kettő 15 %, három 30 %, négy 50 %, öt 75 %; a színük is változik. A szín rögzített úton követi a csillagokat: minden csillag gazdagabbá teszi a szőrzetet, két csillagtól egyre vörösebbé válik, öttel teljesen vörös és fenyegető. Minden más lénynél az egy és két csillag marad, mint a Valheimben, háromtól ugyanaz a vörösbe vezető út érvényes. Paranccsal legfeljebb 15 csillag van: hattól egy nagy sáv felül mutatja az életerőt, mint egy bossnál, a szín sárgától zölden, türkizen és kéken át rózsaszínig fut, és 15-tel az állat kétszer akkora, mint öttel. Az életerő és a sebzés minden szinttel tovább nő. Minden csillag az életerősáv fölött látszik."
+  },
+  "gc.tierarten.loot": {
+    "title": "Több zsákmány szint szerint",
+    "short": "Egy legalább 50-es tenyésztési szintű állat 50 % eséllyel dupla zsákmányt ejt, ha elpusztul, a 300. szinttől háromszorosat.",
+    "body": "A [[gc.tiere.breedlevel|tenyésztési szint]] számít. A Valheim csillagai a szokott módon hozzáadódnak; zsákmánybejegyzésenként legfeljebb 100 tárgy hullik."
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "A kölykök harcolnak",
+    "short": "A megszelídített kölykök is támadják az ellenségeket, pórázparancsra és sípszóra is. Jelenleg {gc_tierarten_species_young_fight}.",
+    "body": "A vadmalacra, farkaskölyökre, lóxfiókára, asksvin fattyúra, jávorszarvasborjúra és a [[gc.tierarten.bearcub|medvekölykre]] vonatkozik, a csibékre nem. Az azonos szintű felnőtt sebzésének {gc_tierarten_species_young_damage} részét okozzák, de megtartják a kölyök életerejét és sebességét. Soha nem támadnak játékosokat vagy megszelídített állatokat. Ki: nem keresnek ellenséget, és megtagadják a támadási parancsokat.",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "Maximális szint: farkas",
+    "short": "Eddig a szintig emelkednek a farkasok és farkaskölykök tenyésztéssel és tapasztalattal; jelenleg {gc_tierarten_species_max_wolf}.",
+    "body": "Alapértelmezés 200, több, mint a legtöbb állaté. Mit hoz a magasabb szint: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "Maximális szint: lox",
+    "short": "Eddig a szintig emelkednek a loxok és lóxfiókák tenyésztéssel és tapasztalattal; jelenleg {gc_tierarten_species_max_lox}.",
+    "body": "Alapértelmezés 300, a Vadóccal együtt a legmagasabb korlát. Mit hoz a magasabb szint: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "Maximális szint: vaddisznó",
+    "short": "Eddig a szintig emelkednek a vaddisznók és vadmalacok tenyésztéssel és tapasztalattal; jelenleg {gc_tierarten_species_max_boar}.",
+    "body": "Alapértelmezés 150. Mit hoz a magasabb szint: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "Maximális szint: tyúk",
+    "short": "Eddig a szintig emelkednek a tyúkok és csibék tenyésztéssel és tapasztalattal; jelenleg {gc_tierarten_species_max_hen}.",
+    "body": "Alapértelmezés 150. Egy tojás szintje már lerakáskor erre az értékre van korlátozva. Mit hoz a magasabb szint: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "Maximális szint: asksvin",
+    "short": "Eddig a szintig emelkednek az asksvinek és fattyaik tenyésztéssel és tapasztalattal; jelenleg {gc_tierarten_species_max_asksvin}.",
+    "body": "Alapértelmezés 150. Mit hoz a magasabb szint: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "Maximális szint: jávorszarvas",
+    "short": "Eddig a szintig emelkednek a jávorszarvasok és borjaik tenyésztéssel és tapasztalattal; jelenleg {gc_tierarten_species_max_moose}.",
+    "body": "Alapértelmezés 150. Mit hoz a magasabb szint: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "Maximális szint: Vadóc",
+    "short": "Eddig a szintig emelkedik egy Vadóc tapasztalattal; jelenleg {gc_tierarten_species_max_unbjorn}.",
+    "body": "Alapértelmezés 300. Egy [[gc.tierarten.unbjorn|Vadóc]] csak egy medvéből lesz, megtartja a szintjét, és a harcokban tovább emelkedik; nincs kölyke. Mit hoz a magasabb szint: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "Maximális szint: egyéb állatok",
+    "short": "Eddig a szintig emelkedik az összes többi megszelídített állat, a más modokból valók is; jelenleg {gc_tierarten_species_max_other}.",
+    "body": "Alapértelmezés 150. Mit hoz a magasabb szint: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "Szelídíthető medvék",
+    "short": "A medvék megszelídíthetők, pórázra köthetők, lovagolhatók, kölykük lehet, és Vadóccá válhatnak. Jelenleg {gc_tierarten_species_tame_bjorn}.",
+    "body": "A medvék Mézet és mindenféle nyers húst esznek, bogyót nem. Mint a Valheimben a [[valheim.tame.taming|szelídítésnél]], 30 percig kell etetve és félelem nélkül lenniük, az [[gc.tiere.care|Állatgondozással]] kevesebbig. Az utoljára megevett étel is számít: a Méz kétszer olyan gyorsan szelídít (15 perc), a Loxhús másfélszer olyan gyorsan (20 perc); a Loxhús így minden húsevőnek segít, a farkasnak is. A megszelídített medvék [[gc.tierarten.peace|békét]] tartanak a vad medvékkel, amíg azok nem támadnak, vagy nem parancsolod meg. Max szint {gc_tierarten_species_max_bjorn}.\n\n- [[gc.tierarten.bearcub|Medvekölykök]] tenyésztésből\n- A Rothadt hús [[gc.tierarten.unbjorn|Vadóccá]] változtat egy medvét\n- [[gc.tierarten.bearsaddle|Medve- és Vadócnyergek]] a kohónál\n\nKi (alapértelmezett): a medvék úgy viselkednek, mint a Valheimben, és a nyergek nem barkácsolhatók."
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "Szelídíthető nekkek",
+    "short": "A nekkek Nyers halat esznek, 30 perc alatt megszelídíthetők, pórázra köthetők és tenyészthetők. Jelenleg {gc_tierarten_species_tame_neck}.",
+    "body": "Dobj Nyers halat egy nekk közelébe (10 m-en belül): amíg éhes, és hal fekszik ott, nem menekül előled, és nem fél a tűztől, megy enni. Utána újra félénk, de a szelídítés folytatódik, miközben menekül. Ne gyere 6 m-nél közelebb, különben megtámad, és a szelídítés szünetel. Etetve 30 perc alatt megszelídül, az [[gc.tiere.care|Állatgondozással]] gyorsabban; megszelídülve soha többé nem menekül. A megszelídített nekkeknek vannak [[gc.tierarten.young|kölykeik]] (kölyök nekkek), és pórázra köthetők, mint bármely megszelídített állat. Max szint {gc_tierarten_species_max_neck}. Ki (alapértelmezett): mint a Valheimben."
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "Szelídíthető szarvasok",
+    "short": "A szarvasok a földről esznek bogyót és gombát, megszelídíthetők, pórázra köthetők, tenyészthetők. Jelenleg {gc_tierarten_species_tame_deer}.",
+    "body": "Étel: Málna, Áfonya és Gomba. A szarvasok menekülnek előled: tedd le az ételt, és tartsd a távolságot, akkor 10 m-en belül megeszik, és 30 perc alatt megszelídülnek, az [[gc.tiere.care|Állatgondozással]] gyorsabban. Megszelídülve már nem menekülnek, éhesen maguk keresnek ételt, és vannak [[gc.tierarten.young|szarvasborjaik]]. Nem tudnak támadni, és megtagadják a támadási parancsokat. Max szint {gc_tierarten_species_max_deer}. Ki (alapértelmezett): mint a Valheimben."
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "Szelídíthető nyulak",
+    "short": "A nyulak Jotun pufit és sárgarépát esznek, szelídíthetők, pórázra köthetők, tenyészthetők. Jelenleg {gc_tierarten_species_tame_hare}.",
+    "body": "Étel: Jotun pufi és sárgarépa, szelídítéshez és tenyésztéshez egyaránt. A nyulak a [[valheim.biome.mistlands|Ködvidék]]en élnek, és menekülnek előled: tedd le az ételt, és tartsd a távolságot, akkor 10 m-en belül megeszik, és megszelídülnek: 30 perc alatt Jotun pufival, fele olyan gyorsan, 60 perc alatt sárgarépával, az [[gc.tiere.care|Állatgondozással]] gyorsabban. Megszelídülve már nem menekülnek, és vannak [[gc.tierarten.young|nyulacskáik]]; nem tudnak támadni. Max szint {gc_tierarten_species_max_hare}. Ki (alapértelmezett): mint a Valheimben."
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "Szelídíthető fókák",
+    "short": "A Mély észak fókái Nyers halat esznek, szelídíthetők, pórázra köthetők és tenyészthetők. Jelenleg {gc_tierarten_species_tame_seal}.",
+    "body": "A fókák a [[valheim.biome.deepnorth|Mély észak]]on élnek, és menekülnek előled: tedd le a halat, és tartsd a távolságot, akkor 10 m-en belül megeszik, és 30 perc alatt megszelídülnek, az [[gc.tiere.care|Állatgondozással]] gyorsabban. Megszelídülve már nem menekülnek, és vannak [[gc.tierarten.young|fókakölykeik]]; nem tudnak támadni. Max szint {gc_tierarten_species_max_seal}. Ki (alapértelmezett): mint a Valheimben."
+  },
+  "gc.tierarten.bearcub": {
+    "title": "Medvekölyök",
+    "short": "A megszelídített medvék kölyke: harmad akkora, harmad életerővel; 100 perc múlva medve lesz.",
+    "body": "A megszelídített, etetett medvéknek vannak kölykeik, mint a loxnak, amíg a [[gc.tierarten.species_tame_bjorn|medvék szelídíthetők]]. A kölyök, mint bármely állat, örökli a [[gc.tiere.breedlevel|tenyésztési szintjét]], pórázra köthető, és amíg a [[gc.tierarten.species_young_fight|Kölykök harcolnak]] be van kapcsolva, a medve sebzésének {gc_tierarten_species_young_damage} részével harcol. Amikor felnő, a szint, a név és a póráz megmarad.",
+    "aliases": [
+      "medvekölyök",
+      "medvekölykök"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "Vadóc (Unbjørn)",
+    "short": "Ha egy medve Rothadt húst eszik, általában 30 perc múlva belehal; csak különben válik Vadóccá, megszelídítve vagy vadon.",
+    "body": "Ez csak akkor történik meg, amíg a [[gc.tierarten.species_tame_bjorn|medvék szelídíthetők]]. {gc_tierarten_species_unbjorn_death} eséllyel a medve nem éli túl a húst: úgy hal meg, mint egy harcban, és elejti a zsákmányát. Különben átváltozik: a szint, a csillagok, a név, a póráz, a cövek és a megszelídített állapot megmarad; a medvenyereg leesik, és a 40 m-en belüli játékosok üzenetet kapnak. Ha senki sincs a közelben, a medve akkor változik át, amint a területe újra betöltődik. A megszelídített Vadóc magától megtámad mindent, ami vad, de soha nem játékosokat vagy megszelídített állatokat. A Vadócok Mézet és húst esznek, mint a medvék, nem szelídíthetők, és nincs kölykük; a maximális szintjük {gc_tierarten_species_max_unbjorn}, és a [[gc.tierarten.bearsaddle|Vadócnyereggel]] lovagolhatók.",
+    "aliases": [
+      "Unbjørn",
+      "Unbjorn"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "Medvenyereg",
+    "short": "Nyergek megszelídített medvéknek és Vadócoknak, a kohónál készülnek, csak amíg a medvék szelídíthetők; úgy lovagolod őket, mint a loxot.",
+    "body": "- Medvenyereg: 5 Medvebőr, 10 Bronz\n- Vadócnyereg: 5 Vadócbordák, 5 Medvebőr, 20 Feketefém\n\nTedd a nyerget egy megszelídített medvére vagy Vadócra; ekkor az E lovagolja az állatot akkor is, ha a testére nézel a nyereg helyett. Pórázzal a kezedben az E a pórázzal marad. Ha egy megnyergelt medve Vadóccá változik, a nyereg leesik. Az EpicLoottal mindkettő elvarázsolható, mint minden [[gc.tiere.saddle|nyereg]].",
+    "aliases": [
+      "Medvenyereg",
+      "Vadócnyereg"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "Az új fajok kölykei",
+    "short": "A megszelídített szarvasoknak, nyulaknak, fókáknak és nekkeknek vannak kölykeik: szarvasborjú, nyulacska, fókakölyök és kölyök nekk.",
+    "body": "A kölykök fele akkorák, fele életerővel, és 50 perc alatt nőnek fel az állattá, a nyulacska 25 alatt; szelídek, mint a szüleik. Csak akkor tenyésztődnek, amíg a faj szelídíthető, és örökölik a [[gc.tiere.breedlevel|tenyésztési szintet]], mint bármely állat. Pórázra köthetők, mint minden [[gc.tiere.young|kölyök állat]].",
+    "aliases": [
+      "Szarvasborjú",
+      "Nyulacska",
+      "Fókakölyök",
+      "Kölyök nekk"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "Három csillag tenyésztésből",
+    "short": "Az esély háromcsillagos kölyökre, ha mindkét szülőnek három van; jelenleg {gc_tierarten_species_star3}.",
+    "body": "Ha egy szülőnek egy csillag hiányzik, az esély az ötödére csökken; ha kettő hiányzik, az ötvenedére. Bővebben: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star4": {
+    "title": "Négy csillag tenyésztésből",
+    "short": "Az esély négycsillagos kölyökre, ha mindkét szülőnek négy van; jelenleg {gc_tierarten_species_star4}.",
+    "body": "Két háromcsillagos szülő ennek huszadát kapja. Bővebben: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star5": {
+    "title": "Öt csillag tenyésztésből",
+    "short": "Az esély ötcsillagos kölyökre, ha mindkét szülőnek öt van; jelenleg {gc_tierarten_species_star5}.",
+    "body": "Két négycsillagos szülő ennek huszadát kapja. Bővebben: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "Három-öt csillag a világban",
+    "short": "Aki két csillaggal jelenik meg a világban, {gc_tierarten_species_wild_stars} eséllyel háromcsillagos.",
+    "body": "Minden állatra és ellenségre vonatkozik, a bossok kivételével, amikor megjelennek a világban (nem tenyésztéskor). A háromcsillagosak tizede négycsillagos, azoké tizede ötcsillagos. A Valheim a csillagokkal skáláz: életerő szorozva a csillagok plusz egyvel, sebzés csillagonként plusz 50 %, zsákmány szorozva a csillagok plusz egyvel; egy ötcsillagos ellenségnek hatszoros az életereje, háromésfélszeres a sebzése és hatszoros a zsákmánya. Bővebben: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "Állatgondozás és csillagok",
+    "short": "A 75-as Állatgondozás a tenyésztésből származó összes csillagesélyt {gc_tierarten_species_star_skill}-szeresére növeli.",
+    "body": "Az 50-es Állatgondozástól a tenyésztésből származó minden csillagesély megduplázódik, a 75-östől ez a tényező érvényes; egy esély sem megy 100 % fölé. A tenyésztő számít, vagyis akinek az ételét az anya utoljára megette. Bővebben: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.peace": {
+    "title": "Béke a saját fajtával",
+    "short": "A megszelídített állatok békén hagyják a fajtájukbeli vadakat, amíg azok nem támadnak, vagy nem parancsolsz támadást.",
+    "body": "Egy megszelídített állat magától nem támad meg a saját fajtájába tartozó vad állatokat, és a vadak sem őt. Ez minden megszelídített állatra érvényes, a farkasokat és medvéket is beleértve; a kölykök a fajtájuk szerint számítanak.\n\nHa egy vad állat megtámad egy játékost vagy egy megszelídített állatot, 30 másodpercig ellenség: a fajtájához tartozó, 20 m-en belüli megszelídített állatok utánamennek. A [[gc.tiere.leash|póráz]] vagy a [[gc.tiere.whistle|síp]] „támadás” parancsával bármikor támadnak. Más fajtájú vadak ellenségek maradnak, mint a Valheimben.",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Csontvázak és gyakorlóbábuk",
+    "short": "Szerverszabály: a megidézett csontvázak támadják a gyakorlóbábukat, ha nincs ellenség a közelben.",
+    "body": "Jelenleg {gc_tierarten_species_skeleton_dummy}. A megidézett csontvázak megtámadják a legfeljebb 15 m-re lévő gyakorlóbábukat, ha nincs ellenség a közelben; a találataik fejlesztik a [[valheim.skill.bloodmagic|vérmágiádat]]. Cserébe a bábu kétszer olyan erősen üti őket, és a bábu minden találata után 10 másodpercig nem gyógyulnak. Ez a beállítás [[gc.serverrules|szerverszabály]]."
+  }
+}

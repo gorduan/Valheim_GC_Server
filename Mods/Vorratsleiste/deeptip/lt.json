@@ -1,0 +1,34 @@
+{
+  "$locale": "lt",
+  "gc.vorratsleiste": {
+    "title": "Atsargų juosta",
+    "short": "Po inventoriumi {gc_vorratsleiste_slots} vietų tik maistui, gėrimams, midui ir šaudmenims.",
+    "body": "Inventoriaus ekrane po kuprinės vietomis yra eilutė **Atsargos:** su {gc_vorratsleiste_slots} vietų (serveris nustato nuo 1 iki 64, po aštuonias eilėje, kuprinei ir spintai vienodai). Į ją galima dėti tik maistą, gėrimus ir midų, strėles, arbaleto strėles ir jaukus; ne medžiagas, šarvus ar ginklus. Dešinysis spustelėjimas valgo ar geria kaip inventoriuje, o lankai ir arbaletai šaudmenis ima ir iš čia, kai inventoriuje tinkamų nėra. Juosta savo klavišų neturi: kas kovoje turi būti greita, priklauso greitajai juostai.\n\nJuosta skaičiuojama į jūsų keliamąją galią ir mirus patenka į kapą; surinkus viskas grįžta į senąsias vietas. Receptai iš juostos nieko neima, gamindami ingredientus dėkite į inventorių. Prie [[gc.outfit.wardrobe|spintos]] [[gc.outfit.sets|įrangos komplektai]] savo atsargas sukeičia su šia juosta. Modifikacija priklauso GC Server ([[gc.kern.stufe|lygis]] 1), jos reikia serveriui ir visiems žaidėjams.\n\nPo vietomis yra du mygtukai. **Papildyti** papildo juostos krūvas, pirmiausia iš atidarytos skrynios, tada iš skrynių pasiekiamu atstumu, artimiausios pirmiausia; tuščias vietas užpildo tik atidaryta skrynia. **Sudėti** deda atsargas ant tokių pat atidarytos skrynios krūvų, tada į skrynias pasiekiamu atstumu, kuriose tas daiktas jau yra, likusią dalį – į atidarytą skrynią. Nuotolis ir apsauginio akmens patikra ateina iš ValheimPlus (Papildyti kaip *Craft from Chest*, Sudėti kaip *Auto Stack*, žr. [[gc.stackfix|automatinio krovimo pataisą]]); be ValheimPlus skaičiuojama tik atidaryta skrynia. Skrynia, kurią šiuo metu kas nors atidaręs, praleidžiama. [[gc.schloesser.itemlock|Užfiksuoti daiktai]] lieka, kur yra, ant raudonai užfiksuotų krūvų daugiau nieko nededama, o [[gc.schloesser.chestlock|užrakintų skrynių]] niekas neliečia.",
+    "aliases": [
+      "atsargos",
+      "atsargų juosta"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Atsargų juosta",
+    "short": "Serverio taisyklė: atsargų juosta priima atsargas. Išjungta: galima tik ištuštinti.",
+    "body": "Ši [[gc.serverrules|serverio taisyklė]] nustatyta į {gc_vorratsleiste_enabled}. Kai ji išjungta, [[gc.vorratsleiste|atsargų juosta]] nieko nebepriima ir neduoda šaudmenų; kas joje yra, galima išimti.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Papildymas palieka vieną skrynioje",
+    "short": "Serverio taisyklė: Papildyti iš kiekvienos skrynios paima daugiausia visus, išskyrus vieną, kiekvienos rūšies.",
+    "body": "Šiuo metu {gc_vorratsleiste_keepone}. Papildant [[gc.vorratsleiste|atsargų juostą]], kiekvienoje skrynioje, taip pat atidarytoje, lieka po vieną kiekvienos rūšies daiktą. Taip skrynia ir toliau žino, kas į ją priklauso, o Sudėti ir rūšiavimas tą rūšį vėl deda ten. Užfiksuoti daiktai skaičiuojami kaip tas vienas. Nustatymas yra [[gc.serverrules|serverio taisyklė]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Matomos atsargų eilės",
+    "short": "Kiek atsargų juostos eilučių inventorius rodo vienu metu; likusias galite pasiekti slinkties juosta.",
+    "body": "Šiuo metu {gc_vorratsleiste_visiblerows}. Inventorius vienu metu rodo tiek [[gc.vorratsleiste|atsargų juostos]] eilučių; kitas pasieksite šalia esančia slinkties juosta arba pelės ratuku. Jei atidaryta skrynia kitaip netilptų ekrane, rodoma mažiau, bent viena eilutė. Nustatymas galioja tik jums."
+  }
+}

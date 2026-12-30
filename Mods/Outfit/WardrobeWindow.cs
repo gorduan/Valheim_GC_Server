@@ -844,6 +844,9 @@ internal static class WardrobeWindow
 	private static TMP_Text Text(Transform parent, TMP_Text template, float size, TextAlignmentOptions alignment)
 	{
 		GameObject go = new("Text", typeof(RectTransform));
+		// TMP lädt seine Schrift im Awake. Seit Valheim 1.0.32 gibt es keine Standardschrift mehr, Unity warnt sonst je Text
+		// „The LiberationSans SDF Font Asset was not found“: Objekt inaktiv anlegen, Schrift setzen, dann einschalten.
+		go.SetActive(false);
 		go.transform.SetParent(parent, false);
 		TextMeshProUGUI text = go.AddComponent<TextMeshProUGUI>();
 		text.font = template.font;
@@ -858,6 +861,7 @@ internal static class WardrobeWindow
 		RectTransform rt = text.rectTransform;
 		rt.anchorMin = rt.anchorMax = new Vector2(0f, 1f);
 		rt.pivot = new Vector2(0f, 1f);
+		go.SetActive(true);
 		return text;
 	}
 

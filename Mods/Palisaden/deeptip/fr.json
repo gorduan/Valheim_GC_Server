@@ -1,0 +1,24 @@
+{
+  "$locale": "fr",
+  "gc.palisaden": {
+    "title": "Grandes palissades",
+    "short": "Grande palissade et grand portail en bois robuste : deux fois plus hauts et larges que ceux de Valheim, quatre fois plus solides.",
+    "body": "La **grande palissade en bois robuste** est la palissade de Valheim en hauteur et largeur doublées : 4 m de large, presque 7 m de haut, 4000 de durabilité au lieu de 1000, pour 12 au lieu de 4 de bois robuste. Le **grand portail en bois robuste** est le portail en bois de Valheim en taille double : un battant de presque 3,4 m de large et 6 m de haut, 1600 de durabilité au lieu de 400, pour 36 de bois robuste. Comme dans Valheim, le portail est plus faible que le mur. Tous deux ressemblent aux originaux, en plus sombre, et les pieux sont deux fois plus épais.\n\nIl existe aussi la **demi-palissade en bois robuste** (deux fois moins haute et large que la grande, donc à la taille de Valheim, 2000 de durabilité, 6 de bois robuste) et le **portail en bois robuste** (aussi large que le portail en bois de Valheim, aussi haut que la demi-palissade, 800 de durabilité, 18 de bois robuste), tous deux tout aussi sombres. Un portail en bois robuste surmonté d'une demi-palissade est aussi haut que le grand mur. Les quatre pièces possèdent des points d'accroche au début, au milieu et à la fin de chaque bord, si bien que deux demi-pièces s'alignent exactement avec une grande.\n\nVous les construisez avec le marteau à la [[valheim.station.workbench|table de fabrication]], dans la même catégorie que les originaux. Le mod fait partie de GC Server ([[gc.kern.stufe|niveau]] 3 « Vanilla+ »), et le serveur comme tous les joueurs en ont besoin.",
+    "aliases": [
+      "grande palissade",
+      "palissade en bois robuste",
+      "portail en bois robuste"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Grande palissade et grand portail",
+    "short": "Règle du serveur : la grande palissade et le grand portail peuvent être construits. Désactivé : plus constructibles, l'existant reste.",
+    "body": "Cette [[gc.serverrules|règle du serveur]] est réglée sur {gc_palisaden_enabled}. Lorsqu'elle est désactivée, les deux [[gc.palisaden|grandes palissades]] disparaissent du marteau ; ce qui est déjà debout reste en place et peut être réparé.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

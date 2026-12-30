@@ -1,0 +1,34 @@
+{
+  "$locale": "pt-br",
+  "gc.futterfolge": {
+    "title": "Ordem de alimentação (mod)",
+    "short": "Mod GC: animais domesticados enxergam comida de mais longe, e o animal de nível mais alto come primeiro.",
+    "body": "O mod garante que, quando a comida é escassa, os melhores animais se alimentem e acasalem ([[gc.futterfolge.enabled]]). Com o [[gc.tiere|GC_Tiere]], vale o [[gc.tiere.breedlevel|nível de criação]]; sem ele, as estrelas de Valheim; com o GC_Tiere, o [[gc.futterfolge.partner|melhor parceiro]] também conta na criação.\n\nTodos os valores, exceto a exibição da posição, são [[gc.serverrules|regras do servidor]]. [[gc.kern.stufe|Nível]] 4 “GC leve”; enquanto está ligado, o mod soma 1% por chefe à [[gc.kern.bossscale|progressão dos chefes]].",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Ordem de alimentação",
+    "short": "Animais domesticados veem comida {gc_futterfolge_range} mais longe que em Valheim se houver caminho; o nível mais alto come primeiro.",
+    "body": "Animais domesticados famintos da mesma espécie entram na fila, por nível e depois por estrelas. Filhotes são uma espécie à parte; animais alimentados e animais em combate ou com um cavaleiro não entram na fila. Na vez de cada um, o animal pega um pedaço da comida mais próxima que alcança. Um animal deixa os de posição mais alta comerem primeiro por no máximo {gc_futterfolge_wait}; depois disso, ele come mesmo assim.\n\n- Grávidas por último: {gc_futterfolge_pregnant}\n- Animais selvagens sendo domesticados enxergam comida da mesma distância, sem ordem: {gc_futterfolge_wild}\n- Animais presos a uma guia ou a um poste só contam para a comida que alcançam ali.\n\nAtualmente {gc_futterfolge_enabled}. Desligado: como em Valheim.",
+    "aliases": [
+      "ordem de alimentação",
+      "posição de alimentação"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Melhor parceiro",
+    "short": "Com o GC_Tiere, o nível do filhote usa o melhor parceiro alimentado na concepção. Atualmente {gc_futterfolge_partner}.",
+    "body": "Quando um animal engravida, ele guarda o maior [[gc.tiere.breedlevel|nível de criação]] entre os parceiros alimentados da sua espécie dentro do alcance de acasalamento, em vez de pegar o animal mais próximo no nascimento. Com base nisso e no próprio nível, o GC_Tiere sorteia o nível do filhote. A dica no animal grávido mostra “Parceiro: Nível X”. Sem o GC_Tiere não há níveis de criação, e a configuração não aparece."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Mostrar posição na alimentação",
+    "short": "Mostra a posição de um animal domesticado faminto na ordem de alimentação; configuração sua, atualmente {gc_futterfolge_rank}.",
+    "body": "A dica fica algo como “Posição na alimentação 2 de 5”, mais “Deixando os de posição mais alta comerem primeiro” enquanto o animal espera. Esta configuração vale só para você, não para o servidor. A ordem em si: [[gc.futterfolge.enabled]]."
+  }
+}

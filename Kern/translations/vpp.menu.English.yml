@@ -38,7 +38,7 @@ vpp_t_itemlock_stacking_desc: "Locked items stay in the inventory on place stack
 vpp_t_itemlock_takeall_name: "Leave them on 'Take all'"
 vpp_t_itemlock_takeall_desc: "Locked items in chests and vehicles stay. Tombstones excluded."
 vpp_t_itemlock_grave_name: "Back to their slot after death"
-vpp_t_itemlock_grave_desc: "When you empty your own tombstone, locked items return to their slot. What lies there moves to a free slot."
+vpp_t_itemlock_grave_desc: "When you empty your own tombstone, all items return to their old slot, the hotbar included. What lies there moves to a free slot."
 vpp_t_itemlock_white_new_name: "White stacks take new items"
 vpp_t_itemlock_white_new_desc: "Picked up or crafted items of the same kind go into the white locked stack. Off: their own stack."
 vpp_t_itemlock_red_new_name: "Red stacks take new items"

@@ -1,0 +1,326 @@
+{
+  "$locale": "sv",
+  "gc.tiere": {
+    "title": "Djur: koppel, visslor, djurvård, foderkrubbor",
+    "short": "GC-mod för tämjda djur: led dem i koppel, ge order med klick eller vissla och gör dem starkare med Djurvård.",
+    "body": "Du leder tämjda djur i ett [[gc.tiere.leash|koppel]], ger dem [[gc.tiere.commands|order]] med ett klick eller en [[gc.tiere.whistle|djurvissla]] och gör dem starkare med färdigheten [[gc.tiere.care|Djurvård]]. Uppfödda djur får en [[gc.tiere.breedlevel|avelsnivå]] som fortsätter att stiga med [[gc.tiere.animalxp|djurerfarenhet]]. Nedräkningar ovanför djur och ägg (inom 20 m) visar när ett djur blir tämjt, föds, växer upp eller kläcks.\n\n- Koppel: {gc_tiere_leash}, Djurvård: {gc_tiere_care}\n- [[gc.futtertrog|Foderkrubbor]] i tre storlekar som hungriga djur äter ur\n- Med EpicLoot: [[gc.tiere.magic|förtrollningar]] och [[gc.tiere.unique|unika föremål]]\n- Bygger vidare på den: [[gc.tierarten]], [[gc.walkuerentransport|Valkyrietransport]], [[gc.futterfolge|Matordning]], [[gc.zuchtgrenze|Avelsgräns]]\n\nAlla värden är [[gc.serverrules|serverregler]]. [[gc.kern.stufe|Nivå]] 5 “GC”; så länge koppel eller Djurvård är på lägger modden till 5 % per boss till [[gc.kern.bossscale|bossprogressionen]].",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Portalkostnad för djur",
+    "short": "Att ta kopplade djur genom en portal kostar resurser efter deras hembiom; just nu {gc_tiere_leash_portal_cost}.",
+    "body": "Vid portalen visar ett fönster den totala kostnaden för alla djur i dina [[gc.tiere.leash|koppel]]; först med Ja betalar du och kliver igenom. Saknas något säger portalen vad, och du blir kvar. Rödlåsta föremål används aldrig som betalning.\n\nPer djur, om servern inte har ställt in något annat:\n\n- Äng (vildsvin, höna, rådjur, näck): 1 Hårt hjorthorn\n- Svarta Skogen (björn): 1 Surtshjärta\n- Berg (varg): 1 Köldkörtel\n- Slätt (oxödla, Kadaver): 1 Svartmetall\n- Dimmornas Dal (hare): 1 Svarthjärta\n- Askland (Asksvin): 1 Smält härd\n- Djupaste Norden (älg, säl): 1 Bloodgold\n\nUngdjur, dungeoningångar och djur i en själssten är gratis.",
+    "aliases": [
+      "portalkostnad"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Koppel",
+    "short": "Koppel i handen, E på ett tamdjur: det följer efter dig i kopplet, blir starkare och tar klickorder.",
+    "body": "Det finns ett koppel per biom, tillverkat vid [[valheim.station.workbench|arbetsbänken]]: Rådjursskinn, Trollskinn, Vargpäls, Oxödlepäls, Fjällskinn, Asksvinspäls och Älgskinn, från Vargpäls och uppåt med metallstänger. Lägg det i ditt snabbfält eller i [[gc.tiere.leashbar|koppelraden]] och ta det i handen med dess tangent: E på ett tamdjur fäster eller tar bort det, vänster- och högerklick ger [[gc.tiere.commands|order]]. Varje koppel håller ett djur, och i snabbfältet håller bara ett koppel ett djur.\n\n- Kopplade djur får [[gc.tiere.leashbonus|koppelbonusen]].\n- Hur långt djuret får gå och när kopplet slits: [[gc.tiere.length|koppellängd]] och [[gc.tiere.leashload|koppelbelastning]].\n- [[gc.tiere.post|Bind fast]] djur vid pålar, staket och väggar; även [[gc.tiere.young|ungdjur]] kan kopplas.\n- Djuret följer med genom portaler och in i kryptor: {gc_tiere_leash_portal}.\n- Om du rider ditt kopplade djur sitter kopplet kvar.\n\nJust nu {gc_tiere_leash}. Av: koppel och visslor kan inte längre tillverkas och gör ingenting; befintliga behålls.",
+    "aliases": [
+      "koppel",
+      "kopplet"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Djurvård",
+    "short": "Ny färdighet: tämjda djur nära dig blir starkare, tämjningen går snabbare och ungar ärver mer. Just nu {gc_tiere_care}.",
+    "body": "Du får erfarenhet för att mata med foder som du har släppt eller plockat ({gc_tiere_care_feed}, var {gc_tiere_care_feed_cd} per djur), för att klappa utan ett koppel i handen ({gc_tiere_care_pet}, var {gc_tiere_care_pet_cd} per djur), för att tämja ({gc_tiere_care_tame}), för avel ({gc_tiere_care_breed}) och när ett djur i ditt koppel dödar något ({gc_tiere_care_kill} per nivå hos offret).\n\nTämjda djur inom {gc_tiere_care_radius} får mer hälsa, skada, fart och helning, och tämjningen går snabbare. Från nivå 75 blir det +20 % hälsa, +10 % skada, +5 % fart, 5 hälsa + 0,4 % per sekund och tre gånger så snabb tämjning. Spelaren med högst djurvård räknas; ett kopplat djur får sin hållares. Färdighetslistan visar dina bonusar, Alt+E på ett tämjt djur visar dess bonusar.\n\n- **Helande** verkar bara utanför strid: när djuret inte har något mål och varken har träffats eller träffat något på 10 sekunder.\n- **Mot bossar** räknas alla bonusar från ett djur bara till hälften, för skada och försvar: nivåer, koppel, förtrollningar, själsstenen och stjärnorna över två.\n\nDjurvård öppnar också platser i [[gc.tiere.leashbar|koppelraden]] och höjer ungarnas [[gc.tiere.breedlevel|avelsnivå]]. Av: ingen erfarenhet, inga bonusar och inga avelsnivåer.",
+    "aliases": [
+      "Djurvård"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Koppellängd",
+    "short": "Varje koppel har en minimi- och en maximilängd; bortom den sträcks det, slits och drar till slut djuret med sig.",
+    "body": "Medan du går håller sig djuret på minimilängden; medan du står stilla strövar det fritt upp till 90 % av maximilängden. Upp till maximilängden kostar ingenting [[valheim.item.durability|varaktighet]], inte ens i strid. Upp till 15 % bortom den (dragsgränsen) sträcks kopplet och förlorar lika mycket varaktighet per {gc_tiere_leash_interval} som djuret har [[gc.tiere.leashload|koppelbelastning]]. Bortom det drar du djuret med dig men rör dig i halv hastighet; om kopplet inte kan dra det, till exempel över en djup avsats, glider det ur din hand {gc_tiere_leash_slip} bortom dragsgränsen.\n\n- Minimi- och maximilängd varierar från 2 och 5 m (Rådjursskinn) till 10 och 54,5 m (Älgskinn, [[valheim.item.quality|kvalitet]] 4); tooltipen visar dem som längd.\n- Skift + mushjul förkortar kopplet i din hand ner till 1 m, och alla zoner krymper med det. Förkortat slits det snabbare när djuret rycker och ger efter upp till sin normala längd för order.\n- Om kopplet går av har djuret rymt: det lyder ingen förrän du fångar det igen med ett annat eller reparerat koppel.",
+    "aliases": [
+      "koppellängd",
+      "minimilängd",
+      "maximilängd",
+      "dragsgräns"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Koppelbelastning",
+    "short": "Hur hårt ett djur rycker i kopplet: ett överspänt koppel förlorar så mycket varaktighet per kontroll.",
+    "body": "Den beror på djurets storlek, styrka och vikt: höna 0,5, vildsvin 1, varg 1,5, asksvin 2,5, älg 3, oxödla 3,5, ungdjur hälften. Med [[gc.tierarten|GC_Tierarten]]: näck och hare 0,5, rådjur 1,5, säl 2, björn 3, Kadaver 3,5. Den kostar bara varaktighet medan kopplet är sträckt bortom sin maximilängd ([[gc.tiere.length|koppellängd]]), då en gång per {gc_tiere_leash_interval}.\n\nDjur från andra moddar uppskattas utifrån sina speldata; admins kan ange egna värden i konfigurationen (`AnimalRules`). Med EpicLoot sänker förtrollningen Koppelbelastning värdet i steg om 0,5, högst ner till 0,5.",
+    "aliases": [
+      "koppelbelastning"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Koppelbonus",
+    "short": "Djur i koppel har mer hälsa och skada: från +10 % (Rådjursskinn) till +120 % (Älgskinn, kvalitet 4).",
+    "body": "Varje koppel ger minst 1,25 gånger det föregående, och varje [[valheim.item.quality|kvalitetsnivå]] lite till; kopplets tooltip visar värdet. Bonusen gäller medan djuret hänger i ett fungerande koppel eller är [[gc.tiere.post|bundet]] med det, och den läggs till bonusarna från [[gc.tiere.care|Djurvård]]. Hälsan stiger som verklig maxhälsa och andelen nuvarande hälsa förblir densamma, så att koppling inte läker.",
+    "aliases": [
+      "koppelbonus"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Koppelorder",
+    "short": "Med kopplet i handen skickar vänsterklick djuret till en plats och högerklick får det att anfalla en fiende.",
+    "body": "Ett djur tar emot order först från nivå {gc_tiere_leash_cmd_level} ([[gc.tiere.leash_cmd_level|lägsta nivå]]); efter varje order följer en [[gc.tiere.leash_cmd_cooldown|kommandopaus]] på upp till {gc_tiere_leash_cmd_cooldown}. Medan du håller dess koppel visar texten på djuret om det är redo.\n\n- Vänsterklick: djuret går till platsen du siktar på, högst så långt som kopplet låter det röra sig fritt, och väntar där. Det låter sig inte distraheras på vägen.\n- Högerklick: djuret anfaller målet du tittar på om målet är en fiende (inga spelare, inga tama djur), högst {gc_tiere_leash_chase} från djuret och inom kopplets räckhåll. Det slåss tills fienden är död eller längre bort.\n\nMed en [[gc.tiere.whistle|djurvissla]] gäller orderna alla dina djur i närheten. Ungdjur anfaller bara när [[gc.tierarten.species_young_fight|Ungdjur slåss]] är på (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Binda fast",
+    "short": "E på en påle, ett staket eller en vägg binder fast ditt kopplade djur där; kopplet hänger då som en knut på byggdelen.",
+    "body": "Med ett koppel i handen binder E på delen fast dess djur; utan koppel i handen alla dina kopplade djur inom räckhåll. Djuret stannar inom kopplets räckvidd och behåller [[gc.tiere.leashbonus|koppelbonusen]]. Koppelknuten förlorar bara varaktighet av direkt skada, en fjärdedel av den, och kan repareras med hammaren; om den förstörs är djuret fritt och det trasiga kopplet ligger på marken.\n\nTa tillbaka kopplet med E på knuten eller, med ett koppel i handen, med E på det bundna djuret; om flera djur hänger på delen visas ett val. Kopplet går till en öppen plats i [[gc.tiere.leashbar|koppelraden]], eller till snabbfältet om inget koppel där håller ett djur ännu.",
+    "aliases": [
+      "koppelknut"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Koppelrad",
+    "short": "Fem extra platser till höger om snabbfältet för koppel och visslor; Alt+1 till Alt+5 tar dem i handen.",
+    "body": "Platserna öppnas med [[gc.tiere.care|Djurvård]] på nivå 1, 20, 40, 60 och 75; om Djurvård är av är alla öppna. Koppel och visslor passar i varje plats men fungerar bara i öppna: där håller ett koppel sitt djur, och Alt+siffra tar kopplet eller visslan i handen. Tillsammans med det enda kopplet i snabbfältet kan du leda upp till sex djur.\n\n- Ett koppel som håller ett djur kan inte läggas i en låst plats. Om din Djurvård sjunker stannar kopplet på sin plats, men dess djur är fritt.\n- Koppel som tas från en påle går bara till öppna platser.\n- När du dör hamnar raden i din grav. När du hämtar graven återgår varje del till sin gamla plats; det som ligger där nu flyttas till ditt inventarium.\n\nDra koppel in och ut på inventarieskärmen; arbetsbänken reparerar dem där också. I inventariet kan du dra raden i kanten, och visningen i spelet följer med; ett dubbelklick på kanten sätter tillbaka den.",
+    "aliases": [
+      "koppelrad",
+      "koppelplats"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Djurvissla",
+    "short": "Med en visselpipa i handen gäller vänster- och högerklick alla dina djur i närheten på en gång.",
+    "body": "Det finns fyra visselpipor: ädelträ vid [[valheim.station.workbench|arbetsbänken]], järn, [[gc.walkuerentransport.whistle|valkyriavisslan]] (bara med valkyrietransporten) och eldmetall vid [[valheim.station.forge|smedjan]]. Visslingen når djuren i dina koppel och alla [[gc.tiere.owner|dina egna djur]] inom räckhåll: ädelträ 20 m, järn 30 m, valkyriavissla 40 m, eldmetall 50 m. Vänsterklick skickar dem till målet, utspridda i en cirkel runt det; djur utan koppel stannar där. Högerklick får alla att anfalla; efteråt fortsätter de som förut. Reglerna för [[gc.tiere.commands|order]] gäller för varje djur; bundna djur och djur med ryttare lyssnar inte.\n\n- [[gc.tiere.leash_cmd_cooldown|Kommandopausen]] blir kortare: ädelträ −5 %, järn −20 %, valkyriavissla −35 %, eldmetall −50 %.\n- Varje djur som lyder är snabbare i 5 s (+3 % till +25 %), och dess koppel tar ingen skada under tiden. Visselpipans [[gc.tiere.magic|förtrollningar]] påverkar bara kopplade djur.\n- Efter varje vissling är visselpipan spärrad i 5 s.\n\nVisselpipor fungerar från snabbfältet och från öppna platser i [[gc.tiere.leashbar|koppelraden]]. Djurvisslor: {gc_tiere_leash_whistles}; de kräver att koppel är påslagna.",
+    "aliases": [
+      "djurvissla",
+      "djurvisslor",
+      "visselpipa",
+      "visselpipor",
+      "vissling"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Ungdjur i koppel",
+    "short": "Kulting, Vargunge, Oxödlekalv, kyckling, Nykläckt asksvin och Älgkalv kan kopplas, bindas fast och klappas.",
+    "body": "Valheim tillåter inte det för ungdjur; med den här modden följer de efter i kopplet som de vuxna, med hälften av [[gc.tiere.leashload|koppelbelastningen]]. Om ett ungdjur växer upp i kopplet eller vid en påle sitter den vuxna kvar i det, namn inkluderat. De attackerar bara med [[gc.tierarten.species_young_fight|Ungdjur slåss]] från GC_Tierarten; annars vägrar de attackorder.",
+    "aliases": [
+      "ungdjur"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Avelsnivå",
+    "short": "Ett tamdjurs nivå (visas efter namnet) från avels- och stridserfarenhet; den gör djuret varaktigt starkare.",
+    "body": "Ett ungdjur får en slumpmässig nivå mellan ¾ av föräldrarnas medelvärde och den högre förälderns nivå, plus upp till 25 nivåer från uppfödarens [[gc.tiere.care|Djurvård]] (alla 25 från Djurvård 75). Uppfödaren är den vars mat modern åt senast, släppt eller plockad; spelaren behöver inte vara på plats vid födseln. För ägg är nivån redan lagrad i ägget, och ägg med olika nivåer staplas inte.\n\n- För varje 10 nivåer har ett djur varaktigt +4 % hälsa, +2 % skada, +1 % hastighet och lite mer helandekraft, även utan spelare i närheten.\n- Nivån fortsätter stiga genom [[gc.tiere.animalxp|djurerfarenhet]], upp till maximum 150 eller, med [[gc.tierarten.maxlevel|GC_Tierarten]], artens eget maximum.\n- Partnern är det närmaste tamdjuret av arten, med [[gc.futterfolge.partner|GC_Futterfolge]] den bäst matade partnern.\n- För test sätter `gc_tierstufe` (konsolen, med devcommands) nivån på djuret under hårkorset.",
+    "aliases": [
+      "avelsnivå",
+      "djurnivå"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Djurerfarenhet",
+    "short": "Tamdjur får erfarenhet i strid och stiger i nivå; det är samma nivå som från avel.",
+    "body": "Varje attack som träffar en fiende ger 1 erfarenhet, ett dödande lägger till {gc_tiere_care_xp_kill} gånger offrets nivå (ingen stjärna 1, en stjärna 2, två stjärnor 3). Bara monster och vilda djur räknas, inga övningsdockor. En nivå kostar lika mycket som i Valheims [[valheim.skill.overview|förmågor]] för vapen (1 på nivå 1, 178 på 50, 501 på 100, 920 på 150), och djur lär sig {gc_tiere_care_xp_factor} så fort som det; Valheims världsinställning för förmågor gäller också.\n\nVid en nivåhöjning visas ”Nivå X!” ovanför djuret, och Alt+E visar framstegen. Lokes illusioner för sin erfarenhet vidare till sitt riktiga djur, tillkallade djur får ingen. Just nu {gc_tiere_care_xp}; djurerfarenhet kräver [[gc.tiere.care|Djurvård]].",
+    "aliases": [
+      "djurerfarenhet"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Sadlar",
+    "short": "Att rida med koppel och, med EpicLoot, förtrollade sadlar vars effekter verkar på riddjur och ryttare under ridning.",
+    "body": "Om du rider ditt kopplade djur sitter kopplet kvar och [[gc.tiere.leashbonus|koppelbonusen]] fortsätter fungera; medan du sitter i sadeln drar, slits och tar kopplet inga order. Om någon annan rider det tas kopplet bort.\n\nMed EpicLoot slumpar Oxödlesadeln, Asksvinssadeln och [[gc.tierarten.bearsaddle|björnsadlarna]] visslornas stridseffekter (utan sken och attackhastighet) plus egna effekter för riddjurets [[valheim.stat.stamina|uthållighet]]. Under [[valheim.skill.ride|ridning]] verkar hastighet, hälsa, skydd och uthållighet på riddjuret, skada, element, livstöld och bedövning på dina slag. När du sadlar upp flyttar sadelföremålet med sin förtrollning in i djuret och kommer tillbaka när sadeln släpps. Sadlar släpps också som byte (0,5 % per varelse), och det finns [[gc.tiere.unique|unika sadlar]].",
+    "aliases": [
+      "sadel",
+      "sadlar"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Förtrollade koppel, visslor och sadlar",
+    "short": "Med EpicLoot kan koppel, djurvisslor och sadlar förtrollas; de slumpar egna djureffekter i stället för vapeneffekter.",
+    "body": "Alla EpicLoot-vägar gäller: förtrollning, förstärkning, avförtrollning, offer, runor och uttag. Som byte släpps ett koppel för biomet med 1 % per varelse, i Äng och Svarta Skogen högst episkt.\n\n- Koppel: effekter för kopplet (räckvidd, varaktighet, [[gc.tiere.leashload|koppelbelastning]] …), för djuret (skada, hälsa, hastighet, elementbett, [[gc.tiere.obedience|Lydnad]], [[gc.tiere.revive|Återkomst]] …) och för dig. De fungerar medan kopplet fungerar och ett djur hänger i det; vid en knut bara Oförstörbar och varaktighet.\n- [[gc.tiere.whistle|Visslor]]: bara stridseffekter för djur, i 5 s på varje djur som lyder visslan.\n- [[gc.tiere.saddle|Sadlar]]: bara under ridning.\n- Skada och attackhastighet från nivå, koppel, förtrollningar och själsstenen läggs ihop. Helandet vilar i strid, bara Livstöld fortsätter att verka. Elementskydd verkar med högst 75 %.\n\nSällsynta effekter har en fast egen stjärnskala: ★ Eldbett, Frostbett, Giftbett, Andebett, Åskskräll, Livstöld, Bedrägeriets slöja, Avskräckning, Fenris vrede och Gyllene borst; ★★ Ståndaktig; ★★★ Återkomst och Oförstörbar. Utan EpicLoot förblir förtrollningar lagrade men gör ingenting.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Unika föremål",
+    "short": "Legendariska, mytiska och uråldriga koppel, visslor och sadlar med fasta specialeffekter, bara med EpicLoot.",
+    "body": "Varje föremål bär ett namn ur nordisk myt, som Gleipnir, Lokes hägring eller Gjallarhorn, och fasta effekter, många av dem som inte finns någon annanstans. EpicLoot väljer det som byte eller vid förtrollning först när du har besegrat dess boss, och bara på ett koppel eller en vissla minst lika bra som den bossen kräver, eller på den passande sadeln. Artkoppel fungerar bara på sin art, björnkopplet bara medan [[gc.tierarten.species_tame_bjorn|björnar är tämjbara]].\n\nFör test lägger konsolkommandot `gc_einzigartig` (med devcommands) ett föremål i ditt inventarium, till exempel `gc_einzigartig gleipnir 4` för kvalitet 4; utan argument listar det alla föremål.",
+    "aliases": [
+      "artkoppel"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Lydnad",
+    "short": "EpicLoot-effekt på ett koppel: medan du rör dig går djuret med dig och distraheras inte lika lätt.",
+    "body": "Vid 100 % attackerar djuret ingen på vägen. Under det är det mer benäget att attackera nära fiender än avlägsna: chansen är (100 % − Lydnad) × {gc_tiere_leash_chase} ÷ avstånd, slumpas på nytt var 2:a sekund. Medan du går lämnar det också mat som ligger med sannolikheten för sin lydnad. När du står still slåss det normalt, och det följer alltid en attackorder.",
+    "aliases": [
+      "Lydnad"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Återkomst",
+    "short": "Sällsynt EpicLoot-effekt på ett koppel: ett dödligt slag dödar inte djuret, det faller bara medvetslöst en stund.",
+    "body": "Medan det är medvetslöst är djuret osynligt, orörligt, osårbart och inget mål för fiender; det kan då inte ridas eller kopplas. Efteråt reser det sig med full hälsa, men kopplet tas bort. Koppla det igen så fungerar Återkomst igen. Effekten slumpas bara från legendarisk och uppåt, och ju bättre sällsynthet, desto kortare medvetslöshet.",
+    "aliases": [
+      "medvetslös"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Lokes illusioner",
+    "short": "Det mytiska kopplet Lokes hägring tillkallar en eller två illusioner av djuret som slåss med (bara med EpicLoot).",
+    "body": "Hur många det är slumpas av EpicLoot en gång när kopplet skapas. En illusion är en kopia av djuret med samma stjärnor och samma namn; den följer dig och slåss med kopplets djurvärden, släpper ingenting, äter inte och föder inte och kan inte kopplas eller kommenderas. Dess erfarenhet går till det riktiga djuret.\n\nEn dödad illusion återvänder av sig själv efter {gc_tiere_leash_loki} medan djuret sitter i kopplet. Tiden fortsätter löpa i kopplet även om du kopplar igen; Loke berättar hur lång tid det tar när du kopplar djuret och när en illusion dör. Om kopplet tas bort, binds fast eller läggs undan försvinner illusionerna.",
+    "aliases": [
+      "Lokes illusioner",
+      "Lokes illusion"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Order från djurnivå",
+    "short": "Ett djur tar bara klickorder från koppel och visslor från den här nivån; just nu från {gc_tiere_leash_cmd_level}.",
+    "body": "Det här är [[gc.tiere.breedlevel|avelsnivån]] som visas som Nivå efter namnet. Avlade djur ärver den; nytämjda har 0 och stiger bara genom [[gc.tiere.animalxp|djurerfarenhet]] i strid. Gränsen gäller bara medan [[gc.tiere.care|Djurvård]] är på; vägrade order startar ingen paus."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Kommandopaus",
+    "short": "Efter en order väntar ett djur upp till {gc_tiere_leash_cmd_cooldown} innan det tar nästa.",
+    "body": "Pausen sparas i djuret, så den gäller också efter att du kopplat det igen och för andra spelare. Den är 1 % kortare för varje 2 nivåer hos djuret, från nivå 200 finns ingen paus. En [[gc.tiere.whistle|djurvissla]] förkortar den ytterligare, från −5 % (Ädelträ) till −50 % (Eldmetall).",
+    "aliases": [
+      "kommandopaus"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Kopplets varaktighet",
+    "short": "Kopplens grundvaraktighet: Rådjursskinnskopplet har {gc_tiere_leash_durability}, varje bättre en multipel av det.",
+    "body": "Trollskinn ×2, Vargpäls ×3, Oxödlepäls ×4, Fjällskinn ×5, Asksvinspäls ×6, Älgskinn ×8. Varje [[valheim.item.quality|kvalitetsnivå]] lägger till hälften av grundvaraktigheten, så kvalitet 4 har 2,5 gånger så mycket. Bara ett överspänt koppel ([[gc.tiere.length|kopplets längd]]) eller en knut som träffas direkt förlorar varaktighet; [[valheim.station.workbench|arbetsbänken]] reparerar koppel, hammaren reparerar knutar."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Tvekan vid start",
+    "short": "När du börjar gå tvekar ett kopplat djur kort innan det följer efter: upp till {gc_tiere_care_delay}, beroende på dess nivå.",
+    "body": "Fördröjningen slumpas fram på nytt varje gång; under tiden fortsätter djuret att ströva och kopplet drar som vanligt. Ju högre djurets [[gc.tiere.breedlevel|nivå]] är, desto kortare tvekar det; från nivå {gc_tiere_care_delay_level} följer det efter direkt. En ny fördröjning kommer först efter att du har stått still en stund. Utan Djurvård tvekar inget djur."
+  },
+  "gc.tiere.ride": {
+    "title": "Strid under ridning",
+    "short": "Vänster-, höger- och mittenklick får ditt riddjur att attackera, A/D vänder det på stället. Just nu {gc_tiere_ride}.",
+    "body": "På oxödla, asksvin, björn och [[gc.tierarten.unbjorn|Kadaver]]: **vänsterklick** är en lätt attack, **högerklick** en tung, **mellersta musknappen** en tredje, mot fienden du tittar på, annars dit du tittar. Björn och Kadaver biter, hoppar med en smäll och slår med klorna, oxödlan biter och trampar (den har ingen tredje attack), asksvinet biter, kastar sig fram och stångar. Varje attack har djurets väntetid och kostar riddjurets uthållighet: lätt {gc_tiere_ride_stamina}, tung {gc_tiere_ride_stamina_heavy} av 240. Sadeln Hildisvíni (stridsriddjur) attackerar utan uthållighet och är redo igen dubbelt så fort.\n\n**A/D** vänder riddjuret på stället när det står still och styr det medan det rör sig; W, S och att springa är som i Valheim; kliv av bara med E, musknapparna, hopp och kullerbytta kastar inte längre av dig. När de rids är björn och Kadaver {gc_tiere_ride_bear_speed} % snabbare och vänder {gc_tiere_ride_bear_turn} gånger så snabbt; oxödlan förblir trög.\n\nAv: som i Valheim, vänsterklick, mellersta musknappen, hopp och kullerbytta kliver av och högra musknappen vänder djuret.",
+    "aliases": [
+      "strid under ridning",
+      "strid på riddjur"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Foderkrubbor",
+    "short": "Del av GC_Tiere: foderkrubbor i tre storlekar för djurfoder som hungriga djur äter ur och som fylls på från kistor.",
+    "body": "En [[gc.futtertrog.trough|foderkrubba]] är en kista bara för djurfoder. Hungriga djur i närheten äter ur den som om fodret låg på marken, både tämjda och vilda som håller på att tämjas ([[valheim.tame.taming|tämjning]]). Foder på marken går först. En krubba fylls på med samma foder från [[gc.futtertrog.refill|kistor i närheten]].\n\nMed [[gc.tiere|GC_Tiere]] får den som lade i fodret erfarenheten för matningen ([[gc.tiere.care|Djurvård]]); med [[gc.futterfolge|GC_Futterfolge]] gäller dess ordning även vid krubban; med [[gc.tierarten|GC_Tierarten]] äter också björn, näck, rådjur, hare och säl ur den.\n\nAlla värden är [[gc.serverrules|serverregler]]. Foderkrubborna hör till [[gc.tiere|GC_Tiere]] ([[gc.kern.stufe|nivå]] 5 “GC”) och kan stängas av för sig där; servern och alla spelare behöver modden.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Foderkrubba",
+    "short": "Kista bara för djurfoder som hungriga djur äter ur: liten och medelstor 2 platser var, stor 4.",
+    "body": "Du bygger den med hammaren under möbler vid [[valheim.station.workbench|arbetsbänken]]. E öppnar den som en kista. Bara sådant som något djur äter får plats: kött, fisk, bär, svamp, grönsaker, frön, honung och så vidare; allt annat nekar den, även när du staplar alla och med ValheimPlus automatiska stapling.\n\n**Storlekar:** Små djur når bara den lilla krubban, medelstora även den medelstora, stora alla ([[gc.futtertrog.sizematch]]).\n- liten, en höhäck av trä över ett tråg: för alla djur; 10 trä, 2 platser\n- medelstor, en halv tunna med kopparband på kilar: för medelstora och stora djur; 10 fint trä, 3 koppar, 2 platser\n- stor, två halva tunnor med järnband på träbockar: bara för stora djur; 10 fint trä, 4 bronsspikar, 4 platser\n\n**Ätande:** Ett hungrigt djur som inte hittar något foder på marken letar upp den närmaste krubban inom sitt område ([[gc.futtertrog.search]]) som innehåller något det äter och som en väg leder till. Det går dit, äter ett stycke och blir mätt precis som av foder från marken: tämjning, parning och [[valheim.tame.breeding|avel]] fungerar som vanligt. Det äter inte låsta föremål ([[gc.schloesser.itemlock|lås]]), och medan någon har krubban öppen väntar det. Djur i ett [[gc.tiere.leash|koppel]] eller vid en [[gc.tiere.post|påle]] går bara till krubbor de kan nå därifrån.\n\n**Flerspelare:** Stycket tas alltid av det spel som just då äger krubban, och först sedan äter djuret; så inget dubbleras och inget går förlorat.",
+    "aliases": [
+      "Foderkrubba",
+      "Foderkrubbor",
+      "Liten foderkrubba",
+      "Medelstor foderkrubba",
+      "Stor foderkrubba"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Foderkrubbor",
+    "short": "Serverregel för foderkrubborna, just nu {gc_futtertrog_enabled}. Av: kan inte längre byggas, befintliga krubbor är vanliga kistor.",
+    "body": "Om den här [[gc.serverrules|serverregeln]] är av försvinner alla [[gc.futtertrog.trough|foderkrubbor]] från hammaren. Redan byggda krubbor står kvar och behåller innehållet, men de är vanliga kistor: djur äter inte ur dem, inget fylls på och allt får plats.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "Djurets storlek passar krubban",
+    "short": "Serverregel, just nu {gc_futtertrog_sizematch}: ett djur äter vid foderkrubban i sin storlek och alla mindre.",
+    "body": "Så länge den här [[gc.serverrules|serverregeln]] är på når inte alla djur alla [[gc.futtertrog.trough|foderkrubbor]]: de äter vid krubban i sin storlek och vid alla mindre.\\n- **små djur** bara vid den lilla krubban: höns, harar, näckar och alla ungdjur tills de är vuxna (kycklingar, griskultingar, valpar, oxödlekalvar, björnungar)\\n- **medelstora djur** vid den lilla och den medelstora: vildsvin, vargar, rådjur, sälar\\n- **stora djur** vid alla tre: oxödlor, asksvin, björnar, kadaver\\n\\nDjur från andra moddar sorteras efter sin kroppsstorlek. Så länge regeln är av äter alla djur vid alla krubbor.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Djurens synvidd",
+    "short": "Så långt bort ser ett hungrigt djur en foderkrubba: {gc_futtertrog_search} Valheims radie för foder.",
+    "body": "I Valheim letar varje djur efter foder inom sin egen radie, var 10:e sekund så länge det är hungrigt. Vid 1 ser det en [[gc.futtertrog.trough|foderkrubba]] lika långt som foder på marken; mer gör att det hittar krubbor längre bort. Med [[gc.futterfolge.enabled|matordningen]] tillkommer dess räckvidd för tämjda djur, och dess ordning gäller även vid krubban: högre rankade djur av samma sort som kan nå krubban får var sitt stycke först. Rådjur, hare och säl med [[gc.tierarten|GC_Tierarten]] letar inom 10 m gånger det här värdet. Dit måste det alltid leda en väg. Inställningen är en [[gc.serverrules|serverregel]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Fyll på från kistor",
+    "short": "Krubbor fylls på med samma foder var 10:e sekund från kistor inom {gc_futtertrog_refillrange}. Just nu {gc_futtertrog_refill}.",
+    "body": "Varje plats i en [[gc.futtertrog.trough|foderkrubba]] minns sitt foder. När djuren äter den tom fylls den på igen med exakt det fodret tills stapeln är full, från kistor inom räckhåll ([[gc.futtertrog.refillrange]]), den närmaste först. Tar du själv ut allt ur en plats glömmer den sitt foder; lägger du i något annat minns den det.\n\nOrörda lämnas låsta föremål ([[gc.schloesser.itemlock|lås]]), kistor med [[gc.schloesser.chestlock|automatiklås]], kistor som någon har öppna, andra krubbor, kärror och skepp, andra spelares privata kistor och kistor i skyddsområden där den som byggde krubban saknar tillgång. Matningen räknas för den som senast lade i den sorten, annars för byggaren ([[gc.tiere.care|Djurvård]]). Inställningen är en [[gc.serverrules|serverregel]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Kistornas radie",
+    "short": "Krubbor fylls på från kistor upp till {gc_futtertrog_refillrange} runt dem.",
+    "body": "Den här [[gc.serverrules|serverregeln]] gäller [[gc.futtertrog.refill|påfyllningen]] av varje foderkrubba, mätt från dess mitt till kistan, från 2 till 30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Ett stannar kvar i kistan",
+    "short": "Påfyllningen lämnar ett stycke av varje sort i varje kista. Just nu {gc_futtertrog_keepone}.",
+    "body": "På så vis vet kistan fortfarande vad som hör hemma i den, och att stapla alla och sortera lägger tillbaka sorten dit, precis som [[gc.kisten.keepone|ett stannar kvar i kistan]] i GC_Kisten. Ett låst stycke av den sorten räknas som detta enda. Inställningen är en [[gc.serverrules|serverregel]] för [[gc.futtertrog.refill|påfyllningen]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Djurägare",
+    "short": "Varje tämjt djur tillhör en spelare; koppel, visselpipa och själssten fungerar bara på dina egna och gillets djur.",
+    "body": "Ett djur tillhör den vars mat tämjde det, en unge tillhör uppfödaren. Alla får mata och klappa det och får på så vis tillgivenhet, högst 100 per spelare och djur.\n\n- Matning ger 5, klapp 10, med pauserna från [[gc.tiere.care|Djurvård]].\n- Vid 100 tillhör djuret sin nya vän. När ägaren tar hand om det sjunker alla andras tillgivenhet.\n- Medan ägaren är offline ändras ingenting. Medlemmar i ägarens gille får använda djuret men tar aldrig över det.\n- Ett djur med en [[gc.seelenstein|själssten]] kan inte vinnas över; det tillhör den som åkallar det.\n- Alt+Shift+E på ditt eget djur ger det till spelaren bredvid dig.\n\nÄgaren visas på djuret, Alt+E visar tillgivenheten. /gc_tiere i chatten listar dina djur. Djurägare: {gc_tiere_owner}.",
+    "aliases": [
+      "Djurägare"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$locale": "ro",
+  "gc.palisaden": {
+    "title": "Palisade mari",
+    "short": "Zid de țepușe și poartă mari, din lemn din miez: de două ori mai înalte și late decât cele din Valheim, de patru ori mai rezistente.",
+    "body": "**Zidul mare de țepușe din lemn din miez** este zidul de țepușe din Valheim la dublul înălțimii și lățimii: 4 m lățime, aproape 7 m înălțime, durabilitate 4000 în loc de 1000, pentru 12 în loc de 4 lemn din miez. **Poarta mare din lemn din miez** este poarta de lemn din Valheim la dublul mărimii: un canat de aproape 3,4 m lățime și 6 m înălțime, durabilitate 1600 în loc de 400, pentru 36 lemn din miez. Ca în Valheim, poarta este mai slabă decât zidul. Ambele arată ca originalele, doar mai închise la culoare, iar țepușele sunt de două ori mai groase.\n\nMai există **zidul de țepușe din lemn din miez pe jumătate** (jumătate cât cel mare ca înălțime și lățime, adică mărimea din Valheim, durabilitate 2000, 6 lemn din miez) și **poarta din lemn din miez** (la fel de lată ca poarta de lemn din Valheim, la fel de înaltă ca zidul de țepușe pe jumătate, durabilitate 800, 18 lemn din miez), ambele la fel de închise la culoare. O poartă din lemn din miez cu un zid de țepușe pe jumătate deasupra este la fel de înaltă ca zidul mare. Toate cele patru au puncte de prindere la începutul, la mijlocul și la capătul fiecărei margini, așa că două piese pe jumătate se aliniază exact cu una mare.\n\nLe construiești cu ciocanul la [[valheim.station.workbench|masa de lucru]], în aceeași categorie ca originalele. Modul face parte din GC Server ([[gc.kern.stufe|nivel]] 3 „Vanilla+”), iar serverul și toți jucătorii au nevoie de el.",
+    "aliases": [
+      "zid mare de țepușe",
+      "zid de țepușe din lemn din miez",
+      "poartă din lemn din miez"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Zid de țepușe și poartă mari",
+    "short": "Regulă de server: zidul de țepușe și poarta mari pot fi construite. Oprit: nu mai pot fi construite, piesele construite rămân.",
+    "body": "Această [[gc.serverrules|regulă de server]] este setată pe {gc_palisaden_enabled}. Când este oprită, ambele [[gc.palisaden|palisade mari]] dispar din ciocan; ce stă deja în picioare rămâne și poate fi reparat.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

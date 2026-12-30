@@ -1,0 +1,22 @@
+{
+  "$locale": "sk",
+  "gc.zuchtgrenze": {
+    "title": "Hranica chovu (mod)",
+    "short": "GC mod: viac zvierat v okruhu, kým sa chov zastaví; zvieratá na vôdzkach sa počítajú menej.",
+    "body": "Valheim zastaví [[valheim.tame.breeding|chov]], hneď ako stojí pokope priveľa zvierat jedného druhu. Tento mod hranicu zvyšuje ([[gc.zuchtgrenze.breed]]); s [[gc.tiere|GC_Tiere]] sa zvieratá na vôdzke alebo pri kolíku počítajú len čiastočne.\n\nVšetky hodnoty sú [[gc.serverrules|pravidlá servera]]. [[gc.kern.stufe|Úroveň]] 4 „GC light“; keď je mod zapnutý, pripočíta k [[gc.kern.bossscale|postupu bossov]] 1 % za bossa.",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Hranica chovu",
+    "short": "Koľko zvierat jedného druhu smie stáť v okruhu, kým žiadne nezabreznie. Momentálne {gc_zuchtgrenze_breed}.",
+    "body": "Valheim počíta v okruhu dospelé aj mladé zvieratá toho istého druhu, aj divoké, a potomstvo povolí len pod hranicou pre každý druh, napríklad 4 vlky do 10 m. Tu platí:\n\n- Hranica: {gc_zuchtgrenze_breed_factor} hodnoty Valheimu, okruh: {gc_zuchtgrenze_breed_radius} hodnoty Valheimu\n- Zviera na vôdzke alebo pri kolíku sa počíta {gc_zuchtgrenze_breed_leashed} (s GC_Tiere).\n- Pri sliepkach sa počítajú sliepky a znesené vajcia, nie kurčatá, s vlastnými hodnotami: hranica {gc_zuchtgrenze_breed_chicken_factor} a okruh {gc_zuchtgrenze_breed_chicken_radius} hodnoty Valheimu, sliepka na vôdzke sa počíta {gc_zuchtgrenze_breed_chicken_leashed}.\n\nVyp.: presne ako vo Valheime. Hranice pre každý druh sú pri štarte servera v logu.",
+    "aliases": [
+      "hranica chovu"
+    ]
+  }
+}

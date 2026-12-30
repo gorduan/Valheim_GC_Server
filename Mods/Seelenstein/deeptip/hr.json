@@ -1,0 +1,66 @@
+{
+  "$locale": "hr",
+  "gc.seelenstein": {
+    "title": "Kamen duše",
+    "short": "Prima pripitomljenu životinju i prizove je tamo gdje gledaš; zauvijek pripada toj životinji.",
+    "body": "Kamen duše izrađuješ za [[valheim.station.magetable|Galdr stolom]]: od crne jezgre i pročišćenog Eitra iz [[valheim.biome.mistlands|Maglovitih krajeva]] te po jednog bossova predmeta iz svakog prethodnog bioma (tvrdi rog, ključ močvare, jadac, zmajeva suza, rastrgani duh). U ruci, lijevi klik hvata [[valheim.tame.taming|pripitomljenu]] životinju do {gc_seelenstein_capturerange} daleko; od tada [[gc.seelenstein.binding|kamen zauvijek pripada toj životinji]].\n\nKad je životinja u kamenu, lijevi klik prizove je tamo gdje gledaš, do {gc_seelenstein_summonrange} daleko. Ako gledaš u neprijatelja, pojavi se pokraj njega i odmah ga napadne, inače te prati. Lijevi klik na životinju ili desna tipka miša (do {gc_seelenstein_recallrange}) vraća je natrag. U kamenu njezino vrijeme stoji: ne gladuje, ne raste i ostaje skotna kakva je bila. S životinjom unutra kamen smije kroz portale.\n\nAko životinja pogine, [[gc.seelenstein.return|njezina se duša vraća u kamen]]. Mod pripada modu GC Server, potreban je serveru i svim igračima.",
+    "aliases": [
+      "Kamen duše",
+      "Kamenovi duše"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Veza s jednom životinjom",
+    "short": "Kamen duše prima samo životinju koju je primio prvu, a životinja pripada samo jednom kamenu.",
+    "body": "Prva životinja koju primi prazan [[gc.seelenstein|kamen duše]] veže ga zauvijek: otad prima samo tu životinju, a ona se ne može uhvatiti nijednim drugim kamenom. Ne mogu se uhvatiti divlje životinje, životinje koje netko jaše i životinje pod tuđim zaštitnikom. U kamenu se čuva sve o životinji: nivo, zvjezdice, veličina, ime, sedlo i vrijednosti od uzgoja i iskustva; uzica se otkvači.\n\nKamen i životinja dijele istu sudbinu: ako se kamen uništi ili žrtvuje, životinja umire gdje god bila. Ako zakolješ životinju mesarskim nožem, kamen se raspada. Pri svakoj drugoj smrti [[gc.seelenstein.return|duša se vraća u kamen]]."
+  },
+  "gc.seelenstein.return": {
+    "title": "Povratak duše",
+    "short": "Ako životinja iz kamena duše umre, duša se vraća i odmara 10, 8, 6 ili 5 minuta, ovisno o nivou kamena.",
+    "body": "Ako prizvana životinja umre, ne ispušta ni plijen ni sedlo: njezina se duša vraća u [[gc.seelenstein|kamen duše]], čak i ako on leži u škrinji. Ondje se odmara: u kamenu [[valheim.item.quality|nivoa]] 1 {gc_seelenstein_rest1}, nivoa 2 {gc_seelenstein_rest2}, nivoa 3 {gc_seelenstein_rest3} i nivoa 4 {gc_seelenstein_rest4} vremena svijeta. Čarolija za kraći odmor duše skraćuje to do 80%, ali nikad ispod 60 sekundi. Zatim kamen ponovno priziva životinju s punim zdravljem, onakvu kakva je bila pri posljednjem prizivanju; ono što je otad naučila je izgubljeno. Kamen se nadograđuje na Galdr stolu uz stol za rune (nivo 2) i neugasive svijeće (nivoi 3 i 4)."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Kamen duše",
+    "short": "Pravilo servera: kamenovi duše mogu se izraditi i koristiti.",
+    "body": "Ovo [[gc.serverrules|pravilo servera]] postavljeno je na {gc_seelenstein_enabled}. Ako je isključeno, [[gc.seelenstein|kamenovi duše]] ne mogu se ni izraditi ni koristiti; životinje ostaju u svojim kamenovima, prizvane životinje ostaju gdje jesu."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Vrijeme odmora, nivo 1",
+    "short": "Pravilo servera: toliko se duša odmara nakon smrti u kamenu nivoa 1.",
+    "body": "Trenutno {gc_seelenstein_rest1}. Toliko se [[gc.seelenstein.return|duša odmara]] uginule životinje u [[gc.seelenstein|kamenu duše]] nivoa 1, prije nego što se može ponovno prizvati. Postavka je [[gc.serverrules|pravilo servera]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Vrijeme odmora, nivo 2",
+    "short": "Pravilo servera: vrijeme odmora nakon smrti u kamenu nivoa 2 (stol s runama).",
+    "body": "Trenutno {gc_seelenstein_rest2}. Toliko se [[gc.seelenstein.return|duša odmara]] u [[gc.seelenstein|kamenu duše]] nivoa 2, nadograđenom za Galdr stolom sa stolom s runama. Postavka je [[gc.serverrules|pravilo servera]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Vrijeme odmora, nivo 3",
+    "short": "Pravilo servera: vrijeme odmora nakon smrti u kamenu nivoa 3 (neugasive svijeće).",
+    "body": "Trenutno {gc_seelenstein_rest3}. Toliko se [[gc.seelenstein.return|duša odmara]] u [[gc.seelenstein|kamenu duše]] nivoa 3, nadograđenom za Galdr stolom s neugasivim svijećama. Postavka je [[gc.serverrules|pravilo servera]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Domet hvatanja",
+    "short": "Pravilo servera: toliko daleko životinja smije biti da bi se uhvatila ili vratila lijevim klikom.",
+    "body": "Trenutno {gc_seelenstein_capturerange}. Do te udaljenosti lijevi klik s [[gc.seelenstein|kamenom duše]] hvata životinju u koju gledaš ili vraća njegovu životinju. Postavka je [[gc.serverrules|pravilo servera]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Domet prizivanja",
+    "short": "Pravilo servera: toliko daleko kamen duše prizove životinju tamo gdje gledaš.",
+    "body": "Trenutno {gc_seelenstein_summonrange}. Do te udaljenosti životinja iz [[gc.seelenstein|kamena duše]] pojavljuje se tamo gdje gledaš; prizvana na neprijatelja, odmah ga napada. Postavka je [[gc.serverrules|pravilo servera]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Domet povratka",
+    "short": "Pravilo servera: toliko daleko desna tipka miša vraća životinju kamena duše.",
+    "body": "Trenutno {gc_seelenstein_recallrange}. Do te udaljenosti desna tipka miša vraća životinju [[gc.seelenstein|kamena duše]], čak i ako ne gledaš u nju. Postavka je [[gc.serverrules|pravilo servera]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "Vrijeme odmora, nivo 4",
+    "short": "Pravilo poslužitelja: vrijeme odmora nakon smrti u kamenu nivoa 4.",
+    "body": "Trenutačno: {gc_seelenstein_rest4}. Toliko se [[gc.seelenstein.return|duša odmara]] u [[gc.seelenstein|kamenu duše]] nivoa 4, a s čarolijom nikad ispod 60 sekundi. Postavka je [[gc.serverrules|pravilo poslužitelja]]."
+  }
+}

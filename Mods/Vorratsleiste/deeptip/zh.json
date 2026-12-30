@@ -1,0 +1,34 @@
+{
+  "$locale": "zh",
+  "gc.vorratsleiste": {
+    "title": "补给栏",
+    "short": "物品栏下方有{gc_vorratsleiste_slots}个栏位，只能放食物、药水、蜂蜜酒和弹药。",
+    "body": "在物品栏界面中，背包栏位下方是**补给：**这一行，有{gc_vorratsleiste_slots}个栏位（由服务器设定为1到64个，每行八个，背包和衣柜相同）。只能放入食物、药水和蜂蜜酒、箭、弩箭和鱼饵；不能放材料、护甲和武器。点击鼠标右键会像在物品栏中一样吃或喝，当物品栏中没有合适的弹药时，弓和弩也会从这里取用弹药。补给栏没有自己的按键：战斗中需要快速使用的东西应该放在快捷栏里。\n\n补给栏计入你的负重，死亡时会一起进入坟墓；拾取时，所有东西都会回到原来的栏位。配方不会从补给栏中取材料，制作时请把材料放进物品栏。在[[gc.outfit.wardrobe|衣柜]]处，[[gc.outfit.sets|配装]]会与这个补给栏交换各自的补给。该模组属于GC Server（[[gc.kern.stufe|等级]]1），服务器和所有玩家都需要它。\n\n栏位下方有两个按钮。**补满**会补满补给栏中的堆叠，先从打开的宝箱取，然后从可及范围内的宝箱取，由近到远；空栏位只会从打开的宝箱补充。**存入**会把补给放到打开的宝箱中匹配的堆叠上，然后放进可及范围内已经有该物品的宝箱，其余放进打开的宝箱。可及范围和守护石检查由ValheimPlus提供（补满类似*Craft from Chest*，存入类似*Auto Stack*，见[[gc.stackfix|自动堆叠修复]]）；没有ValheimPlus时，只有打开的宝箱算数。别人正在打开的宝箱不在此列。[[gc.schloesser.itemlock|已锁定的物品]]留在原处，被红锁锁定的堆叠不会再增加任何东西，而[[gc.schloesser.chestlock|已锁定的宝箱]]则谁也不会动。",
+    "aliases": [
+      "补给",
+      "补给栏"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "补给栏",
+    "short": "服务器规则：补给栏可以接收补给。关闭：只能清空。",
+    "body": "这条[[gc.serverrules|服务器规则]]设置为{gc_vorratsleiste_enabled}。关闭时，[[gc.vorratsleiste|补给栏]]不再接收任何东西，也不再提供弹药；里面的东西可以取出。",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "补满时在宝箱里留下一个",
+    "short": "服务器规则：补满时，每个宝箱中每种物品最多取走全部减一个。",
+    "body": "当前为{gc_vorratsleiste_keepone}。补满[[gc.vorratsleiste|补给栏]]时，每个宝箱中每种物品都会留下一个，打开的宝箱也一样。这样宝箱就仍然知道哪些东西属于它，存入和排序也会把这种物品放回那里。已锁定的物品算作这一个。该设置是一条[[gc.serverrules|服务器规则]]。"
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "可见补给行数",
+    "short": "物品栏一次显示补给栏的行数，其余可通过滚动条查看。",
+    "body": "当前为 {gc_vorratsleiste_visiblerows}。物品栏一次会显示这么多行[[gc.vorratsleiste|补给栏]]，其余行可通过旁边的滚动条或鼠标滚轮查看。如果打开的宝箱否则无法完整显示在屏幕上，则显示的行数会减少，至少保留一行。此设置仅对你自己生效。"
+  }
+}

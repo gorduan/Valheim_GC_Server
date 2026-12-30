@@ -1,0 +1,329 @@
+{
+  "$locale": "fi",
+  "gc.tiere": {
+    "title": "Eläimet: hihnat, pillit, eläinhoito, ruokintakaukalot",
+    "short": "GC-mod kesyille eläimille: talutat niitä hihnassa, käsket niitä klikkauksella tai pillillä ja vahvistat niitä Eläinhoidolla.",
+    "body": "Talutat kesyjä eläimiä [[gc.tiere.leash|hihnassa]], annat niille [[gc.tiere.commands|käskyjä]] klikkauksella tai [[gc.tiere.whistle|eläinpillillä]] ja vahvistat niitä Eläinhoito-taidolla ([[gc.tiere.care|Eläinhoito]]). Jalostetut eläimet saavat [[gc.tiere.breedlevel|jalostustason]], joka nousee edelleen [[gc.tiere.animalxp|eläinkokemuksen]] myötä. Eläinten ja munien yläpuolella olevat laskurit (20 m asti) näyttävät, milloin eläin kesyyntyy, syntyy, kasvaa aikuiseksi tai kuoriutuu.\n\n- Hihnat: {gc_tiere_leash}, Eläinhoito: {gc_tiere_care}\n- [[gc.futtertrog|Ruokintakaukalot]] kolmessa koossa, joista nälkäiset eläimet syövät\n- EpicLootin kanssa: [[gc.tiere.magic|taikuudet]] ja [[gc.tiere.unique|ainutlaatuiset esineet]]\n- Tämän päälle rakentuvat: [[gc.tierarten]], [[gc.walkuerentransport|Valkyyriakuljetus]], [[gc.futterfolge|Ruokajärjestys]], [[gc.zuchtgrenze|Jalostusraja]]\n\nKaikki arvot ovat [[gc.serverrules|palvelimen sääntöjä]]. [[gc.kern.stufe|Taso]] 5 “GC”; kun hihnat tai Eläinhoito ovat päällä, mod lisää [[gc.kern.bossscale|pomojen etenemiseen]] 5 % pomoa kohti.",
+    "aliases": [
+      "GC_Tiere"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tiere.leash_portal_cost": {
+    "title": "Portaalimaksu eläimistä",
+    "short": "Hihnassa olevien eläinten vienti portaalista maksaa resursseja kotibiomin mukaan; nyt {gc_tiere_leash_portal_cost}.",
+    "body": "Portaalilla ikkuna näyttää kaikkien [[gc.tiere.leash|hihnoissasi]] olevien eläinten yhteishinnan; maksat ja astut läpi vain valitsemalla Kyllä. Jos jotain puuttuu, portaali kertoo mitä, ja jäät paikallesi. Punaisella lukittuja esineitä ei koskaan käytetä maksuun.\n\nEläintä kohti, ellei palvelin määrää muuta:\n\n- Niitty (villisika, kana, peura, näkki): 1 Kovaa sarvea\n- Mustametsä (karhu): 1 Surtuisen ydin\n- Vuori (susi): 1 Jäärauhanen\n- Tasanko (myskilisko, Kataluus): 1 Mustaametallia\n- Usvamaat (rusakko): 1 Mustaydin\n- Tuhkamaat (Asksviini): 1 Sula ydin\n- Pohjola (hirvi, hylje): 1 Bloodgold\n\nPoikaset, luolastojen sisäänkäynnit ja Sielukiven sisällä olevat eläimet ovat ilmaisia.",
+    "aliases": [
+      "portaalimaksu",
+      "portaalin hinta"
+    ]
+  },
+  "gc.tiere.leash": {
+    "title": "Hihnat",
+    "short": "Hihna kädessä, E kesyllä eläimellä: se seuraa sinua hihnassa, vahvistuu ja tottelee napsautuskäskyjä.",
+    "body": "Jokaiselle biomille on yksi hihna, valmistetaan [[valheim.station.workbench|työpöydällä]]: Peurannahka, Peikonnahka, Suden talja, Myskiliskon talja, Suomunahkaa, Asksviinin nahka ja hirvennahka, Suden taljasta alkaen metallitangoilla. Laita se pikapalkkiin tai [[gc.tiere.leashbar|hihnapalkkiin]] ja ota kätesi sen näppäimellä: E kesyllä eläimellä kiinnittää tai irrottaa sen, vasen ja oikea napsautus antavat [[gc.tiere.commands|käskyjä]]. Jokainen hihna pitää yhtä eläintä, ja pikapalkissa vain yksi hihna pitää eläintä.\n\n- Hihnassa olevat eläimet saavat [[gc.tiere.leashbonus|hihnabonuksen]].\n- Kuinka kauas eläin saa mennä ja milloin hihna kuluu: [[gc.tiere.length|hihnan pituus]] ja [[gc.tiere.leashload|hihnan kuormitus]].\n- Eläimiä voi [[gc.tiere.post|sitoa]] paaluihin, aitoihin ja muureihin; myös [[gc.tiere.young|poikasia]] voi taluttaa.\n- Eläin tulee mukana portaalien läpi ja luolastoihin: {gc_tiere_leash_portal}.\n- Jos ratsastat hihnassa olevalla eläimellä, hihna pysyy kiinni.\n\nNyt {gc_tiere_leash}. Pois päältä: hihnoja ja pillejä ei voi enää valmistaa eivätkä ne tee mitään; olemassa olevat säilyvät.",
+    "aliases": [
+      "hihna",
+      "hihnat"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.care"
+    ]
+  },
+  "gc.tiere.care": {
+    "title": "Eläinhoito",
+    "short": "Uusi taito: lähelläsi olevat kesyt eläimet vahvistuvat, kesytys nopeutuu ja poikaset perivät enemmän. Nyt {gc_tiere_care}.",
+    "body": "Saat kokemusta ruokkimisesta pudotetulla tai poimitulla ruoalla ({gc_tiere_care_feed}, eläintä kohti {gc_tiere_care_feed_cd} välein), silittämisestä ilman hihnaa kädessä ({gc_tiere_care_pet}, eläintä kohti {gc_tiere_care_pet_cd} välein), kesyttämisestä ({gc_tiere_care_tame}), jalostuksesta ({gc_tiere_care_breed}) ja siitä, kun hihnassasi oleva eläin tappaa jotakin ({gc_tiere_care_kill} uhrin tasoa kohti).\n\n{gc_tiere_care_radius} säteellä olevat kesyt eläimet saavat enemmän elämää, vahinkoa, nopeutta ja parantumista, ja kesytys nopeutuu. Tasolta 75 alkaen se tarkoittaa +20 % elämää, +10 % vahinkoa, +5 % nopeutta, 5 elämää + 0,4 % sekunnissa ja kolminkertaista kesytysnopeutta. Huomioon otetaan pelaaja, jonka eläinhoito on korkein; hihnassa oleva eläin saa pitelijänsä eläinhoidon. Taitoluettelo näyttää omat bonuksesi, Alt+E kesyn eläimen kohdalla näyttää sen bonukset.\n\n- **Paraneminen** toimii vain taistelun ulkopuolella: kun eläimellä ei ole kohdetta eikä siihen ole osuttu eikä se ole osunut mihinkään 10 sekuntiin.\n- **Pomoja vastaan** kaikki eläimen bonukset lasketaan vain puoliksi, sekä vahingossa että puolustuksessa: tasot, hihna, lumoukset, Sielukivi ja kahden yli menevät tähdet.\n\nEläinhoito avaa myös [[gc.tiere.leashbar|hihnapalkin]] paikkoja ja nostaa poikasten [[gc.tiere.breedlevel|jalostustasoa]]. Pois päältä: ei kokemusta, ei bonuksia eikä jalostustasoja.",
+    "aliases": [
+      "Eläinhoito"
+    ],
+    "see": [
+      "gc.tiere.animalxp",
+      "valheim.skill.overview",
+      "valheim.tame.taming"
+    ]
+  },
+  "gc.tiere.length": {
+    "title": "Hihnan pituus",
+    "short": "Jokaisella hihnalla on vähimmäis- ja enimmäispituus; sen yli se venyy, kuluu ja lopulta vetää eläimen mukaansa.",
+    "body": "Kun kävelet, eläin pysyy vähimmäispituudessa; kun seisot, se kuljeskelee vapaasti jopa 90 %:iin enimmäispituudesta. Enimmäispituuteen asti mikään ei kuluta [[valheim.item.durability|kestävyyttä]], taistelukaan. Jopa 15 % sen yli (vetoraja) hihna venyy ja menettää {gc_tiere_leash_interval} välein yhtä paljon kestävyyttä kuin eläimellä on [[gc.tiere.leashload|hihnakuormitusta]]. Sen takana vedät eläintä mukanasi, mutta liikut vain puolella nopeudella; jos hihna ei jaksa vetää sitä perässä, esimerkiksi syvän reunan yli, se luisuu kädestäsi {gc_tiere_leash_slip} vetorajan jälkeen.\n\n- Vähimmäis- ja enimmäispituus vaihtelevat 2 ja 5 m:stä (Peurannahka) 10 ja 54,5 m:iin (hirvennahka, [[valheim.item.quality|laatu]] 4); työkaluvihje näyttää ne pituutena.\n- Shift + hiiren rulla lyhentää kädessä olevaa hihnaa jopa 1 m:iin, ja kaikki alueet kutistuvat mukana. Lyhennettynä se kuluu nopeammin eläimen kiskoessa ja antaa käskyissä periksi normaaliin pituuteen asti.\n- Jos hihna katkeaa, eläin on päässyt irti: se ei tottele ketään, ennen kuin otat sen uudelleen kiinni toisella tai korjatulla hihnalla.",
+    "aliases": [
+      "hihnan pituus",
+      "vähimmäispituus",
+      "enimmäispituus",
+      "vetoraja"
+    ],
+    "see": [
+      "gc.tiere.care_delay"
+    ]
+  },
+  "gc.tiere.leashload": {
+    "title": "Hihnan kuormitus",
+    "short": "Kuinka kovaa eläin kiskoo hihnaa: ylivenytetty hihna menettää tämän verran kestävyyttä tarkistusta kohti.",
+    "body": "Se riippuu eläimen koosta, voimasta ja painosta: kana 0,5, villisika 1, susi 1,5, asksviini 2,5, hirvi 3, myskilisko 3,5, poikaset puolet. [[gc.tierarten|GC_Tierarten]]in kanssa: näkki ja rusakko 0,5, peura 1,5, hylje 2, karhu 3, Kataluus 3,5. Se kuluttaa vain niin kauan kuin hihna on venytetty enimmäispituutensa yli ([[gc.tiere.length|hihnan pituus]]), silloin {gc_tiere_leash_interval} välein.\n\nMuiden modien eläimet modi arvioi niiden pelitiedoista; ylläpitäjät voivat asettaa omia arvoja configissa (`AnimalRules`). EpicLootin kanssa lumous Hihnan kuormitus laskee arvoa 0,5:n askelin, enintään arvoon 0,5 asti.",
+    "aliases": [
+      "hihnan kuormitus"
+    ]
+  },
+  "gc.tiere.leashbonus": {
+    "title": "Hihnabonus",
+    "short": "Hihnassa olevilla eläimillä on enemmän elämää ja vahinkoa: +10 %:sta (Peurannahka) +120 %:iin (hirvennahka, laatu 4).",
+    "body": "Jokainen hihna antaa vähintään 1,25-kertaisesti edellisen verran, ja jokainen [[valheim.item.quality|laatu]]taso hieman enemmän; hihnan työkaluvihje näyttää arvon. Bonus pätee niin kauan kuin eläin roikkuu toimivassa hihnassa tai on sillä [[gc.tiere.post|sidottu]], ja se tulee [[gc.tiere.care|Eläinhoidon]] bonusten lisäksi. Elämä nousee todellisena enimmäiselämänä, ja nykyisen elämän osuus pysyy samana: hihnaan kiinnittäminen ei siis paranna.",
+    "aliases": [
+      "hihnabonus"
+    ]
+  },
+  "gc.tiere.commands": {
+    "title": "Hihnakäskyt",
+    "short": "Kun hihna on kädessä, vasen napsautus lähettää eläimen paikkaan ja oikea saa sen hyökkäämään vihollisen kimppuun.",
+    "body": "Eläin ottaa käskyjä vasta tasosta {gc_tiere_leash_cmd_level} alkaen ([[gc.tiere.leash_cmd_level|vähimmäistaso]]); jokaisen käskyn jälkeen tulee [[gc.tiere.leash_cmd_cooldown|käskytauko]], enintään {gc_tiere_leash_cmd_cooldown}. Kun pidät sen hihnaa kädessä, eläimen vihje näyttää, onko se valmis.\n\n- Vasen napsautus: eläin kävelee tähtäämääsi paikkaan, enintään niin kauas kuin hihna antaa sen liikkua vapaasti, ja odottaa siellä. Matkalla se ei anna minkään häiritä itseään.\n- Oikea napsautus: eläin hyökkää katsomasi kohteen kimppuun, jos kohde on vihollinen (ei pelaajia, ei kesyjä eläimiä), enintään {gc_tiere_leash_chase} päässä eläimestä ja hihnan ulottuvilla. Se taistelee, kunnes vihollinen on kuollut tai kauempana.\n\n[[gc.tiere.whistle|Eläinpillillä]] käskyt koskevat kaikkia lähellä olevia eläimiäsi. Poikaset hyökkäävät vain, kun [[gc.tierarten.species_young_fight|Poikaset taistelevat]] on päällä (GC_Tierarten).",
+    "see": [
+      "gc.tiere.obedience"
+    ]
+  },
+  "gc.tiere.post": {
+    "title": "Sitominen",
+    "short": "E paalulla, aidalla tai muurilla sitoo hihnassa olevan eläimesi siihen; hihna roikkuu silloin rakennusosassa solmuna.",
+    "body": "Hihna kädessä E rakennusosalla sitoo sen eläimen, ilman hihnaa kädessä kaikki kantamallasi olevat hihnassa olevat eläimesi. Eläin pysyy hihnansa kantaman sisällä ja säilyttää [[gc.tiere.leashbonus|hihnabonuksen]]. Hihnasolmu menettää kestävyyttä vain suorasta vahingosta, neljänneksen siitä, ja sen voi korjata vasaralla; jos se tuhoutuu, eläin vapautuu ja rikkinäinen hihna jää maahan.\n\nHihnan saat takaisin E:llä solmusta tai, hihna kädessä, E:llä sidotusta eläimestä; jos rakennusosassa on useita eläimiä, ilmestyy valinta. Se menee [[gc.tiere.leashbar|hihnapalkin]] vapaaseen paikkaan tai pikapalkkiin, jos siellä ei vielä ole eläintä pitävää hihnaa.",
+    "aliases": [
+      "hihnasolmu"
+    ]
+  },
+  "gc.tiere.leashbar": {
+    "title": "Hihnapalkki",
+    "short": "Viisi omaa paikkaa pikapalkin oikealla puolella hihnoille ja pilleille; Alt+1–Alt+5 ottaa ne käteen.",
+    "body": "Paikat avautuvat [[gc.tiere.care|Eläinhoidolla]] tasoilla 1, 20, 40, 60 ja 75; jos Eläinhoito on pois päältä, kaikki ovat auki. Hihnat ja pillit mahtuvat jokaiseen paikkaan, mutta toimivat vain avoimissa: siellä hihna pitää eläintään, ja Alt+numero ottaa hihnan tai pillin käteen. Pikapalkin yhden hihnan kanssa voit taluttaa jopa kuutta eläintä.\n\n- Eläintä pitävää hihnaa ei voi laittaa lukittuun paikkaan. Jos Eläinhoitosi laskee, hihna jää paikalleen, mutta sen eläin vapautuu.\n- Paalulta otetut hihnat menevät vain avoimiin paikkoihin.\n- Kuollessasi palkki päätyy hautaan. Kun keräät haudan, jokainen esine palaa vanhalle paikalleen; mikä siellä nyt on, siirtyy reppuun.\n\nRepun näytössä vedät hihnat sisään ja ulos; työpöytä korjaa ne siellä myös. Repussa palkkia voi vetää reunasta, ja pelin näyttö siirtyy mukana; kaksoisnapsautus reunaan palauttaa sen.",
+    "aliases": [
+      "hihnapalkki",
+      "hihnapaikka"
+    ]
+  },
+  "gc.tiere.whistle": {
+    "title": "Eläinpilli",
+    "short": "Kun pilli on kädessä, vasen ja oikea napsautus koskevat kaikkia lähellä olevia eläimiäsi kerralla.",
+    "body": "Pillejä on neljä: jalopuu [[valheim.station.workbench|työpöydällä]], rauta, [[gc.walkuerentransport.whistle|Valkyyriapilli]] (vain Valkyyriakuljetuksen kanssa) ja palometalli [[valheim.station.forge|ahjolla]]. Vihellyksen kuulevat hihnoissasi olevat eläimet ja kaikki [[gc.tiere.owner|omat eläimesi]] kantaman sisällä: jalopuu 20 m, rauta 30 m, Valkyyriapilli 40 m, palometalli 50 m. Vasen napsautus lähettää ne kohteeseen, hajautettuna ympyrään sen ympärille; hihnattomat eläimet jäävät sinne. Oikea napsautus saa ne kaikki hyökkäämään; sen jälkeen ne jatkavat kuten ennen. Jokaiseen eläimeen pätevät [[gc.tiere.commands|käskyjen]] säännöt; sidotut eläimet ja eläimet, joilla on ratsastaja, eivät kuuntele.\n\n- [[gc.tiere.leash_cmd_cooldown|Käskytauko]] lyhenee: jalopuu −5 %, rauta −20 %, Valkyyriapilli −35 %, palometalli −50 %.\n- Jokainen totteleva eläin on 5 s nopeampi (+3 % – +25 %), eikä sen hihna vaurioidu sinä aikana. Pillin [[gc.tiere.magic|lumoukset]] vaikuttavat vain hihnassa oleviin eläimiin.\n- Jokaisen vihellyksen jälkeen pilli on lukittu 5 s.\n\nPillit toimivat pikapalkista ja [[gc.tiere.leashbar|hihnapalkin]] avoimista paikoista. Eläinpillit: {gc_tiere_leash_whistles}; ne vaativat, että talutushihnat ovat päällä.",
+    "aliases": [
+      "eläinpilli",
+      "eläinpillit",
+      "pilli",
+      "pillit",
+      "vihellys"
+    ]
+  },
+  "gc.tiere.young": {
+    "title": "Poikaset hihnassa",
+    "short": "Porsasta, sudenpentua, myskiliskon vasikkaa, kananpoikaa, asksviinin poikasta ja hirvenvasikkaa voi taluttaa, sitoa ja silittää.",
+    "body": "Valheim ei salli sitä poikasille; tämän modin kanssa ne seuraavat hihnassa kuten aikuiset, puolet pienemmällä [[gc.tiere.leashload|hihnakuormituksella]]. Jos poikanen kasvaa aikuiseksi hihnassa tai paalussa, aikuinen jää siihen, nimi mukaan lukien. Ne hyökkäävät vain GC_Tierarten [[gc.tierarten.species_young_fight|Poikaset taistelevat]] -asetuksella; muuten ne torjuvat hyökkäyskäskyn.",
+    "aliases": [
+      "poikanen",
+      "poikaset"
+    ]
+  },
+  "gc.tiere.breedlevel": {
+    "title": "Jalostustaso",
+    "short": "Kesyn eläimen taso (Lvl nimen perässä) jalostuksesta ja taistelukokemuksesta; se vahvistaa eläintä pysyvästi.",
+    "body": "Poikanen saa satunnaisesti tason vanhempiensa keskiarvon ¾:n ja korkeamman vanhemman tason väliltä, lisäksi enintään 25 tasoa kasvattajansa [[gc.tiere.care|Eläinhoidosta]] (täydet 25 Eläinhoidosta 75 alkaen). Kasvattaja on se, jonka ruoan emo söi viimeksi, pudotetun tai poimitun; hänen ei tarvitse olla paikalla syntymässä. Munissa taso on jo tallennettu munaan, eri tasoiset munat eivät pinoudu.\n\n- Jokaista 10 tasoa kohti eläimellä on pysyvästi +4 % elämää, +2 % vahinkoa, +1 % nopeutta ja hieman enemmän paranemista, vaikka lähellä ei olisi pelaajia.\n- Taso nousee edelleen [[gc.tiere.animalxp|eläinkokemuksella]], enimmäistasoon 150 tai [[gc.tierarten.maxlevel|GC_Tierarten]]in kanssa sen lajin enimmäistasoon.\n- Parina lasketaan lähin lajin kesy eläin, [[gc.futterfolge.partner|GC_Futterfolge]]n kanssa paras ravittu pari.\n- Testaukseen `gc_tierstufe` (konsoli, devcommandsin kanssa) asettaa tähtäimen alla olevan eläimen tason.",
+    "aliases": [
+      "jalostustaso",
+      "eläimen taso"
+    ],
+    "see": [
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.tiere.animalxp": {
+    "title": "Eläinkokemus",
+    "short": "Kesyt eläimet kerryttävät kokemusta taistelussa ja nousevat tasoja; nouseva taso on sama kuin jalostuksesta.",
+    "body": "Jokainen iskeytyvä hyökkäys antaa 1 kokemuksen, tappo lisäksi {gc_tiere_care_xp_kill} kertaa uhrin tason (ei tähteä 1, yksi tähti 2, kaksi tähteä 3). Lasketaan vain hirviöt ja villit eläimet, ei harjoitusnukkeja. Taso maksaa saman verran kuin Valheimin aseiden [[valheim.skill.overview|taidoissa]] (1 tasolla 1, 178 tasolla 50, 501 tasolla 100, 920 tasolla 150), ja eläimet oppivat {gc_tiere_care_xp_factor} niin nopeasti kuin siellä; Valheimin maailma-asetus taidoille pätee myös.\n\nTason noustessa eläimen päälle ilmestyy ”Lvl X!”, ja Alt+E näyttää edistymisen. Lokin harhakuvat välittävät kokemuksensa oikealle eläimelleen, kutsutut eivät saa mitään. Nyt {gc_tiere_care_xp}; eläinkokemus vaatii [[gc.tiere.care|Eläinhoidon]].",
+    "aliases": [
+      "eläinkokemus"
+    ],
+    "see": [
+      "gc.tiere.breedlevel",
+      "gc.tierarten.maxlevel"
+    ]
+  },
+  "gc.tiere.saddle": {
+    "title": "Satulat",
+    "short": "Ratsastus hihnan kanssa ja EpicLootin kanssa lumotut satulat, joiden tehosteet toimivat ratsuun ja ratsastajaan ratsastettaessa.",
+    "body": "Jos ratsastat hihnassa olevalla eläimellä, hihna pysyy kiinni ja [[gc.tiere.leashbonus|hihnabonus]] toimii edelleen; niin kauan kuin istut satulassa, hihna ei vedä, kulu eikä ota käskyjä. Jos joku muu ratsastaa, hihna irtoaa.\n\nEpicLootin kanssa myskiliskon ja asksviinin satulat sekä [[gc.tierarten.bearsaddle|karhunsatulat]] arpovat pillien taistelutehosteet (ilman hehkua ja iskunopeutta) sekä omia tehosteita ratsun [[valheim.stat.stamina|energialle]]. [[valheim.skill.ride|Ratsastettaessa]] nopeus, elämä, suoja ja energia toimivat ratsuun, vahinko, elementit, elämänvarkaus ja horjutus osumiisi. Satuloitaessa satulaesine lumouksineen siirtyy eläimeen ja palaa, kun satula putoaa. Satulat putoavat myös saaliina (0,5 % olentoa kohti), ja on myös [[gc.tiere.unique|ainutlaatuisia satuloita]].",
+    "aliases": [
+      "satula",
+      "satulat"
+    ]
+  },
+  "gc.tiere.magic": {
+    "title": "Lumotut hihnat, pillit ja satulat",
+    "short": "EpicLootin kanssa hihnoja, eläinpillejä ja satuloita voi lumota; ne arpovat omia eläintehosteita asetehosteiden sijaan.",
+    "body": "Kaikki EpicLootin tiet pätevät: lumoaminen, parantaminen, purku, uhraus, riimut ja kolot. Saaliina putoaa 1 %:n mahdollisuudella olentoa kohti biomin hihna, Niityllä ja Mustametsässä korkeintaan eeppinen.\n\n- Hihnat: tehosteet hihnalle (kantama, kestävyys, [[gc.tiere.leashload|hihnan kuormitus]] …), eläimelle (vahinko, elämä, nopeus, elementtipuraisut, [[gc.tiere.obedience|Tottelevaisuus]], [[gc.tiere.revive|Paluu]] …) ja sinulle. Ne toimivat niin kauan kuin hihna toimii ja eläin roikkuu siinä; solmussa vain Tuhoutumaton ja kestävyys.\n- [[gc.tiere.whistle|Pillit]]: vain taistelutehosteita eläimelle, vihellyksellä 5 sekunnin ajan jokaiselle pilliä tottelevalle eläimelle.\n- [[gc.tiere.saddle|Satulat]]: toimivat vain ratsastettaessa.\n- Tasosta, hihnasta, lumouksista ja Sielukivestä tulevat vahinko ja hyökkäysnopeus lasketaan yhteen. Paraneminen keskeytyy taistelussa, vain Elämänvarkaus toimii edelleen. Elementtisuoja toimii enintään 75 %:n teholla.\n\nHarvinaisilla tehosteilla on kiinteä oma tähtiasteikkonsa: ★ Tulipuraus, Pakkaspuraus, Myrkkypuraus ja Henkipuraus, Ukkosenjyrähdys, Elämänvarkaus, Petoksen verho, Pelote, Fenririn viha ja Kultaiset harjakset; ★★ Vankka; ★★★ Paluu ja Tuhoutumaton. Ilman EpicLootia lumoukset pysyvät tallessa mutta eivät tee mitään.",
+    "see": [
+      "gc.tiere.unique",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.unique": {
+    "title": "Ainutlaatuiset esineet",
+    "short": "Legendaarisia, myyttisiä ja ikivanhoja hihnoja, pillejä ja satuloita kiinteillä erikoistehosteilla, vain EpicLootin kanssa.",
+    "body": "Jokaisella esineellä on nimi pohjoismaisesta tarustosta, kuten Gleipnir, Lokin harhakuva tai Gjallarhorn, ja kiinteät tehosteet, joista monet ovat vain täällä. EpicLoot valitsee sen saaliiksi tai lumottaessa vasta, kun olet kukistanut sen pomon, ja vain hihnalle tai pillille, joka on vähintään yhtä hyvä kuin tuo pomo vaatii, tai sopivalle satulalle. Lajihihnat toimivat vain omalla lajillaan, karhuhihna vain kun [[gc.tierarten.species_tame_bjorn|karhut ovat kesytettäviä]].\n\nTestaukseen konsolikomento `gc_einzigartig` (devcommandsin kanssa) panee esineen reppuusi, esimerkiksi `gc_einzigartig gleipnir 4` laadulle 4; ilman parametreja se listaa kaikki esineet.",
+    "aliases": [
+      "lajihihna"
+    ],
+    "see": [
+      "gc.tiere.magic",
+      "gc.tiere.leash_loki"
+    ]
+  },
+  "gc.tiere.obedience": {
+    "title": "Tottelevaisuus",
+    "short": "Hihnan EpicLoot-tehoste: kun liikut, eläin kulkee mukanasi ja häiriintyy harvemmin.",
+    "body": "100 %:lla eläin ei hyökkää matkalla kenenkään kimppuun. Sen alapuolella se hyökkää lähellä olevien vihollisten kimppuun todennäköisemmin kuin kaukaisten: mahdollisuus on (100 % − Tottelevaisuus) × {gc_tiere_leash_chase} ÷ etäisyys, arvotaan uudelleen 2 sekunnin välein. Kun kävelet, se jättää myös ruoan syömättä tottelevaisuutensa todennäköisyydellä. Kun seisot paikallasi, se taistelee normaalisti, ja hyökkäyskäskyä se noudattaa aina.",
+    "aliases": [
+      "Tottelevaisuus"
+    ]
+  },
+  "gc.tiere.revive": {
+    "title": "Paluu",
+    "short": "Hihnan harvinainen EpicLoot-tehoste: tappava isku ei tapa eläintä, se vain menettää tajuntansa hetkeksi.",
+    "body": "Tajuttomana eläin on näkymätön, liikkumaton, haavoittumaton eikä vihollisten kohde; sillä ei voi silloin ratsastaa eikä sitä voi taluttaa. Sen jälkeen se nousee täydellä elämällä, mutta hihna on irronnut. Kiinnitä se uudelleen, niin Paluu toimii taas. Tehoste arpoutuu vasta legendaarisesta alkaen, ja mitä parempi harvinaisuus, sitä lyhyempi tajuttomuus.",
+    "aliases": [
+      "Takaisinpaluu",
+      "tajuttomuus"
+    ]
+  },
+  "gc.tiere.leash_loki": {
+    "title": "Lokin harhakuvat",
+    "short": "Myyttinen hihna Lokin harhakuva kutsuu yhden tai kaksi eläimen harhakuvaa, jotka taistelevat mukana (vain EpicLootin kanssa).",
+    "body": "Kuinka monta niitä on, EpicLoot arpoo kerran hihnaa luotaessa. Harhakuva on kopio eläimestä samoilla tähdillä ja samalla nimellä; se seuraa sinua ja taistelee hihnan eläinarvoilla, ei pudota mitään, ei syö eikä lisäänny, eikä sitä voi taluttaa eikä komentaa. Sen kokemus menee oikealle eläimelle.\n\nTapettu harhakuva palaa itsestään ajan {gc_tiere_leash_loki} kuluttua, niin kauan kuin eläin on hihnassa. Aika kuluu hihnassa edelleen, vaikka kiinnittäisit uudelleen; Loki ilmoittaa kiinnitettäessä ja kuoleman hetkellä, kuinka kauan kestää. Jos hihna irrotetaan, sidotaan tai pannaan pois, harhakuvat katoavat.",
+    "aliases": [
+      "Lokin harhakuvat",
+      "harhakuva"
+    ],
+    "see": [
+      "gc.tiere.unique"
+    ]
+  },
+  "gc.tiere.leash_cmd_level": {
+    "title": "Käskyt eläimen tasosta alkaen",
+    "short": "Eläin ottaa hihnan ja pillin napsautuskäskyjä vastaan vasta tästä tasosta alkaen; nyt tasosta {gc_tiere_leash_cmd_level}.",
+    "body": "Tarkoitetaan [[gc.tiere.breedlevel|jalostustasoa]], joka näkyy Lvl-merkinnällä nimen perässä. Jalostetut eläimet perivät sen, vastakesytetyillä se on 0 ja nousee vasta taistelun [[gc.tiere.animalxp|eläinkokemuksella]]. Raja pätee vain niin kauan kuin [[gc.tiere.care|Eläinhoito]] on päällä; torjutut käskyt eivät aloita taukoa."
+  },
+  "gc.tiere.leash_cmd_cooldown": {
+    "title": "Käskytauko",
+    "short": "Käskyn jälkeen eläin odottaa enintään {gc_tiere_leash_cmd_cooldown}, ennen kuin ottaa seuraavan vastaan.",
+    "body": "Tauko on tallennettu eläimeen, joten se pätee myös hihnaan uudelleen kiinnittämisen jälkeen ja muille pelaajille. Se on 1 % lyhyempi jokaista eläimen 2 tasoa kohti, tasosta 200 alkaen taukoa ei ole. [[gc.tiere.whistle|Eläinpilli]] lyhentää sitä lisää, −5 %:sta (Jalopuu) −50 %:iin (Palometalli).",
+    "aliases": [
+      "käskytauko"
+    ]
+  },
+  "gc.tiere.leash_durability": {
+    "title": "Hihnojen kestävyys",
+    "short": "Hihnojen peruskestävyys: Peurannahkahihnalla on {gc_tiere_leash_durability}, jokaisella paremmalla sen monikerta.",
+    "body": "Peikonnahka ×2, Suden talja ×3, Myskiliskon talja ×4, Suomunahka ×5, Asksviinin nahka ×6, hirvennahka ×8. Jokainen [[valheim.item.quality|laatu]]taso lisää puolet peruskestävyydestä, joten laadulla 4 on 2,5-kertainen. Kestävyyttä menettää vain ylivenytetty hihna ([[gc.tiere.length|hihnan pituus]]) tai suoraan osuva solmu; hihnat korjaa [[valheim.station.workbench|työpöytä]], solmut vasara."
+  },
+  "gc.tiere.care_delay": {
+    "title": "Epäröinti liikkeelle lähdettäessä",
+    "short": "Kun lähdet kävelemään, hihnassa oleva eläin epäröi hetken ennen seuraamista: enintään {gc_tiere_care_delay}, sen tasosta riippuen.",
+    "body": "Harkinta-aika arvotaan joka kerta uudelleen; sen ajan eläin kuljeskelee edelleen, ja hihna vetää kuten aina. Mitä korkeampi eläimen [[gc.tiere.breedlevel|taso]], sitä lyhyemmin se epäröi; tasosta {gc_tiere_care_delay_level} alkaen se seuraa heti. Uusi harkinta-aika tulee vasta, kun olet seissyt hetken. Ilman Eläinhoitoa mikään eläin ei epäröi."
+  },
+  "gc.tiere.ride": {
+    "title": "Taistelu ratsastettaessa",
+    "short": "Vasen, oikea ja keskinapsautus saavat ratsusi hyökkäämään, A/D kääntää sen paikallaan. Nyt {gc_tiere_ride}.",
+    "body": "Myskiliskolla, asksviinilla, karhulla ja [[gc.tierarten.unbjorn|Kataluudella]]: **vasen napsautus** on kevyt isku, **oikea napsautus** raskas, **hiiren keskipainike** kolmas, katsomaasi viholliseen, muuten katseesi suuntaan. Karhu ja Kataluus puraisevat, hyppäävät iskulla ja iskevät kynsillä, myskilisko puree ja polkee (kolmatta iskua sillä ei ole), asksviini puree, loikkaa kimppuun ja puskee päällä. Jokaisella iskulla on eläimen odotusaika ja se kuluttaa ratsun energiaa: kevyt {gc_tiere_ride_stamina}, raskas {gc_tiere_ride_stamina_heavy} / 240. Satula Hildisvíni (sotaratsu) hyökkää ilman energiaa ja on valmis uudelleen kaksi kertaa nopeammin.\n\n**A/D** kääntää ratsun paikallaan seistessä ja ohjaa sitä liikkeessä; W, S ja juoksu pysyvät kuten Valheimissa; alas vain E:llä, hiiren painikkeet, hyppy ja väistö eivät enää heitä sinua alas. Ratsastettuina karhu ja Kataluus ovat {gc_tiere_ride_bear_speed} % nopeampia ja kääntyvät {gc_tiere_ride_bear_turn} kertaa nopeammin; myskilisko pysyy jäykkänä.\n\nPois päältä: kuten Valheimissa, vasen napsautus, hiiren keskipainike, hyppy ja väistö laskevat sinut alas ja hiiren oikea painike kääntää eläintä.",
+    "aliases": [
+      "taistelu ratsastettaessa",
+      "ratsutaistelu"
+    ],
+    "see": [
+      "gc.tiere.saddle"
+    ]
+  },
+  "gc.futtertrog": {
+    "title": "Ruokintakaukalot",
+    "short": "GC_Tiere-modin osa: kolmen kokoiset ruokintakaukalot eläinten ruoalle, joista nälkäiset eläimet syövät ja jotka täydentyvät arkuista.",
+    "body": "[[gc.futtertrog.trough|Ruokintakaukalo]] on arkku vain eläinten ruoalle. Lähellä olevat nälkäiset eläimet syövät siitä ikään kuin ruoka olisi maassa, sekä kesyt että villit, joita parhaillaan kesytetään ([[valheim.tame.taming|kesytys]]). Maassa oleva ruoka menee edelle. Kaukalo täydentyy samalla ruoalla [[gc.futtertrog.refill|lähellä olevista arkuista]].\n\n[[gc.tiere|GC_Tiere]]-modin kanssa ruoan sinne laittanut saa ruokkimisesta kokemusta ([[gc.tiere.care|Eläinhoito]]); [[gc.futterfolge|GC_Futterfolge]]-modin kanssa sen järjestys pätee myös kaukalolla; [[gc.tierarten|GC_Tierarten]]-modin kanssa myös karhu, näkki, peura, rusakko ja hylje syövät siitä.\n\nKaikki arvot ovat [[gc.serverrules|palvelimen sääntöjä]]. Ruokintakaukalot kuuluvat [[gc.tiere|GC_Tiere]]-modiin ([[gc.kern.stufe|taso]] 5 “GC”), ja ne voi poistaa käytöstä siellä erikseen; palvelin ja kaikki pelaajat tarvitsevat modin.",
+    "aliases": [
+      "GC_Futtertrog"
+    ],
+    "see": [
+      "gc.tiere",
+      "gc.futtertrog.trough",
+      "gc.futtertrog.enabled"
+    ]
+  },
+  "gc.futtertrog.trough": {
+    "title": "Ruokintakaukalo",
+    "short": "Arkku vain eläinten ruoalle, josta nälkäiset eläimet syövät: pienessä ja keskikokoisessa 2, suuressa 4 paikkaa.",
+    "body": "Rakennat sen vasaralla huonekalujen alta [[valheim.station.workbench|työpöydän]] ääressä. E avaa sen kuin arkun. Sinne mahtuu vain se, mitä jokin eläin syö: liha, kala, marjat, sienet, vihannekset, siemenet, hunaja ja niin edelleen; kaiken muun se hylkää, myös pinon tyhjennyksessä ja ValheimPlusin automaattisessa pinoamisessa.\n\n**Koot:** Pienet eläimet yltävät vain pieneen kaukaloon, keskikokoiset myös keskikokoiseen, suuret kaikkiin ([[gc.futtertrog.sizematch]]).\n- pieni, puinen heinäteline kaukalon yllä: kaikille eläimille; 10 puuta, 2 paikkaa\n- keskikokoinen, puolikas tynnyri kuparivanteineen kiiloilla: keskikokoisille ja suurille eläimille; 10 hienoa puuta, 3 kuparia, 2 paikkaa\n- suuri, kaksi puolikasta tynnyriä rautavanteineen puisilla jalustoilla: vain suurille eläimille; 10 hienoa puuta, 4 pronssinaulaa, 4 paikkaa\n\n**Syöminen:** Nälkäinen eläin, joka ei löydä maasta ruokaa, etsii lähimmän kaukalon säteeltään ([[gc.futtertrog.search]]), jossa on jotakin sen syömää ja jonne johtaa reitti. Se kävelee sinne, syö yhden kappaleen ja on kylläinen kuten maassa olleesta ruoasta: kesytys, parittelu ja [[valheim.tame.breeding|jalostus]] toimivat tavalliseen tapaan. Lukittuja esineitä ([[gc.schloesser.itemlock|lukot]]) se ei syö, ja niin kauan kuin joku pitää kaukaloa auki, se odottaa. [[gc.tiere.leash|Hihnassa]] tai [[gc.tiere.post|paalussa]] olevat eläimet menevät vain kaukaloille, joihin ne ylettävät.\n\n**Moninpeli:** Kappaleen ottaa aina se peli, jolle kaukalo parhaillaan kuuluu, ja vasta sen jälkeen eläin syö; näin mikään ei tuplaudu eikä mikään katoa.",
+    "aliases": [
+      "ruokintakaukalo",
+      "ruokintakaukalot",
+      "Pieni ruokintakaukalo",
+      "Keskikokoinen ruokintakaukalo",
+      "Suuri ruokintakaukalo"
+    ],
+    "see": [
+      "gc.futtertrog.sizematch",
+      "gc.futtertrog.refill",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.enabled": {
+    "title": "Ruokintakaukalot",
+    "short": "Palvelimen sääntö ruokintakaukaloille, nyt {gc_futtertrog_enabled}. Pois päältä: ei rakennettavissa, vanhat ovat tavallisia arkkuja.",
+    "body": "Jos tämä [[gc.serverrules|palvelimen sääntö]] on pois päältä, kaikki [[gc.futtertrog.trough|ruokintakaukalot]] katoavat vasarasta. Jo pystytetyt jäävät paikalleen ja säilyttävät sisältönsä, mutta ne ovat tavallisia arkkuja: eläimet eivät syö niistä, mitään ei täydennetä, ja sinne mahtuu mitä tahansa.",
+    "see": [
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.sizematch": {
+    "title": "Eläimen koko sopii kaukaloon",
+    "short": "Palvelimen sääntö, nyt {gc_futtertrog_sizematch}: eläin syö oman kokonsa ruokintakaukalolla ja kaikilla pienemmillä.",
+    "body": "Kun tämä [[gc.serverrules|palvelimen sääntö]] on päällä, kaikki eläimet eivät yllä kaikkiin [[gc.futtertrog.trough|ruokintakaukaloihin]]: eläin syö oman kokonsa kaukalolla ja kaikilla pienemmillä.\\n- **pienet eläimet** vain pienellä kaukalolla: kana, rusakko, näkki ja kaikki poikaset, kunnes ne ovat täysikasvuisia (tipu, porsas, pentu, myskiliskon vasa, karhunpentu)\\n- **keskikokoiset eläimet** pienellä ja keskikokoisella: villisika, susi, peura, hylje\\n- **suuret eläimet** kaikilla kolmella: myskilisko, asksviini, karhu, Vile\\n\\nMuiden modien eläimet lajitellaan ruumiinkoon mukaan. Kun sääntö on pois päältä, jokainen eläin syö jokaisella kaukalolla.",
+    "see": [
+      "gc.futtertrog.trough",
+      "gc.futtertrog"
+    ]
+  },
+  "gc.futtertrog.search": {
+    "title": "Eläinten näköetäisyys",
+    "short": "Kuinka kauas nälkäinen eläin näkee ruokintakaukalon: {gc_futtertrog_search} kertaa Valheimin ruoan etsintäsäde.",
+    "body": "Valheimissa jokainen eläin etsii ruokaa omalta säteeltään 10 sekunnin välein niin kauan kuin sillä on nälkä. Arvolla 1 se näkee [[gc.futtertrog.trough|ruokintakaukalon]] yhtä kauas kuin maassa olevan ruoan; suurempi arvo antaa sen löytää kauempana olevia kaukaloita. [[gc.futterfolge.enabled|Ruokajärjestyksen]] kanssa sen ulottuvuus lisätään kesyille eläimille, ja sen järjestys pätee myös kaukalolla: samanlajiset korkeammalle sijoittuvat eläimet, jotka yltävät kaukaloon, saavat ensin yhden kappaleen kukin. Peura, rusakko ja hylje etsivät [[gc.tierarten|GC_Tierarten]]-modin kanssa 10 m kertaa tämä arvo. Sinne on aina johdettava reitti. Asetus on [[gc.serverrules|palvelimen sääntö]].",
+    "see": [
+      "gc.futtertrog.trough"
+    ]
+  },
+  "gc.futtertrog.refill": {
+    "title": "Täydennys arkuista",
+    "short": "Kaukalot täydentyvät samalla ruoalla 10 s välein arkuista {gc_futtertrog_refillrange} säteellä. Nyt {gc_futtertrog_refill}.",
+    "body": "Jokainen [[gc.futtertrog.trough|ruokintakaukalon]] paikka muistaa ruokansa. Kun eläimet syövät sen tyhjäksi, se täyttyy uudelleen täsmälleen sillä ruoalla, kunnes pino on täynnä, säteellä olevista arkuista ([[gc.futtertrog.refillrange]]), lähin ensin. Jos otat itse kaiken pois paikasta, se unohtaa ruokansa; jos laitat siihen jotakin muuta, se muistaa sen.\n\nKoskematta jäävät lukitut esineet ([[gc.schloesser.itemlock|lukot]]), arkut, joissa on [[gc.schloesser.chestlock|automaatiolukko]], arkut, jotka joku pitää auki, muut kaukalot, kärryt ja laivat, muiden pelaajien yksityiset arkut sekä arkut suoja-alueilla, joilla kaukalon rakentajalla ei ole oikeuksia. Ruokinta lasketaan sille, joka viimeksi laittoi sitä lajia sisään, muuten rakentajalle ([[gc.tiere.care|Eläinhoito]]). Asetus on [[gc.serverrules|palvelimen sääntö]].",
+    "see": [
+      "gc.futtertrog.keepone"
+    ]
+  },
+  "gc.futtertrog.refillrange": {
+    "title": "Arkkujen säde",
+    "short": "Kaukalot täydentyvät arkuista, jotka ovat enintään {gc_futtertrog_refillrange} päässä.",
+    "body": "Tämä [[gc.serverrules|palvelimen sääntö]] koskee jokaisen ruokintakaukalon [[gc.futtertrog.refill|täydennystä]], mitattuna sen keskeltä arkkuun, 2–30 m."
+  },
+  "gc.futtertrog.keepone": {
+    "title": "Yksi jää arkkuun",
+    "short": "Täydennys jättää jokaista lajia yhden kappaleen jokaiseen arkkuun. Nyt {gc_futtertrog_keepone}.",
+    "body": "Näin arkku tietää edelleen, mitä siihen kuuluu, ja pinon tyhjennys ja lajittelu palauttavat lajin sinne, kuten GC_Kisten-modin [[gc.kisten.keepone|yksi kappale jää arkkuun]]. Lukittu kappale tuota lajia lasketaan tämän yhden kappaleen tilalle. Asetus on [[gc.serverrules|palvelimen sääntö]] [[gc.futtertrog.refill|täydennykselle]]."
+  },
+  "gc.tiere.owner": {
+    "title": "Eläinten omistajat",
+    "short": "Jokainen kesy eläin kuuluu yhdelle pelaajalle; hihna, pilli ja sielukivi toimivat vain omiin ja kiltasi eläimiin.",
+    "body": "Eläin kuuluu sille, jonka ruoka kesytti sen, poikanen kasvattajalleen. Kuka tahansa saa ruokkia ja silittää sitä ja ansaitsee näin kiintymystä, enintään 100 pelaajaa ja eläintä kohti.\n\n- Ruokkiminen antaa 5, silittäminen 10, [[gc.tiere.care|Eläinhoidon]] taukojen mukaan.\n- 100 kohdalla eläin kuuluu uudelle ystävälleen. Kun omistaja hoitaa sitä, kaikkien muiden kiintymys laskee.\n- Kun omistaja on poissa linjoilta, mikään ei muutu. Omistajan killan jäsenet saavat käyttää eläintä, mutta eivät koskaan saa sitä omakseen.\n- Eläintä, jolla on [[gc.seelenstein|sielukivi]], ei voi voittaa puolelleen; se kuuluu sille, joka kutsuu sen.\n- Alt+Shift+E omalla eläimelläsi antaa sen vieressäsi olevalle pelaajalle.\n\nOmistaja näkyy eläimessä, Alt+E näyttää kiintymyksen. /gc_tiere keskustelussa luettelee eläimesi. Eläinten omistajat: {gc_tiere_owner}.",
+    "aliases": [
+      "Eläinten omistajat"
+    ],
+    "see": [
+      "gc.tiere.whistle",
+      "gc.tiere.leash"
+    ]
+  }
+}

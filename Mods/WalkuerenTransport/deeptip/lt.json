@@ -1,0 +1,62 @@
+{
+  "$locale": "lt",
+  "gc.walkuerentransport": {
+    "title": "Valkirijų transportas (modifikacija)",
+    "short": "GC modifikacija: valkirija neša jūsų pakrautą vežimą oru, net krovinį, kuris negali eiti pro portalus.",
+    "body": "Sušvilpkite [[gc.walkuerentransport.whistle|valkirijos švilpuku]] šalia vežimo: valkirija [[gc.walkuerentransport.pickup|jį paima]], o kitas jūsų švilpimas [[gc.walkuerentransport.delivery|pašaukia jį]] ten, kur stovite. Tarp jų vyksta [[gc.walkuerentransport.courier_raid|antpuolis]], o pageidaujant ir [[gc.walkuerentransport.courier_easter|velykinis kiaušinis]].\n\nModifikacijai reikia [[gc.tiere|GC_Tiere]], nes valkirijos švilpukas yra vienas iš gyvūnų švilpukų. Visos vertės yra [[gc.serverrules|serverio taisyklės]]; [[gc.kern.stufe|lygis]] 5 „GC“.",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Valkirijų transportas",
+    "short": "Švilpukas prie pakrauto vežimo: valkirija jį paima, kitas švilpimas pašaukia pas jus. Dabar {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Paėmimas]]: vežime guli {gc_walkuerentransport_courier_meat} Lokso mėsos ir {gc_walkuerentransport_courier_ymir} Ymiro mėsos, o jūs sušvilpiate ne toliau kaip 1 m nuo jo.\n- [[gc.walkuerentransport.courier_raid|Antpuolis]] paėmimo vietoje: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Pristatymas]]: kitas švilpimas numeta vežimą bet kur, kur stovite lauke.\n\nTaip keliauja net krovinys, kuris negali eiti pro portalus ([[valheim.item.noteleport]]). Kiekvienas žaidėjas gali turėti vieną vežimą ore, ir pašaukti jį gali tik tas, kas jį išsiuntė. Išjungta: paėmimų nėra, o valkirijos švilpuko pagaminti nebegalima.",
+    "aliases": [
+      "valkirijų transportas"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Valkirijos švilpukas",
+    "short": "Trečias iš keturių gyvūnų švilpukų (Juodasis metalas + Griaustinio akmuo, kalvė); taip pat šaukia valkiriją jūsų vežimui.",
+    "body": "Gyvūnams jis veikia kaip [[gc.tiere.whistle|gyvūnų švilpukas]] (komandų pauzė −35 %, švilpiant +18 % greičio); be to, klausantys gyvūnai 5 s daro 5 % papildomos [[valheim.damage.lightning|žaibo žalos]] ir 5 % mažiau įprastos žalos. Ne toliau kaip 1 m nuo pakrauto vežimo arba kai vežimas ore, jis šaukia valkiriją vietoje gyvūnų ([[gc.walkuerentransport.courier]]). Tai darant jis nesuyra; pagaminti jį galima tik kol valkirijų transportas įjungtas.",
+    "aliases": [
+      "valkirijos švilpukas",
+      "valkirijos švilpukai"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Paėmimas",
+    "short": "Sušvilpkite ne toliau kaip 1 m nuo vežimo su Lokso ir Ymiro mėsa: valkirija jį nuneša.",
+    "body": "Vežime turi būti {gc_walkuerentransport_courier_meat} Lokso mėsos ir {gc_walkuerentransport_courier_ymir} Ymiro mėsos; valkirija abi pasiima kaip užmokestį, likęs krovinys atkeliauja vėliau. Vežimas negali būti traukiamas ar atidarytas, niekas negali ant jo sėdėti, o svetimoje apsaugos zonoje tai neveikia. Trumpam sutemsta, užeina perkūnija, ir po 3 s žaibas trenkia į vežimą ir daro žalą: po švilpimo pasitraukite. Jei valkirija ima kitą vežimą, jūsų laukia eilėje.\n\nPo to paėmimo vietoje prasideda [[gc.walkuerentransport.courier_raid|antpuolis]]; tik jam pasibaigus galite vežimą leisti [[gc.walkuerentransport.delivery|pristatyti]].",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Pristatymas",
+    "short": "Kitas švilpimas valkirijos švilpuku pašaukia jūsų vežimą: jis krenta iš dangaus ir sudūžta, krovinys nukrenta ant žemės.",
+    "body": "Tai veikia bet kur lauke, ne požemiuose, ir tik pasibaigus [[gc.walkuerentransport.courier_raid|antpuoliui]] po paėmimo. Po švilpimo ženklas ant žemės perspėja, po 3 s trenkia žaibas, tada vežimas nukrenta tiksliai ten: smūgis daro [[valheim.damage.blunt|daužymo žalą]], lygią vežimo svoriui; šarvai, [[valheim.combat.block|gynyba]] ir išsisukimas padeda. Taigi po švilpimo pasitraukite iš kelio. Prijaukinti gyvūnai ir pastatai nukenčia ne; Lokso mėsą ir Ymiro mėsą valkirija pasilikusi.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Antpuolis po paėmimo",
+    "short": "Po paėmimo prie vežimo prasideda šiuo metu galimas antpuolis, net be pastatų. Dabar {gc_walkuerentransport_courier_raid}.",
+    "body": "Kokie antpuoliai galimi, nusprendžia Valheim pagal nugalėtus bosus ir biomą. Valheim pažįsta tik vieną antpuolį vienu metu: jei jau vyksta kitas, šis laukia iki 10 minučių; jei prie vežimo nebelieka nieko, jis atšaukiamas. Vežimą galima [[gc.walkuerentransport.delivery|pristatyti]] tik pasibaigus antpuoliui. Su [[gc.walkuerentransport.courier_easter|velykiniu kiaušiniu]] ateina kovinės vištos. Išjungta: jokio antpuolio, krovinys iškart laisvas."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Velykinis kiaušinis",
+    "short": "Perdėtas spektaklis paimant: sargybiniai, žuvėdra vietoje valkirijos ir kovinės vištos. Dabar {gc_walkuerentransport_courier_easter}.",
+    "body": "Aštuonios scenos su triukšmu, žaibais, drebėjimais ir ugnimi danguje; jos atrodo pavojingos, bet žalą kaip įprasta daro tik vienas žaibas. Tada pakyla trys sargybiniai su bosų juostomis: Gauruotas nykštūkas, Gauruotas laukinis ir Gauruotas šamanas, su dviem žvaigždutėmis ir dvigubomis gyvybėmis bei žala. Tik kai visi trys žūsta, vežimą paima žuvėdra, o antpuolį po to sudaro kovinės vištos, kurios smogia kaip šernai, puola tik žaidėjus ir nepalieka grobio. Pristatymas lieka toks pat.",
+    "aliases": [
+      "kovinė višta",
+      "kovinės vištos"
+    ]
+  }
+}

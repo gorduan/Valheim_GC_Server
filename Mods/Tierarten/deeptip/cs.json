@@ -1,0 +1,198 @@
+{
+  "$locale": "cs",
+  "gc.tierarten": {
+    "title": "Druhy zvířat a sedla",
+    "short": "GC mod: nejvyšší úroveň podle druhu, hvězdy při narození, víc kořisti, další ochočitelná zvířata, medvíďata, Děs a medvědí sedla.",
+    "body": "Mod rozšiřuje [[gc.tiere|GC_Tiere]] a potřebuje ho. Každý druh zvířete dostane vlastní [[gc.tierarten.maxlevel|nejvyšší úroveň]], mláďata mají malou šanci na [[gc.tierarten.stars|o jednu hvězdu víc]] a zvířata s úrovní upustí [[gc.tierarten.loot|více kořisti]]. Volitelně lze ochočit [[gc.tierarten.species_tame_bjorn|medvěda]], [[gc.tierarten.species_tame_neck|hastrmana]], [[gc.tierarten.species_tame_deer|jelena]], [[gc.tierarten.species_tame_hare|zajíce]] a [[gc.tierarten.species_tame_seal|tuleně]], každého s vlastními mláďaty ([[gc.tierarten.bearcub|medvíďe]] a [[gc.tierarten.young|další]]); u medvěda přibývají [[gc.tierarten.unbjorn|Děs]] a [[gc.tierarten.bearsaddle|sedla]]. Také [[gc.tierarten.species_young_fight|mláďata mohou bojovat]] a ochočená zvířata drží [[gc.tierarten.peace|mír s vlastním druhem]].\n\nVšechny hodnoty jsou [[gc.serverrules|pravidla serveru]]. [[gc.kern.stufe|Úroveň]] 5 „GC“; dokud jsou zapnutá vodítka nebo Péče o zvířata, přičítá mod k [[gc.kern.bossscale|postupu bossů]] 5 % za bosse.",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "Nejvyšší úroveň podle druhu",
+    "short": "Do této úrovně zvíře stoupá chovem a zkušenostmi: lox a Děs 300, vlk a medvěd 200, ostatní 150.",
+    "body": "Limit platí pro [[gc.tiere.breedlevel|úroveň chovu]] při narození a ve vejci, pro stoupání úrovně přes [[gc.tiere.animalxp|zkušenosti zvířat]] a pro testovací příkaz `gc_tierstufe`; mláďata se počítají ke svému druhu. Vyšší úrovně dělají zvíře silnějším, ale jen pomalu, viz [[gc.tierarten.species_cap]]. Nyní platí:\n\n- Vlk {gc_tierarten_species_max_wolf}, lox {gc_tierarten_species_max_lox}, kanec {gc_tierarten_species_max_boar}, slepice {gc_tierarten_species_max_hen}\n- Asksvin {gc_tierarten_species_max_asksvin}, los {gc_tierarten_species_max_moose}, medvěd {gc_tierarten_species_max_bjorn}, Děs {gc_tierarten_species_max_unbjorn}\n- Hastrman {gc_tierarten_species_max_neck}, jelen {gc_tierarten_species_max_deer}, zajíc {gc_tierarten_species_max_hare}, tuleň {gc_tierarten_species_max_seal}, ostatní zvířata {gc_tierarten_species_max_other}",
+    "aliases": [
+      "nejvyšší úroveň"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "Limit vlastní úrovně + pečovatel",
+    "short": "Bonusy počítají polovinu úrovně zvířete a Péči o zvířata pečovatele dohromady nejvýš do tohoto limitu; nyní {gc_tierarten_species_cap}.",
+    "body": "Pečovatel je držitel zvířete na vodítku, jinak hráč s nejvyšší [[gc.tiere.care|Péčí o zvířata]] v okolí. Čím vyšší je vlastní [[gc.tiere.breedlevel|úroveň chovu]] zvířete, tím méně pečovatel přidá: při limitu 150 a úrovni zvířete 300 nepřidá nic. Všechny bonusy úrovní jsou počítány s 5/12, aby se vysoké úrovně nestaly příliš silnými; [[gc.tiere.leashbonus|bonus vodítka]] se k tomu přičítá nezávisle."
+  },
+  "gc.tierarten.species_star1": {
+    "title": "Šance na hvězdu 0 → 1",
+    "short": "Šance, že mládě nebo vejce bez hvězdy přece jen nějakou dostane; nyní {gc_tierarten_species_star1}.",
+    "body": "Losuje se při každém narození a při snesení vejce. Chovatel se to dozví ze zprávy. Více: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star2": {
+    "title": "Šance na hvězdu 1 → 2",
+    "short": "Šance, že mládě nebo vejce s jednou hvězdou dostane dvě; nyní {gc_tierarten_species_star2}.",
+    "body": "Platí pro mláďata matek s jednou hvězdou, včetně vajec při snesení. Chovatel dostane zprávu. Více: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.stars": {
+    "title": "Hvězdy při narození",
+    "short": "Mláďata zdědí až dvě hvězdy matky; tři až pět hvězd vyžaduje hodně štěstí a silné rodiče.",
+    "body": "Valheim dává mláděti hvězdy matky, jistě se ale dědí nejvýše dvě. Pokud matka žádnou nemá, mládě dostane jednu s šancí {gc_tierarten_species_star1}; pokud má jednu, dostane dvě s šancí {gc_tierarten_species_star2}.\n\n**Tři až pět hvězd** je velmi vzácných a započítávají se oba rodiče: matka a partner s nejvíce hvězdami, který byl nablízku, když zabřezla. Pokud už mají oba tolik hvězd, kolik má mládě dostat, je šance {gc_tierarten_species_star3} na tři, {gc_tierarten_species_star4} na čtyři a {gc_tierarten_species_star5} na pět hvězd; jinak jich dostane méně. Za každého rodiče, kterému chybí jedna hvězda, klesne šance na pětinu; chybějí-li mu dvě, na padesátinu.\n\nVšechny tyto šance rostou s [[gc.tiere.care|péčí o zvířata]] chovatele (chovatel je ten, jehož jídlo matka naposledy snědla): dvojnásobné od úrovně 50, {gc_tierarten_species_star_skill}× od úrovně 75. Zdvojnásobují se také za každých 100 úrovní, které má mládě při narození ([[gc.tiere.breedlevel|úroveň chovu]]). Obojí se násobí, žádná šance nevystoupí nad 100 %. U vajec se losuje při snesení. Pokud se mládě narodí s více hvězdami, než se čekalo, dostane chovatel zprávu, jinak nejbližší hráč do 30 m. Tři až pět hvězd se může objevit i ve světě: [[gc.tierarten.species_wild_stars]]. Co hvězdy dávají: [[valheim.tame.breeding]].\n\nHvězdy dělají zvíře těchto druhů větším, měřeno vůči jeho vlastní velikosti, divoké i ochočené a také jako mládě: jedna hvězda 5 %, dvě 15 %, tři 30 %, čtyři 50 %, pět 75 %; barva se mění spolu s tím. Barva se hvězdami jde po pevné dráze: každá hvězda dělá srst sytější, od dvou hvězd je stále rudší, s pěti je zcela rudá a hrozivá. U všech ostatních tvorů zůstávají jedna a dvě hvězdy jako ve Valheimu, od tří platí stejná cesta k rudé. Příkazem je k dispozici až 15 hvězd: od šesti ukazuje nahoře velký pruh život jako u bosse, barva přechází od žluté přes zelenou, tyrkysovou a modrou až k růžové a s 15 je zvíře dvakrát větší než s pěti. Život a poškození rostou dál s každou úrovní. Všechny hvězdy jsou vidět nad pruhem života."
+  },
+  "gc.tierarten.loot": {
+    "title": "Více kořisti podle úrovně",
+    "short": "Zvíře od úrovně chovu 50 upustí při smrti s 50% šancí dvojnásobnou kořist, od úrovně 300 trojnásobnou.",
+    "body": "Počítá se [[gc.tiere.breedlevel|úroveň chovu]]. Hvězdy z Valheimu se počítají jako obvykle; na jeden záznam kořisti spadne nejvýše 100 kusů."
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "Mláďata bojují",
+    "short": "Ochočená mláďata útočí na nepřátele jako dospělá, i na příkaz vodítka a píšťaly. Nyní {gc_tierarten_species_young_fight}.",
+    "body": "Platí pro Selátko, Vlče, Loxí tele, Mládě asksvina, Losí tele a [[gc.tierarten.bearcub|medvíďe]], ne pro kuřata. Způsobují {gc_tierarten_species_young_damage} poškození dospělého stejné úrovně, ale zachovávají život a rychlost mláděte. Na hráče ani ochočená zvířata nikdy neútočí. Vypnuto: nehledají si nepřátele a odmítají příkazy k útoku.",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "Nejvyšší úroveň vlka",
+    "short": "Do této úrovně stoupají vlk a vlče chovem a zkušenostmi; nyní {gc_tierarten_species_max_wolf}.",
+    "body": "Výchozí 200, víc než u většiny zvířat. Co vyšší úroveň přináší: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "Nejvyšší úroveň loxe",
+    "short": "Do této úrovně stoupají lox a loxí tele chovem a zkušenostmi; nyní {gc_tierarten_species_max_lox}.",
+    "body": "Výchozí 300, spolu s Děsem nejvyšší limit. Co vyšší úroveň přináší: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "Nejvyšší úroveň kance",
+    "short": "Do této úrovně stoupají kanec a selátko chovem a zkušenostmi; nyní {gc_tierarten_species_max_boar}.",
+    "body": "Výchozí 150. Co vyšší úroveň přináší: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "Nejvyšší úroveň slepice",
+    "short": "Do této úrovně stoupají slepice a kuřata chovem a zkušenostmi; nyní {gc_tierarten_species_max_hen}.",
+    "body": "Výchozí 150. Úroveň vejce je omezena na tuto hodnotu už při snesení. Co vyšší úroveň přináší: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "Nejvyšší úroveň asksvina",
+    "short": "Do této úrovně stoupají asksvin a mládě asksvina chovem a zkušenostmi; nyní {gc_tierarten_species_max_asksvin}.",
+    "body": "Výchozí 150. Co vyšší úroveň přináší: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "Nejvyšší úroveň losa",
+    "short": "Do této úrovně stoupají los a losí tele chovem a zkušenostmi; nyní {gc_tierarten_species_max_moose}.",
+    "body": "Výchozí 150. Co vyšší úroveň přináší: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "Nejvyšší úroveň Děsu",
+    "short": "Do této úrovně Děs stoupá zkušenostmi; nyní {gc_tierarten_species_max_unbjorn}.",
+    "body": "Výchozí 300. [[gc.tierarten.unbjorn|Děs]] vzniká jen z medvěda, zachovává jeho úroveň a dál stoupá bojem; mláďata nemá. Co vyšší úroveň přináší: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "Nejvyšší úroveň ostatních zvířat",
+    "short": "Do této úrovně stoupají všechna ostatní ochočená zvířata, i z jiných modů; nyní {gc_tierarten_species_max_other}.",
+    "body": "Výchozí 150. Co vyšší úroveň přináší: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "Medvědi ochočitelní",
+    "short": "Medvědy lze ochočit, vodit na vodítku a jezdit na nich, mají mláďata a mohou se proměnit v Děs. Nyní {gc_tierarten_species_tame_bjorn}.",
+    "body": "Medvědi jedí Med a každý druh syrového masa, žádné bobule. Jako při [[valheim.tame.taming|ochočování]] ve Valheimu potřebují 30 minut být sytí a bez strachu, s [[gc.tiere.care|Péčí o zvířata]] méně. Počítá se i naposledy snědené jídlo: Med ochočuje dvakrát rychleji (15 minut), Maso z Loxe jedenapůlkrát rychleji (20 minut); Maso z Loxe tak pomáhá všem masožravcům, i vlkovi. S divokými medvědy drží ochočení [[gc.tierarten.peace|mír]], dokud nezaútočí oni nebo to nenařídíš. Nejvyšší úroveň {gc_tierarten_species_max_bjorn}.\n\n- [[gc.tierarten.bearcub|Medvíďata]] z chovu\n- Zkažené maso promění medvěda v [[gc.tierarten.unbjorn|Děs]]\n- [[gc.tierarten.bearsaddle|Sedla pro medvěda a Děs]] v kovárně\n\nVypnuto (výchozí): medvědi se chovají jako ve Valheimu a sedla nelze vyrobit."
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "Hastrmani ochočitelní",
+    "short": "Hastrmani jedí Syrovou rybu a lze je ochočit za 30 minut, vodit na vodítku a chovat. Nyní {gc_tierarten_species_tame_neck}.",
+    "body": "Hoď Syrovou rybu do jejich blízkosti (nejvýše 10 m): dokud je hastrman hladový a leží tam ryba, neuteče před tebou, nebojí se ohně a jde se najíst. Potom je zase plachý, ochočování ale běží i tehdy, když utíká. Nepřibližuj se k němu blíž než na 6 m, jinak zaútočí a ochočování se zastaví. Když je sytý, ochočí se za 30 minut, s [[gc.tiere.care|Péčí o zvířata]] rychleji; ochočený už neuteče nikdy. Ochočení hastrmani mají [[gc.tierarten.young|mláďata]] (mladí hastrmani) a lze je vodit na vodítku jako každé ochočené zvíře. Nejvyšší úroveň {gc_tierarten_species_max_neck}. Vypnuto (výchozí): jako ve Valheimu."
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "Jeleni ochočitelní",
+    "short": "Jeleni jedí bobule a houby ze země a lze je ochočit, vodit na vodítku a chovat. Nyní {gc_tierarten_species_tame_deer}.",
+    "body": "Jídlo: Maliny, Borůvky a Houba. Jeleni před tebou utíkají: polož jídlo na zem a drž odstup, pak ho v okruhu 10 m snědí a za 30 minut se ochočí, s [[gc.tiere.care|Péčí o zvířata]] rychleji. Ochočení už neutíkají, když jsou hladoví, hledají jídlo sami a mají [[gc.tierarten.young|kolouchy]]. Útočit nemohou a příkazy k útoku odmítají. Nejvyšší úroveň {gc_tierarten_species_max_deer}. Vypnuto (výchozí): jako ve Valheimu."
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "Zajíci ochočitelní",
+    "short": "Zajíci jedí Jotunské obláčky a mrkev ze země a lze je ochočit, vodit na vodítku a chovat. Nyní {gc_tierarten_species_tame_hare}.",
+    "body": "Jídlo: Jotunské obláčky a mrkev, k ochočování i k chovu. Zajíci žijí v [[valheim.biome.mistlands|Mlžných krajinách]] a před tebou utíkají: polož jídlo na zem a drž odstup, pak ho v okruhu 10 m snědí a ochočí se, s Jotunskými obláčky za 30 minut, s mrkví poloviční rychlostí za 60, s [[gc.tiere.care|Péčí o zvířata]] rychleji. Ochočení už neutíkají a mají [[gc.tierarten.young|zajíčata]]; útočit nemohou. Nejvyšší úroveň {gc_tierarten_species_max_hare}. Vypnuto (výchozí): jako ve Valheimu."
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "Tuleni ochočitelní",
+    "short": "Tuleni z Dalekého severu jedí Syrovou rybu ze země a lze je ochočit, vodit na vodítku a chovat. Nyní {gc_tierarten_species_tame_seal}.",
+    "body": "Tuleni žijí na [[valheim.biome.deepnorth|Dalekém severu]] a před tebou utíkají: polož rybu na zem a drž odstup, pak ji v okruhu 10 m snědí a za 30 minut se ochočí, s [[gc.tiere.care|Péčí o zvířata]] rychleji. Ochočení už neutíkají a mají [[gc.tierarten.young|tuleňátka]]; útočit nemohou. Nejvyšší úroveň {gc_tierarten_species_max_seal}. Vypnuto (výchozí): jako ve Valheimu."
+  },
+  "gc.tierarten.bearcub": {
+    "title": "Medvíďe",
+    "short": "Mládě ochočených medvědů: třetinová velikost, třetina života; po 100 minutách je z něj medvěd.",
+    "body": "Ochočení, sytí medvědi mají mláďata jako lox, dokud jsou [[gc.tierarten.species_tame_bjorn|medvědi ochočitelní]]. Medvíďe zdědí svou [[gc.tiere.breedlevel|úroveň chovu]] jako každé zvíře, lze ho vodit na vodítku a bojuje, dokud je zapnuté [[gc.tierarten.species_young_fight|Mláďata bojují]], se {gc_tierarten_species_young_damage} poškození medvěda. Když dospěje, úroveň, jméno i vodítko zůstanou.",
+    "aliases": [
+      "medvíďe",
+      "medvíďata"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "Děs (Unbjørn)",
+    "short": "Když medvěd sní Zkažené maso, obvykle na to o 30 minut později zemře; jinak se promění v Děs, ochočený i divoký.",
+    "body": "To je možné jen dokud jsou [[gc.tierarten.species_tame_bjorn|medvědi ochočitelní]]. S šancí {gc_tierarten_species_unbjorn_death} medvěd maso nepřežije: zemře jako v boji a upustí svou kořist. Jinak se promění: úroveň, hvězdy, jméno, vodítko, kůl a stav ochočení zůstanou; medvědí sedlo spadne a hráči do 40 m dostanou zprávu. Pokud nikdo není poblíž, medvěd se promění, jakmile se jeho okolí znovu načte. Ochočený Děs sám útočí na všechno divoké, ale nikdy na hráče ani ochočená zvířata. Děsové jedí jako medvědi Med a maso, nelze je ochočit a nemají mláďata; jejich nejvyšší úroveň je {gc_tierarten_species_max_unbjorn} a jezdí se na nich se [[gc.tierarten.bearsaddle|sedlem pro Děs]].",
+    "aliases": [
+      "Unbjørn",
+      "Unbjorn"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "Medvědí sedlo",
+    "short": "Sedla pro ochočené medvědy a Děsy, vyrábějí se v kovárně a jen dokud jsou medvědi ochočitelní; jezdí se jako na loxovi.",
+    "body": "- Medvědí sedlo: 5 Medvědích kožešin, 10 Bronzu\n- Sedlo pro Děs: 5 Děsových hrudních košů, 5 Medvědích kožešin, 20 Černokovu\n\nNasaď sedlo ochočenému medvědovi nebo Děsu; pak na zvíře vsedneš klávesou E, i když se díváš na tělo místo na sedlo. S vodítkem v ruce zůstává E u vodítka. Pokud se osedlaný medvěd promění v Děs, sedlo spadne. S EpicLoot lze obě očarovat jako všechna [[gc.tiere.saddle|sedla]].",
+    "aliases": [
+      "Medvědí sedlo",
+      "Sedlo pro Děs"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "Mláďata nových druhů",
+    "short": "Ochočení jeleni, zajíci, tuleni a hastrmani mají mláďata: kolouch, zajíče, tuleňátko a mladý hastrman.",
+    "body": "Mláďata jsou poloviční velikosti s polovičním životem a za 50 minut dorostou ve zvíře, zajíče za 25; jsou ochočená jako rodiče. Chovají se jen dokud je druh ochočitelný a [[gc.tiere.breedlevel|úroveň chovu]] zdědí jako každé zvíře. Vodit na vodítku se dají jako všechna [[gc.tiere.young|mláďata]].",
+    "aliases": [
+      "Kolouch",
+      "Zajíče",
+      "Tuleňátko",
+      "Mladý hastrman"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "Tři hvězdy z chovu",
+    "short": "Šance na mládě se třemi hvězdami, když mají oba rodiče tři; nyní {gc_tierarten_species_star3}.",
+    "body": "Chybí-li rodiči jedna hvězda, klesne šance na pětinu; chybějí-li mu dvě, na padesátinu. Více: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star4": {
+    "title": "Čtyři hvězdy z chovu",
+    "short": "Šance na mládě se čtyřmi hvězdami, když mají oba rodiče čtyři; nyní {gc_tierarten_species_star4}.",
+    "body": "Dva rodiče se třemi hvězdami mají na to dvacetinu. Více: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star5": {
+    "title": "Pět hvězd z chovu",
+    "short": "Šance na mládě s pěti hvězdami, když mají oba rodiče pět; nyní {gc_tierarten_species_star5}.",
+    "body": "Dva rodiče se čtyřmi hvězdami mají na to dvacetinu. Více: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "Tři až pět hvězd ve světě",
+    "short": "Kdo se ve světě objeví se dvěma hvězdami, má se šancí {gc_tierarten_species_wild_stars} tři.",
+    "body": "Platí pro všechna zvířata a nepřátele kromě bossů, když se objeví ve světě (ne při chovu). Z těch se třemi hvězdami má každý desátý čtyři a z nich každý desátý pět. Valheim počítá s hvězdami takto: život krát hvězdy plus jedna, poškození plus 50 % za hvězdu, kořist krát hvězdy plus jedna; nepřítel s pěti hvězdami má tedy šestinásobný život, třiapůlnásobné poškození a šestinásobnou kořist. Více: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "Péče o zvířata a hvězdy",
+    "short": "Péče o zvířata 75 znásobí všechny šance na hvězdy z chovu {gc_tierarten_species_star_skill}×.",
+    "body": "Od péče o zvířata 50 se všechny šance na hvězdy z chovu zdvojnásobí, od 75 platí tento činitel; žádná šance nevystoupí nad 100 %. Počítá se chovatel, tedy ten, jehož jídlo matka naposledy snědla. Více: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.peace": {
+    "title": "Mír s vlastním druhem",
+    "short": "Ochočená zvířata nechávají divoká zvířata svého druhu na pokoji, dokud ta nenapadnou hráče nebo ochočené zvíře nebo to nenařídíš.",
+    "body": "Ochočené zvíře nezaútočí samo od sebe na divoká zvířata svého druhu a divoká ho nechávají také na pokoji. Platí to pro všechna ochočená zvířata, včetně vlka a medvěda; mláďata se počítají ke svému druhu.\n\nPokud divoké zvíře napadne hráče nebo ochočené zvíře, je 30 sekund nepřítelem: ochočená zvířata jeho druhu do 20 m na něj zaútočí. Příkazem „Útok“ přes [[gc.tiere.leash|vodítko]] nebo [[gc.tiere.whistle|píšťalu]] útočí kdykoli. Divoká zvířata jiných druhů zůstávají nepřáteli jako ve Valheimu.",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Kostlivci a cvičné panáky",
+    "short": "Pravidlo serveru: vyvolaní kostlivci útočí na cvičné panáky, když poblíž není nepřítel.",
+    "body": "Aktuálně {gc_tierarten_species_skeleton_dummy}. Vyvolaní kostlivci útočí na cvičné panáky do vzdálenosti 15 m, když poblíž není žádný nepřítel; jejich zásahy trénují tvou [[valheim.skill.bloodmagic|krvavou magii]]. Panák je za to zasahuje dvakrát tak silně a po každém zásahu panáka se 10 sekund neléčí. Toto nastavení je [[gc.serverrules|pravidlo serveru]]."
+  }
+}

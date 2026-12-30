@@ -1,0 +1,22 @@
+{
+  "$locale": "sv",
+  "gc.zuchtgrenze": {
+    "title": "Avelsgräns (mod)",
+    "short": "GC-mod: fler djur per område innan aveln stoppar; djur i koppel räknas mindre.",
+    "body": "Valheim stoppar [[valheim.tame.breeding|aveln]] så fort för många djur av ett slag står tillsammans. Den här modden höjer gränsen ([[gc.zuchtgrenze.breed]]); med [[gc.tiere|GC_Tiere]] räknas djur i koppel eller vid en stolpe bara delvis.\n\nAlla värden är [[gc.serverrules|serverregler]]. [[gc.kern.stufe|Nivå]] 4 ”GC lätt”; så länge modden är på lägger den till 1 % per boss i [[gc.kern.bossscale|bossprogressionen]].",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Avelsgräns",
+    "short": "Hur många djur av ett slag som får stå i närheten innan inget av dem blir dräktigt längre. Just nu {gc_zuchtgrenze_breed}.",
+    "body": "Valheim räknar vuxna och ungar av samma slag i närheten, även vilda, och tillåter bara avkomma under en gräns per art, till exempel 4 vargar inom 10 m. Här:\n\n- Gräns: {gc_zuchtgrenze_breed_factor} Valheims värde, räckvidd: {gc_zuchtgrenze_breed_radius} Valheims värde\n- Ett djur i koppel eller vid en stolpe räknas {gc_zuchtgrenze_breed_leashed} (med GC_Tiere).\n- Höns räknar hönor och lagda ägg, inte kycklingar, med egna värden: gräns {gc_zuchtgrenze_breed_chicken_factor} och räckvidd {gc_zuchtgrenze_breed_chicken_radius} Valheims värde, en höna i koppel räknas {gc_zuchtgrenze_breed_chicken_leashed}.\n\nAv: precis som i Valheim. Gränserna per art skrivs till serverloggen vid start.",
+    "aliases": [
+      "avelsgräns"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "$locale": "es",
+  "gc.vorratsleiste": {
+    "title": "Barra de suministros",
+    "short": "Bajo el inventario, {gc_vorratsleiste_slots} casillas solo para comida, pociones, hidromieles y munición.",
+    "body": "En la pantalla del inventario, bajo las casillas de tu mochila, está la fila **Suministros:** con {gc_vorratsleiste_slots} casillas (el servidor ajusta de 1 a 64, ocho por fila, tanto para la mochila como para el armario). Solo admite comida, pociones e hidromieles, flechas, virotes y cebo; no materiales, armaduras ni armas. Un clic derecho come o bebe como en el inventario, y los arcos y las ballestas también toman munición de aquí cuando en el inventario no hay ninguna adecuada. La barra no tiene teclas propias: lo que deba ser rápido en un combate va en la barra rápida.\n\nLa barra cuenta para tu peso de carga y va a la tumba cuando mueres; al recogerla, todo vuelve a su casilla anterior. Las recetas no toman nada de la barra; para elaborar, pon los ingredientes en el inventario. En el [[gc.outfit.wardrobe|armario]], los [[gc.outfit.sets|conjuntos de equipo]] intercambian sus suministros con esta barra. El mod forma parte de GC Server ([[gc.kern.stufe|nivel]] 1), y el servidor y todos los jugadores lo necesitan.\n\nBajo las casillas hay dos botones. **Rellenar** completa las pilas de la barra, primero desde el cofre abierto y luego desde los cofres a su alcance, empezando por el más cercano; las casillas vacías las rellena solo el cofre abierto. **Almacenar** coloca los suministros en pilas iguales del cofre abierto, luego en cofres a su alcance que ya tengan el objeto, y el resto en el cofre abierto. El alcance y la comprobación de la estatua guardiana proceden de ValheimPlus (Rellenar como *Craft from Chest*, Almacenar como *Auto Stack*; consulta el [[gc.stackfix|arreglo de apilado automático]]); sin ValheimPlus solo cuenta el cofre abierto. Se excluye un cofre que otra persona tenga abierto. Los [[gc.schloesser.itemlock|objetos bloqueados]] se quedan donde están, las pilas con candado rojo no admiten nada más y los [[gc.schloesser.chestlock|cofres bloqueados]] nunca se tocan.",
+    "aliases": [
+      "suministros",
+      "barra de suministros"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "Barra de suministros",
+    "short": "Regla del servidor: la barra de suministros acepta suministros. Desactivado: solo se puede vaciar.",
+    "body": "Esta [[gc.serverrules|regla del servidor]] está ajustada en {gc_vorratsleiste_enabled}. Cuando está desactivada, la [[gc.vorratsleiste|barra de suministros]] ya no acepta nada y no da munición; lo que haya dentro se puede sacar.",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "Rellenar deja uno en el cofre",
+    "short": "Regla del servidor: Rellenar toma de cada cofre como mucho todo menos uno de cada tipo.",
+    "body": "Ahora mismo {gc_vorratsleiste_keepone}. Al rellenar la [[gc.vorratsleiste|barra de suministros]], de cada tipo queda una unidad en cada cofre, también en el abierto. Así el cofre sigue sabiendo qué le corresponde, y Almacenar y ordenar devuelven ese tipo allí. Los objetos bloqueados cuentan como esa unidad. El ajuste es una [[gc.serverrules|regla del servidor]]."
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "Filas de suministros visibles",
+    "short": "Cuántas filas de la barra de suministros muestra el inventario a la vez; el resto con la barra de desplazamiento.",
+    "body": "Ahora mismo {gc_vorratsleiste_visiblerows}. El inventario muestra a la vez este número de filas de la [[gc.vorratsleiste|barra de suministros]]; a las demás llegas con la barra de desplazamiento de al lado o con la rueda del ratón. Si un cofre abierto no cupiera de otro modo en la pantalla, se muestran menos, al menos una fila. El ajuste solo vale para ti."
+  }
+}

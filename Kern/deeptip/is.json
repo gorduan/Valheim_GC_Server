@@ -1,0 +1,109 @@
+{
+  "$locale": "is",
+  "gc.about": {
+    "title": "GC mod",
+    "short": "Mod Gorduan samfélagsins: þrír pakkar, hver eiginleiki sitt eigið mod, öll stillt í GC Option valmyndinni.",
+    "body": "GC modin eru Valheim mod Gorduan samfélagsins. Þau koma í þremur pökkum: **GC Server**, **GC Client** og **ValheimPlusPlus**. Hver eiginleiki í þeim er lítið mod út af fyrir sig með [[gc.kern.stufe|stig]] frá Mjög vanilla til GC; hvert og eitt er hægt að [[gc.modswitch|slökkva á]] sér, og öll þurfa þau [[gc.kern]].\n\nAllt er stillt í [[gc.option]] valmyndinni. Modin eru ókeypis og með MIT leyfi: hver sem er má nota þau, breyta þeim og hlaða þeim upp aftur.",
+    "aliases": [
+      "GC mod",
+      "GC modin",
+      "Gorduan samfélagið"
+    ],
+    "see": [
+      "gc.option",
+      "gc.kern"
+    ]
+  },
+  "gc.option": {
+    "title": "GC Option",
+    "short": "Sameiginlega stillingavalmynd allra GC modanna, með hnapp í hlévalmyndinni og í aðalvalmyndinni.",
+    "body": "Þú finnur hnappinn „GC Option“ í hlévalmyndinni og í aðalvalmyndinni rétt fyrir neðan „Stillingar“; ef þú vilt opnar [[gc.kern.menukey|þinn eigin lykill]] valmyndina líka. Flipinn **Stillingar** telur upp GC modin raðað eftir [[gc.kern.stufe|stigi]], fylgt af stillingum allra annarra moda, og leitarreiturinn síar eftir nafni, lýsingu og modi. Í flipunum **Mods** og **Prófílar** [[gc.modswitch|slekkurðu á modum]].\n\nÁn hakans við „Sýna netþjónareglur“ sérðu aðeins þínar eigin stillingar; með því sérðu líka [[gc.serverrules|netþjónareglurnar]]. Breytingar gilda strax, sum mod taka þær aðeins upp eftir endurræsingu; öll gildi eru líka í `BepInEx/config`.",
+    "aliases": [
+      "GC Option"
+    ],
+    "see": [
+      "gc.serverrules",
+      "gc.modswitch"
+    ]
+  },
+  "gc.serverrules": {
+    "title": "Netþjónareglur",
+    "short": "Stillingar sem netþjónninn setur fyrir alla: gildi hans gildir alltaf, og aðeins stjórnendur mega breyta þeim.",
+    "body": "Netþjónaregla er sú sama fyrir hvern spilara. Netþjónninn sendir gildi hennar til allra sem tengjast, og meðan þú spilar þar kemur það í stað gildisins úr þinni eigin stillingaskrá. Í [[gc.option]] valmyndinni birtast netþjónareglur aðeins með hakinu við „Sýna netþjónareglur“; í heimi má aðeins stjórnandi netþjónsins breyta þeim, og aðeins ef netþjónninn hefur modið.\n\nÍ heimi sem þú hýsir sjálf(ur) máttu breyta þeim. Í aðalvalmyndinni breytirðu þinni eigin stillingaskrá, sem gildir um leið og þú hýsir heim sjálf(ur).",
+    "aliases": [
+      "netþjónareglur",
+      "netþjónaregla"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.modswitch": {
+    "title": "Slökkva á modum",
+    "short": "Hægt er að slökkva á hverju modi fyrir sig: í flipanum „Mods“ í GC Option, á netþjóni með skránni aus.txt.",
+    "body": "Í flipanum **Mods** í [[gc.option]] valmyndinni hefur hvert uppsett mod hak; taktu hakið af, og það hleðst ekki lengur eftir næstu endurræsingu frá r2modman. Mod sem þurfa mod sem er slökkt á fara af með því, og það sem valmyndin sjálf þarf, eins og [[gc.kern]], er alltaf áfram á.\n\nListinn er geymdur í `BepInEx/config/GC_Kern/aus.txt`, eitt GUID í línu; á netþjóni skráirðu modin þar í höndunum. Rofinn þarf forhleðsluna GC_ModSchalter í `BepInEx/patchers`; án hennar eru hökin læst. Undir **Prófílar** manstu hvaða mod eru af og hleður slík sett aftur síðar.",
+    "aliases": [
+      "modprófíll",
+      "modprófílar"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.kern": {
+    "title": "GC kjarni",
+    "short": "Sameiginlegur grunnur allra GC moda: GC Option valmyndin, textar, stig netþjónsins og modathugunin.",
+    "body": "GC kjarninn (GC_Kern) fylgir hverjum pakka, og hvert [[gc.about|GC mod]] þarf hann; hann sjálfur þarf Jötunn og [[deeptip.about|DeepTip]]. Hann veitir [[gc.option]] valmyndina, texta allra GC moda á þýsku og ensku og [[gc.modswitch|slökkvun stakra moda]], og hann skráir skýringar hvers mods hjá DeepTip.\n\nEigin stillingar hans eru [[gc.kern.stufe|stigið fyrir spilaramod]], [[gc.kern.bossscale|framvinda yfirmanna]], [[gc.kern.modcheck|modathugunin]] og [[gc.kern.menukey|lykillinn fyrir GC Option]]. Þú finnur þær í hlutanum „GC kjarni“ fyrir neðan stigin.",
+    "aliases": [
+      "GC kjarni",
+      "GC_Kern"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.kern.stufe": {
+    "title": "Stig",
+    "short": "Hvert GC mod hefur stig frá 1 Mjög vanilla til 5 GC; netþjónninn ræður upp að hvaða stigi spilaramod virka.",
+    "body": "Stigin eru 1 **Mjög vanilla**, 2 **Vanilla**, 3 **Vanilla+**, 4 **GC létt** og 5 **GC**; þau segja hversu langt mod víkur frá venjulega leiknum og raða [[gc.option]] valmyndinni.\n\nGC mod sem keyra hjá spilaranum slökkva á sér á netþjóni þegar stig þeirra er yfir mörkum hans; röð þeirra segir þá „Slökkt á þessum netþjóni“. Mörkin „Stig fyrir spilaramod“ eru [[gc.serverrules|netþjónaregla]], núna stillt á {gc_kern_stufe}; 0 þýðir sjálfvirkt, það er hæsta stig GC modanna á netþjóninum. Stig 1 virkar alltaf, og eins hvert mod með netþjónshluta sem netþjónninn sjálfur hefur; netþjónn án [[gc.kern|GC kjarnans]] setur engin mörk. Röðin í valmyndinni sýnir hvaða stig gildir núna.",
+    "aliases": [
+      "Stig fyrir spilaramod",
+      "Mjög vanilla",
+      "GC létt"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.bossscale": {
+    "title": "Framvinda yfirmanna",
+    "short": "Óvinir verða sterkari með hverjum sigruðum aðalyfirmanni; hversu mikið fer eftir modum í gangi eða föstu gildi.",
+    "body": "Fyrir hvern af átta aðalyfirmönnunum frá Eiktýr til Kall Fimbulbringer sem þú hefur sigrað verða óvinir og yfirmenn sterkari um prósentu, lagt saman: þeir slá þig og tömdu dýrin þín harðar og taka minni skaða, eins og þeir hefðu meiri lífskraft. Þín eigin framvinda telur, með World Advancement Progression eða Guilds_Progress staða þeirra, annars heimsins; þetta gildir í þínum eigin heimi og á netþjónum með [[gc.kern|GC kjarnanum]].\n\nSjálfvirkur hamur er {gc_kern_bossscale}: hann tekur hæstu jöfnun GC modanna í gangi, að minnsta kosti 10 % með EpicLoot, 0 % eins og Valheim án mod sem létta leikinn. Þegar slökkt er á honum gildir fast gildi, núna {gc_kern_bossscale_percent} á hvern yfirmann; meðan kveikt er á honum er það gildi læst. Hvort tveggja er [[gc.serverrules|netþjónaregla]], og röðin í valmyndinni sýnir hvað gildir núna.",
+    "aliases": [
+      "Framvinda yfirmanna"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.modcheck": {
+    "title": "Modathugun",
+    "short": "Ber modin þín saman við modin á netþjóninum þegar þú tengist og sýnir hvað vantar eða er ólíkt.",
+    "body": "Netþjónn með [[gc.kern|GC kjarnanum]] sendir modlistann sinn þegar þú tengist. Ef tengingin mistekst sýnir aðalvalmyndin glugga með modunum sem þig vantar, þeim með aðra útgáfu og þeim sem keyra aðeins hjá þér (yfirleitt skaðlaust); hnappur afritar listann, til dæmis fyrir Discord. Ef þig vantar einhver af modum netþjónsins eftir að þú tengist birtist glugginn einu sinni á hverja lotu, og í leiknum opnar stjórnborðsskipunin `modcheck` hann.\n\nHægt er að slökkva á báðum birtingum sérstaklega; athugunin gildir aðeins fyrir þig og er núna {gc_kern_modcheck}. Ef netþjónninn hefur slökkt á henni kemur enginn gluggi.",
+    "aliases": [
+      "Modathugun",
+      "Modsamanburður"
+    ],
+    "see": [
+      "gc.modswitch"
+    ]
+  },
+  "gc.kern.menukey": {
+    "title": "Lykill fyrir GC Option",
+    "short": "Þinn eigin lykill opnar og lokar GC Option valmyndinni; án hans gerir aðeins hnappurinn það.",
+    "body": "Til að stilla hann smellirðu á gildið í [[gc.option]] valmyndinni og ýtir á lykilinn sem þú vilt, líka saman með Shift, Ctrl eða Alt, eða einn af músarhnöppum 3 til 7; hægri smellur hreinsar bindinguna, Esc hættir við. Lykillinn virkar í aðalvalmyndinni og í leiknum, en ekki í spjalli, stjórnborðinu eða öðrum textareitum. Í einspilun gerir leikurinn hlé meðan valmyndin er opin. Bindingin gildir aðeins fyrir þig.",
+    "aliases": [
+      "Lykill fyrir GC Option"
+    ]
+  }
+}

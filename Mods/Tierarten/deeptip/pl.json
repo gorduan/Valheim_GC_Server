@@ -1,0 +1,199 @@
+{
+  "$locale": "pl",
+  "gc.tierarten": {
+    "title": "Gatunki zwierząt i siodła",
+    "short": "Mod GC: maks. poziom gatunku, gwiazdki przy narodzinach, więcej łupów, nowe oswajalne zwierzęta, młode niedźwiedzie, Podlec i siodła.",
+    "body": "Mod rozszerza [[gc.tiere|GC_Tiere]] i go wymaga. Każdy gatunek zwierząt dostaje własny [[gc.tierarten.maxlevel|poziom maksymalny]], młode mają niewielką szansę na [[gc.tierarten.stars|jedną gwiazdkę więcej]], a zwierzęta z poziomem upuszczają [[gc.tierarten.loot|więcej łupów]]. Po włączeniu można oswoić [[gc.tierarten.species_tame_bjorn|niedźwiedzia]], [[gc.tierarten.species_tame_neck|niksa]], [[gc.tierarten.species_tame_deer|jelenia]], [[gc.tierarten.species_tame_hare|zająca]] i [[gc.tierarten.species_tame_seal|fokę]], każde z własnymi młodymi ([[gc.tierarten.bearcub|młode niedźwiedzia]] i [[gc.tierarten.young|inne]]); u niedźwiedzia dochodzą [[gc.tierarten.unbjorn|Podlec]] i [[gc.tierarten.bearsaddle|siodła]]. Ponadto [[gc.tierarten.species_young_fight|młode zwierzęta mogą walczyć]], a oswojone zwierzęta zachowują [[gc.tierarten.peace|pokój z własnym gatunkiem]].\n\nWszystkie wartości to [[gc.serverrules|reguły serwera]]. [[gc.kern.stufe|Poziom]] 5 „GC”; dopóki smycze lub Opieka nad zwierzętami są włączone, mod dolicza po 5 % za bossa do [[gc.kern.bossscale|postępu bossów]].",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "Poziom maksymalny gatunku",
+    "short": "Do tego poziomu zwierzę awansuje dzięki hodowli i doświadczeniu: lox i Podlec 300, wilk i niedźwiedź 200, reszta 150.",
+    "body": "Limit dotyczy [[gc.tiere.breedlevel|poziomu hodowli]] przy narodzinach i w jajku, awansu dzięki [[gc.tiere.animalxp|doświadczeniu zwierząt]] oraz polecenia testowego `gc_tierstufe`; młode zwierzęta liczą się do swojego gatunku. Wyższe poziomy czynią zwierzę silniejszym, ale tylko powoli, zob. [[gc.tierarten.species_cap]]. Obecnie obowiązuje:\n\n- Wilk {gc_tierarten_species_max_wolf}, lox {gc_tierarten_species_max_lox}, dzik {gc_tierarten_species_max_boar}, kura {gc_tierarten_species_max_hen}\n- Szarowieprz {gc_tierarten_species_max_asksvin}, łoś {gc_tierarten_species_max_moose}, niedźwiedź {gc_tierarten_species_max_bjorn}, Podlec {gc_tierarten_species_max_unbjorn}\n- Niks {gc_tierarten_species_max_neck}, jeleń {gc_tierarten_species_max_deer}, zając {gc_tierarten_species_max_hare}, foka {gc_tierarten_species_max_seal}, pozostałe zwierzęta {gc_tierarten_species_max_other}",
+    "aliases": [
+      "poziom maksymalny"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "Limit: własny poziom + opiekun",
+    "short": "Dla bonusów połowa poziomu zwierzęcia i umiejętność opiekuna liczą się razem najwyżej do tego limitu; obecnie {gc_tierarten_species_cap}.",
+    "body": "Opiekunem jest osoba trzymająca zwierzę na smyczy, a w przeciwnym razie gracz z najwyższą [[gc.tiere.care|Opieką nad zwierzętami]] w pobliżu. Im wyższy własny [[gc.tiere.breedlevel|poziom hodowli]], tym mniej wnosi opiekun: przy limicie 150 i poziomie zwierzęcia 300 nie wnosi nic. Wszystkie bonusy poziomów są liczone razy 5/12, aby wysokie poziomy nie stały się zbyt potężne; [[gc.tiere.leashbonus|bonus smyczy]] dochodzi niezależnie od tego."
+  },
+  "gc.tierarten.species_star1": {
+    "title": "Szansa na gwiazdkę 0 → 1",
+    "short": "Szansa, że młode lub jajko bez gwiazdki jednak dostanie jedną; obecnie {gc_tierarten_species_star1}.",
+    "body": "Losowane przy każdych narodzinach i przy złożeniu jajka. Hodowca dowiaduje się o tym z komunikatu. Więcej: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star2": {
+    "title": "Szansa na gwiazdkę 1 → 2",
+    "short": "Szansa, że młode zwierzę lub jajko z jedną gwiazdką dostanie dwie; obecnie {gc_tierarten_species_star2}.",
+    "body": "Dotyczy młodych matek z jedną gwiazdką, także jaj w chwili złożenia. Hodowca dostaje komunikat. Więcej: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.stars": {
+    "title": "Gwiazdki przy narodzinach",
+    "short": "Młode dziedziczą do dwóch gwiazdek matki; od trzech do pięciu gwiazdek wymaga dużo szczęścia i silnych rodziców.",
+    "body": "Valheim daje młodemu gwiazdki matki, ale na pewno dziedziczone są najwyżej dwie. Jeśli matka nie ma żadnej, młode dostaje jedną z szansą {gc_tierarten_species_star1}; jeśli ma jedną, dostaje dwie z szansą {gc_tierarten_species_star2}.\n\n**Od trzech do pięciu gwiazdek** zdarza się bardzo rzadko i liczą się w tym oboje rodzice: matka i partner z największą liczbą gwiazdek, który był w pobliżu, gdy zaszła w ciążę. Jeśli oboje mają już tyle gwiazdek, ile ma dostać młode, szansa wynosi {gc_tierarten_species_star3} na trzy, {gc_tierarten_species_star4} na cztery i {gc_tierarten_species_star5} na pięć gwiazdek; w przeciwnym razie dostaje ich mniej. Za każdego rodzica, któremu brakuje jednej gwiazdki, szansa spada do jednej piątej; jeśli brakuje mu dwóch, do jednej pięćdziesiątej.\n\nWszystkie te szanse rosną wraz z [[gc.tiere.care|Opieką nad zwierzętami]] hodowcy (hodowcą jest ten, czyje jedzenie matka zjadła ostatnio): podwójne od poziomu 50, {gc_tierarten_species_star_skill}-krotne od poziomu 75. Podwajają się też za każde 100 poziomów, które młode ma przy narodzinach ([[gc.tiere.breedlevel|poziom hodowli]]). Oba czynniki są mnożone, żadna szansa nie przekracza 100 %. W przypadku jaj losowanie następuje przy ich złożeniu. Jeśli młode ma więcej gwiazdek, niż oczekiwano, hodowca dostaje komunikat, w przeciwnym razie najbliższy gracz w promieniu 30 m. Od trzech do pięciu gwiazdek może pojawić się także w świecie: [[gc.tierarten.species_wild_stars]]. Co dają gwiazdki: [[valheim.tame.breeding]].\n\nGwiazdki sprawiają, że zwierzę tych gatunków jest większe, w stosunku do jego własnego rozmiaru, zarówno dzikie, jak i oswojone, także jako młode: jedna gwiazdka 5 %, dwie 15 %, trzy 30 %, cztery 50 %, pięć 75 %; zmienia się też kolor. Kolor podąża wraz z gwiazdkami stałą drogą: każda gwiazdka czyni sierść bogatszą, od dwóch gwiazdek robi się coraz bardziej czerwona, przy pięciu jest w pełni czerwona i groźna. U wszystkich pozostałych stworzeń jedna i dwie gwiazdki zostają jak w Valheimie, od trzech obowiązuje ta sama droga do czerwieni. Poleceniem można uzyskać do 15 gwiazdek: od sześciu duży pasek u góry pokazuje życie jak u bossa, kolor biegnie od żółtego przez zielony, turkusowy i niebieski do różowego, a przy 15 zwierzę jest dwa razy większe niż przy pięciu. Życie i obrażenia rosną z każdym poziomem dalej. Nad paskiem życia widać wszystkie gwiazdki."
+  },
+  "gc.tierarten.loot": {
+    "title": "Więcej łupów według poziomu",
+    "short": "Zwierzę od poziomu hodowli 50 po śmierci z szansą 50 % upuszcza podwójne łupy, od poziomu 300 potrójne.",
+    "body": "Liczy się [[gc.tiere.breedlevel|poziom hodowli]]. Gwiazdki Valheima liczą się jak zwykle; na każdy wpis łupu wypada najwyżej 100 sztuk."
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "Młode zwierzęta walczą",
+    "short": "Oswojone młode atakują przeciwników jak dorosłe, także na rozkaz smyczy i gwizdka. Obecnie {gc_tierarten_species_young_fight}.",
+    "body": "Dotyczy Warchlaka, Szczenięcia Wilka, Cielęcia Loxa, Prosięcia szarowieprza, Cielę Łosia i [[gc.tierarten.bearcub|młodego niedźwiedzia]], nie dotyczy piskląt. Zadają {gc_tierarten_species_young_damage} obrażeń dorosłego tego samego poziomu, ale zachowują życie i tempo młodego zwierzęcia. Nigdy nie atakują graczy ani oswojonych zwierząt. Wył.: nie szukają przeciwników i odrzucają rozkazy ataku.",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "Poziom maksymalny wilka",
+    "short": "Do tego poziomu wilki i szczenięta wilka awansują dzięki hodowli i doświadczeniu; obecnie {gc_tierarten_species_max_wolf}.",
+    "body": "Domyślnie 200, więcej niż u większości zwierząt. Co daje wyższy poziom: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "Poziom maksymalny loxa",
+    "short": "Do tego poziomu loxy i cielęta loxa awansują dzięki hodowli i doświadczeniu; obecnie {gc_tierarten_species_max_lox}.",
+    "body": "Domyślnie 300, razem z Podlecem najwyższy limit. Co daje wyższy poziom: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "Poziom maksymalny dzika",
+    "short": "Do tego poziomu dziki i warchlaki awansują dzięki hodowli i doświadczeniu; obecnie {gc_tierarten_species_max_boar}.",
+    "body": "Domyślnie 150. Co daje wyższy poziom: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "Poziom maksymalny kurczaka",
+    "short": "Do tego poziomu kury i pisklęta awansują dzięki hodowli i doświadczeniu; obecnie {gc_tierarten_species_max_hen}.",
+    "body": "Domyślnie 150. Poziom jajka jest ograniczony do tej wartości już przy złożeniu. Co daje wyższy poziom: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "Poziom maksymalny szarowieprza",
+    "short": "Do tego poziomu szarowieprze i ich młode awansują dzięki hodowli i doświadczeniu; obecnie {gc_tierarten_species_max_asksvin}.",
+    "body": "Domyślnie 150. Co daje wyższy poziom: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "Poziom maksymalny łosia",
+    "short": "Do tego poziomu łosie i łoszaki awansują dzięki hodowli i doświadczeniu; obecnie {gc_tierarten_species_max_moose}.",
+    "body": "Domyślnie 150. Co daje wyższy poziom: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "Poziom maksymalny Podlca",
+    "short": "Do tego poziomu Podlec awansuje dzięki doświadczeniu; obecnie {gc_tierarten_species_max_unbjorn}.",
+    "body": "Domyślnie 300. [[gc.tierarten.unbjorn|Podlec]] powstaje tylko z niedźwiedzia, zachowuje jego poziom i awansuje dalej dzięki walkom; nie ma młodych. Co daje wyższy poziom: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "Poziom maksymalny pozostałych zwierząt",
+    "short": "Do tego poziomu awansują wszystkie pozostałe oswojone zwierzęta, także z innych modów; obecnie {gc_tierarten_species_max_other}.",
+    "body": "Domyślnie 150. Co daje wyższy poziom: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "Oswajalne niedźwiedzie",
+    "short": "Niedźwiedzie można oswajać, wiązać na smyczy i dosiadać, mają młode i mogą stać się Podlecem. Obecnie {gc_tierarten_species_tame_bjorn}.",
+    "body": "Niedźwiedzie jedzą Plaster miodu i wszystkie rodzaje surowego mięsa, nie jedzą jagód. Tak jak przy [[valheim.tame.taming|oswajaniu]] w Valheimie potrzebują 30 minut najedzone i bez strachu, a z [[gc.tiere.care|Opieką nad zwierzętami]] mniej. Liczy się też ostatnio zjedzone jedzenie: Plaster miodu oswaja dwa razy szybciej (15 minut), Mięso Lox'a półtora raza szybciej (20 minut); Mięso Lox'a pomaga w ten sposób wszystkim mięsożercom, także wilkowi. Z dzikimi niedźwiedziami oswojone zachowują [[gc.tierarten.peace|pokój]], dopóki tamte nie zaatakują lub dopóki tego nie rozkażesz. Poziom maksymalny {gc_tierarten_species_max_bjorn}.\n\n- [[gc.tierarten.bearcub|Młode niedźwiedzie]] z hodowli\n- Zgniłe mięso zamienia niedźwiedzia w [[gc.tierarten.unbjorn|Podleca]]\n- [[gc.tierarten.bearsaddle|Siodła dla niedźwiedzi i Podleców]] w kuźni\n\nWył. (domyślnie): niedźwiedzie zachowują się jak w Valheimie, a siodeł nie da się wykonać."
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "Oswajalne niksy",
+    "short": "Niksy jedzą Surową rybę i można je oswoić w 30 minut, wiązać na smyczy i hodować. Obecnie {gc_tierarten_species_tame_neck}.",
+    "body": "Rzuć Surową rybę w pobliżu niksa (najwyżej 10 m): dopóki jest głodny, a leży tam ryba, nie ucieka przed tobą i nie boi się ognia, tylko idzie jeść. Potem znów jest płochliwy, ale oswajanie trwa także wtedy, gdy ucieka. Nie podchodź bliżej niż na 6 m, bo zaatakuje, a oswajanie zostanie wstrzymane. Najedzony staje się oswojony w 30 minut, z [[gc.tiere.care|Opieką nad zwierzętami]] szybciej; gdy już jest oswojony, nigdy więcej nie ucieka. Oswojone niksy mają [[gc.tierarten.young|młode]] (młody niks) i można je wiązać na smyczy jak każde oswojone zwierzę. Poziom maksymalny {gc_tierarten_species_max_neck}. Wył. (domyślnie): jak w Valheimie."
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "Oswajalne jelenie",
+    "short": "Jelenie jedzą jagody i grzyby z ziemi i można je oswajać, wiązać na smyczy i hodować. Obecnie {gc_tierarten_species_tame_deer}.",
+    "body": "Jedzenie: Maliny, Jagody i Podgrzybek. Jelenie uciekają przed tobą: połóż jedzenie i zachowaj dystans, a zjedzą je w promieniu 10 m i staną się oswojone w 30 minut, z [[gc.tiere.care|Opieką nad zwierzętami]] szybciej. Oswojone już nie uciekają, same szukają jedzenia, gdy są głodne, i mają [[gc.tierarten.young|jelonki]]. Nie potrafią atakować i odrzucają rozkazy ataku. Poziom maksymalny {gc_tierarten_species_max_deer}. Wył. (domyślnie): jak w Valheimie."
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "Oswajalne zające",
+    "short": "Zające jedzą Ptysie jotuni i marchew z ziemi i można je oswajać, wiązać na smyczy i hodować. Obecnie {gc_tierarten_species_tame_hare}.",
+    "body": "Jedzenie: Ptysie jotuni i marchew, zarówno do oswajania, jak i do hodowli. Zające żyją w [[valheim.biome.mistlands|Krainie Mgieł]] i uciekają przed tobą: połóż jedzenie i zachowaj dystans, a zjedzą je w promieniu 10 m i staną się oswojone, z Ptysiami jotuni w 30 minut, z marchwią dwa razy wolniej, w 60, z [[gc.tiere.care|Opieką nad zwierzętami]] szybciej. Oswojone już nie uciekają i mają [[gc.tierarten.young|zajączki]]; nie potrafią atakować. Poziom maksymalny {gc_tierarten_species_max_hare}. Wył. (domyślnie): jak w Valheimie."
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "Oswajalne foki",
+    "short": "Foki z Dalekiej Północy jedzą Surową rybę z ziemi; oswajasz je, wiążesz na smyczy i hodujesz. Obecnie {gc_tierarten_species_tame_seal}.",
+    "body": "Foki żyją na [[valheim.biome.deepnorth|Dalekiej Północy]] i uciekają przed tobą: połóż rybę i zachowaj dystans, a zjedzą ją w promieniu 10 m i staną się oswojone w 30 minut, z [[gc.tiere.care|Opieką nad zwierzętami]] szybciej. Oswojone już nie uciekają i mają [[gc.tierarten.young|szczenięta fok]]; nie potrafią atakować. Poziom maksymalny {gc_tierarten_species_max_seal}. Wył. (domyślnie): jak w Valheimie."
+  },
+  "gc.tierarten.bearcub": {
+    "title": "Młode niedźwiedzia",
+    "short": "Młode oswojonych niedźwiedzi: trzecia część rozmiaru, z jedną trzecią życia; po 100 minutach jest niedźwiedziem.",
+    "body": "Oswojone, najedzone niedźwiedzie mają młode jak lox, dopóki [[gc.tierarten.species_tame_bjorn|niedźwiedzie są oswajalne]]. Młode dziedziczy swój [[gc.tiere.breedlevel|poziom hodowli]] jak każde zwierzę, można je wiązać na smyczy i, dopóki włączone jest [[gc.tierarten.species_young_fight|Młode zwierzęta walczą]], walczy z {gc_tierarten_species_young_damage} obrażeń niedźwiedzia. Gdy dorośnie, poziom, imię i smycz zostają.",
+    "aliases": [
+      "młode niedźwiedzia",
+      "młode niedźwiedzie",
+      "niedźwiedziątko"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "Podlec (Unbjørn)",
+    "short": "Zgniłe mięso zwykle zabija niedźwiedzia po 30 minutach; w przeciwnym razie zmienia go w Podleca, oswojonego lub dzikiego.",
+    "body": "Dzieje się to tylko, dopóki [[gc.tierarten.species_tame_bjorn|niedźwiedzie są oswajalne]]. Z szansą {gc_tierarten_species_unbjorn_death} niedźwiedź nie przeżywa tego mięsa: umiera jak w walce i upuszcza swój łup. W przeciwnym razie przemienia się: poziom, gwiazdki, imię, smycz, słupek i stan oswojenia zostają; siodło niedźwiedzia spada, a gracze w promieniu 40 m dostają komunikat. Jeśli nikogo nie ma w pobliżu, niedźwiedź przemienia się, gdy tylko jego okolica zostanie ponownie załadowana. Oswojony Podlec sam atakuje wszystko, co dzikie, ale nigdy graczy ani oswojonych zwierząt. Podlecy jedzą jak niedźwiedzie Plaster miodu i mięso, nie dają się oswoić i nie mają młodych; ich poziom maksymalny to {gc_tierarten_species_max_unbjorn}, a dosiada się ich za pomocą [[gc.tierarten.bearsaddle|siodła Podleca]].",
+    "aliases": [
+      "Unbjørn",
+      "Unbjorn"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "Siodło niedźwiedzia",
+    "short": "Siodła dla oswojonych niedźwiedzi i Podleców, wykonywane w kuźni tylko gdy niedźwiedzie są oswajalne; jeździ się jak na loxie.",
+    "body": "- Siodło niedźwiedzia: 5× Skóra Niedźwiedzia, 10× Brąz\n- Siodło Podleca: 5× Żebra Podleca, 5× Skóra Niedźwiedzia, 20× Czarny metal\n\nZałóż siodło oswojonemu niedźwiedziowi lub Podlecowi; potem E dosiada zwierzęcia, nawet jeśli patrzysz na ciało zamiast na siodło. Ze smyczą w ręce E zostaje przy smyczy. Jeśli osiodłany niedźwiedź zmieni się w Podleca, siodło spada. Z EpicLoot oba można zaklinać jak wszystkie [[gc.tiere.saddle|siodła]].",
+    "aliases": [
+      "siodło niedźwiedzia",
+      "siodło Podleca"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "Młode nowych gatunków",
+    "short": "Oswojone jelenie, zające, foki i niksy mają młode: jelonek, zajączek, szczenię foki i młody niks.",
+    "body": "Młode mają połowę rozmiaru z połową życia i dorastają do zwierzęcia w 50 minut, zajączek w 25; są oswojone jak ich rodzice. Hodowane są tylko dopóki gatunek jest oswajalny, a [[gc.tiere.breedlevel|poziom hodowli]] dziedziczą jak każde zwierzę. Można je wiązać na smyczy jak wszystkie [[gc.tiere.young|młode zwierzęta]].",
+    "aliases": [
+      "Jelonek",
+      "Zajączek",
+      "Szczenię foki",
+      "Młody niks"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "Trzy gwiazdki z hodowli",
+    "short": "Szansa na młode z trzema gwiazdkami, gdy oboje rodzice mają po trzy; obecnie {gc_tierarten_species_star3}.",
+    "body": "Jeśli rodzicowi brakuje jednej gwiazdki, szansa spada do jednej piątej; jeśli brakuje mu dwóch, do jednej pięćdziesiątej. Więcej: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star4": {
+    "title": "Cztery gwiazdki z hodowli",
+    "short": "Szansa na młode z czterema gwiazdkami, gdy oboje rodzice mają po cztery; obecnie {gc_tierarten_species_star4}.",
+    "body": "Dwoje rodziców z trzema gwiazdkami dostaje jedną dwudziestą tej wartości. Więcej: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star5": {
+    "title": "Pięć gwiazdek z hodowli",
+    "short": "Szansa na młode z pięcioma gwiazdkami, gdy oboje rodzice mają po pięć; obecnie {gc_tierarten_species_star5}.",
+    "body": "Dwoje rodziców z czterema gwiazdkami dostaje jedną dwudziestą tej wartości. Więcej: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "Od trzech do pięciu gwiazdek w świecie",
+    "short": "Kto pojawia się w świecie z dwiema gwiazdkami, ma z szansą {gc_tierarten_species_wild_stars} trzy.",
+    "body": "Dotyczy wszystkich zwierząt i przeciwników poza bossami, gdy pojawiają się w świecie (nie przy hodowli). Spośród tych z trzema gwiazdkami co dziesiąty ma cztery, z nich co dziesiąty pięć. Valheim liczy z gwiazdkami tak: życie razy gwiazdki plus jeden, obrażenia plus 50 % za gwiazdkę, łup razy gwiazdki plus jeden; przeciwnik z pięcioma gwiazdkami ma więc sześciokrotne życie, trzy i pół raza większe obrażenia i sześciokrotny łup. Więcej: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "Opieka nad zwierzętami i gwiazdki",
+    "short": "Opieka nad zwierzętami 75 mnoży wszystkie szanse na gwiazdki z hodowli {gc_tierarten_species_star_skill}-krotnie.",
+    "body": "Od Opieki nad zwierzętami 50 wszystkie szanse na gwiazdki z hodowli się podwajają, od 75 obowiązuje ten czynnik; żadna szansa nie przekracza 100 %. Liczy się hodowca, czyli ten, czyje jedzenie matka zjadła ostatnio. Więcej: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.peace": {
+    "title": "Pokój z własnym gatunkiem",
+    "short": "Oswojone zwierzęta nie ruszają dzikich swojego gatunku, póki te nie zaatakują gracza lub oswojonego zwierzęcia albo nie rozkażesz ataku.",
+    "body": "Oswojone zwierzę nie atakuje samo dzikich zwierząt własnego gatunku, a dzikie tak samo zostawiają je w spokoju. Dotyczy to każdego oswojonego zwierzęcia, także wilka i niedźwiedzia; młode liczą się do swojego gatunku.\n\nJeśli dzikie zwierzę zaatakuje gracza lub oswojone zwierzę, przez 30 sekund jest wrogiem: oswojone zwierzęta jego gatunku w odległości najwyżej 20 m ruszają na nie. Za pomocą rozkazu „Atakuj” przez [[gc.tiere.leash|smycz]] lub [[gc.tiere.whistle|gwizdek]] atakują w każdej chwili. Dzikie zwierzęta innych gatunków pozostają wrogami jak w Valheimie.",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "Szkielety i manekiny treningowe",
+    "short": "Zasada serwera: przyzwane szkielety atakują manekiny treningowe, gdy w pobliżu nie ma wroga.",
+    "body": "Obecnie {gc_tierarten_species_skeleton_dummy}. Przyzwane szkielety atakują manekiny treningowe w odległości do 15 m, gdy w pobliżu nie ma wroga; ich trafienia ćwiczą twoją [[valheim.skill.bloodmagic|magię krwi]]. W zamian manekin trafia je dwa razy mocniej, a po każdym trafieniu przez manekina nie leczą się przez 10 sekund. To ustawienie jest [[gc.serverrules|zasadą serwera]]."
+  }
+}

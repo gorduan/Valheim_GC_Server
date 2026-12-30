@@ -1,0 +1,66 @@
+{
+  "$locale": "cs",
+  "gc.seelenstein": {
+    "title": "Kámen duše",
+    "short": "Pojme ochočené zvíře a přivolá ho tam, kam se díváš; patří tomuto zvířeti navždy.",
+    "body": "Kámen duše vyrobíš u [[valheim.station.magetable|galdrového stolu]]: z černého jádra a zpracovaného éitru z [[valheim.biome.mistlands|Mlžných krajin]] a z jednoho bossovského předmětu z každého předchozího biomu (tvrdý paroh, klíč z bažin, pamětní kost, dračí slza, roztrhaná duše). V ruce levé kliknutí zachytí [[valheim.tame.taming|ochočené]] zvíře až {gc_seelenstein_capturerange} daleko; od té chvíle [[gc.seelenstein.binding|kámen patří tomuto zvířeti navždy]].\n\nS kamenem a zvířetem v něm levé kliknutí přivolá zvíře tam, kam se díváš, až {gc_seelenstein_summonrange} daleko. Pokud míříš na nepřítele, zvíře se objeví vedle něj a hned zaútočí, jinak tě následuje. Levé kliknutí na zvíře nebo pravé tlačítko myši (až {gc_seelenstein_recallrange}) ho zavolá zpět. V kameni se jeho čas zastaví: nehladoví, neroste a zůstává březí, jak bylo. Se zvířetem uvnitř smí kámen projít portály.\n\nPokud zvíře zemře, [[gc.seelenstein.return|jeho duše se vrátí do kamene]]. Mod patří ke GC Server, server i všichni hráči ho potřebují.",
+    "aliases": [
+      "Kámen duše",
+      "Kameny duše"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Pouto k jednomu zvířeti",
+    "short": "Kámen duše přijme jen zvíře, které pojal jako první, a zvíře patří jen k jednomu kameni.",
+    "body": "První zvíře, které prázdný [[gc.seelenstein|kámen duše]] pojme, ho navždy sváže: od té chvíle přijímá jen toto zvíře a zvíře nelze chytit žádným jiným kamenem. Nelze chytit divoká zvířata, zvířata, na kterých někdo jede, a zvířata v cizím strážci. V kameni zůstane o zvířeti zachováno vše: úroveň, hvězdy, velikost, jméno, sedlo i hodnoty z chovu a zkušeností; vodítko se přitom odepne.\n\nKámen a zvíře sdílejí jeden osud: pokud je kámen zničen nebo obětován, zvíře zemře, ať je kdekoli. Když zvíře porazíš řeznickým nožem, kámen se rozpadne. Každá jiná smrt pošle [[gc.seelenstein.return|duši zpět do kamene]]."
+  },
+  "gc.seelenstein.return": {
+    "title": "Návrat duše",
+    "short": "Když zvíře z kamene duše zemře, jeho duše se vrátí a podle úrovně kamene odpočívá 10, 8, 6 nebo 5 minut.",
+    "body": "Když vyvolané zvíře zemře, neupustí kořist ani sedlo: jeho duše se vrátí do [[gc.seelenstein|kamene duše]], i když zrovna leží v truhle. Tam odpočívá, v kameni [[valheim.item.quality|úrovně]] 1 po dobu {gc_seelenstein_rest1}, úrovně 2 {gc_seelenstein_rest2}, úrovně 3 {gc_seelenstein_rest3} a úrovně 4 {gc_seelenstein_rest4} herního času. Očarování pro kratší odpočinek duše tuto dobu zkrátí až o 80 %, ale nikdy pod 60 sekund. Poté kámen zvíře znovu vyvolá s plným životem, takové, jaké bylo při posledním vyvolání; co se od té doby naučilo, je ztraceno. Kámen vylepšíš u Galdrového stolu s runovým stolem (úroveň 2) a nehasnoucími svíčkami (úrovně 3 a 4)."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Kámen duše",
+    "short": "Pravidlo serveru: kameny duše lze vyrábět a používat.",
+    "body": "Toto [[gc.serverrules|pravidlo serveru]] je nastaveno na {gc_seelenstein_enabled}. Je-li vypnuté, [[gc.seelenstein|kameny duše]] nelze vyrábět ani používat; zvířata zůstávají ve svých kamenech, přivolaná zvířata zůstávají, kde jsou."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Doba odpočinku, úroveň 1",
+    "short": "Pravidlo serveru: tak dlouho odpočívá duše po smrti v kameni úrovně 1.",
+    "body": "Nyní {gc_seelenstein_rest1}. Tak dlouho [[gc.seelenstein.return|odpočívá duše]] zvířete, které zemřelo v [[gc.seelenstein|kameni duše]] úrovně 1, než ho lze přivolat znovu. Nastavení je [[gc.serverrules|pravidlo serveru]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Doba odpočinku, úroveň 2",
+    "short": "Pravidlo serveru: doba odpočinku po smrti v kameni úrovně 2 (runový stůl).",
+    "body": "Nyní {gc_seelenstein_rest2}. Tak dlouho [[gc.seelenstein.return|odpočívá duše]] v [[gc.seelenstein|kameni duše]] úrovně 2, vylepšeném u galdrového stolu runovým stolem. Nastavení je [[gc.serverrules|pravidlo serveru]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Doba odpočinku, úroveň 3",
+    "short": "Pravidlo serveru: doba odpočinku po smrti v kameni úrovně 3 (nehasnoucí svíčky).",
+    "body": "Nyní {gc_seelenstein_rest3}. Tak dlouho [[gc.seelenstein.return|odpočívá duše]] v [[gc.seelenstein|kameni duše]] úrovně 3, vylepšeném u galdrového stolu nehasnoucími svíčkami. Nastavení je [[gc.serverrules|pravidlo serveru]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Dosah zachycení",
+    "short": "Pravidlo serveru: tak daleko smí být zvíře, aby ho šlo zachytit nebo zavolat zpět levým kliknutím.",
+    "body": "Nyní {gc_seelenstein_capturerange}. Do této vzdálenosti levé kliknutí s [[gc.seelenstein|kamenem duše]] zachytí zvíře, na které se díváš, nebo zavolá zpět zvíře kamene. Nastavení je [[gc.serverrules|pravidlo serveru]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Dosah přivolání",
+    "short": "Pravidlo serveru: tak daleko přivolá kámen duše zvíře tam, kam se díváš.",
+    "body": "Nyní {gc_seelenstein_summonrange}. Do této vzdálenosti se zvíře z [[gc.seelenstein|kamene duše]] objeví tam, kam se díváš; přivolané na nepřítele ho hned napadne. Nastavení je [[gc.serverrules|pravidlo serveru]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Dosah zavolání zpět",
+    "short": "Pravidlo serveru: tak daleko zavolá pravé tlačítko myši zvíře kamene duše zpět.",
+    "body": "Nyní {gc_seelenstein_recallrange}. Do této vzdálenosti pravé tlačítko myši zavolá zvíře [[gc.seelenstein|kamene duše]] zpět, i když se na ně nedíváš. Nastavení je [[gc.serverrules|pravidlo serveru]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "Doba odpočinku úrovně 4",
+    "short": "Pravidlo serveru: doba odpočinku po smrti v kameni úrovně 4.",
+    "body": "Aktuálně {gc_seelenstein_rest4}. Tak dlouho [[gc.seelenstein.return|duše odpočívá]] v [[gc.seelenstein|kameni duše]] úrovně 4, s očarováním nikdy méně než 60 sekund. Toto nastavení je [[gc.serverrules|pravidlo serveru]]."
+  }
+}

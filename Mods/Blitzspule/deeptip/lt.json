@@ -1,0 +1,41 @@
+{
+  "$locale": "lt",
+  "gc.blitzspule": {
+    "title": "Žaibo ritės",
+    "short": "Iki trijų ričių prie Obliteratoriaus nukreipia jo žaibą, o sunaikinti daiktai grąžina gamybos medžiagas.",
+    "body": "Obliteratorius žaibo smūgiu sunaikina viską, kas jame guli. Jei plaktuku skiltyje Gamyba prie [[valheim.station.forge|kalvės]] šalia pastatysite žaibo ritių, kiekviena [[gc.blitzspule.chain|ričių grandinės]] pakopa perima trečdalį žaibo žalos, o su visomis trimis jis nebepataiko į nieką. Kartu Obliteratorius [[gc.blitzspule.recycling|grąžina]] dalį gamybos medžiagų, kuo ilgesnė grandinė, tuo daugiau, su EpicLoot ir aukojimo produktus.\n\nRitei I reikia Drakono ašaros iš Motinos ([[valheim.biome.mountain]]), ritei II – Karalienės išmesto daikto ([[valheim.biome.mistlands]]), o ritei III – Aukos kraujo iš Kall Fimbulbringer ([[valheim.biome.deepnorth]]). Modifikacija priklauso GC Server ([[gc.kern.stufe|lygis]] 4 „GC lengvas“), jos reikia serveriui ir visiems žaidėjams.",
+    "aliases": [
+      "žaibo ritė",
+      "žaibo ritės"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Žaibo ritės",
+    "short": "Serverio taisyklė: žaibo ritės statomos ir veikia. Išjungta: statyti nebegalima, pastatytos lieka, bet neveikia.",
+    "body": "Ši [[gc.serverrules|serverio taisyklė]] yra {gc_blitzspule_enabled}; ką daro ritės, paaiškinta skiltyje [[gc.blitzspule]]. Žemiau esančias vertes taip pat nustato serveris:\n\n- Nuotolis: {gc_blitzspule_range}, tiek arti Obliteratoriaus turi stovėti ritė\n- Grąžinimas su rite I, su I ir II bei su visomis trimis: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} ir {gc_blitzspule_rate3} gamybos medžiagų\n- EpicLoot mažiausiai ir daugiausiai: {gc_blitzspule_epicmin} ir {gc_blitzspule_epicmax} aukojimo produktų; šios eilutės rodomos tik su EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Ričių grandinė",
+    "short": "Veikia tik nenutrūkstama grandinė nuo ritės I: I, I+II arba I+II+III; efektą lemia aukščiausia pakopa.",
+    "body": "Ritė priklauso Obliteratoriui, jei stovi ne toliau kaip {gc_blitzspule_range} nuo jo. Ritę II galima pastatyti tik ten, kur jau stovi ritė I, ritę III – tik su I ir II, o antros tos pačios pakopos ritės – visai ne. Nugriovus ritę, virš jos esančios ritės neveikia, kol spraga vėl užpildoma.\n\nKiekviena grandinės pakopa perima trečdalį žaibo žalos, o aukščiausia lemia [[gc.blitzspule.recycling|grąžinimą]]. Pačios ritės žaibo ir ugnies žalos nepatiria.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Grąžinimas prie Obliteratoriaus",
+    "short": "Su žaibo ritėmis Obliteratorius grąžina dalį gamybos medžiagų, su EpicLoot ir aukojimo produktus.",
+    "body": "Atgal gaunate receptų ingredientus, taip pat patobulinimų iki aukščiausios įprastos kokybės, krūvoms proporcingai: {gc_blitzspule_rate1} su rite I, {gc_blitzspule_rate2} su I ir II, {gc_blitzspule_rate3} su visomis trimis, apvalinant žemyn kiekvienai rūšiai per visą krovinį. EpicLoot daiktai papildomai grąžina atsitiktinai nuo {gc_blitzspule_epicmin} iki {gc_blitzspule_epicmax} savo aukojimo produktų; ritė II pakelia apatinę ribą iki vidurio, prie svirties esančio žaidėjo [[valheim.skill.crafting|Gamybos]] įgūdis – proporcingai, o su visomis trimis ritėmis arba Gamyba 100 visada taikoma didžiausia vertė. Grąžinta patenka į Obliteratorių, kas netelpa, nukrenta priešais, o prie svirties esantis žaidėjas gauna pranešimą.\n\nGamybos medžiagos negrąžinamos receptams, kuriems reikia vieno iš kelių ingredientų (pavyzdžiui, Žalios žuvies), patobulinimams virš įprastos kokybės ir pasauliuose be gamybos kainų.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

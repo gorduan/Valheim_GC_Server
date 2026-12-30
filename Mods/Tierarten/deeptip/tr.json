@@ -1,0 +1,198 @@
+{
+  "$locale": "tr",
+  "gc.tierarten": {
+    "title": "Hayvan türleri ve eyerler",
+    "short": "GC modu: tür başına azami seviye, doğumda yıldızlar, daha çok ganimet, evcilleşen yeni türler, ayı yavruları, Menfur, ayı eyerleri.",
+    "body": "Mod [[gc.tiere|GC_Tiere]] modunu genişletir ve ona ihtiyaç duyar. Her türün kendi [[gc.tierarten.maxlevel|azami seviyesi]] vardır, yavru hayvanların [[gc.tierarten.stars|bir yıldız daha]] alma şansı küçüktür ve seviyesi olan hayvanlar [[gc.tierarten.loot|daha fazla ganimet]] düşürür. İsteğe bağlı olarak [[gc.tierarten.species_tame_bjorn|ayıyı]], [[gc.tierarten.species_tame_neck|Neck'i]], [[gc.tierarten.species_tame_deer|geyiği]], [[gc.tierarten.species_tame_hare|yabantavşanını]] ve [[gc.tierarten.species_tame_seal|foku]] evcilleştirebilirsin; her birinin kendi yavrusu vardır ([[gc.tierarten.bearcub|ayı yavrusu]] ve [[gc.tierarten.young|diğerleri]]); ayılar [[gc.tierarten.unbjorn|Menfur]] ve [[gc.tierarten.bearsaddle|eyerleri]] ekler. [[gc.tierarten.species_young_fight|Yavru hayvanlar]] da savaşabilir ve evcil hayvanlar [[gc.tierarten.peace|kendi türleriyle barış]] içinde kalır.\n\nTüm değerler [[gc.serverrules|sunucu kurallarıdır]]. [[gc.kern.stufe|Seviye]] 5 “GC”; tasmalar veya Hayvan Bakımı açıkken mod, [[gc.kern.bossscale|boss ilerlemesine]] her boss için %5 katkı yapar.",
+    "aliases": [
+      "GC_Tierarten"
+    ],
+    "see": [
+      "gc.about",
+      "gc.modswitch"
+    ]
+  },
+  "gc.tierarten.maxlevel": {
+    "title": "Tür başına azami seviye",
+    "short": "Bir hayvan üreme ve deneyimle bu seviyeye kadar yükselir: lox ve Menfur 300, kurt ve ayı 200, diğerleri 150.",
+    "body": "Sınır doğumdaki ve yumurtalardaki [[gc.tiere.breedlevel|üreme seviyesi]] için, [[gc.tiere.animalxp|hayvan deneyimi]] ile seviye atlama için ve test komutu `gc_tierstufe` için geçerlidir; yavru hayvanlar kendi türlerinden sayılır. Daha yüksek seviyeler hayvanı güçlendirir, ancak yalnızca yavaşça, bkz. [[gc.tierarten.species_cap]]. Geçerli değerler:\n\n- Kurt {gc_tierarten_species_max_wolf}, lox {gc_tierarten_species_max_lox}, yaban domuzu {gc_tierarten_species_max_boar}, tavuk {gc_tierarten_species_max_hen}\n- Kül Domuzu {gc_tierarten_species_max_asksvin}, geyik (Moose) {gc_tierarten_species_max_moose}, ayı {gc_tierarten_species_max_bjorn}, Menfur {gc_tierarten_species_max_unbjorn}\n- Neck {gc_tierarten_species_max_neck}, geyik (Deer) {gc_tierarten_species_max_deer}, yabantavşanı {gc_tierarten_species_max_hare}, fok {gc_tierarten_species_max_seal}, diğer hayvanlar {gc_tierarten_species_max_other}",
+    "aliases": [
+      "azami seviye"
+    ]
+  },
+  "gc.tierarten.species_cap": {
+    "title": "Kendi seviye + bakıcı sınırı",
+    "short": "Bonuslar için hayvanın seviyesinin yarısı ve bakıcının Hayvan Bakımı birlikte bu değere kadar sayılır; şu an {gc_tierarten_species_cap}.",
+    "body": "Bakıcı, tasmalı bir hayvanın tutucusudur, aksi hâlde yakındaki en yüksek [[gc.tiere.care|Hayvan Bakımı]] olan oyuncu. Hayvanın kendi [[gc.tiere.breedlevel|üreme seviyesi]] ne kadar yüksekse bakıcı o kadar az ekler: 150 sınırı ve 300 hayvan seviyesiyle hiçbir şey eklemez. Yüksek seviyeler aşırı güçlenmesin diye tüm seviye bonusları 5/12 ile ölçeklenir; [[gc.tiere.leashbonus|tasma bonusu]] ne olursa olsun bunun üstüne gelir."
+  },
+  "gc.tierarten.species_star1": {
+    "title": "Yıldız şansı 0 → 1",
+    "short": "Yıldızsız bir yavrunun veya yumurtanın yine de bir yıldız alma şansı; şu an {gc_tierarten_species_star1}.",
+    "body": "Her doğumda ve bir yumurta bırakıldığında atılır. Yetiştirici bunu bir mesajla öğrenir. Daha fazlası: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star2": {
+    "title": "Yıldız şansı 1 → 2",
+    "short": "Bir yıldızlı bir yavru hayvanın veya yumurtanın iki yıldız alma şansı; şu an {gc_tierarten_species_star2}.",
+    "body": "Bir yıldızlı annelerin yavrularına uygulanır; yumurtalar bırakıldıklarında dahil. Yetiştirici bir mesaj alır. Daha fazlası: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.stars": {
+    "title": "Doğumda yıldızlar",
+    "short": "Yavrular annenin yıldızlarından en fazla ikisini miras alır; üç ila beş yıldız çok şans ve güçlü ebeveynler ister.",
+    "body": "Valheim yavruya annesinin yıldızlarını verir, ancak kesin olarak en fazla ikisi miras kalır. Annenin hiç yıldızı yoksa yavru {gc_tierarten_species_star1} şansla bir yıldız alır; bir yıldızı varsa {gc_tierarten_species_star2} şansla iki yıldız alır.\n\n**Üç ila beş yıldız** çok nadirdir ve her iki ebeveyn de sayılır: anne ve gebe kaldığında yakında olan en çok yıldızlı eş. İkisinin de yavrunun alacağı kadar yıldızı zaten varsa şans üç yıldız için {gc_tierarten_species_star3}, dört için {gc_tierarten_species_star4} ve beş yıldız için {gc_tierarten_species_star5} olur; aksi hâlde daha az yıldız alır. Bir yıldızı eksik olan her ebeveyn için şans beşte birine düşer; iki yıldızı eksikse ellide birine.\n\nTüm bu şanslar yetiştiricinin [[gc.tiere.care|hayvan bakımı]] ile artar (yetiştirici, annenin en son yemeğini yediği kişidir): 50. seviyeden itibaren iki kat, 75. seviyeden itibaren {gc_tierarten_species_star_skill} kat. Yavrunun doğumdaki her 100 seviyesi için de iki katına çıkar ([[gc.tiere.breedlevel|üreme seviyesi]]). İkisi birbiriyle çarpılır, hiçbir şans %100'ü geçmez. Yumurtalarda atış, bırakıldıklarında gerçekleşir. Bir yavrunun beklenenden fazla yıldızı varsa yetiştirici bir mesaj alır, aksi hâlde 30 m içindeki en yakın oyuncu. Üç ila beş yıldız dünyada da görünebilir: [[gc.tierarten.species_wild_stars]]. Yıldızların ne yaptığı: [[valheim.tame.breeding]].\n\nYıldızlar bu türlerin bir hayvanını, kendi boyutuna göre, vahşi veya evcil ve yavru hayvan olarak da büyütür: bir yıldız %5, iki %15, üç %30, dört %50, beş %75; rengi de buna göre değişir. Renk yıldızlarla sabit bir yol izler: her yıldız tüyü zenginleştirir, iki yıldızdan itibaren giderek kızarır, beşte tamamen kırmızı ve tehditkârdır. Diğer tüm yaratıklarda bir ve iki yıldız Valheim'deki gibi kalır, üçten itibaren kırmızıya aynı yol geçerlidir. Komutla 15 yıldıza kadar mümkündür: altıdan itibaren üstteki büyük bir çubuk sağlığı bir bossunki gibi gösterir, renk sarıdan yeşil, turkuaz ve mavi üzerinden pembeye uzanır ve 15 yıldızlıyken hayvan beş yıldızlıya göre iki kat büyüktür. Sağlık ve hasar her seviyeyle artmaya devam eder. Tüm yıldızlar sağlık çubuğunun üstünde görünür."
+  },
+  "gc.tierarten.loot": {
+    "title": "Seviyeye göre daha fazla ganimet",
+    "short": "Üreme seviyesi 50 ve üstü bir hayvanın ölünce iki kat ganimet düşürme şansı %50'dir; seviye 300'den itibaren üç kat.",
+    "body": "[[gc.tiere.breedlevel|Üreme seviyesi]] sayılır. Valheim'in yıldızları her zamanki gibi eklenir; ganimet girdisi başına en fazla 100 eşya düşer."
+  },
+  "gc.tierarten.species_young_fight": {
+    "title": "Yavru hayvanlar savaşır",
+    "short": "Evcil yavrular, evcil yetişkinler gibi düşmanlara saldırır; tasma ve düdük emirlerinde de. Şu an {gc_tierarten_species_young_fight}.",
+    "body": "Domuzcuk, Yavru kurt, Lox kalfı, Kül Domuzu Yavrusu, Yavru Geyik ve [[gc.tierarten.bearcub|ayı yavrusu]] için geçerlidir, civcivler için değil. Aynı seviyedeki bir yetişkinin hasarının {gc_tierarten_species_young_damage} kadarını verirler ama yavru hayvanın sağlığını ve hızını korurlar. Oyunculara ya da evcil hayvanlara asla saldırmazlar. Kapalı: düşman aramazlar ve saldırı emirlerini reddederler.",
+    "see": [
+      "gc.tiere.young"
+    ]
+  },
+  "gc.tierarten.species_max_wolf": {
+    "title": "Azami seviye kurt",
+    "short": "Kurtlar ve yavru kurtlar üreme ve deneyimle bu seviyeye kadar yükselir; şu an {gc_tierarten_species_max_wolf}.",
+    "body": "Varsayılan 200, çoğu hayvandan fazla. Daha yüksek bir seviyenin getirdiği: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_lox": {
+    "title": "Azami seviye lox",
+    "short": "Loxlar ve lox kalfları üreme ve deneyimle bu seviyeye kadar yükselir; şu an {gc_tierarten_species_max_lox}.",
+    "body": "Varsayılan 300, Menfur ile birlikte en yüksek sınır. Daha yüksek bir seviyenin getirdiği: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_boar": {
+    "title": "Azami seviye yaban domuzu",
+    "short": "Yaban domuzları ve domuzcuklar üreme ve deneyimle bu seviyeye kadar yükselir; şu an {gc_tierarten_species_max_boar}.",
+    "body": "Varsayılan 150. Daha yüksek bir seviyenin getirdiği: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_hen": {
+    "title": "Azami seviye tavuk",
+    "short": "Tavuklar ve civcivler üreme ve deneyimle bu seviyeye kadar yükselir; şu an {gc_tierarten_species_max_hen}.",
+    "body": "Varsayılan 150. Bir yumurtanın seviyesi, bırakıldığında zaten bu değerle sınırlanır. Daha yüksek bir seviyenin getirdiği: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_asksvin": {
+    "title": "Azami seviye Kül Domuzu",
+    "short": "Kül Domuzları ve yavruları üreme ve deneyimle bu seviyeye kadar yükselir; şu an {gc_tierarten_species_max_asksvin}.",
+    "body": "Varsayılan 150. Daha yüksek bir seviyenin getirdiği: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_moose": {
+    "title": "Azami seviye Geyik (Moose)",
+    "short": "Geyikler (Moose) ve Yavru Geyikler üreme ve deneyimle bu seviyeye kadar yükselir; şu an {gc_tierarten_species_max_moose}.",
+    "body": "Varsayılan 150. Daha yüksek bir seviyenin getirdiği: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_unbjorn": {
+    "title": "Azami seviye Menfur",
+    "short": "Bir Menfur deneyimle bu seviyeye kadar yükselir; şu an {gc_tierarten_species_max_unbjorn}.",
+    "body": "Varsayılan 300. Bir [[gc.tierarten.unbjorn|Menfur]] yalnızca bir ayıdan gelir, seviyesini korur ve savaşlarla yükselmeye devam eder; yavrusu olmaz. Daha yüksek bir seviyenin getirdiği: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_max_other": {
+    "title": "Azami seviye diğer hayvanlar",
+    "short": "Diğer modlardan olanlar dahil, diğer tüm evcil hayvanlar bu seviyeye kadar yükselir; şu an {gc_tierarten_species_max_other}.",
+    "body": "Varsayılan 150. Daha yüksek bir seviyenin getirdiği: [[gc.tierarten.maxlevel]]."
+  },
+  "gc.tierarten.species_tame_bjorn": {
+    "title": "Ayılar evcilleştirilebilir",
+    "short": "Ayılar evcilleştirilebilir, tasmaya alınabilir, binilebilir; yavruları olur, Menfur'a dönüşebilir. Şu an {gc_tierarten_species_tame_bjorn}.",
+    "body": "Ayılar Bal ve her türlü çiğ eti yer, yabani meyve yemez. Valheim'deki [[valheim.tame.taming|evcilleştirme]] gibi, beslenmiş ve korkmamış hâlde 30 dakika gerekir, [[gc.tiere.care|Hayvan Bakımı]] ile daha az. En son yedikleri yiyecek de sayılır: Bal evcilleştirmeyi iki kat hızlandırır (15 dakika), Lox eti bir buçuk kat (20 dakika); Lox eti her et yiyene böyle yardım eder, kurda da. Evcilleştirilmiş ayılar, onlar saldırana ya da sen emredene kadar vahşi ayılarla [[gc.tierarten.peace|barışı]] korur. Azami seviye {gc_tierarten_species_max_bjorn}.\n\n- Üremeden [[gc.tierarten.bearcub|ayı yavruları]]\n- Çürümüş et bir ayıyı [[gc.tierarten.unbjorn|Menfur'a]] dönüştürür\n- Ocakta [[gc.tierarten.bearsaddle|ayı ve Menfur eyerleri]]\n\nKapalı (varsayılan): ayılar Valheim'deki gibi davranır ve eyerler üretilemez."
+  },
+  "gc.tierarten.species_tame_neck": {
+    "title": "Neck'ler evcilleştirilebilir",
+    "short": "Neck'ler Çiğ balık yer ve 30 dakikada evcilleştirilebilir, tasmaya alınabilir ve yetiştirilebilir. Şu an {gc_tierarten_species_tame_neck}.",
+    "body": "Bir Neck'in yakınına (10 m içinde) Çiğ balık at: acıkmışken ve orada balık varken senden kaçmaz ve ateşten korkmaz, yemeye gider. Sonrasında yine ürkektir, ama kaçarken evcilleştirme sürer. 6 m'den yakına gelme, yoksa saldırır ve evcilleştirme durur. Beslenmişse 30 dakikada evcilleşir, [[gc.tiere.care|Hayvan Bakımı]] ile daha hızlı; bir kez evcilleşince bir daha asla kaçmaz. Evcilleşmiş Neck'lerin [[gc.tierarten.young|yavruları]] (yavru Neck'ler) olur ve her evcil hayvan gibi tasmaya alınabilir. Azami seviye {gc_tierarten_species_max_neck}. Kapalı (varsayılan): Valheim'deki gibi."
+  },
+  "gc.tierarten.species_tame_deer": {
+    "title": "Geyikler evcilleştirilebilir",
+    "short": "Geyikler yerdeki meyve ve mantarı yer; evcilleştirilebilir, tasmaya alınabilir, üretilebilir. Şu an {gc_tierarten_species_tame_deer}.",
+    "body": "Yiyecek: Ahududu, Yaban mersini ve Mantar. Geyikler senden kaçar: yiyeceği bırak ve mesafeni koru, o zaman 10 m içinde onu yerler ve 30 dakikada evcilleşirler, [[gc.tiere.care|Hayvan Bakımı]] ile daha hızlı. Evcilleştiklerinde artık kaçmazlar, acıkınca kendileri yiyecek arar ve [[gc.tierarten.young|geyik yavruları]] olur. Saldıramazlar ve saldırı emirlerini reddederler. Azami seviye {gc_tierarten_species_max_deer}. Kapalı (varsayılan): Valheim'deki gibi."
+  },
+  "gc.tierarten.species_tame_hare": {
+    "title": "Yabantavşanları evcilleştirilebilir",
+    "short": "Yabantavşanları Jötunn pufu ve havuç yer; evcilleştirilebilir, tasmaya alınabilir, üretilebilir. Şu an {gc_tierarten_species_tame_hare}.",
+    "body": "Yiyecek: Jötunn pufları ve havuç, hem evcilleştirme hem üreme için. Yabantavşanları [[valheim.biome.mistlands|Sisli Topraklar'da]] yaşar ve senden kaçar: yiyeceği bırak ve mesafeni koru, o zaman 10 m içinde onu yerler ve evcilleşirler; Jötunn pufları ile 30 dakikada, havuçla yarı hızda 60 dakikada, [[gc.tiere.care|Hayvan Bakımı]] ile daha hızlı. Evcilleştiklerinde artık kaçmazlar ve [[gc.tierarten.young|tavşan yavruları]] olur; saldıramazlar. Azami seviye {gc_tierarten_species_max_hare}. Kapalı (varsayılan): Valheim'deki gibi."
+  },
+  "gc.tierarten.species_tame_seal": {
+    "title": "Foklar evcilleştirilebilir",
+    "short": "Kara Kuzey fokları yerdeki Çiğ balığı yer; evcilleştirilebilir, tasmaya alınabilir, üretilebilir. Şu an {gc_tierarten_species_tame_seal}.",
+    "body": "Foklar [[valheim.biome.deepnorth|Kara Kuzey'de]] yaşar ve senden kaçar: balığı bırak ve mesafeni koru, o zaman 10 m içinde onu yerler ve 30 dakikada evcilleşirler, [[gc.tiere.care|Hayvan Bakımı]] ile daha hızlı. Evcilleştiklerinde artık kaçmazlar ve [[gc.tierarten.young|fok yavruları]] olur; saldıramazlar. Azami seviye {gc_tierarten_species_max_seal}. Kapalı (varsayılan): Valheim'deki gibi."
+  },
+  "gc.tierarten.bearcub": {
+    "title": "Ayı yavrusu",
+    "short": "Evcilleştirilmiş ayıların yavrusu: üçte bir boyutunda, üçte bir sağlıkla; 100 dakika sonra ayı olur.",
+    "body": "Evcilleştirilmiş, beslenmiş ayılar, [[gc.tierarten.species_tame_bjorn|ayılar evcilleştirilebilirken]] lox gibi yavru yapar. Yavru, [[gc.tiere.breedlevel|üreme seviyesini]] her hayvan gibi miras alır, tasmaya alınabilir ve [[gc.tierarten.species_young_fight|Yavru hayvanlar savaşır]] açıkken bir ayının hasarının {gc_tierarten_species_young_damage} kadarıyla savaşır. Büyüdüğünde seviye, ad ve tasma kalır.",
+    "aliases": [
+      "ayı yavrusu",
+      "ayı yavruları"
+    ]
+  },
+  "gc.tierarten.unbjorn": {
+    "title": "Menfur (Unbjørn)",
+    "short": "Bir ayı Çürümüş et yerse genellikle 30 dakika sonra ölür; ancak aksi hâlde evcil ya da vahşi bir Menfur'a dönüşür.",
+    "body": "Bu yalnızca [[gc.tierarten.species_tame_bjorn|ayılar evcilleştirilebilirken]] olur. {gc_tierarten_species_unbjorn_death} şansla ayı eti atlatamaz: bir savaştaki gibi ölür ve ganimetini düşürür. Aksi hâlde dönüşür: seviye, yıldızlar, ad, tasma, direk ve evcil durum kalır; ayı eyeri düşer ve 40 m içindeki oyuncular bir mesaj alır. Yakında kimse yoksa ayı, bölgesi yeniden yüklenir yüklenmez dönüşür. Evcil bir Menfur vahşi olan her şeye kendiliğinden saldırır, ama asla oyunculara ya da evcil hayvanlara. Menfurlar ayılar gibi Bal ve et yer, evcilleştirilemez ve yavrusu olmaz; azami seviyeleri: {gc_tierarten_species_max_unbjorn}; onlara [[gc.tierarten.bearsaddle|Menfur eyeri]] ile binersin.",
+    "aliases": [
+      "Unbjørn",
+      "Unbjorn"
+    ]
+  },
+  "gc.tierarten.bearsaddle": {
+    "title": "Ayı eyeri",
+    "short": "Evcilleştirilmiş ayılar ve Menfurlar için eyerler, yalnızca ayılar evcilleştirilebilirken ocakta üretilir; lox gibi binilir.",
+    "body": "- Ayı eyeri: 5 Ayı Derisi, 10 Tunç\n- Menfur eyeri: 5 Menfur Kaburgası, 5 Ayı Derisi, 20 Karademir\n\nEyeri evcilleştirilmiş bir ayıya ya da Menfur'a tak; o zaman eyer yerine gövdesine baksan bile E hayvana bindirir. Elinde bir tasma varken E tasmada kalır. Eyerli bir ayı Menfur'a dönüşürse eyer düşer. EpicLoot ile ikisi de tüm [[gc.tiere.saddle|eyerler]] gibi büyülenebilir.",
+    "aliases": [
+      "Ayı eyeri",
+      "Menfur eyeri"
+    ]
+  },
+  "gc.tierarten.young": {
+    "title": "Yeni türlerin yavruları",
+    "short": "Evcilleştirilmiş geyik, yabantavşanı, fok ve Neck'lerin yavruları olur: geyik yavrusu, tavşan yavrusu, fok yavrusu ve yavru Neck.",
+    "body": "Yavrular yarı boyuttadır, yarı sağlığa sahiptir ve 50 dakikada, tavşan yavrusu 25 dakikada hayvana dönüşür; ebeveynleri gibi evcildirler. Yalnızca tür evcilleştirilebilirken yetiştirilirler ve her hayvan gibi [[gc.tiere.breedlevel|üreme seviyesini]] miras alırlar. Tüm [[gc.tiere.young|yavru hayvanlar]] gibi tasmaya alınabilirler.",
+    "aliases": [
+      "Geyik yavrusu",
+      "Tavşan yavrusu",
+      "Fok yavrusu",
+      "Yavru Neck"
+    ]
+  },
+  "gc.tierarten.species_star3": {
+    "title": "Üremeden üç yıldız",
+    "short": "Her iki ebeveynin de üç yıldızı varken üç yıldızlı bir yavru olma şansı; şu an {gc_tierarten_species_star3}.",
+    "body": "Bir ebeveynin bir yıldızı eksikse şans beşte birine düşer; iki yıldızı eksikse ellide birine. Daha fazlası: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star4": {
+    "title": "Üremeden dört yıldız",
+    "short": "Her iki ebeveynin de dört yıldızı varken dört yıldızlı bir yavru olma şansı; şu an {gc_tierarten_species_star4}.",
+    "body": "Üç yıldızlı iki ebeveyn bunun yirmide birini alır. Daha fazlası: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star5": {
+    "title": "Üremeden beş yıldız",
+    "short": "Her iki ebeveynin de beş yıldızı varken beş yıldızlı bir yavru olma şansı; şu an {gc_tierarten_species_star5}.",
+    "body": "Dört yıldızlı iki ebeveyn bunun yirmide birini alır. Daha fazlası: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_wild_stars": {
+    "title": "Dünyada üç ila beş yıldız",
+    "short": "Dünyada iki yıldızlı belirenin {gc_tierarten_species_wild_stars} şansla üç yıldızı olur.",
+    "body": "Bosslar hariç tüm hayvanlar ve düşmanlar için, dünyada belirdiklerinde geçerlidir (üretildiklerinde değil). Üç yıldızlıların onda birinin dört, bunların onda birinin beş yıldızı olur. Valheim yıldızlarla ölçeklenir: sağlık (yıldız + 1) katı, hasar yıldız başına +%50, ganimet (yıldız + 1) katı; beş yıldızlı bir düşmanın sağlığı altı kat, hasarı üç buçuk kat ve ganimeti altı kattır. Daha fazlası: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.species_star_skill": {
+    "title": "Hayvan Bakımı ve yıldızlar",
+    "short": "Hayvan Bakımı 75, üremeden gelen tüm yıldız şanslarını {gc_tierarten_species_star_skill} ile çarpar.",
+    "body": "Hayvan Bakımı 50'den itibaren üremeden gelen tüm yıldız şansları iki katına çıkar, 75'ten itibaren bu çarpan geçerlidir; hiçbir şans %100'ü geçmez. Yetiştirici sayılır, yani annenin en son yemeğini yediği kişi. Daha fazlası: [[gc.tierarten.stars]]."
+  },
+  "gc.tierarten.peace": {
+    "title": "Kendi türleriyle barış",
+    "short": "Evcil hayvanlar, vahşi türdeşleri bir oyuncuya ya da evcil hayvana saldırana veya sen emredene kadar onlara dokunmaz.",
+    "body": "Evcil bir hayvan kendi türünden vahşi hayvanlara kendiliğinden saldırmaz ve vahşiler de ona dokunmaz. Bu, kurtlar ve ayılar dahil her evcil hayvan için geçerlidir; yavrular kendi türlerinden sayılır.\n\nVahşi bir hayvan bir oyuncuya ya da evcil hayvana saldırırsa 30 saniye boyunca düşmandır: 20 m içindeki kendi türünden evcil hayvanlar onun peşine düşer. [[gc.tiere.leash|Tasma]] veya [[gc.tiere.whistle|düdük]] üzerinden “saldır” emriyle her zaman saldırırlar. Diğer türlerin vahşi hayvanları Valheim'deki gibi düşman kalır.",
+    "see": [
+      "gc.tierarten",
+      "gc.tiere.commands"
+    ]
+  },
+  "gc.tierarten.species_skeleton_dummy": {
+    "title": "İskeletler ve talim kuklaları",
+    "short": "Sunucu kuralı: çağrılan iskeletler yakında düşman yokken talim kuklalarına saldırır.",
+    "body": "Şu an: {gc_tierarten_species_skeleton_dummy}. Çağrılan iskeletler yakında düşman yokken 15 m uzaklığa kadar olan talim kuklalarına saldırır; vuruşları [[valheim.skill.bloodmagic|kan büyünü]] geliştirir. Buna karşılık kukla onlara iki kat sert vurur ve kuklanın her darbesinden sonra 10 saniye boyunca iyileşmezler. Bu ayar bir [[gc.serverrules|sunucu kuralıdır]]."
+  }
+}

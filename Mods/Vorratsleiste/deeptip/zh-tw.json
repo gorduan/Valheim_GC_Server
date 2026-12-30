@@ -1,0 +1,34 @@
+{
+  "$locale": "zh-tw",
+  "gc.vorratsleiste": {
+    "title": "補給列",
+    "short": "物品欄下方有 {gc_vorratsleiste_slots} 個欄位，只能放食物、藥水、蜜酒與彈藥。",
+    "body": "在物品欄畫面中，你背包欄位的下方有一排**補給品：**，共有 {gc_vorratsleiste_slots} 個欄位（伺服器可設定 1 到 64 個，每排八個，背包與衣櫃相同）。只有食物、藥水與蜜酒、箭矢、弩箭與魚餌可以放入；材料、護甲與武器則不行。點擊右鍵會像在物品欄中一樣進食或飲用，而當物品欄中沒有合適的彈藥時，弓與十字弓也會從這裡取用彈藥。這個列沒有專屬按鍵：戰鬥中需要快速取用的東西，應該放在快捷列。\n\n這個列計入你的攜帶負重，你死亡時會一併進入墳墓；拾取時，所有東西都會回到原本的欄位。配方不會從這個列取用任何東西，製作時請把材料放進物品欄。在[[gc.outfit.wardrobe|衣櫃]]，[[gc.outfit.sets|裝備組合]]會與這個列交換各自的補給品。此模組屬於 GC Server（[[gc.kern.stufe|等級]] 1），伺服器與所有玩家都需要它。\n\n欄位下方有兩個按鈕。**補充**會補滿這個列的堆疊，先從打開的寶箱，再從範圍內的寶箱，由近到遠；空欄位只會由打開的寶箱填補。**存放**會把補給品放到打開寶箱中相同的堆疊上，再放入範圍內已有該物品的寶箱，其餘的則放進打開的寶箱。範圍與保護石檢查來自 ValheimPlus（補充如同 *Craft from Chest*，存放如同 *Auto Stack*，請見[[gc.stackfix|自動堆疊修正]]）；沒有 ValheimPlus 時，只算打開的寶箱。正好有其他人打開的寶箱會被排除。[[gc.schloesser.itemlock|已鎖定的物品]]會留在原地，以紅色鎖定的堆疊不會再增加任何東西，而[[gc.schloesser.chestlock|已鎖定的寶箱]]誰也不會動它。",
+    "aliases": [
+      "補給品",
+      "補給列"
+    ],
+    "see": [
+      "gc.vorratsleiste.enabled",
+      "gc.outfit.sets"
+    ]
+  },
+  "gc.vorratsleiste.enabled": {
+    "title": "補給列",
+    "short": "伺服器規則：補給列會接收補給品。關閉：只能清空。",
+    "body": "這項[[gc.serverrules|伺服器規則]]設為 {gc_vorratsleiste_enabled}。關閉時，[[gc.vorratsleiste|補給列]]不再接收任何東西，也不再提供彈藥；裡面的東西可以取出。",
+    "see": [
+      "gc.vorratsleiste"
+    ]
+  },
+  "gc.vorratsleiste.keepone": {
+    "title": "補充時留一個在寶箱中",
+    "short": "伺服器規則：補充時，每個寶箱中的每種物品最多拿走除了一個以外的全部。",
+    "body": "目前為 {gc_vorratsleiste_keepone}。補充[[gc.vorratsleiste|補給列]]時，每個寶箱中的每種物品都會留下一個，打開的寶箱也一樣。這樣寶箱仍然知道哪些東西屬於它，而存放與排序也會把該種物品放回那裡。已鎖定的物品算作那一個。此設定是一項[[gc.serverrules|伺服器規則]]。"
+  },
+  "gc.vorratsleiste.visiblerows": {
+    "title": "可見補給列數",
+    "short": "物品欄一次顯示補給列的列數，其餘可透過捲軸查看。",
+    "body": "目前為 {gc_vorratsleiste_visiblerows}。物品欄一次會顯示這麼多列[[gc.vorratsleiste|補給列]]，其餘列可透過旁邊的捲軸或滑鼠滾輪查看。如果打開的寶箱否則無法完整顯示在螢幕上，則顯示的列數會減少，至少保留一列。此設定僅對你自己生效。"
+  }
+}

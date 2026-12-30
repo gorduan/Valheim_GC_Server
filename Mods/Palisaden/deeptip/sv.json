@@ -1,0 +1,24 @@
+{
+  "$locale": "sv",
+  "gc.palisaden": {
+    "title": "Stora palissader",
+    "short": "Stor palissad och port av kärntimmer: dubbelt så höga och breda som Valheims original, fyra gånger så tåliga.",
+    "body": "Den **stora kärntimmerpalissaden** är Valheims palissad med dubbel höjd och bredd: 4 m bred, nästan 7 m hög, 4000 varaktighet i stället för 1000, för 12 i stället för 4 kärntimmer. Den **stora kärntimmerporten** är Valheims träport i dubbel storlek: en flygel nästan 3,4 m bred och 6 m hög, 1600 varaktighet i stället för 400, för 36 kärntimmer. Precis som i Valheim är porten svagare än palissaden. Båda ser ut som originalen, bara mörkare, och pålarna är dubbelt så tjocka.\n\nDet finns också den **halva kärntimmerpalissaden** (hälften så hög och bred som den stora, alltså Valheims storlek, 2000 varaktighet, 6 kärntimmer) och **kärntimmerporten** (lika bred som Valheims träport, lika hög som den halva palissaden, 800 varaktighet, 18 kärntimmer), båda lika mörka. En kärntimmerport med en halv palissad ovanpå är lika hög som den stora palissaden. Alla fyra har fästpunkter vid början, mitten och slutet av varje kant, så två halva delar passar exakt mot en stor.\n\nDu bygger dem med hammaren vid [[valheim.station.workbench|arbetsbänken]], i samma kategori som originalen. Modden ingår i GC Server ([[gc.kern.stufe|nivå]] 3 ”Vanilla+”), och servern och alla spelare behöver den.",
+    "aliases": [
+      "stor palissad",
+      "kärntimmerpalissad",
+      "kärntimmerport"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Stor palissad och port",
+    "short": "Serverregel: den stora palissaden och porten kan byggas. Av: kan inte längre byggas, byggda delar står kvar.",
+    "body": "Den här [[gc.serverrules|serverregeln]] är satt till {gc_palisaden_enabled}. När den är av försvinner båda [[gc.palisaden|stora palissaderna]] från hammaren; det som redan står kvar och kan repareras.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

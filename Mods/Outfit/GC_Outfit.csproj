@@ -4,7 +4,7 @@
     <AssemblyName>GC_Outfit</AssemblyName>
     <RootNamespace>GC.Server.ModOutfit</RootNamespace>
     <Product>GC_Outfit</Product>
-    <Version>1.10.0</Version>
+    <Version>1.12.0</Version>
     <GcPaket>GC_Server</GcPaket>
     <GcId>outfit</GcId>
     <GcStufe>1</GcStufe>

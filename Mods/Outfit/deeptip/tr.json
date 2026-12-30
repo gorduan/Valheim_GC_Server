@@ -1,0 +1,64 @@
+{
+  "$locale": "tr",
+  "gc.outfit": {
+    "title": "Kıyafet",
+    "short": "Başka ekipmanın görünümünü giy: karakterin kıyafeti gösterir, değerler ve saldırılar gerçek parçalarınki kalır.",
+    "body": "[[gc.outfit.wardrobe|Dolapta]] zırhları ve silahları kıyafetine koyarsın. Kıyafetteki [[gc.outfit.slots|yuvası]] dolu olan bir parçayı kuşanırsan karakterin kıyafet parçasını gösterir; değerler, saldırılar ve etkiler gerçek parçanınki kalır. Boş bir yuva gerçek parçayı gösterir, kuşanılmış parçası olmayan bir yuva hiçbir şey göstermez ve zırhı tamamen [[gc.outfit.hide|gizleyebilirsin]].\n\nKıyafetteki eşyalar envanterinde değildir: [[valheim.stat.carryweight|ağırlık]] eklemezler, öldüğünde sende kalırlar ve yalnızca dolapta değiştirilebilirler. Diğer tüm oyuncular kıyafetini, modları olmasa bile görür, çünkü Valheim görünümü normal ekipman gibi gönderir; mod GC Server'ın bir parçasıdır ([[gc.kern.stufe|seviye]] 1 “Çok vanilla”).",
+    "aliases": [
+      "Kıyafet"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit.enabled"
+    ]
+  },
+  "gc.outfit.enabled": {
+    "title": "Kıyafetler ve dolap",
+    "short": "Kıyafetler için sunucu kuralı. Kapalı: herkes gerçek ekipmanı görür ve dolap inşa edilemez.",
+    "body": "Bu [[gc.serverrules|sunucu kuralı]] {gc_outfit_enabled}. Kapalıyken herkes gerçek ekipmanı görür, [[gc.outfit.wardrobe|dolap]] çekiçten kaybolur ve mevcut bir dolapta yalnızca eşya çıkarabilirsin; pencerenin adı o zaman “Kıyafet (bu sunucuda kapalı)” olur. [[gc.outfit|Kıyafetin]] kayıtlı kalır ve kural açılır açılmaz yeniden görünür.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.wardrobe": {
+    "title": "Dolap",
+    "short": "Kıyafetini değiştirdiğin mobilya; çekiçle tezgâhta 10 Kaliteli Odun ve 10 Tunç çiviyle inşa edilir.",
+    "body": "Çekiçle, [[valheim.station.workbench|tezgâhta]] Mobilya sekmesi altında inşa edersin. Dolapta E, kapaklarını ve envanterini açar; bir sandığın olacağı yerde kıyafetinin 18 [[gc.outfit.slots|yuvasını]] üç tabloda görürsün: zırh, tek elli silahlar, çift elli ve menzilli silahlar. Sürükle bırak bir sandıktaki gibi çalışır, Shift-tık bir parçayı yuvasına ya da geri envantere taşır ve o yuvadaki parça onunla yer değiştirir. Bir yuvanın yanındaki göz ya da üzerine sağ tık onu [[gc.outfit.hide|gizler]].\n\nDolabın kendisi hiçbir şey tutmaz, başkasının nazarlık alanının içinde açılmaz ve 4 m'den fazla uzaklaşırsan pencere kapanır. Dolap panelini kenarından sürükleyebilirsin ve orada kalır; kenara çift tık onu envanterin yanına geri koyar.",
+    "aliases": [
+      "Dolap"
+    ],
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.slots": {
+    "title": "Kıyafet yuvaları",
+    "short": "18 yuva: miğferden kemere altı zırh parçası için, on ikisi silah türleri için. Aletler girmez.",
+    "body": "Altı zırh yuvası yalnızca kendi türünden parçaları alır. On iki silah yuvası kılıç, balta, topuz, bıçak, mızrak, sırıklı silah (atgeir), çift elli kılıç, çift elli balta, çift elli sopa, yay, arbalet ve asayı temsil eder; her silah bunlara uyar ve o türden bir silah tuttuğunda görünür. Böylece elindeki bir kılıç balta gibi görünebilir.\n\nKazma, saban veya olta gibi aletlerin yuvası yoktur ve meşale her zaman gerçek kalır.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.hide": {
+    "title": "Parçaları gizleme",
+    "short": "Dolapta bir yuvanın yanındaki göz o parçayı gizler: karakterin orada hiçbir şey göstermez.",
+    "body": "Bu her yuva için işler: zırhta karakterin orada hiçbir şey göstermez, silahlarda o türden bir silah elinde ve sırtında görünmez olur. Yuvaya sağ tık aynı şeyi yapar. Bir parça gizliyken göz üstü çizili olur ve satır gri olur; ikinci bir tık parçayı yeniden gösterir. Kuşanılan parçanın değerleri kalır, yalnızca görünümü kaybolur.",
+    "see": [
+      "gc.outfit.wardrobe"
+    ]
+  },
+  "gc.outfit.sets": {
+    "title": "Ekipman setleri",
+    "short": "Dolapta dört set: zırh, arayüz çubuğu, sekiz erzak ve tasma çubuğu; tek tıkla değişir. Şu an {gc_outfit_sets}.",
+    "body": "[[gc.outfit.wardrobe|Dolapta]] üstteki sekmeler **Tarz** ([[gc.outfit|kıyafetin]], yalnızca görünüm) ve dört **set** olarak sıralanır. Bunlardan birini kuşanmış durumdasın: sekmesi (yeşil) üstünde olanı canlı gösterir ve oraya koyduğun her şey doğrudan sana geçer, zırhlar ve silahlar hemen kuşanılır. Diğerleri dolapta kalır. İlki başta “Günlük”, diğerleri “Set 2”den “Set 4”e kadar adlandırılır. Her set **ekipmanını** iki tabloda gösterir (zırh: baş, gövde, bacaklar, pelerin; eller ve aksesuarlar: sağ ve sol el, kemer, süs), altlarında silahlar, aletler ve erzak için **arayüz çubuğunu** ve **erzakı** (yiyecek, iksirler ve şaraplar, cephane; erzak çubuğun kadar yuva, satır başına sekiz). Arayüz çubuğu Valheim'in envanterindeki ilk satırdır, erzak ise [[gc.vorratsleiste|erzak çubuğundur]]. Boş yuvalar, oraya ait olanın soluk bir resmini gösterir.\n\n**Kuşan** değiştirir: arayüz çubuğunda ve erzak çubuğunda duranlar ile üzerindekiler önceki setine geçer, seçilen set aynı yuvalara gelir ve kuşanılır. Daha aşağıda duranlar sende kalır; setin yerine uygun olmayan her şey de öyle. [[gc.tiere.leashbar|Tasma çubuğuyla]] her setin beş yuvalı üçüncü bir tablosu olur; yalnızca tasmalar ve düdükler içindir; Kuşan bunları çubukla değiştirir. Bir hayvanı tutan tasma asla bir sete girmez ve sende kalır. Yeterli yer yoksa hiçbir şey olmaz. **Yeniden isimlendir** bir sete “Yakın dövüş” ya da “Büyücü” gibi bir ad verir.\n\nSetler kıyafet gibi karakterine aittir: her dolap onları gösterir, hiçbir ağırlıkları yoktur ve öldüğünde sende kalırlar. Malzemeler, cevherler ve av ganimetleri asla girmez; aksi hâlde her dolap, diğer her dolaptan erişilebilen ağırlıksız bir depo olurdu. [[gc.serverrules|Sunucu kuralı]] kapalıysa setleri yalnızca boşaltabilirsin.",
+    "aliases": [
+      "set",
+      "setler",
+      "ekipman seti"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit"
+    ]
+  }
+}

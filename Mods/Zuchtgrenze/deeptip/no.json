@@ -1,0 +1,22 @@
+{
+  "$locale": "no",
+  "gc.zuchtgrenze": {
+    "title": "Avlsgrense (modd)",
+    "short": "GC-modd: flere dyr per område før avlen stopper; dyr i bånd teller mindre.",
+    "body": "Valheim stopper [[valheim.tame.breeding|avlen]] så snart for mange dyr av en art står sammen. Denne modden hever grensen ([[gc.zuchtgrenze.breed]]); med [[gc.tiere|GC_Tiere]] teller dyr i bånd eller ved en påle bare delvis.\n\nAlle verdier er [[gc.serverrules|serverregler]]. [[gc.kern.stufe|Nivå]] 4 «GC lett»; mens den er på, legger modden til 1 % per boss i [[gc.kern.bossscale|bossprogresjonen]].",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Avlsgrense",
+    "short": "Hvor mange dyr av en art som kan stå i nærheten før ingen av dem blir drektige lenger. For øyeblikket {gc_zuchtgrenze_breed}.",
+    "body": "Valheim teller voksne og unger av samme art i nærheten, ville også, og tillater bare avkom under en grense per art, som 4 ulver innen 10 m. Her:\n\n- Grense: {gc_zuchtgrenze_breed_factor} Valheims verdi, rekkevidde: {gc_zuchtgrenze_breed_radius} Valheims verdi\n- Et dyr i bånd eller ved en påle teller {gc_zuchtgrenze_breed_leashed} (med GC_Tiere).\n- Kyllinger teller høner og lagte egg, ikke kyllingunger, med egne verdier: grense {gc_zuchtgrenze_breed_chicken_factor} og rekkevidde {gc_zuchtgrenze_breed_chicken_radius} Valheims verdi, en høne i bånd teller {gc_zuchtgrenze_breed_chicken_leashed}.\n\nAv: akkurat som i Valheim. Grensene per art skrives til serverloggen ved start.",
+    "aliases": [
+      "avlsgrense"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$locale": "lt",
+  "gc.felder": {
+    "title": "Laukai kultivatoriui",
+    "short": "Kultivatoriumi pažymėkite lauką: jame peržiūra šokteli į kitą laisvą vietą, o laikant E sodinama eilė po eilės.",
+    "body": "Kultivatoriaus statymo meniu pasirinkite „Pažymėti lauką“: kairysis spustelėjimas deda kampų taškus, spustelėjimas ant pradinio taško uždaro lauką, dešinysis spustelėjimas atšaukia paskutinį tašką, o Esc atmeta piešinį. Kai tada pasirenkate sėklą, peržiūra lauke šokteli į kitą laisvą vietą, kur augalas gali augti, eilėmis lygiagrečiai pirmajam kraštui ir tiek tankiai, kiek leidžia Valheim. Laikant E sodinama vieta po vietos, net einant, su paties Valheim spustelėjimu: kaina, [[valheim.stat.stamina|ištvermė]] ir [[valheim.skill.farming|ūkis]] skaičiuojami kaip visada.\n\nLaukus mato kiekvienas, laikantis kultivatorių; pasirinkus „Pažymėti lauką“, dešinysis spustelėjimas ant lauko jį panaikina po patvirtinimo, augalai lieka. Modifikacija priklauso GC Server ([[gc.kern.stufe|lygis]] 3 „Vanilla+“) ir veikia tik jei ją turi ir serveris; su PlantEasily ji automatiškai nesodina.",
+    "aliases": [
+      "pažymėti lauką"
+    ],
+    "see": [
+      "gc.felder.fields"
+    ]
+  },
+  "gc.felder.fields": {
+    "title": "Laukų įjungimas ir išjungimas",
+    "short": "Du jungikliai: serverio taisyklė leidžia laukus serveryje, o jūsų jungiklis juos rodo ir naudoja jums.",
+    "body": "„Laukai kultivatoriui“ yra [[gc.serverrules|serverio taisyklė]]: kai ji išjungta, „Pažymėti lauką“ dingsta visiems, o laukai nei rodomi, nei apsodinami. „Rodyti ir apsodinti laukus“ skiltyje „Laukai: rodymas“ taikoma tik jums, taip pat ir ploto ({gc_felder_fields_fill}) bei krašto ({gc_felder_fields_line}) spalva ir nepermatomumas; naktį spalva pritemdoma.\n\nKitas taisykles nustato serveris:\n- Kas gali panaikinti laukus: visi, kūrėjas ir adminai, kūrėjas su savo gildijos vadovais ir adminai arba tik adminai; be gildijų modifikacijos gildijos vadovai neskaičiuojami\n- daugiausia {gc_felder_fields_points} kampų taškų kiekvienam laukui ir kraštai iki {gc_felder_fields_edge} (0 = neribota)\n- sodinama iki {gc_felder_fields_reach} aplink jus, laikant E kas {gc_felder_fields_interval}\n- atstumas augalams be savo augimo taisyklės: krūmams {gc_felder_fields_bush}, grybams {gc_felder_fields_mushroom}, kitiems {gc_felder_fields_other}\n- visada: kraštai negali kirstis, laukai negali persidengti, o joks kampas nėra toliau nei 100 m nuo vidurio",
+    "see": [
+      "gc.felder"
+    ]
+  }
+}

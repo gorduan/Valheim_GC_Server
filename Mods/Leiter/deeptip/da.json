@@ -1,0 +1,19 @@
+{
+  "$locale": "da",
+  "gc.leiter": {
+    "title": "Stige",
+    "short": "En lodret stige til at bygge: E tager dig til dens øverste eller nederste ende, og flere stykker kan stables.",
+    "body": "Du bygger den med hammeren under Øvrigt ved [[valheim.station.workbench|arbejdsbordet]]; hvert stykke er 1 m højt, og stykker sat oven på hinanden tæller som én lang stige. Der er ingen klatreanimation: E på de nederste trin tager dig helt op, på de øverste trin helt ned, Shift+E altid ned. Foroven lander du på platformen bag stigen, forneden foran den på den frie side, uden faldeskade og aldrig inde i området omkring en andens vagtfigur.\n\nModden er en del af GC Server ([[gc.kern.stufe|niveau]] 4 “GC let”), og serveren og alle spillere har brug for den. Pris i træ og afstand indstilles i dens [[gc.leiter.ladder|indstillinger]].",
+    "aliases": [
+      "lodret stige"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Stige",
+    "short": "Serverregel: Stigen kan bygges og bruges. Fra: den kan ikke længere bygges, byggede stiger bliver stående.",
+    "body": "Denne [[gc.serverrules|serverregel]] er {gc_leiter_ladder}. Når den er slået fra, forsvinder [[gc.leiter|stigen]] fra hammeren; byggede stiger bliver stående, men fører dig ingen steder.\n\n- Træ pr. 2 m stige: {gc_leiter_ladder_cost}; et stykke på 1 m koster det halve, rundet op (serverregel)\n- Afstand ved nedstigning: {gc_leiter_ladder_exit}, hvor langt foran eller bag stigen du lander (gælder kun dig)"
+  }
+}

@@ -1,0 +1,12 @@
+# texte.Dutch.yml - Dutch. Automatisch übersetzt aus dem Englischen (Claude, 06.11.2026).
+gck_mod_palisaden: "Grote palissaden"
+gcpa_wall: "Grote kernhoutpalissade"
+gcpa_wall_desc: "Twee keer zo hoog en breed als de palissade en vier keer zo duurzaam."
+gcpa_gate: "Grote kernhouten poort"
+gcpa_gate_desc: "Twee keer zo hoog en breed als de houten poort en vier keer zo duurzaam. Alleen of als paar."
+gcpa_t_enabled_name: "Kernhoutpalissaden en -poorten"
+gcpa_t_enabled_desc: "Grote kernhoutpalissade (12 kernhout, 4000 duurzaamheid, 4 m breed, bijna 7 m hoog), grote kernhouten poort (36 kernhout, 1600), halve kernhoutpalissade (6 kernhout, 2000) en kernhouten poort (18 kernhout, 800) kunnen met de hamer bij de werkbank worden gebouwd. Uit: niet meer te bouwen, gebouwde onderdelen blijven staan."
+gcpa_wall_half: "Halve kernhoutpalissade"
+gcpa_wall_half_desc: "Half zo hoog en breed als de grote palissade, even donker. Past boven op de kernhouten poort."
+gcpa_gate_dark: "Kernhouten poort"
+gcpa_gate_dark_desc: "Even breed als de houten poort, even hoog als de halve palissade. Met een halve palissade erboven even hoog als de grote wand."

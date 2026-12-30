@@ -1,0 +1,22 @@
+{
+  "$locale": "fi",
+  "gc.zuchtgrenze": {
+    "title": "Jalostusraja (modi)",
+    "short": "GC-modi: enemmän eläimiä aluetta kohti ennen kuin jalostus pysähtyy; hihnassa olevat eläimet lasketaan vähemmän.",
+    "body": "Valheim pysäyttää [[valheim.tame.breeding|jalostuksen]], kun liian monta samaa lajia olevaa eläintä seisoo yhdessä. Tämä modi nostaa rajaa ([[gc.zuchtgrenze.breed]]); [[gc.tiere|GC_Tiere]]n kanssa hihnassa tai paalussa olevat eläimet lasketaan vain osittain.\n\nKaikki arvot ovat [[gc.serverrules|palvelimen sääntöjä]]. [[gc.kern.stufe|Taso]] 4 ”GC-kevyt”; päällä ollessaan modi lisää [[gc.kern.bossscale|pomojen etenemiseen]] 1 % pomoa kohti.",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "Jalostusraja",
+    "short": "Kuinka monta saman lajin eläintä saa seistä lähellä, ennen kuin yksikään ei enää tiinehdy. Nyt {gc_zuchtgrenze_breed}.",
+    "body": "Valheim laskee lähistöllä aikuiset ja poikaset samasta lajista, villitkin, ja sallii jälkeläisiä vain lajikohtaisen rajan alapuolella, esimerkiksi 4 sutta 10 m säteellä. Täällä pätee:\n\n- Raja: {gc_zuchtgrenze_breed_factor} Valheimin arvosta, säde: {gc_zuchtgrenze_breed_radius} Valheimin arvosta\n- Hihnassa tai paalussa oleva eläin lasketaan {gc_zuchtgrenze_breed_leashed} (GC_Tiere:n kanssa).\n- Kanoilla lasketaan kanat ja munitut munat, ei kananpoikia, omilla arvoillaan: raja {gc_zuchtgrenze_breed_chicken_factor} ja säde {gc_zuchtgrenze_breed_chicken_radius} Valheimin arvosta, hihnassa oleva kana lasketaan {gc_zuchtgrenze_breed_chicken_leashed}.\n\nPois päältä: täsmälleen kuten Valheimissa. Lajikohtaiset rajat kirjoitetaan palvelimen lokiin käynnistyksessä.",
+    "aliases": [
+      "jalostusraja"
+    ]
+  }
+}

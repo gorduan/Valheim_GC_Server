@@ -1,0 +1,66 @@
+{
+  "$locale": "pt-br",
+  "gc.seelenstein": {
+    "title": "Pedra da alma",
+    "short": "Recebe um animal domesticado e o invoca onde você olha; pertence a esse animal para sempre.",
+    "body": "Você produz a pedra da alma na [[valheim.station.magetable|mesa de encantamentos Galdr]]: com núcleo sombrio e éter refinado das [[valheim.biome.mistlands|Terras nevoadas]] e um item de chefe de cada bioma anterior (galhada dura, chave de cripta, ossinho da sorte, lágrima de dragão, espírito dilacerado). Na mão, um clique esquerdo captura um animal [[valheim.tame.taming|domesticado]] a até {gc_seelenstein_capturerange} de distância; a partir daí, [[gc.seelenstein.binding|a pedra pertence a esse animal para sempre]].\n\nCom o animal na pedra, um clique esquerdo o invoca onde você olha, a até {gc_seelenstein_summonrange} de distância. Se você olhar para um inimigo, o animal aparece ao lado dele e o ataca na hora; caso contrário, segue você. Um clique esquerdo no animal ou o botão direito do mouse (até {gc_seelenstein_recallrange}) o chama de volta. Na pedra, o tempo dele para: ele não passa fome, não cresce e continua prenhe como estava. Com um animal dentro, a pedra pode atravessar portais.\n\nSe o animal morrer, [[gc.seelenstein.return|a alma dele retorna à pedra]]. O mod faz parte do GC Server; o servidor e todos os jogadores precisam dele.",
+    "aliases": [
+      "Pedra da alma",
+      "Pedras da alma"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Vínculo a um animal",
+    "short": "Uma pedra da alma só aceita o animal que acolheu primeiro, e um animal só pertence a uma pedra.",
+    "body": "O primeiro animal que uma [[gc.seelenstein|pedra da alma]] vazia acolhe a vincula para sempre: daí em diante ela só aceita esse animal, e ele não pode ser capturado com nenhuma outra pedra. Não dá para capturar animais selvagens, animais que alguém está montando nem animais dentro da proteção de outra pessoa. Na pedra, tudo do animal é preservado: nível, estrelas, tamanho, nome, sela e os valores de criação e experiência; já a guia se solta.\n\nPedra e animal compartilham o mesmo destino: se a pedra for destruída ou sacrificada, o animal morre onde estiver. Se você abater o animal com a faca de açougueiro, a pedra se desfaz. Qualquer outra morte manda [[gc.seelenstein.return|a alma de volta à pedra]]."
+  },
+  "gc.seelenstein.return": {
+    "title": "Retorno da alma",
+    "short": "Se o animal de uma pedra da alma morre, a alma volta e descansa 10, 8, 6 ou 5 minutos conforme o nível da pedra.",
+    "body": "Se um animal invocado morre, ele não deixa cair nem saque nem sela: a alma dele volta para a [[gc.seelenstein|pedra da alma]], mesmo que ela esteja num baú. Lá ela descansa, em tempo do mundo, {gc_seelenstein_rest1} numa pedra de [[valheim.item.quality|nível]] 1, {gc_seelenstein_rest2} no nível 2, {gc_seelenstein_rest3} no nível 3 e {gc_seelenstein_rest4} no nível 4. O encantamento de descanso da alma mais curto reduz isso em até 80%, mas nunca para menos de 60 segundos. Depois, a pedra invoca o animal de novo com a vida cheia, como ele estava na última invocação; o que ele aprendeu desde então se perde. Você melhora a pedra na mesa de encantamentos Galdr com uma mesa de runas (nível 2) e velas perpétuas (níveis 3 e 4)."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Pedra da alma",
+    "short": "Regra do servidor: pedras da alma podem ser produzidas e usadas.",
+    "body": "Esta [[gc.serverrules|regra do servidor]] está definida como {gc_seelenstein_enabled}. Se estiver desligada, [[gc.seelenstein|pedras da alma]] não podem ser produzidas nem usadas; os animais ficam em suas pedras, e os animais invocados ficam onde estão."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Tempo de descanso nível 1",
+    "short": "Regra do servidor: tempo que a alma descansa após a morte em uma pedra de nível 1.",
+    "body": "Atualmente {gc_seelenstein_rest1}. Por esse tempo, a [[gc.seelenstein.return|alma descansa]] após a morte de um animal em uma [[gc.seelenstein|pedra da alma]] de nível 1, antes que ele possa ser invocado novamente. A configuração é uma [[gc.serverrules|regra do servidor]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Tempo de descanso nível 2",
+    "short": "Regra do servidor: tempo de descanso após a morte em uma pedra de nível 2 (mesa de runas).",
+    "body": "Atualmente {gc_seelenstein_rest2}. Por esse tempo, a [[gc.seelenstein.return|alma descansa]] em uma [[gc.seelenstein|pedra da alma]] de nível 2, melhorada na mesa de encantamentos Galdr com uma mesa de runas. A configuração é uma [[gc.serverrules|regra do servidor]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Tempo de descanso nível 3",
+    "short": "Regra do servidor: tempo de descanso após a morte em uma pedra de nível 3 (velas perpétuas).",
+    "body": "Atualmente {gc_seelenstein_rest3}. Por esse tempo, a [[gc.seelenstein.return|alma descansa]] em uma [[gc.seelenstein|pedra da alma]] de nível 3, melhorada na mesa de encantamentos Galdr com velas perpétuas. A configuração é uma [[gc.serverrules|regra do servidor]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Alcance de captura",
+    "short": "Regra do servidor: distância máxima de um animal para capturá-lo ou chamá-lo de volta com um clique esquerdo.",
+    "body": "Atualmente {gc_seelenstein_capturerange}. Até essa distância, um clique esquerdo com a [[gc.seelenstein|pedra da alma]] captura o animal para o qual você olha ou chama de volta o animal dela. A configuração é uma [[gc.serverrules|regra do servidor]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Alcance de invocação",
+    "short": "Regra do servidor: até essa distância a pedra da alma invoca um animal onde você olha.",
+    "body": "Atualmente {gc_seelenstein_summonrange}. Até essa distância, o animal da [[gc.seelenstein|pedra da alma]] aparece onde você olha; se for invocado sobre um inimigo, ele o ataca na hora. A configuração é uma [[gc.serverrules|regra do servidor]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Alcance de retorno",
+    "short": "Regra do servidor: até essa distância o botão direito do mouse chama de volta o animal da pedra da alma.",
+    "body": "Atualmente {gc_seelenstein_recallrange}. Até essa distância, o botão direito do mouse chama de volta o animal da [[gc.seelenstein|pedra da alma]], mesmo sem você olhar para ele. A configuração é uma [[gc.serverrules|regra do servidor]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "Tempo de descanso nível 4",
+    "short": "Regra do servidor: tempo de descanso após a morte numa pedra de nível 4.",
+    "body": "Atualmente {gc_seelenstein_rest4}. Por esse tempo [[gc.seelenstein.return|a alma descansa]] numa [[gc.seelenstein|pedra da alma]] de nível 4; com um encantamento, nunca menos de 60 segundos. A configuração é uma [[gc.serverrules|regra do servidor]]."
+  }
+}

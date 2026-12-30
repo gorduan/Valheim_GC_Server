@@ -1,0 +1,109 @@
+{
+  "$locale": "pl",
+  "gc.about": {
+    "title": "Mody GC",
+    "short": "Mody Społeczności Gorduan: trzy pakiety, każda funkcja to osobny mod, wszystko ustawisz w menu GC Option.",
+    "body": "Mody GC to mody do Valheima tworzone przez Społeczność Gorduan. Występują w trzech pakietach: **GC Server**, **GC Client** i **ValheimPlusPlus**. Każda zawarta w nich funkcja to mały, osobny mod z [[gc.kern.stufe|poziomem]] od Bardzo vanilla do GC; każdy z nich można osobno [[gc.modswitch|wyłączyć]], a wszystkie wymagają wspólnej podstawy: [[gc.kern]].\n\nWszystko ustawia się w menu [[gc.option]]. Mody są darmowe i objęte licencją MIT: każdy może z nich korzystać, zmieniać je i wgrywać ponownie.",
+    "aliases": [
+      "mody GC",
+      "mod GC",
+      "Gorduan Community"
+    ],
+    "see": [
+      "gc.option",
+      "gc.kern"
+    ]
+  },
+  "gc.option": {
+    "title": "GC Option",
+    "short": "Wspólne menu ustawień wszystkich modów GC, z przyciskiem w menu pauzy i w menu głównym.",
+    "body": "Przycisk „GC Option” znajdziesz w menu pauzy i w menu głównym, tuż pod „Ustawieniami”; jeśli chcesz, menu otwiera też [[gc.kern.menukey|własny klawisz]]. Zakładka **Ustawienia** wyświetla mody GC uporządkowane według [[gc.kern.stufe|poziomów]], a pod nimi ustawienia wszystkich pozostałych modów; pole wyszukiwania filtruje według nazwy, opisu i modu. W zakładkach **Mody** i **Profile** [[gc.modswitch|wyłączasz mody]].\n\nBez zaznaczenia przy „Pokaż reguły serwera” widzisz tylko własne ustawienia; z zaznaczeniem widzisz także [[gc.serverrules|reguły serwera]]. Zmiany działają od razu, niektóre mody uwzględniają je dopiero po ponownym uruchomieniu; wszystkie wartości znajdziesz też w `BepInEx/config`.",
+    "aliases": [
+      "GC Option"
+    ],
+    "see": [
+      "gc.serverrules",
+      "gc.modswitch"
+    ]
+  },
+  "gc.serverrules": {
+    "title": "Reguły serwera",
+    "short": "Ustawienia, które serwer narzuca wszystkim: zawsze obowiązuje jego wartość, a zmieniać je mogą tylko administratorzy.",
+    "body": "Reguła serwera jest taka sama dla wszystkich graczy. Serwer wysyła jej wartość każdemu, kto się połączy, i dopóki tam grasz, zastępuje ona wartość z twojej własnej konfiguracji. W menu [[gc.option]] reguły serwera pojawiają się dopiero po zaznaczeniu „Pokaż reguły serwera”; w świecie może je zmieniać tylko administrator serwera i tylko wtedy, gdy serwer ma dany mod.\n\nW świecie, który sam hostujesz, możesz je zmieniać. W menu głównym edytujesz własną konfigurację, która obowiązuje, gdy tylko sam zostaniesz hostem świata.",
+    "aliases": [
+      "reguły serwera",
+      "reguła serwera"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.modswitch": {
+    "title": "Wyłączanie modów",
+    "short": "Każdy mod można wyłączyć osobno: w zakładce „Mody” w GC Option, a na serwerze przez plik aus.txt.",
+    "body": "W zakładce **Mody** w menu [[gc.option]] każdy zainstalowany mod ma pole wyboru; odznacz je, a mod nie załaduje się już po następnym uruchomieniu przez r2modman. Mody, które potrzebują wyłączonego modu, wyłączają się razem z nim, a to, czego potrzebuje samo menu, na przykład [[gc.kern]], zawsze pozostaje włączone.\n\nLista znajduje się w `BepInEx/config/GC_Kern/aus.txt`, jeden GUID w wierszu; na serwerze wpisujesz tam mody ręcznie. Przełączanie wymaga preloadera GC_ModSchalter w `BepInEx/patchers`; bez niego pola wyboru są zablokowane. W zakładce **Profile** zapamiętujesz, które mody są wyłączone, i później ładujesz takie zestawy ponownie.",
+    "aliases": [
+      "profil modów",
+      "profile modów"
+    ],
+    "see": [
+      "gc.option"
+    ]
+  },
+  "gc.kern": {
+    "title": "Rdzeń GC",
+    "short": "Wspólna podstawa wszystkich modów GC: menu GC Option, teksty, poziom serwera i porównanie modów.",
+    "body": "Rdzeń GC (GC_Kern) znajduje się w każdym pakiecie i potrzebuje go każdy [[gc.about|mod GC]]; sam wymaga Jötunn i [[deeptip.about|DeepTip]]. Zapewnia menu [[gc.option]], teksty wszystkich modów GC po niemiecku i angielsku oraz [[gc.modswitch|wyłączanie pojedynczych modów]], a także rejestruje w DeepTip objaśnienia każdego modu.\n\nJego własne ustawienia to [[gc.kern.stufe|poziom dla modów gracza]], [[gc.kern.bossscale|postęp bossów]], [[gc.kern.modcheck|porównanie modów]] i [[gc.kern.menukey|klawisz GC Option]]. Znajdziesz je w sekcji „Rdzeń GC” pod poziomami.",
+    "aliases": [
+      "rdzeń GC",
+      "GC_Kern"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.kern.stufe": {
+    "title": "Poziom",
+    "short": "Każdy mod GC ma poziom od 1 Bardzo vanilla do 5 GC; serwer decyduje, do którego poziomu działają mody gracza.",
+    "body": "Poziomy to: 1 **Bardzo vanilla**, 2 **Vanilla**, 3 **Vanilla+**, 4 **GC lekki** i 5 **GC**; mówią, jak bardzo mod odbiega od zwykłej gry, i porządkują menu [[gc.option]].\n\nMody GC działające po stronie gracza wyłączają się na serwerze, gdy ich poziom przekracza jego limit; w ich wierszu pojawia się wtedy napis „Wył. na tym serwerze”. Limit „Poziom dla modów gracza” to [[gc.serverrules|reguła serwera]], obecnie ustawiona na {gc_kern_stufe}; 0 oznacza ustawienie automatyczne, czyli najwyższy poziom modów GC na serwerze. Poziom 1 działa zawsze, tak samo jak każdy mod z częścią serwerową, którą ma sam serwer; serwer bez [[gc.kern|rdzenia GC]] nie ustawia limitu. Wiersz w menu pokazuje, który poziom obowiązuje w danej chwili.",
+    "aliases": [
+      "Poziom dla modów gracza",
+      "Bardzo vanilla",
+      "GC lekki"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.bossscale": {
+    "title": "Postęp bossów",
+    "short": "Z każdym pokonanym głównym bossem przeciwnicy stają się silniejsi; o ile, zależy od działających modów lub wartości stałej.",
+    "body": "Za każdego z ośmiu głównych bossów, od Eikthyra do Kalla Zwiastuna Mrozu, którego pokonałeś, przeciwnicy i bossowie stają się silniejsi o określony procent, a wartości się sumują: mocniej uderzają w ciebie i twoje oswojone zwierzęta oraz przyjmują mniej obrażeń, jakby mieli więcej życia. Liczy się twój własny postęp, a przy World Advancement Progression lub Guilds_Progress ich stan, w przeciwnym razie stan świata; dotyczy to twojego własnego świata i serwerów z [[gc.kern|rdzeniem GC]].\n\nTryb automatyczny jest {gc_kern_bossscale}: przyjmuje najwyższą rekompensatę spośród działających modów GC, przy EpicLoot co najmniej 10 %, bez modów ułatwiających 0 % jak w Valheimie. Gdy jest wyłączony, obowiązuje stała wartość, obecnie {gc_kern_bossscale_percent} na bossa; gdy jest włączony, ta wartość pozostaje zablokowana. Obie opcje są [[gc.serverrules|regułami serwera]], a wiersz w menu pokazuje, co obowiązuje w danej chwili.",
+    "aliases": [
+      "Postęp bossów"
+    ],
+    "see": [
+      "gc.serverrules"
+    ]
+  },
+  "gc.kern.modcheck": {
+    "title": "Porównanie modów",
+    "short": "Przy łączeniu porównuje twoje mody z modami serwera i pokazuje, czego ci brakuje lub co się różni.",
+    "body": "Serwer z [[gc.kern|rdzeniem GC]] wysyła przy łączeniu swoją listę modów. Jeśli połączenie się nie powiedzie, menu główne wyświetla okno z modami, których ci brakuje, które mają inną wersję i które działają tylko u ciebie (zwykle niegroźne); przycisk kopiuje listę, na przykład na Discorda. Jeśli po dołączeniu brakuje ci modów serwera, okno pojawia się raz na sesję, a w grze otwiera je polecenie konsoli `modcheck`.\n\nOba wyświetlenia można wyłączyć osobno; porównanie dotyczy tylko ciebie i jest obecnie {gc_kern_modcheck}. Jeśli serwer je wyłączył, okno się nie pojawia.",
+    "aliases": [
+      "Porównanie modów",
+      "Porównywanie modów"
+    ],
+    "see": [
+      "gc.modswitch"
+    ]
+  },
+  "gc.kern.menukey": {
+    "title": "Klawisz GC Option",
+    "short": "Własny klawisz otwiera i zamyka menu GC Option; bez przypisania działa tylko przycisk.",
+    "body": "Aby go ustawić, kliknij wartość w menu [[gc.option]] i naciśnij wybrany klawisz, także razem z Shift, Ctrl lub Alt, albo jeden z przycisków myszy od 3 do 7; kliknięcie prawym przyciskiem usuwa przypisanie, Esc anuluje. Klawisz działa w menu głównym i w grze, ale nie w czacie, konsoli ani innych polach tekstowych. W grze jednoosobowej gra jest wstrzymana, dopóki menu jest otwarte. Przypisanie dotyczy tylko ciebie.",
+    "aliases": [
+      "Klawisz GC Option"
+    ]
+  }
+}

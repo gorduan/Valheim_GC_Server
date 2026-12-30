@@ -1,0 +1,19 @@
+{
+  "$locale": "zh-tw",
+  "gc.spitzhacke": {
+    "title": "十字鎬當武器",
+    "short": "滑鼠中鍵會讓任何十字鎬像釘頭錘一樣揮擊；點擊左鍵仍然是採礦。",
+    "body": "按下滑鼠中鍵時，每把十字鎬都會施展銅釘頭錘的主要攻擊：相同的動作、三連擊、範圍與[[valheim.stat.stamina|體力]]。傷害是你那把十字鎬的傷害，對敵人為 {gc_spitzhacke_pickaxe_enemy}，對礦石與岩石為 {gc_spitzhacke_pickaxe_ore}；對礦石的數值通常低於 100 %，所以戰鬥揮擊不會是更快的採礦方式。點擊左鍵仍是一般的採礦揮擊。\n\n此模組屬於 GC Server（[[gc.kern.stufe|等級]] 4「GC 輕量」），伺服器與所有玩家都需要它。運作期間，它會在 [[gc.kern.bossscale|Boss 進程]]的自動模式中以每名 Boss 1 % 計算。",
+    "aliases": [
+      "釘頭錘揮擊"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "十字鎬：釘頭錘揮擊",
+    "short": "伺服器規則：十字鎬在滑鼠中鍵上的戰鬥揮擊。關閉：十字鎬再次沒有次要攻擊。",
+    "body": "這項[[gc.serverrules|伺服器規則]]目前為 {gc_spitzhacke_pickaxe}；揮擊的運作方式請見[[gc.spitzhacke]]。數值同樣由伺服器決定，讓所有人使用相同的數字：\n\n- 對敵人的傷害：十字鎬傷害的 {gc_spitzhacke_pickaxe_enemy}；連擊的最後一擊像釘頭錘一樣算作雙倍\n- 對礦石與岩石的傷害：{gc_spitzhacke_pickaxe_ore}，連擊的每一擊都相同"
+  }
+}

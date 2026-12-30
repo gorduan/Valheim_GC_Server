@@ -1,0 +1,64 @@
+{
+  "$locale": "cs",
+  "gc.outfit": {
+    "title": "Outfit",
+    "short": "Nos vzhled jiné výbavy: tvá postava ukazuje outfit, hodnoty a útoky zůstávají ty skutečných kusů.",
+    "body": "U [[gc.outfit.wardrobe|šatníku]] vkládáš zbroj a zbraně do svého outfitu. Pokud nosíš kus, jehož [[gc.outfit.slots|místo]] v outfitu je obsazené, tvá postava ukazuje kus z outfitu; hodnoty, útoky a efekty zůstávají ty skutečného kusu. Prázdné místo ukazuje skutečný kus, místo bez nošeného kusu nezobrazuje nic a zbroj můžeš úplně [[gc.outfit.hide|skrýt]].\n\nKusy v outfitu nejsou v inventáři: nepřidávají žádnou [[valheim.stat.carryweight|váhu]], při smrti zůstávají s tebou a lze je měnit jen u šatníku. Všichni ostatní hráči tvůj outfit vidí, i bez modu, protože Valheim posílá vzhled jako běžnou výbavu; mod je součástí GC Server ([[gc.kern.stufe|úroveň]] 1 „Velmi vanilla“).",
+    "aliases": [
+      "Outfit"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit.enabled"
+    ]
+  },
+  "gc.outfit.enabled": {
+    "title": "Outfity a šatník",
+    "short": "Pravidlo serveru pro outfity. Vypnuto: všichni vidí skutečnou výbavu a šatník nelze postavit.",
+    "body": "Toto [[gc.serverrules|pravidlo serveru]] je {gc_outfit_enabled}. Když je vypnuté, každý vidí skutečnou výbavu, [[gc.outfit.wardrobe|šatník]] zmizí z kladiva a u existujícího šatníku lze předměty jen vyndávat; okno se pak jmenuje „Outfit (na tomto serveru vypnuto)“. Tvůj [[gc.outfit|outfit]] zůstane uložený a zase se zobrazí, jakmile bude pravidlo zapnuté.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.wardrobe": {
+    "title": "Šatník",
+    "short": "Nábytek, u kterého měníš outfit; staví se kladivem u pracovního stolu z 10 kvalitního dřeva a 10 bronzových hřebíků.",
+    "body": "Stavíš ho kladivem v kategorii Nábytek u [[valheim.station.workbench|pracovního stolu]]. E na šatníku otevře jeho dvířka a tvůj inventář; tam, kde by jinak byla truhla, vidíš 18 [[gc.outfit.slots|míst]] svého outfitu ve třech tabulkách: zbroj, jednoruční zbraně, obouruční zbraně a zbraně na dálku. Přetahování funguje jako u truhly, kliknutí se Shiftem přesune kus na jeho místo nebo zpět do inventáře a kus, který tam už ležel, se s ním vymění. Oko vedle místa nebo pravé kliknutí na něj [[gc.outfit.hide|ho skryje]].\n\nSamotný šatník nic neobsahuje, v oblasti cizího strážce se neotevře a když odejdeš dál než 4 m, okno se zavře. Panel šatníku můžeš za okraj přetáhnout a zůstane tam; dvojklik na okraj ho vrátí vedle inventáře.",
+    "aliases": [
+      "Šatník"
+    ],
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.slots": {
+    "title": "Místa outfitu",
+    "short": "18 míst: šest pro kusy zbroje od helmy po opasek, dvanáct pro druhy zbraní. Nástroje sem nepatří.",
+    "body": "Šest míst pro zbroj přijímá jen kusy svého druhu. Dvanáct míst pro zbraně zastupuje meč, sekeru, palici, nůž, kopí, tyčovou zbraň (atgeir), obouruční meč, obouruční sekeru, obouruční palici, luk, kuši a hůl; vejde se do nich jakákoli zbraň a zobrazí se, jakmile držíš zbraň tohoto druhu. Meč v tvé ruce tak může vypadat jako sekera.\n\nNástroje jako krumpáč, hrábě nebo rybářský prut místo nemají a pochodeň zůstává vždy skutečná.",
+    "see": [
+      "gc.outfit"
+    ]
+  },
+  "gc.outfit.hide": {
+    "title": "Skrývání kusů",
+    "short": "Oko vedle místa u šatníku skryje daný kus: tvá postava tam nic nezobrazuje.",
+    "body": "Funguje to u každého místa: u zbroje tvá postava nezobrazuje nic, u zbraní je zbraň tohoto druhu v ruce i na zádech neviditelná. Pravé kliknutí na místo dělá totéž. Dokud je kus skrytý, je oko přeškrtnuté a řádek šedý; druhé kliknutí kus zase ukáže. Hodnoty nošeného kusu zůstávají, mizí jen jeho vzhled.",
+    "see": [
+      "gc.outfit.wardrobe"
+    ]
+  },
+  "gc.outfit.sets": {
+    "title": "Sady výbavy",
+    "short": "Čtyři sady u šatníku: zbroj, rychlá lišta, osm zásob a lišta vodítek, přepínané jedním kliknutím. Nyní {gc_outfit_sets}.",
+    "body": "U [[gc.outfit.wardrobe|šatníku]] jsou nahoře karty **Styl** (tvůj [[gc.outfit|outfit]], jen vzhled) a čtyři **sady**. Jednu z nich nosíš: její karta (zelená) ukazuje živě, co máš právě u sebe, a co tam vložíš, přijde rovnou k tobě, zbroj a zbraně si oblékneš hned. Ostatní zůstávají v šatníku. První se zpočátku jmenuje „Každodenní“, ostatní „Sada 2“ až „Sada 4“. Každá sada ukazuje svou **výbavu** ve dvou tabulkách (zbroj: hlava, hruď, nohy, plášť; ruce a doplňky: pravá a levá ruka, opasek, ozdoba), pod nimi **rychlou lištu** pro zbraně, nástroje a zásoby a **zásoby** (jídlo, lektvary a medoviny, munice; tolik míst, kolik má tvá lišta zásob, osm v řadě). Rychlá lišta je první řada inventáře Valheimu, zásoby jsou tvá [[gc.vorratsleiste|lišta zásob]]. Prázdná místa ukazují slabý obrázek toho, co tam patří.\n\n**Vybavit** vyměňuje: co leží na tvé rychlé liště a liště zásob a co nosíš, přejde do tvé dosavadní sady, vybraná přijde na stejná místa a oblékne se. Co leží níž, zůstává u tebe, stejně jako vše, co na svém místě do sady nesmí. S [[gc.tiere.leashbar|lištou vodítek]] má každá sada třetí tabulku s jejími pěti místy, jen pro vodítka a píšťaly; Vybavit je vymění s lištou. Vodítko, které právě drží zvíře, nepřijde do žádné sady a zůstává u tebe. Pokud není dost místa, nestane se nic. **Přejmenovat** dá sadě jméno, například „Boj zblízka“ nebo „Mág“.\n\nSady patří k tvé postavě stejně jako outfit: každý šatník je zobrazuje, nic nevážejí a při smrti zůstávají. Materiály, ruda a trofeje do nich nikdy nepatří, jinak by byl každý šatník skladem bez váhy, dostupným u každého jiného šatníku. Pokud je [[gc.serverrules|pravidlo serveru]] vypnuté, můžeš sady jen vyprazdňovat.",
+    "aliases": [
+      "sada",
+      "sady",
+      "sada výbavy"
+    ],
+    "see": [
+      "gc.outfit.wardrobe",
+      "gc.outfit"
+    ]
+  }
+}

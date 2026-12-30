@@ -1,0 +1,22 @@
+{
+  "$locale": "zh-tw",
+  "gc.zuchtgrenze": {
+    "title": "繁殖上限（模組）",
+    "short": "GC 模組：在停止繁殖之前，每個範圍內可容納更多動物；被牽繩拴住的動物計入較少。",
+    "body": "當同一種動物聚在一起的數量過多時，Valheim 就會停止[[valheim.tame.breeding|繁殖]]。此模組會提高上限（[[gc.zuchtgrenze.breed]]）；搭配 [[gc.tiere|GC_Tiere]] 時，拴在牽繩或柱子上的動物只會部分計入。\n\n所有數值都是[[gc.serverrules|伺服器規則]]。[[gc.kern.stufe|等級]] 4「GC 輕量」；啟用期間，此模組會為每名 Boss 在 [[gc.kern.bossscale|Boss 進程]]上加計 1 %。",
+    "aliases": [
+      "GC_Zuchtgrenze"
+    ],
+    "see": [
+      "gc.about"
+    ]
+  },
+  "gc.zuchtgrenze.breed": {
+    "title": "繁殖上限",
+    "short": "同一種動物在附近最多可有多少隻，超過後就不會再有動物懷孕。目前為 {gc_zuchtgrenze_breed}。",
+    "body": "Valheim 會計算附近同種的成年與幼年動物（野生的也算），並只在低於每個物種的上限時才允許產生後代，例如 10 公尺內 4 隻狼。在此適用：\n\n- 上限：{gc_zuchtgrenze_breed_factor} 倍 Valheim 的值，範圍：{gc_zuchtgrenze_breed_radius} 倍 Valheim 的值\n- 拴在牽繩或柱子上的動物會計為 {gc_zuchtgrenze_breed_leashed}（搭配 GC_Tiere）。\n- 雞的部分計算母雞與已下的蛋，不計小雞，並使用各自的數值：上限 {gc_zuchtgrenze_breed_chicken_factor} 倍、範圍 {gc_zuchtgrenze_breed_chicken_radius} 倍 Valheim 的值，拴在牽繩上的母雞計為 {gc_zuchtgrenze_breed_chicken_leashed}。\n\n關閉：與 Valheim 完全相同。每個物種的上限會在啟動時寫入伺服器記錄。",
+    "aliases": [
+      "繁殖上限"
+    ]
+  }
+}

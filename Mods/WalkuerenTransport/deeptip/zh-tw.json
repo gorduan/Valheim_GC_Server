@@ -1,0 +1,60 @@
+{
+  "$locale": "zh-tw",
+  "gc.walkuerentransport": {
+    "title": "女武神運輸（模組）",
+    "short": "GC 模組：女武神帶著你裝載貨物的推車飛過天空，連無法通過傳送門的貨物也能運送。",
+    "body": "在推車旁用[[gc.walkuerentransport.whistle|女武神哨子]]吹哨：女武神會[[gc.walkuerentransport.pickup|將它取走]]，而你的下一次吹哨會[[gc.walkuerentransport.delivery|把它召喚]]到你站的位置。中間會有一場[[gc.walkuerentransport.courier_raid|襲擊]]，也可以選擇開啟[[gc.walkuerentransport.courier_easter|彩蛋]]。\n\n此模組需要 [[gc.tiere|GC_Tiere]]，因為女武神哨子是動物哨子之一。所有數值都是[[gc.serverrules|伺服器規則]]；[[gc.kern.stufe|等級]] 5「GC」。",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "女武神運輸",
+    "short": "對裝載貨物的推車吹女武神哨子：女武神會將它取走，你的下一次吹哨會把它召喚到你身邊。目前為 {gc_walkuerentransport_courier}。",
+    "body": "- [[gc.walkuerentransport.pickup|取走]]：推車裡有 {gc_walkuerentransport_courier_meat} 個蜥牛肉與 {gc_walkuerentransport_courier_ymir} 個尤彌爾血肉，而且你吹哨時距離不超過 1 公尺。\n- 取貨地點的[[gc.walkuerentransport.courier_raid|襲擊]]：{gc_walkuerentransport_courier_raid}。\n- [[gc.walkuerentransport.delivery|送達]]：你的下一次吹哨會把推車投放在你所站的任何戶外位置。\n\n這樣一來，連無法通過傳送門的貨物也能運送（[[valheim.item.noteleport]]）。每位玩家只能有一輛推車在空中，且只有送出它的人才能召喚它。關閉：不會取走推車，女武神哨子也無法再製作。",
+    "aliases": [
+      "女武神運輸"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "女武神哨子",
+    "short": "四種動物哨子中的第三種（黑金屬 + 雷電石，鍛造爐）；它也會為你的推車召喚女武神。",
+    "body": "對動物而言，它的作用像[[gc.tiere.whistle|動物哨子]]（指令間隔 −35 %，吹哨時速度 +18 %）；此外，聽從的動物在 5 秒內會額外造成 5 % [[valheim.damage.lightning|閃電傷害]]，並少造成 5 % 一般傷害。在距離裝載貨物的推車不超過 1 公尺處，或有推車在空中時，它會召喚女武神而不是動物（[[gc.walkuerentransport.courier]]）。這樣使用時它不會損壞；只有在女武神運輸開啟期間才能製作它。",
+    "aliases": [
+      "女武神哨子"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "取走",
+    "short": "在裝有蜥牛肉與尤彌爾血肉的推車旁 1 公尺內吹哨：女武神會把它帶走。",
+    "body": "推車裡必須有 {gc_walkuerentransport_courier_meat} 個蜥牛肉與 {gc_walkuerentransport_courier_ymir} 個尤彌爾血肉；女武神會把兩者當作酬勞收下，其餘貨物稍後才會送達。推車不能被拉動或處於打開狀態，不能有人坐在上面，而且在他人的保護石範圍內無法使用。天色會短暫變暗，雷雨降臨，3 秒後一道閃電會劈中推車並造成傷害：吹哨後請走開。如果女武神正在取另一輛推車，你的推車會排隊等候。\n\n之後取貨地點會開始一場[[gc.walkuerentransport.courier_raid|襲擊]]；要等它結束，你才能讓推車[[gc.walkuerentransport.delivery|送達]]。",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "送達",
+    "short": "用女武神哨子的下一次吹哨會召喚你的推車：它會從天而降並摔碎，貨物則落在地上。",
+    "body": "這在任何戶外地點都有效，地下城中不行，而且要等取走後的[[gc.walkuerentransport.courier_raid|襲擊]]結束才行。吹哨後，地面上會出現警示標記，3 秒後閃電劈下，然後推車就恰好落在那裡：撞擊會造成與推車重量相等的[[valheim.damage.blunt|鈍擊傷害]]，護甲、[[valheim.combat.block|格擋]]與閃避可以減免。所以吹哨後請走出那個位置。馴服的動物與建築不會受到波及；蜥牛肉與尤彌爾血肉則被女武神留下了。",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "取走後的襲擊",
+    "short": "取走後，推車處會開始一場目前可能發生的襲擊，即使沒有建築也一樣。目前為 {gc_walkuerentransport_courier_raid}。",
+    "body": "哪些襲擊可能發生，由 Valheim 根據已擊敗的 Boss 與生態域決定。Valheim 同一時間只允許一場襲擊：如果已有襲擊在進行，這一場最多會等待 10 分鐘；如果推車旁已沒有人，它就會取消。要等襲擊結束，推車才能[[gc.walkuerentransport.delivery|送達]]。啟用[[gc.walkuerentransport.courier_easter|彩蛋]]時，會出現戰鬥雞。關閉：沒有襲擊，貨物可立即送達。"
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "彩蛋",
+    "short": "誇張的取走場面：守衛、取代女武神的海鷗，以及戰鬥雞。目前為 {gc_walkuerentransport_courier_easter}。",
+    "body": "八幕場景，有噪音、閃電、地震與天空中的火焰；它們看起來很危險，但和平常一樣，只有那一道閃電會造成傷害。接著會升起三名帶有 Boss 血條的守衛：灰矮人、灰矮人蠻徒與灰矮人薩滿，擁有兩顆星以及兩倍生命值和傷害。三名全都倒下後，才會有一隻海鷗把推車帶走，之後的襲擊則由戰鬥雞組成，牠們像野豬一樣攻擊，只攻擊玩家，也不會留下戰利品。送達方式維持不變。",
+    "aliases": [
+      "戰鬥雞"
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "$locale": "no",
+  "gc.portalnamen": {
+    "title": "Portalnavn",
+    "short": "Når du endrer navn på en portal, vises en liste over lagrede navn ved siden av; et klikk endrer navn på portalen.",
+    "body": "Når du åpner dialogen for å endre navn på en portal, vises en liste ved høyre skjermkant: dine egne navn øverst, under dem serverlisten hvis serveren har modden. Et klikk på et navn endrer portalens navn med en gang, «+ Lagre navnet fra feltet» beholder navnet du skrev, og «×» sletter en oppføring. Siden portaler med samme stikkord er koblet til hverandre, treffer du på denne måten alltid et navn nøyaktig.\n\nDin egen liste blir på PC-en din; serverlisten er den samme for alle, og en [[gc.serverrules|serverregel]] bestemmer hvem som kan redigere den. Modden er en del av GC Server ([[gc.kern.stufe|nivå]] 1 «Veldig vanilla»).",
+    "aliases": [
+      "portalnavn"
+    ],
+    "see": [
+      "gc.portalnamen.portalnames"
+    ]
+  },
+  "gc.portalnamen.portalnames": {
+    "title": "Slå portalnavn av og på",
+    "short": "To brytere: din egen navneliste ved navneendring og den delte serverlisten.",
+    "body": "«Portalnavnliste» gjelder bare deg og viser listen ved siden av dialogen. Når «Et klikk endrer navn med en gang» er av (for øyeblikket {gc_portalnamen_portalnames_click}), skriver et klikk bare navnet inn i inntastingsfeltet; navnene dine lagres i `BepInEx/config/gorduan.gc_client.portalnames.txt`.\n\n«Serverliste over portalnavn» er en [[gc.serverrules|serverregel]]: den gir alle spillere den samme listen med opptil 200 navn, lagret på serveren per verden. Under den finner du hvem som kan redigere den, bare administratorer eller alle; alle kan alltid se og bruke den.",
+    "see": [
+      "gc.portalnamen"
+    ]
+  }
+}

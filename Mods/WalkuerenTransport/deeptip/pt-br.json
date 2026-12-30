@@ -1,0 +1,62 @@
+{
+  "$locale": "pt-br",
+  "gc.walkuerentransport": {
+    "title": "Transporte de valquíria (mod)",
+    "short": "Mod GC: uma valquíria carrega seu carrinho cheio pelo ar, mesmo com carga que não passa por portais.",
+    "body": "Assobie com o [[gc.walkuerentransport.whistle|apito de valquíria]] ao lado de um carrinho: uma valquíria o [[gc.walkuerentransport.pickup|busca]], e o seu próximo assobio o [[gc.walkuerentransport.delivery|chama]] para onde você está. No meio do caminho há um [[gc.walkuerentransport.courier_raid|ataque]] e, opcionalmente, um [[gc.walkuerentransport.courier_easter|easter egg]].\n\nO mod precisa do [[gc.tiere|GC_Tiere]], pois o apito de valquíria é um dos apitos de animais. Todos os valores são [[gc.serverrules|regras do servidor]]; [[gc.kern.stufe|nível]] 5 “GC”.",
+    "aliases": [
+      "GC_WalkuerenTransport"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.item.noteleport"
+    ]
+  },
+  "gc.walkuerentransport.courier": {
+    "title": "Transporte de valquíria",
+    "short": "Apito de valquíria em um carrinho cheio: ela o busca, o próximo assobio o chama até você. Atualmente {gc_walkuerentransport_courier}.",
+    "body": "- [[gc.walkuerentransport.pickup|Busca]]: o carrinho contém {gc_walkuerentransport_courier_meat} de Filé de Lox e {gc_walkuerentransport_courier_ymir} de Carne de Ymir, e você assobia a no máximo 1 m dele.\n- [[gc.walkuerentransport.courier_raid|Ataque]] no local da busca: {gc_walkuerentransport_courier_raid}.\n- [[gc.walkuerentransport.delivery|Entrega]]: o seu próximo assobio larga o carrinho onde quer que você esteja ao ar livre.\n\nAssim, até a carga que não passa por portais viaja ([[valheim.item.noteleport]]). Cada jogador pode ter um carrinho no ar, e só quem o enviou pode chamá-lo. Desligado: sem buscas, e o apito de valquíria não pode mais ser produzido.",
+    "aliases": [
+      "Transporte de valquíria"
+    ]
+  },
+  "gc.walkuerentransport.whistle": {
+    "title": "Apito de valquíria",
+    "short": "O terceiro dos quatro apitos de animais (Metal negro + Pedra relâmpago, forja); também chama a valquíria para o seu carrinho.",
+    "body": "Para animais, funciona como um [[gc.tiere.whistle|apito de animais]] (pausa de comando −35%, +18% de velocidade ao assobiar); além disso, animais obedientes causam 5% de [[valheim.damage.lightning|dano de relâmpago]] extra e 5% menos dano normal por 5 s. A no máximo 1 m de um carrinho cheio, ou com um carrinho no ar, ele chama a valquíria em vez dos animais ([[gc.walkuerentransport.courier]]). Ele não quebra ao fazer isso; só pode ser produzido enquanto o transporte de valquíria estiver ligado.",
+    "aliases": [
+      "apito de valquíria",
+      "apitos de valquíria"
+    ]
+  },
+  "gc.walkuerentransport.pickup": {
+    "title": "Busca",
+    "short": "Assobie a no máximo 1 m do seu carrinho com Filé de Lox e Carne de Ymir: uma valquíria o leva embora.",
+    "body": "O carrinho precisa conter {gc_walkuerentransport_courier_meat} de Filé de Lox e {gc_walkuerentransport_courier_ymir} de Carne de Ymir; a valquíria leva os dois como pagamento, o resto da carga chega depois. O carrinho não pode estar sendo puxado nem aberto, ninguém pode estar sentado nele, e não funciona na área protegida de outra pessoa. Escurece, uma tempestade se forma e, após 3 s, um raio atinge o carrinho e causa dano: afaste-se depois de assobiar. Se a valquíria estiver buscando outro carrinho, o seu espera na fila.\n\nDepois, um [[gc.walkuerentransport.courier_raid|ataque]] começa no local da busca; só quando ele terminar você poderá mandar [[gc.walkuerentransport.delivery|entregar]] o carrinho.",
+    "see": [
+      "gc.walkuerentransport.courier"
+    ]
+  },
+  "gc.walkuerentransport.delivery": {
+    "title": "Entrega",
+    "short": "O seu próximo assobio com um apito de valquíria chama o carrinho: ele cai do céu ali e se despedaça, e a carga cai no chão.",
+    "body": "Isso funciona em qualquer lugar ao ar livre, não em masmorras, e só depois que o [[gc.walkuerentransport.courier_raid|ataque]] após a busca terminar. Depois do assobio, um sinal marca o chão, após 3 s um raio cai, e então o carrinho cai exatamente ali: o impacto causa [[valheim.damage.blunt|dano esmagador]] igual ao peso do carrinho, reduzido pela armadura, pelo [[valheim.combat.block|bloqueio]] e por esquivas. Por isso, saia do caminho depois de assobiar. Animais domesticados e construções são poupados; a valquíria fica com o Filé de Lox e a Carne de Ymir.",
+    "see": [
+      "gc.walkuerentransport.pickup"
+    ]
+  },
+  "gc.walkuerentransport.courier_raid": {
+    "title": "Ataque após a busca",
+    "short": "Após a busca, um ataque possível no momento começa no carrinho, mesmo sem construções. Atualmente {gc_walkuerentransport_courier_raid}.",
+    "body": "Quais ataques são possíveis é decidido por Valheim com base nos chefes derrotados e no bioma. Valheim conhece apenas um ataque por vez: se um já estiver em andamento, este espera até 10 minutos; se não houver mais ninguém no carrinho, ele é cancelado. O carrinho só pode ser [[gc.walkuerentransport.delivery|entregue]] depois que o ataque terminar. Com o [[gc.walkuerentransport.courier_easter|easter egg]], vêm galinhas de combate. Desligado: sem ataque, e a carga fica livre na hora."
+  },
+  "gc.walkuerentransport.courier_easter": {
+    "title": "Easter egg",
+    "short": "Busca exagerada: guardiões, uma gaivota no lugar da valquíria e galinhas de combate. Atualmente {gc_walkuerentransport_courier_easter}.",
+    "body": "Oito cenas de barulho, raios, tremores e fogo no céu; parecem perigosas, mas, como de costume, só o único raio causa dano. Então três guardiões com barras de chefe se erguem: Anão cinzento, Anão cinzento bruto e Anão cinzento xamã, com duas estrelas e o dobro de vida e dano. Só quando os três caem uma gaivota leva o carrinho, e o ataque depois disso consiste em galinhas de combate que atacam como javalis, atacam apenas jogadores e não deixam espólio. A entrega continua a mesma.",
+    "aliases": [
+      "galinha de combate",
+      "galinhas de combate"
+    ]
+  }
+}

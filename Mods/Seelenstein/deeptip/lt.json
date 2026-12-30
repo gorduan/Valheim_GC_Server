@@ -1,0 +1,66 @@
+{
+  "$locale": "lt",
+  "gc.seelenstein": {
+    "title": "Sielos akmuo",
+    "short": "Priima prijaukintą gyvūną ir pakviečia jį ten, kur žiūrite; visam laikui priklauso tam gyvūnui.",
+    "body": "Sielos akmenį gaminate prie [[valheim.station.magetable|Galdro stalo]]: iš juodosios šerdies ir rafinuoto eitiro iš [[valheim.biome.mistlands|Miglos žemės]] bei po vieną ankstesnių biomų boso daiktą (kietas ragas, pelkės raktas, noro kaulas, drakono ašara, sudraskyta dvasia). Laikomas rankoje, kairysis paspaudimas pagauna [[valheim.tame.taming|prijaukintą]] gyvūną iki {gc_seelenstein_capturerange} atstumu; nuo tada [[gc.seelenstein.binding|akmuo visam laikui priklauso tam gyvūnui]].\n\nKai gyvūnas yra akmenyje, kairysis paspaudimas pakviečia jį ten, kur žiūrite, iki {gc_seelenstein_summonrange} atstumu. Jei žiūrite į priešą, gyvūnas pasirodo šalia jo ir iškart puola, kitu atveju seka jus. Kairysis paspaudimas ant gyvūno arba dešinysis pelės mygtukas (iki {gc_seelenstein_recallrange}) pakviečia jį atgal. Akmenyje jo laikas sustoja: jis neišalksta, neauga ir lieka vaikingas, kaip buvo. Kai viduje yra gyvūnas, akmuo gali keliauti per portalus.\n\nJei gyvūnas žūsta, [[gc.seelenstein.return|jo siela grįžta į akmenį]]. Modifikacija priklauso GC Server; jos reikia serveriui ir visiems žaidėjams.",
+    "aliases": [
+      "Sielos akmuo",
+      "Sielos akmenys"
+    ],
+    "see": [
+      "gc.seelenstein.binding",
+      "gc.seelenstein.return"
+    ]
+  },
+  "gc.seelenstein.binding": {
+    "title": "Ryšys su vienu gyvūnu",
+    "short": "Sielos akmuo priima tik tą gyvūną, kurį priėmė pirmą, o gyvūnas priklauso tik vienam akmeniui.",
+    "body": "Pirmasis gyvūnas, kurį priima tuščias [[gc.seelenstein|sielos akmuo]], susaisto jį visam laikui: nuo tada akmuo priima tik šį gyvūną, o gyvūno negalima sugauti jokiu kitu akmeniu. Negalima sugauti laukinių gyvūnų, gyvūnų, ant kurių kas nors joja, ir gyvūnų svetimo apsauginio zonoje. Akmenyje išlieka viskas apie gyvūną: lygis, žvaigždės, dydis, vardas, balnas ir veisimo bei patirties reikšmės; pavadėlis tuo metu atsiriša.\n\nAkmenį ir gyvūną sieja vienas likimas: jei akmuo sunaikinamas ar paaukojamas, gyvūnas miršta, kad ir kur būtų. Jei papjausite gyvūną mėsininko peiliu, akmuo subyrės. Bet kokia kita mirtis pasiunčia [[gc.seelenstein.return|sielą atgal į akmenį]]."
+  },
+  "gc.seelenstein.return": {
+    "title": "Sielos sugrįžimas",
+    "short": "Žuvus sielos akmens gyvūnui, jo siela sugrįžta ir pagal akmens lygį ilsisi 10, 8, 6 ar 5 minutes.",
+    "body": "Jei iškviestas gyvūnas žūsta, jis nepalieka nei grobio, nei balno: jo siela sugrįžta į [[gc.seelenstein|sielos akmenį]], net jei šis guli skrynioje. Ten ji ilsisi: 1 [[valheim.item.quality|lygio]] akmenyje {gc_seelenstein_rest1}, 2 lygio {gc_seelenstein_rest2}, 3 lygio {gc_seelenstein_rest3} ir 4 lygio {gc_seelenstein_rest4} pasaulio laiko. Sielos poilsį trumpinantis užkerėjimas šį laiką sutrumpina iki 80 %, bet niekada mažiau nei iki 60 sekundžių. Po to akmuo vėl iškviečia gyvūną su pilnomis gyvybėmis, tokį, koks jis buvo per paskutinį iškvietimą; ko jis nuo tada išmoko, prarandama. Akmenį patobulinsite prie Galdro stalo su runų stalu (2 lygis) ir neblėstančiomis žvakėmis (3 ir 4 lygiai)."
+  },
+  "gc.seelenstein.enabled": {
+    "title": "Sielos akmuo",
+    "short": "Serverio taisyklė: sielos akmenis galima gaminti ir naudoti.",
+    "body": "Ši [[gc.serverrules|serverio taisyklė]] nustatyta į {gc_seelenstein_enabled}. Jei ji išjungta, [[gc.seelenstein|sielos akmenų]] negalima nei gaminti, nei naudoti; gyvūnai lieka savo akmenyse, pakviesti gyvūnai lieka ten, kur yra."
+  },
+  "gc.seelenstein.rest1": {
+    "title": "Poilsio laikas, 1 lygis",
+    "short": "Serverio taisyklė: tiek laiko siela ilsisi po mirties 1 lygio akmenyje.",
+    "body": "Dabar {gc_seelenstein_rest1}. Tiek laiko žuvusio gyvūno [[gc.seelenstein.return|siela ilsisi]] 1 lygio [[gc.seelenstein|sielos akmenyje]], kol jį vėl bus galima pakviesti. Nustatymas yra [[gc.serverrules|serverio taisyklė]]."
+  },
+  "gc.seelenstein.rest2": {
+    "title": "Poilsio laikas, 2 lygis",
+    "short": "Serverio taisyklė: poilsio laikas po mirties 2 lygio akmenyje (runų stalas).",
+    "body": "Dabar {gc_seelenstein_rest2}. Tiek laiko [[gc.seelenstein.return|siela ilsisi]] 2 lygio [[gc.seelenstein|sielos akmenyje]], patobulintame prie Galdro stalo su runų stalu. Nustatymas yra [[gc.serverrules|serverio taisyklė]]."
+  },
+  "gc.seelenstein.rest3": {
+    "title": "Poilsio laikas, 3 lygis",
+    "short": "Serverio taisyklė: poilsio laikas po mirties 3 lygio akmenyje (neblėstančios žvakės).",
+    "body": "Dabar {gc_seelenstein_rest3}. Tiek laiko [[gc.seelenstein.return|siela ilsisi]] 3 lygio [[gc.seelenstein|sielos akmenyje]], patobulintame prie Galdro stalo su neblėstančiomis žvakėmis. Nustatymas yra [[gc.serverrules|serverio taisyklė]]."
+  },
+  "gc.seelenstein.capturerange": {
+    "title": "Pagavimo nuotolis",
+    "short": "Serverio taisyklė: tokiu atstumu gyvūnas gali būti, kad jį būtų galima pagauti ar pakviesti atgal kairiuoju paspaudimu.",
+    "body": "Dabar {gc_seelenstein_capturerange}. Iki šio atstumo kairysis paspaudimas su [[gc.seelenstein|sielos akmeniu]] pagauna gyvūną, į kurį žiūrite, arba pakviečia atgal akmens gyvūną. Nustatymas yra [[gc.serverrules|serverio taisyklė]]."
+  },
+  "gc.seelenstein.summonrange": {
+    "title": "Pakvietimo nuotolis",
+    "short": "Serverio taisyklė: tokiu atstumu sielos akmuo pakviečia gyvūną ten, kur žiūrite.",
+    "body": "Dabar {gc_seelenstein_summonrange}. Iki šio atstumo [[gc.seelenstein|sielos akmens]] gyvūnas pasirodo ten, kur žiūrite; pakviestas ant priešo jis iškart puola. Nustatymas yra [[gc.serverrules|serverio taisyklė]]."
+  },
+  "gc.seelenstein.recallrange": {
+    "title": "Atšaukimo nuotolis",
+    "short": "Serverio taisyklė: tokiu atstumu dešinysis pelės mygtukas pakviečia sielos akmens gyvūną atgal.",
+    "body": "Dabar {gc_seelenstein_recallrange}. Iki šio atstumo dešinysis pelės mygtukas pakviečia [[gc.seelenstein|sielos akmens]] gyvūną atgal, net jei į jį nežiūrite. Nustatymas yra [[gc.serverrules|serverio taisyklė]]."
+  },
+  "gc.seelenstein.rest4": {
+    "title": "4 lygio poilsio laikas",
+    "short": "Serverio taisyklė: poilsio laikas po mirties 4 lygio akmenyje.",
+    "body": "Šiuo metu {gc_seelenstein_rest4}. Tiek laiko [[gc.seelenstein.return|siela ilsisi]] 4 lygio [[gc.seelenstein|sielos akmenyje]], su užkerėjimu niekada trumpiau nei 60 sekundžių. Šis nustatymas yra [[gc.serverrules|serverio taisyklė]]."
+  }
+}

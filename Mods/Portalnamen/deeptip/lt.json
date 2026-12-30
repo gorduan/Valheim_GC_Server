@@ -1,0 +1,22 @@
+{
+  "$locale": "lt",
+  "gc.portalnamen": {
+    "title": "Portalų vardai",
+    "short": "Pervadinant portalą šalia pasirodo išsaugotų vardų sąrašas; spustelėjimas pervadina portalą.",
+    "body": "Atidarius portalo pervadinimo dialogą, dešiniajame ekrano krašte pasirodo sąrašas: viršuje jūsų pačių vardai, žemiau serverio sąrašas, jei serveris turi modifikaciją. Spustelėjus vardą portalas pervadinamas iš karto, „+ Išsaugoti vardą iš lauko“ išsaugo įvestą vardą, o „×“ ištrina įrašą. Kadangi portalai su ta pačia žyme yra sujungti tarpusavyje, taip kiekvieną vardą pataikote tiksliai.\n\nJūsų sąrašas lieka tik jūsų kompiuteryje; serverio sąrašas visiems vienodas, o kas gali jį redaguoti, nustato [[gc.serverrules|serverio taisyklė]]. Modifikacija priklauso GC Server ([[gc.kern.stufe|lygis]] 1 „Labai vanilla“).",
+    "aliases": [
+      "portalų vardai"
+    ],
+    "see": [
+      "gc.portalnamen.portalnames"
+    ]
+  },
+  "gc.portalnamen.portalnames": {
+    "title": "Portalų vardų įjungimas ir išjungimas",
+    "short": "Du jungikliai: jūsų pačių vardų sąrašas pervadinant ir bendras serverio sąrašas.",
+    "body": "„Portalų vardų sąrašas“ taikomas tik jums ir rodo sąrašą šalia dialogo. Kai „Spustelėjimas pervadina iš karto“ išjungta (dabar {gc_portalnamen_portalnames_click}), spustelėjimas tik įrašo vardą į įvesties lauką; jūsų vardai laikomi `BepInEx/config/gorduan.gc_client.portalnames.txt`.\n\n„Portalų vardų serverio sąrašas“ yra [[gc.serverrules|serverio taisyklė]]: ji visiems žaidėjams suteikia tą patį sąrašą su iki 200 vardų, kiekvienam pasauliui saugomą serveryje. Žemiau nurodyta, kas gali jį redaguoti – tik adminai ar visi; matyti ir naudoti jį visada gali visi.",
+    "see": [
+      "gc.portalnamen"
+    ]
+  }
+}

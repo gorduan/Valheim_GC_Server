@@ -1,0 +1,19 @@
+{
+  "$locale": "sk",
+  "gc.spitzhacke": {
+    "title": "Krompáč ako zbraň",
+    "short": "Stredné tlačidlo myši sekne ľubovoľným krompáčom ako palcátom; ľavý klik ďalej ťaží.",
+    "body": "So stredným tlačidlom myši vykoná každý krompáč hlavný útok bronzového palcáta: rovnaký pohyb, trojúderové komba, dosah a [[valheim.stat.stamina|výdrž]]. Poškodenie je z tvojho krompáča, {gc_spitzhacke_pickaxe_enemy} proti nepriateľom a {gc_spitzhacke_pickaxe_ore} proti rude a skale; hodnota proti rude zvyčajne zostáva pod 100 %, aby bojový úder neťažil rýchlejšie. Ľavý klik zostáva bežným ťažiacim úderom.\n\nMod je súčasťou GC Server ([[gc.kern.stufe|úroveň]] 4 „GC light“) a potrebuje ho server aj všetci hráči. Kým beží, počíta sa do automatiky [[gc.kern.bossscale|postupu bossov]] s 1 % za bossa.",
+    "aliases": [
+      "úder palcátom"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Krompáč: úder palcátom",
+    "short": "Pravidlo servera: bojový úder krompáča na strednom tlačidle myši. Vyp.: krompáče opäť nemajú vedľajší útok.",
+    "body": "Toto [[gc.serverrules|pravidlo servera]] je nastavené na {gc_spitzhacke_pickaxe}; ako úder funguje, vysvetľuje [[gc.spitzhacke]]. Aj hodnoty určuje server, aby všetci hrali s rovnakými číslami:\n\n- Poškodenie proti nepriateľom: {gc_spitzhacke_pickaxe_enemy} poškodenia krompáča; posledný úder komba sa počíta dvojnásobne, ako pri palcáte\n- Poškodenie proti rude a skale: {gc_spitzhacke_pickaxe_ore}, pri každom údere komba rovnaké"
+  }
+}

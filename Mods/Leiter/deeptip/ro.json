@@ -1,0 +1,19 @@
+{
+  "$locale": "ro",
+  "gc.leiter": {
+    "title": "Scară",
+    "short": "O scară verticală de construit: E te duce la capătul de sus sau de jos, iar piesele se suprapun.",
+    "body": "O construiești cu ciocanul la categoria Diverse, la [[valheim.station.workbench|masa de lucru]]; fiecare piesă are 1 m înălțime, iar piesele puse una peste alta contează ca o singură scară lungă. Nu există animație de cățărare: E pe treptele de jos te duce până sus, pe cele de sus până jos, iar Shift+E te duce mereu în jos. Sus ajungi pe platforma din spatele scării, jos în fața ei, pe partea liberă, fără daună de căzătură și niciodată în zona unei bariere a altcuiva.\n\nModul face parte din GC Server ([[gc.kern.stufe|nivel]] 4 „GC light”), iar serverul și toți jucătorii au nevoie de el. Costul în lemn și distanța se setează în [[gc.leiter.ladder|setările]] ei.",
+    "aliases": [
+      "scară verticală"
+    ],
+    "see": [
+      "gc.leiter.ladder"
+    ]
+  },
+  "gc.leiter.ladder": {
+    "title": "Scară",
+    "short": "Regulă de server: scara poate fi construită și folosită. Oprit: nu mai poate fi construită, cele construite rămân.",
+    "body": "Această [[gc.serverrules|regulă de server]] este {gc_leiter_ladder}. Când este oprită, [[gc.leiter|scara]] dispare din ciocan; scările construite rămân în picioare, dar nu te mai duc nicăieri.\n\n- Lemn la fiecare 2 m de scară: {gc_leiter_ladder_cost}; o piesă de 1 m costă jumătate, rotunjit în sus (regulă de server)\n- Distanța la coborâre: {gc_leiter_ladder_exit}, cât de departe în fața sau în spatele scării aterizezi (se aplică doar ție)"
+  }
+}

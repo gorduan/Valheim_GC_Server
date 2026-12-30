@@ -1,0 +1,41 @@
+{
+  "$locale": "nl",
+  "gc.blitzspule": {
+    "title": "Bliksemspoelen",
+    "short": "Tot drie spoelen naast de Vernietiger leiden zijn bliksem af en laten vernietigde items productiematerialen teruggeven.",
+    "body": "De Vernietiger vernietigt met een bliksemschicht alles wat erin ligt. Bouw je met de hamer onder Productie bij de [[valheim.station.forge|smidse]] bliksemspoelen ernaast, dan neemt elke stap van de [[gc.blitzspule.chain|spoelketen]] een derde van de bliksemschade op, en met alle drie raakt hij niets meer. Tegelijk [[gc.blitzspule.recycling|geeft]] de Vernietiger een deel van de productiematerialen terug, hoe langer de keten, hoe meer, met EpicLoot ook offerproducten.\n\nSpoel I vraagt een Drakentraan van Moder ([[valheim.biome.mountain]]), spoel II een Koninginnenbuit ([[valheim.biome.mistlands]]) en spoel III Offerbloed van Kall Fimbulbringer ([[valheim.biome.deepnorth]]). De mod maakt deel uit van GC Server ([[gc.kern.stufe|level]] 4 “GC licht”), en de server en alle spelers hebben hem nodig.",
+    "aliases": [
+      "Bliksemspoel",
+      "Bliksemspoelen"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Bliksemspoelen",
+    "short": "Serverregel: bliksemspoelen kunnen worden gebouwd en werken. Uit: niet meer te bouwen, gebouwde spoelen blijven staan maar doen niets.",
+    "body": "Deze [[gc.serverrules|serverregel]] staat op {gc_blitzspule_enabled}; wat de spoelen doen, staat onder [[gc.blitzspule]]. De waarden hieronder worden ook door de server bepaald:\n\n- Bereik: {gc_blitzspule_range}, zo dichtbij moet een spoel bij de Vernietiger staan\n- Teruggave met spoel I, met I en II en met alle drie: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} en {gc_blitzspule_rate3} van de productiematerialen\n- EpicLoot minimaal en maximaal: {gc_blitzspule_epicmin} en {gc_blitzspule_epicmax} van de offerproducten; deze regels verschijnen alleen met EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Spoelketen",
+    "short": "Alleen de ononderbroken keten vanaf spoel I werkt: I, I+II of I+II+III; de hoogste stap bepaalt het effect.",
+    "body": "Een spoel hoort bij een Vernietiger als hij er hooguit {gc_blitzspule_range} vandaan staat. Spoel II kun je alleen bouwen waar spoel I al staat, spoel III alleen met I en II, en een tweede spoel van dezelfde stap helemaal niet. Breek je een spoel af, dan werken de spoelen erboven niet meer tot de kloof weer is gedicht.\n\nElke stap van de keten neemt een derde van de bliksemschade op, en de hoogste bepaalt de [[gc.blitzspule.recycling|teruggave]]. De spoelen zelf krijgen geen bliksem- of vuurschade.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Teruggave bij de Vernietiger",
+    "short": "Met bliksemspoelen geeft de Vernietiger een deel van de productiematerialen terug, met EpicLoot ook offerproducten.",
+    "body": "Je krijgt de ingrediënten van de recepten terug, ook die van upgrades tot de hoogste normale kwaliteit, voor stapels naar verhouding: {gc_blitzspule_rate1} met spoel I, {gc_blitzspule_rate2} met I en II, {gc_blitzspule_rate3} met alle drie, per soort over de hele lading naar beneden afgerond. EpicLoot-items geven daarbovenop willekeurig {gc_blitzspule_epicmin} tot {gc_blitzspule_epicmax} van hun offerproducten terug; spoel II verhoogt de ondergrens tot het midden, de vaardigheid [[valheim.skill.crafting|Productie]] van de speler bij de hendel doet dat naar verhouding, en met alle drie de spoelen of Productie 100 geldt altijd het maximum. De teruggave belandt in de Vernietiger, wat er niet in past, valt ervoor, en de speler bij de hendel krijgt een melding.\n\nEr komen geen productiematerialen terug voor recepten die één van meerdere ingrediënten gebruiken (zoals Rauwe vis), voor upgrades voorbij de normale kwaliteit, en in werelden zonder productiekosten.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

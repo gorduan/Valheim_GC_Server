@@ -1,0 +1,34 @@
+{
+  "$locale": "hu",
+  "gc.futterfolge": {
+    "title": "Etetési sorrend (mod)",
+    "short": "GC mod: a megszelídített állatok messzebbről veszik észre az ételt, és a legmagasabb szintű állat eszik először.",
+    "body": "A mod gondoskodik róla, hogy ha kevés az étel, a legjobb állatok kapjanak enni és párosodjanak ([[gc.futterfolge.enabled]]). A [[gc.tiere|GC_Tiere]] mellett a [[gc.tiere.breedlevel|tenyésztési szint]] számít, egyébként a Valheim csillagai; a GC_Tiere mellett a tenyésztésnél a [[gc.futterfolge.partner|legjobb pár]] is számít.\n\nA rang megjelenítésének kivételével minden érték [[gc.serverrules|szerverszabály]]. [[gc.kern.stufe|Szint]] 4 „GC light”; bekapcsolt állapotában a mod bossonként 1 %-ot ad a [[gc.kern.bossscale|boss-előrehaladáshoz]].",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Etetési sorrend",
+    "short": "A megszelídített állatok {gc_futterfolge_range} messzebbről látják az ételt, ha út vezet oda; a legmagasabb szint eszik először.",
+    "body": "Az azonos fajú éhes, megszelídített állatok sorba állnak, először szint, aztán csillagok szerint. A kölykök külön fajtának számítanak; a jóllakott, a harcban lévő vagy lovassal bíró állatok nem állnak sorba. Sorban minden állat elvesz egy darab ételt a legközelebbiből, amelyet el tud érni. Egy állat legfeljebb {gc_futterfolge_wait} ideig engedi előre a magasabb rangúakat, utána mindenképp eszik.\n\n- A vemhesek utoljára: {gc_futterfolge_pregnant}\n- A szelídítés alatt álló vad állatok ugyanolyan messziről veszik észre az ételt, sorrend nélkül: {gc_futterfolge_wild}\n- A pórázon vagy cövekhez kötött állatok csak az ott elérhető ételt számítják.\n\nJelenleg {gc_futterfolge_enabled}. Ki: mint a Valheimben.",
+    "aliases": [
+      "etetési sorrend",
+      "etetési rang"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Legjobb pár",
+    "short": "A GC_Tiere mellett a kölyök szintjét a fogantatáskor a legjobb jóllakott pár adja. Jelenleg {gc_futterfolge_partner}.",
+    "body": "Amikor egy állat vemhes lesz, megjegyzi az azonos fajú, jóllakott párok legmagasabb [[gc.tiere.breedlevel|tenyésztési szintjét]] a párzási távolságon belül, ahelyett, hogy a születéskor a legközelebbi állatot venné. Ebből és a saját szintjéből a GC_Tiere kisorsolja a kölyök szintjét. A vemhes állaton lévő tipp azt mutatja: „Pár: X. szint”. GC_Tiere nélkül nincs tenyésztési szint, és a beállítás nem látszik."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Etetési rang mutatása",
+    "short": "Egy éhes megszelídített állaton mutatja, hol áll az etetési sorrendben; saját beállításod, jelenleg {gc_futterfolge_rank}.",
+    "body": "A tipp ilyesmit mond: „Etetési rang: 2/5”, plusz „Engedi előre a magasabb rangúakat”, amíg az állat vár. Ez a beállítás csak rád vonatkozik, a szerverre nem. Magát a sorrendet itt találod: [[gc.futterfolge.enabled]]."
+  }
+}

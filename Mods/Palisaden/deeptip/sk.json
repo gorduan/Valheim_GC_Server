@@ -1,0 +1,24 @@
+{
+  "$locale": "sk",
+  "gc.palisaden": {
+    "title": "Veľké palisády",
+    "short": "Veľká palisáda a brána z guľatiny dreva: dvakrát vyššie a širšie než originály vo Valheime, štyrikrát odolnejšie.",
+    "body": "**Veľká palisáda z guľatiny dreva** je palisáda z Valheimu v dvojnásobnej výške a šírke: 4 m široká, takmer 7 m vysoká, životnosť 4000 namiesto 1000, za 12 namiesto 4 guľatiny dreva. **Veľká brána z guľatiny dreva** je drevená brána z Valheimu v dvojnásobnej veľkosti: jedno krídlo takmer 3,4 m široké a 6 m vysoké, životnosť 1600 namiesto 400, za 36 guľatiny dreva. Rovnako ako vo Valheime je brána slabšia než múr. Obe vyzerajú ako originály, len tmavšie, a koly sú dvakrát hrubšie.\n\nK tomu patrí **polovičná palisáda z guľatiny dreva** (polovica výšky a šírky veľkej, teda veľkosť z Valheimu, životnosť 2000, 6 guľatiny dreva) a **brána z guľatiny dreva** (taká široká ako drevená brána z Valheimu, taká vysoká ako polovičná palisáda, životnosť 800, 18 guľatiny dreva), obe rovnako tmavé. Brána z guľatiny dreva s polovičnou palisádou navrchu je taká vysoká ako veľký múr. Všetky štyri majú na každej hrane body zapadnutia na začiatku, v strede a na konci, takže dva polovičné diely presne nadväzujú na jeden veľký.\n\nStaviaš ich kladivom pri [[valheim.station.workbench|pracovnom stole]], v rovnakej kategórii ako originály. Mod je súčasťou GC Server ([[gc.kern.stufe|úroveň]] 3 „Vanilla+“) a potrebuje ho server aj všetci hráči.",
+    "aliases": [
+      "veľká palisáda",
+      "palisáda z guľatiny dreva",
+      "brána z guľatiny dreva"
+    ],
+    "see": [
+      "gc.palisaden.enabled"
+    ]
+  },
+  "gc.palisaden.enabled": {
+    "title": "Veľká palisáda a veľká brána",
+    "short": "Pravidlo servera: veľká palisáda a brána sa dajú stavať. Vyp.: nedajú sa stavať, postavené zostanú.",
+    "body": "Toto [[gc.serverrules|pravidlo servera]] je nastavené na {gc_palisaden_enabled}. Keď je vypnuté, obe [[gc.palisaden|veľké palisády]] zmiznú z kladiva; čo už stojí, zostane stáť a dá sa opraviť.",
+    "see": [
+      "gc.palisaden"
+    ]
+  }
+}

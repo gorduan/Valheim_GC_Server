@@ -1,0 +1,41 @@
+{
+  "$locale": "hu",
+  "gc.blitzspule": {
+    "title": "Villámtekercsek",
+    "short": "Legfeljebb három tekercs a Megsemmisítő mellett eltereli a villámát, és a megsemmisített tárgyakból barkácsanyagot ad vissza.",
+    "body": "A Megsemmisítő villámcsapással elpusztít mindent, ami bekerül. Ha mellé villámtekercseket építesz a kalapáccsal a Barkácsolás alatt, a [[valheim.station.forge|kohónál]], a [[gc.blitzspule.chain|tekerceslánc]] minden lépcsője elvesz a villámsebzés egyharmadát, mindhárommal pedig semmit sem talál el. Ugyanakkor a Megsemmisítő [[gc.blitzspule.recycling|visszaadja]] a barkácsanyagok egy részét, minél hosszabb a lánc, annál többet, az EpicLoot áldozati termékeivel együtt.\n\nAz I. tekercshez Sárkánykönny kell Moderről ([[valheim.biome.mountain]]), a II.-hoz Királynő zsákmány ([[valheim.biome.mistlands]]), a III.-hoz pedig Áldozati vér Kall Fimbulbringertől ([[valheim.biome.deepnorth]]). A mod a GC Server része ([[gc.kern.stufe|szint]] 4 „GC light”), és a szervernek és minden játékosnak szüksége van rá.",
+    "aliases": [
+      "Villámtekercs",
+      "Villámtekercsek"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Villámtekercsek",
+    "short": "Szerverszabály: a villámtekercsek építhetők és működnek. Ki: nem építhetők tovább, a megépítettek maradnak, de nem hatnak.",
+    "body": "Ez a [[gc.serverrules|szerverszabály]]: {gc_blitzspule_enabled}; hogy a tekercsek mit tesznek, azt a [[gc.blitzspule]] magyarázza. A szerver az alábbi értékeket is megadja:\n\n- Hatótávolság: {gc_blitzspule_range}, a tekercsnek ilyen közel kell állnia a Megsemmisítőhöz\n- Visszaadás az I. tekerccsel, az I. és II.-vel, valamint mindhárommal: a barkácsanyagok {gc_blitzspule_rate1}, {gc_blitzspule_rate2} és {gc_blitzspule_rate3} része\n- EpicLoot legalább és legfeljebb: az áldozati termékek {gc_blitzspule_epicmin} és {gc_blitzspule_epicmax} része; ezek a sorok csak EpicLoottal jelennek meg",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Tekerceslánc",
+    "short": "Csak az I. tekercstől induló megszakítatlan lánc működik: I, I+II vagy I+II+III; a legmagasabb lépcső adja a hatást.",
+    "body": "Egy tekercs akkor tartozik egy Megsemmisítőhöz, ha legfeljebb {gc_blitzspule_range} távolságra áll tőle. A II. tekercset csak ott lehet építeni, ahol már áll az I., a III.-at csak I-gyel és II-vel együtt, ugyanazon lépcső második tekercsét pedig egyáltalán nem. Ha lebontasz egy tekercset, a fölötte lévők nem működnek, amíg a hézag újra be nem záródik.\n\nA lánc minden lépcsője elvesz a villámsebzés egyharmadát, a legmagasabb pedig meghatározza a [[gc.blitzspule.recycling|visszaadást]]. Maguk a tekercsek nem kapnak villám- vagy tűzsebzést.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Visszaadás a Megsemmisítőnél",
+    "short": "Villámtekercsekkel a Megsemmisítő visszaadja a barkácsanyagok egy részét, az EpicLoot áldozati termékeit is.",
+    "body": "Visszakapod a receptek hozzávalóit, beleértve a fejlesztésekét is a legmagasabb normál minőségig, a halmokra arányosan: {gc_blitzspule_rate1} az I. tekerccsel, {gc_blitzspule_rate2} az I. és II.-vel, {gc_blitzspule_rate3} mindhárommal, fajtánként, a teljes rakományra lefelé kerekítve. Az EpicLoot tárgyai áldozati termékeik véletlenszerűen {gc_blitzspule_epicmin} és {gc_blitzspule_epicmax} közötti részét is visszaadják; a II. tekercs az alsó határt a középre emeli, a kart kezelő játékos [[valheim.skill.crafting|Barkácsolás]] képzettsége arányosan ugyanezt teszi, mindhárom tekerccsel vagy 100-as Barkácsolással pedig mindig a maximum érvényes. A visszaadott dolgok a Megsemmisítőbe kerülnek, ami nem fér bele, az elé hullik, és a kart kezelő játékos üzenetet kap.\n\nNem jön vissza barkácsanyag olyan receptekhez, amelyek több hozzávaló közül egyet kérnek (például Nyers hal), a normál minőségen túli fejlesztésekhez, és a barkácsköltség nélküli világokban.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

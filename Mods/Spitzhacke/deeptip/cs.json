@@ -1,0 +1,19 @@
+{
+  "$locale": "cs",
+  "gc.spitzhacke": {
+    "title": "Krumpáč jako zbraň",
+    "short": "Prostřední tlačítko myši mává jakýmkoli krumpáčem jako palcátem; levé kliknutí dál těží.",
+    "body": "S prostředním tlačítkem myši provede každý krumpáč hlavní útok bronzového palcátu: stejný pohyb, trojitá kombinace, dosah a [[valheim.stat.stamina|výdrž]]. Poškození je poškození tvého krumpáče, {gc_spitzhacke_pickaxe_enemy} proti nepřátelům a {gc_spitzhacke_pickaxe_ore} proti rudě a skále; hodnota proti rudě obvykle zůstává pod 100 %, aby bojový švih nebyl rychlejším způsobem těžby. Levé kliknutí zůstává běžným těžebním švihem.\n\nMod je součástí GC Server ([[gc.kern.stufe|úroveň]] 4 „GC lehká“) a potřebují ho server i všichni hráči. Dokud běží, počítá se s 1 % za bosse do automatiky [[gc.kern.bossscale|postupu bossů]].",
+    "aliases": [
+      "úder palcátem"
+    ],
+    "see": [
+      "gc.spitzhacke.pickaxe"
+    ]
+  },
+  "gc.spitzhacke.pickaxe": {
+    "title": "Krumpáč: úder palcátem",
+    "short": "Pravidlo serveru: bojový švih krumpáčem na prostředním tlačítku myši. Vypnuto: krumpáče zase nemají sekundární útok.",
+    "body": "Toto [[gc.serverrules|pravidlo serveru]] je {gc_spitzhacke_pickaxe}; jak švih funguje, vysvětluje [[gc.spitzhacke]]. Hodnoty určuje také server, aby všichni hráli se stejnými čísly:\n\n- Poškození proti nepřátelům: {gc_spitzhacke_pickaxe_enemy} poškození krumpáče; poslední úder kombinace se počítá dvojnásobně, jako u palcátu\n- Poškození proti rudě a skále: {gc_spitzhacke_pickaxe_ore}, u každého úderu kombinace stejné"
+  }
+}

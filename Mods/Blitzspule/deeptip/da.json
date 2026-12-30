@@ -1,0 +1,41 @@
+{
+  "$locale": "da",
+  "gc.blitzspule": {
+    "title": "Lynspoler",
+    "short": "Op til tre spoler ved Udsletteren leder dens lyn væk og giver fremstillingsmaterialer tilbage fra udslettede genstande.",
+    "body": "Udsletteren ødelægger alt, der ligger i den, med et lynnedslag. Bygger du lynspoler ved siden af den med hammeren under Fremstilling ved [[valheim.station.forge|smedjen]], tager hvert trin i [[gc.blitzspule.chain|spolekæden]] en tredjedel af lynskaden, og med alle tre rammer det ingenting mere. Samtidig [[gc.blitzspule.recycling|giver]] Udsletteren en del af fremstillingsmaterialerne tilbage, jo længere kæde, desto mere, også med EpicLoot-offerprodukter.\n\nSpole I kræver en Dragetåre fra Moder ([[valheim.biome.mountain]]), spole II en Dronningens ting ([[valheim.biome.mistlands]]) og spole III Offerblod fra Kall Fimbulbringer ([[valheim.biome.deepnorth]]). Modden er en del af GC Server ([[gc.kern.stufe|niveau]] 4 “GC let”), og serveren og alle spillere har brug for den.",
+    "aliases": [
+      "Lynspole",
+      "Lynspoler"
+    ],
+    "see": [
+      "gc.blitzspule.enabled",
+      "gc.blitzspule.chain",
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.enabled": {
+    "title": "Lynspoler",
+    "short": "Serverregel: Lynspoler kan bygges og virker. Fra: de kan ikke længere bygges, og byggede spoler bliver stående, men gør intet.",
+    "body": "Denne [[gc.serverrules|serverregel]] er {gc_blitzspule_enabled}; hvad spolerne gør, forklares under [[gc.blitzspule]]. Serveren fastsætter også værdierne herunder:\n\n- Rækkevidde: {gc_blitzspule_range}, en spole skal stå så tæt på Udsletteren\n- Tilbagegivelse med spole I, med I og II og med alle tre: {gc_blitzspule_rate1}, {gc_blitzspule_rate2} og {gc_blitzspule_rate3} af fremstillingsmaterialerne\n- EpicLoot mindst og højst: {gc_blitzspule_epicmin} og {gc_blitzspule_epicmax} af offerprodukterne; disse rækker vises kun med EpicLoot",
+    "see": [
+      "gc.blitzspule.recycling"
+    ]
+  },
+  "gc.blitzspule.chain": {
+    "title": "Spolekæde",
+    "short": "Kun den uafbrudte kæde fra spole I virker: I, I+II eller I+II+III; dens højeste trin afgør virkningen.",
+    "body": "En spole hører til en Udsletter, når den står højst {gc_blitzspule_range} fra den. Spole II kan kun bygges, hvor spole I allerede står, spole III kun med I og II, og en anden spole af samme trin slet ikke. Hvis du river en spole ned, holder spolerne over den op med at virke, indtil hullet er lukket igen.\n\nHvert trin i kæden tager en tredjedel af lynskaden, og det højeste trin afgør [[gc.blitzspule.recycling|tilbagegivelsen]]. Spolerne selv tager ingen lyn- eller ildskade.",
+    "see": [
+      "gc.blitzspule"
+    ]
+  },
+  "gc.blitzspule.recycling": {
+    "title": "Tilbagegivelse ved Udsletteren",
+    "short": "Med lynspoler giver Udsletteren en del af fremstillingsmaterialerne tilbage, også EpicLoot-offerprodukter.",
+    "body": "Du får opskrifternes ingredienser tilbage, også dem fra opgraderinger op til den højeste normale kvalitet, forholdsmæssigt for stakke: {gc_blitzspule_rate1} med spole I, {gc_blitzspule_rate2} med I og II, {gc_blitzspule_rate3} med alle tre, rundet ned pr. slags over hele lasten. EpicLoot-genstande giver også en tilfældig andel fra {gc_blitzspule_epicmin} til {gc_blitzspule_epicmax} af deres offerprodukter tilbage; spole II hæver den nedre grænse til midten, spillerens [[valheim.skill.crafting|Fremstilling]]-færdighed ved håndtaget gør det forholdsmæssigt, og med alle tre spoler eller Fremstilling 100 gælder altid maksimum. Tilbagegivelsen lander i Udsletteren, det, der ikke er plads til, falder foran den, og spilleren ved håndtaget får en besked.\n\nIntet fremstillingsmateriale kommer tilbage for opskrifter, der tager en af flere ingredienser (som Rå fisk), for opgraderinger ud over normal kvalitet eller i verdener uden fremstillingsomkostninger.",
+    "see": [
+      "gc.blitzspule.chain"
+    ]
+  }
+}

@@ -88,8 +88,15 @@ internal static class Care
 	/// <summary>Im Tier: Höchstleben ohne Boni (Grundlage) und der zuletzt angewendete Faktor, damit jeder Besitzer gleich rechnet.</summary>
 	private static readonly int HpBaseHash = "gc_care_hpbase".GetStableHashCode();
 	private static readonly int HpFactorHash = "gc_care_hpfactor".GetStableHashCode();
+	/// <summary>
+	/// Im Tier: % mehr Leben aus dem Seelenstein (GC_Seelenstein, EpicLoot „Seelenleben“). Fließt hier in den Faktor ein
+	/// (Review 07.11.2026: ein zweiter Aufschlag auf GetMaxHealth schaukelte sich mit Apply ohne Ende hoch).
+	/// </summary>
+	private static readonly int SoulHealthHash = "gc_soul_fx_hp".GetStableHashCode();
 	/// <summary>Im Ei (Item-Daten): Stufe des Jungen, das daraus schlüpft.</summary>
 	internal const string LevelKey = "gc_care_level";
+	/// <summary>Im Ei: Spieler-ID des Züchters, dem das Geschlüpfte gehört (Gorduan, 30.12.2026).</summary>
+	internal const string OwnerKey = "gc_owner";
 	/// <summary>Im Spieler (m_customData): Abklingzeiten fürs Streicheln, „Tier=Weltzeit;…".</summary>
 	private const string PetKey = "gc_care_pet";
 
@@ -100,6 +107,8 @@ internal static class Care
 	{
 		public float Damage; // Anteil, 0,5 = +50 %
 		public float Speed;
+		public float Leash; // share from the leash, for the boss rule (AnimalCombat)
+		public float Level; // share from own level + Animal Care (damage; health counts twice)
 	}
 
 	/// <summary>Eigene (beim Besitzer berechnete) Tiere mit Bonus, für Tempo und Schaden.</summary>
@@ -114,7 +123,10 @@ internal static class Care
 	{
 		const string section = "8 - Animal Care";
 		Enabled = Gc.BindSynced(Config, section, "Enabled", true, "Skill Tierpflege: Erfahrung durch Füttern, Zähmen, Streicheln, Züchten und Kämpfe deiner angeleinten Tiere; zahme Tiere in der Nähe werden stärker.");
-		Radius = Gc.BindSynced(Config, section, "Radius", 30f, "Umkreis in Metern: So nah muss ein Spieler sein, damit sein Tierpflege-Bonus auf zahme Tiere wirkt (und aufs Zähmen).", new AcceptableValueRange<float>(5f, 100f));
+		// Gorduan, 10.11.2026: „Zähm-Reichweite und Bonus wird auf 40 m erhöht, 20 m bringen 50 % extra Bonus, 60 m die Hälfte von
+		// 40 m“, für alles, nicht nur am Futtertrog. Neuer Schlüssel (vorher „Radius“, 30 m, überall gleich stark), damit die
+		// 40 m auch dort gelten, wo die alten 30 schon in der Config stehen.
+		Radius = Gc.BindSynced(Config, section, "CareRadius", 40f, "Umkreis in Metern, in dem die Tierpflege eines Spielers wirkt (auf zahme Tiere und aufs Zähmen).", new AcceptableValueRange<float>(5f, 100f));
 		// Gorduan, 19.10.2026: Erfahrung für den Skill halbiert (nicht fürs Töten durch Tiere an der Leine). Neue Schlüssel, damit die
 		// neuen Werte auch dort gelten, wo die alten (FeedXp, PetXp, TameXp, BreedXp) schon in der Config stehen
 		FeedXp = Gc.BindSynced(Config, section, "FeedExperience", 1.5f, "Erfahrung, wenn ein Tier Futter frisst, das du fallen gelassen oder gepflückt hast (Gorduan, 19.10.2026: halbiert, vorher 3).", new AcceptableValueRange<float>(0f, 100f));
@@ -126,7 +138,7 @@ internal static class Care
 		// Gorduan, 19.10.2026: bleibt wie vorher (die Halbierung war ein Missverständnis), deshalb wieder der alte Schlüssel
 		KillXp = Gc.BindSynced(Config, section, "KillXp", 2f, "Erfahrung, wenn ein Tier an deiner Leine etwas tötet (mal Stufe des Opfers: 1 Stern doppelt, 2 Sterne dreifach).", new AcceptableValueRange<float>(0f, 100f));
 		FollowDelay = Gc.BindSynced(Config, section, "FollowDelay", 2f, "Läuft der Halter los, zögert ein Tier an der Leine zufällig bis zu so vielen Sekunden (freier Wille), bevor es folgt. Je höher die Mischstufe (Tier-Stufe und halbe Tierpflege des Halters 1:2), desto kürzer.", new AcceptableValueRange<float>(0f, 10f));
-		FollowDelayLevel = Gc.BindSynced(Config, section, "FollowDelayLevel", 30f, "Ab dieser Mischstufe (Tier-Stufe + 2 × halbe Tierpflege des Halters, geteilt durch 3; Gorduan, 19.10.2026: Tierpflege zählt halb) folgt ein Tier an der Leine sofort; darunter zögert es anteilig.", new AcceptableValueRange<float>(1f, 150f));
+		FollowDelayLevel = Gc.BindSynced(Config, section, "FollowInstantLevel", 90f, "Ab dieser Tier-Stufe folgt ein Tier an der Leine sofort; darunter zögert es anteilig (Gorduan, 30.12.2026: nur noch die Stufe des Tiers).", new AcceptableValueRange<float>(1f, 150f));
 		AnimalXp = Gc.BindSynced(Config, section, "AnimalExperience", true, "Zahme Tiere sammeln im Kampf Erfahrung und steigen bis Stufe 150 auf. Je Stufe so viel wie Valheims Waffen-Skills (1 bei Stufe 1, 178 bei 50, 501 bei 100, 920 bei 150).");
 		AnimalXpFactor = Gc.BindSynced(Config, section, "AnimalExperienceFactor", 1f, "Tempo der Tier-Erfahrung: 1 = wie Valheims Waffen-Skills, 2 = doppelt so schnell.", new AcceptableValueRange<float>(0.1f, 10f));
 		AnimalKillXp = Gc.BindSynced(Config, section, "AnimalKillExperience", 5f, "Erfahrung fürs Töten, mal Stufe des Opfers (ohne Stern 5, 1 Stern 10, 2 Sterne 15). Dazu 1 je Angriff, der trifft, wie bei Waffen.", new AcceptableValueRange<float>(0f, 100f));
@@ -136,9 +148,10 @@ internal static class Care
 			Name = "$gcs_skill_care",
 			Description = "$gcs_skill_care_desc",
 			Icon = PawIcon(),
-			IncreaseStep = 1f,
+			IncreaseStep = 0.5f, // Gorduan, 30.12.2026: learns half as fast (was 1)
 		});
 		CommandManager.Instance.AddConsoleCommand(new CareLevelCommand());
+		CommandManager.Instance.AddConsoleCommand(new AnimalListCommand()); // eigene Tiere auflisten (Gorduan, 30.12.2026)
 		CommandManager.Instance.AddConsoleCommand(new UniqueCommand()); // einzigartige Stücke zum Testen (EpicLoot)
 		CustomLocalization localization = LocalizationManager.Instance.GetLocalization();
 		foreach (string key in new[] { "gcs_skill_care", "gcs_skill_care_desc" })
@@ -157,6 +170,9 @@ internal static class Care
 		FeedUntil.Clear();
 		Birth = null;
 		ZRoutedRpc.instance?.Register<float>(XpRpc, RPC_Xp);
+		Owners.RegisterRpcs(); // Besitzer (Gorduan, 30.12.2026)
+		AnimalRegister.RegisterRpcs();
+		FreeOrders.Reset();
 		AnimalExperience.RegisterRpc(); // Erfahrung der Tiere (eigene Tiere, von anderen Rechnern)
 	}
 
@@ -188,7 +204,14 @@ internal static class Care
 		ZRoutedRpc.instance?.InvokeRoutedRPC(session, XpRpc, amount);
 	}
 
-	/// <summary>Veröffentlichte Tierpflege-Stufe eines Spielers (0–100).</summary>
+	/// <summary>Skill level from which Animal Care gives its full bonus (Gorduan, 30.12.2026).</summary>
+	internal const float FullLevel = 75f;
+
+	/// <summary>Level that counts for every effect: 0–100, full at skill level 75.</summary>
+	internal static float Effective(Player player) =>
+		Skill != Skills.SkillType.None ? Mathf.Clamp(player.GetSkillLevel(Skill) * 100f / FullLevel, 0f, 100f) : 0f;
+
+	/// <summary>Veröffentlichte wirksame Tierpflege-Stufe eines Spielers (0–100, siehe Effective).</summary>
 	internal static float LevelOf(Player? player)
 	{
 		ZNetView? view = player != null ? player.m_nview : null;
@@ -202,22 +225,28 @@ internal static class Care
 		return best;
 	}
 
-	/// <summary>Der Spieler mit der höchsten Tierpflege im Umkreis (null, wenn keiner eine Stufe hat).</summary>
+	/// <summary>Gorduan, 30.12.2026 (rules that are easy to say): Animal Care works in full within the radius (40 m), not beyond.</summary>
+	internal static float DistanceFactor(float sqrDistance) => sqrDistance <= Radius.Value * Radius.Value ? 1f : 0f;
+
+	/// <summary>
+	/// Der Spieler, dessen Tierpflege hier am stärksten wirkt (Stufe × Anteil nach Abstand), und diese wirksame Stufe in
+	/// best (null, wenn keiner wirkt).
+	/// </summary>
 	private static Player? Nearby(Vector3 position, out float best)
 	{
 		best = 0f;
 		Player? who = null;
-		float range = Radius.Value * Radius.Value;
 		foreach (Player player in Player.GetAllPlayers())
 		{
-			if (player != null && !player.IsDead() && (player.transform.position - position).sqrMagnitude <= range)
+			if (player == null || player.IsDead())
 			{
-				float level = LevelOf(player);
-				if (level > best)
-				{
-					best = level;
-					who = player;
-				}
+				continue;
+			}
+			float level = LevelOf(player) * DistanceFactor((player.transform.position - position).sqrMagnitude);
+			if (level > best)
+			{
+				best = level;
+				who = player;
 			}
 		}
 		return who;
@@ -237,7 +266,7 @@ internal static class Care
 		Player? leader = holder != 0L ? Links.FindBySession(holder) : null;
 		if (leader != null)
 		{
-			level = LevelOf(leader);
+			level = LevelOf(leader) * DistanceFactor((leader.transform.position - animal.transform.position).sqrMagnitude);
 			return leader;
 		}
 		return Nearby(animal.transform.position, out level);
@@ -246,8 +275,9 @@ internal static class Care
 	/// <summary>
 	/// Gorduan, 19.10.2026: Der Skill wirkt halb so stark auf Leben, Schaden und Tempo der Tiere und über die Leinen (Befehlspause,
 	/// Zögern). Nicht aufs Zähmen und nicht auf die feste Heilung.
+	/// Gorduan, 30.12.2026: the skill is nerfed again, from a half to a quarter. Taming and healing keep their strength.
 	/// </summary>
-	internal const float SkillShare = 0.5f;
+	internal const float SkillShare = 0.25f;
 
 	/// <summary>
 	/// Prozentuale Heilung je Stufe als Anteil des Höchstlebens: 0,01 % (Stufe 100: 1 % je Sekunde). Gorduan, 19.10.2026: halbiert,
@@ -259,7 +289,9 @@ internal static class Care
 	/// Gorduan, 20.10.2026: alle Stufen-Boni (eigene Stufe und Tierpflege gleich) mal 5/12, damit ein Lox mit 2 Sternen auf
 	/// Höchststufe mit allem höchstens 10.000 Leben und 683 Biss-Schaden hat. Nicht für die feste Heilung und das Zähmen.
 	/// </summary>
-	internal const float BonusShare = 5f / 12f;
+	/// Gorduan, 30.12.2026: 0.4 instead of 5/12, for round numbers: 10 animal levels give +4 % health, +2 % damage, +1 % speed, full
+	/// Animal Care +20 %, +10 %, +5 %.
+	internal const float BonusShare = 0.4f;
 
 	/// <summary>
 	/// Stufen eines zahmen Tiers: die eigene (halbe Zucht-Stufe) und die des Pflegers (Halter, Lokis Trugbild oder bester
@@ -315,7 +347,7 @@ internal static class Care
 			lines += "\n" + (level >= SpeciesLink.MaxLevel(animal) ? GcLoc.Get("gcs_info_xp_max")
 				: GcLoc.Get("gcs_info_xp", Mathf.FloorToInt(zdo.GetFloat(AnimalExperience.XpHash, 0f)), Mathf.CeilToInt(AnimalExperience.Requirement(level))));
 		}
-		player.Message(MessageHud.MessageType.Center, head + "\n" + lines);
+		player.Message(MessageHud.MessageType.Center, head + "\n" + lines + Owners.Info(zdo));
 		return true;
 	}
 
@@ -368,6 +400,7 @@ internal static class Care
 				}
 			}
 			ZDO zdo = view.GetZDO();
+			Owners.Refresh(zdo);
 			float leash = LeashBonus(zdo);
 			float own = 0f;
 			float care = 0f;
@@ -380,9 +413,16 @@ internal static class Care
 			Apply(animal, zdo, leash, level, own + care, dt);
 			if (leash > 0f || level > 0f)
 			{
-				Animals[animal] = new Stats { Damage = leash + level / 100f, Speed = 0.5f * level / 100f };
+				Animals[animal] = new Stats { Damage = leash + level / 100f, Speed = 0.5f * level / 100f, Leash = leash, Level = level / 100f };
 			}
 		}
+	}
+
+	/// <summary>Share of extra health from the soulstone, as in Apply.</summary>
+	internal static float SoulHealth(Character animal)
+	{
+		ZNetView? view = animal.m_nview;
+		return view != null && view.IsValid() ? Mathf.Max(0f, view.GetZDO().GetFloat(SoulHealthHash, 0f)) / 100f : 0f;
 	}
 
 	private static readonly Dictionary<int, bool> SummonedByPrefab = new();
@@ -420,8 +460,9 @@ internal static class Care
 		{
 			return;
 		}
-		float level = Enabled.Value ? local.GetSkillLevel(Skill) : 0f;
+		float level = Enabled.Value ? Effective(local) : 0f;
 		ZDO zdo = view.GetZDO();
+		Owners.PublishGuild(zdo);
 		if (Mathf.Abs(zdo.GetFloat(SkillHash, 0f) - level) > 0.01f)
 		{
 			zdo.Set(SkillHash, level);
@@ -456,7 +497,7 @@ internal static class Care
 		{
 			return; // in Ohnmacht gehört das Leben der Wiederkehr; bei 0 nicht wiederbeleben (Valheim prüft den Tod erst im nächsten Schritt)
 		}
-		float factor = 1f + leash + 2f * level / 100f;
+		float factor = 1f + leash + 2f * level / 100f + Mathf.Max(0f, zdo.GetFloat(SoulHealthHash, 0f)) / 100f;
 		float max = animal.GetMaxHealth();
 		float storedBase = zdo.GetFloat(HpBaseHash, 0f);
 		float storedFactor = zdo.GetFloat(HpFactorHash, 1f);
@@ -493,7 +534,7 @@ internal static class Care
 				zdo.Set(HpFactorHash, factor);
 			}
 		}
-		if (healLevel > 0f && dt > 0f && animal.GetHealth() < max)
+		if (healLevel > 0f && dt > 0f && animal.GetHealth() < max && !AnimalCombat.InCombat(animal)) // Gorduan, 30.12.2026: only out of combat
 		{
 			animal.Heal(HealPerSecond(healLevel, max) * dt, false); // Stufe 100: 5 Leben + 1 % des Höchstlebens je Sekunde
 		}
@@ -534,6 +575,10 @@ internal static class Care
 			return;
 		}
 		ZDO zdo = view.GetZDO();
+		if (tame.IsTamed() && view.IsOwner())
+		{
+			Owners.Settle(zdo); // der bisherige Fütterer ist der Besitzer, bevor ein anderer eingetragen wird
+		}
 		long id = dropperId != 0L ? dropperId : PlayerIdOfSession(dropper); // Futter von vor 1.9.0 kennt nur die Sitzung
 		if (view.IsOwner())
 		{
@@ -556,7 +601,7 @@ internal static class Care
 				zdo.Set(FeederSkillHash, skill);
 			}
 		}
-		if (!Enabled.Value || FeedXp.Value <= 0f)
+		if (!Enabled.Value)
 		{
 			return;
 		}
@@ -566,6 +611,11 @@ internal static class Care
 			return;
 		}
 		FeedUntil[key] = Time.time + FeedCooldown.Value;
+		Owners.AddCare(tame, id, Owners.FeedPoints); // Zuneigung (Gorduan, 30.12.2026)
+		if (FeedXp.Value <= 0f)
+		{
+			return;
+		}
 		long feeder = SessionOfPlayer(id);
 		GrantPlayer(id, dropper, FeedXp.Value * LeashUniqueEffects.WisdomFor(zdo, feeder != 0L ? feeder : dropper)); // Mímir: der Halter füttert sein Tier
 	}
@@ -653,7 +703,7 @@ internal static class Care
 	internal static void Pet(Player player, Tameable tame)
 	{
 		ZNetView? view = tame.m_nview;
-		if (!Enabled.Value || PetXp.Value <= 0f || view == null || !view.IsValid() || ZNet.instance == null || Skill == Skills.SkillType.None)
+		if (!Enabled.Value || view == null || !view.IsValid() || ZNet.instance == null || Skill == Skills.SkillType.None)
 		{
 			return;
 		}
@@ -666,6 +716,11 @@ internal static class Care
 		}
 		list[id] = now + PetCooldown.Value;
 		WritePets(player, list);
+		Owners.Petted(player, tame); // Zuneigung (Gorduan, 30.12.2026)
+		if (PetXp.Value <= 0f)
+		{
+			return;
+		}
 		player.RaiseSkill(Skill, PetXp.Value * LeashUniqueEffects.WisdomFor(view.GetZDO(), Links.Session(player))); // Mímir: das Tier an der eigenen Leine
 	}
 
@@ -782,7 +837,7 @@ internal static class Care
 		Player? local = Player.m_localPlayer;
 		if (local != null && Links.Session(local) == session)
 		{
-			return local.GetSkillLevel(Skill);
+			return Effective(local);
 		}
 		Player? player = Links.FindBySession(session);
 		if (player != null)
@@ -823,6 +878,8 @@ internal static class Care
 		public Procreation? Parent;   // Geburt: Stufe und Züchter werden beim neuen Tier ermittelt
 		public Component? Source;     // Aufwachsen, Schlüpfen: das alte Objekt (nicht sich selbst markieren)
 		public float Level;           // Aufwachsen, Schlüpfen: Stufe, die weitergegeben wird
+		public long Owner;            // Schlüpfen: Besitzer aus dem Ei
+		public string OwnerName = "";
 		public bool Done;
 		public Character? Born;       // das neue Tier (für den Umzug der Leine nach dem Aufwachsen)
 		public ItemDrop? Egg;         // gelegtes Ei (Sterne, Gorduan 20.10.2026)
@@ -857,11 +914,24 @@ internal static class Care
 			if (from != null && from.IsValid())
 			{
 				CopyFeederId(from.GetZDO(), view.GetZDO());
+				Owners.Copy(from.GetZDO(), view.GetZDO());
 			}
 		}
 		long breeder = 0L;
 		float level = birth.Parent != null ? BirthLevel(birth.Parent, out breeder) : birth.Level;
 		birth.Breeder = breeder;
+		if (Owners.Enabled.Value)
+		{
+			long owner = birth.Parent != null && birth.Parent.m_nview != null ? Owners.OfYoung(birth.Parent.m_nview.GetZDO()) : birth.Owner;
+			if (owner != 0L)
+			{
+				Owners.SetOwner(view.GetZDO(), owner); // Junge gehören dem Züchter (Gorduan, 30.12.2026)
+				if (birth.Parent == null)
+				{
+					view.GetZDO().Set(Owners.NameHash, birth.OwnerName);
+				}
+			}
+		}
 		if (level > 0f)
 		{
 			view.GetZDO().Set(LevelHash, Mathf.Min(level, SpeciesLink.MaxLevel(born)));
@@ -893,6 +963,12 @@ internal static class Care
 		if (level > 0f)
 		{
 			egg.m_itemData.m_customData[LevelKey] = Mathf.Min(level, SpeciesLink.MaxLevel(birth.Parent.m_character)).ToString("0.##", CultureInfo.InvariantCulture);
+			egg.Save();
+		}
+		long owner = Owners.Enabled.Value ? Owners.OfYoung(birth.Parent.m_nview.GetZDO()) : 0L;
+		if (owner != 0L)
+		{
+			egg.m_itemData.m_customData[OwnerKey] = owner.ToString(CultureInfo.InvariantCulture); // das Küken gehört dem Züchter
 			egg.Save();
 		}
 		Grant(breeder, BreedXp.Value * ParentWisdom(birth.Parent, breeder));
@@ -995,9 +1071,7 @@ internal static class Care
 		{
 			return 0f;
 		}
-		float skill = Skill != Skills.SkillType.None && link.Holder != null ? link.Holder.GetSkillLevel(Skill) : 0f;
-		float mixed = (AnimalLevelExact(link.Tame) + 2f * SkillShare * skill) / 3f;
-		float longest = FollowDelay.Value * Mathf.Clamp01(1f - mixed / Mathf.Max(1f, FollowDelayLevel.Value));
+		float longest = FollowDelay.Value * Mathf.Clamp01(1f - AnimalLevelExact(link.Tame) / Mathf.Max(1f, FollowDelayLevel.Value));
 		return longest > 0f ? UnityEngine.Random.Range(0f, longest) : 0f;
 	}
 
@@ -1231,6 +1305,7 @@ internal static class CareTamePatch
 		{
 			return;
 		}
+		Owners.OnTamed(__instance.m_character, __instance.m_nview.GetZDO()); // gehört seinem Fütterer (Gorduan, 30.12.2026)
 		Care.Grant(Care.CaretakerOf(__instance.m_character, __instance.m_nview.GetZDO(), 30f), Care.TameXp.Value);
 	}
 }
@@ -1321,11 +1396,12 @@ internal static class CareSkillTextPatch
 		string text = GcLoc.Get("gcs_skill_care_desc");
 		if (Care.Enabled.Value)
 		{
-			float level = player.GetSkillLevel(Care.Skill);
+			float level = Care.Effective(player);
 			// Leben, Schaden, Tempo halb und mal 5/12; feste Heilung nach voller Stufe, prozentuale mal 5/12; Zähmen voll (Gorduan)
 			float skill = Care.BonusShare * Care.SkillShare * level;
 			text += "\n" + GcLoc.Get("gcs_skill_care_now", Mathf.RoundToInt(2f * skill), Mathf.RoundToInt(skill), Mathf.RoundToInt(0.5f * skill),
 				(0.05f * level).ToString("0.#"), (Care.BonusShare * Care.HealPercentPerLevel * 100f * level).ToString("0.##"), (1f + 2f * level / 100f).ToString("0.#"));
+			text += "\n" + GcLoc.Get("gcs_skill_care_range", Mathf.RoundToInt(Care.Radius.Value));
 		}
 		Localization.instance.AddWord("gcs_skill_care_desc", text);
 		Localization.instance.m_cache.EvictAll(); // Localize merkt sich übersetzte Texte: sonst bliebe der alte Wert stehen
@@ -1378,7 +1454,16 @@ internal static class CareEggPatch
 	private static void Prefix(EggGrow __instance)
 	{
 		float level = Care.EggLevel(__instance.m_item != null ? __instance.m_item.m_itemData : null);
-		Care.Birth = level > 0f ? new Care.Spawning { Source = __instance, Level = level } : null;
+		long owner = 0L;
+		if (__instance.m_item != null && __instance.m_item.m_itemData.m_customData.TryGetValue(Care.OwnerKey, out string text))
+		{
+			long.TryParse(text, NumberStyles.Integer, CultureInfo.InvariantCulture, out owner);
+		}
+		if (owner == 0L && Owners.Enabled.Value && Player.GetClosestPlayer(__instance.transform.position, 30f) is Player near)
+		{
+			owner = near.GetPlayerID(); // bought egg: the chick belongs to whoever hatches it
+		}
+		Care.Birth = level > 0f || owner != 0L ? new Care.Spawning { Source = __instance, Level = level, Owner = owner } : null;
 	}
 
 	private static void Finalizer() => Care.Birth = null;
@@ -1497,9 +1582,11 @@ internal static class EggStacks
 		return egg;
 	}
 
-	/// <summary>Zwei Eier mit verschiedener Zucht-Stufe (auch: eins mit, eins ohne).</summary>
+	/// <summary>Zwei Eier mit verschiedener Zucht-Stufe oder verschiedenem Besitzer (auch: eins mit, eins ohne).</summary>
 	internal static bool Mismatch(ItemDrop.ItemData? a, ItemDrop.ItemData? b) =>
-		a != null && b != null && IsEgg(a) && Mathf.Abs(Care.EggLevel(a) - Care.EggLevel(b)) > 0.01f;
+		a != null && b != null && IsEgg(a) && (Mathf.Abs(Care.EggLevel(a) - Care.EggLevel(b)) > 0.01f || Owner(a) != Owner(b));
+
+	private static string Owner(ItemDrop.ItemData egg) => egg.m_customData.TryGetValue(Care.OwnerKey, out string id) ? id : "";
 }
 
 [HarmonyPatch(typeof(Inventory), nameof(Inventory.AddItem), new[] { typeof(ItemDrop.ItemData) })]
@@ -1586,7 +1673,8 @@ internal static class EggTooltipPatch
 /// Zähmen: Valheim zählt die Zähmzeit (ZDO tameTimeLeft) alle 3 s herunter, solange das Tier satt und nicht verängstigt
 /// ist, schneller mit Tierpflege (CareTamingPatch) und mit Valheims Zähm-Bonus (TamingBoost, je Spieler in der Nähe
 /// doppelt). Die Anzeige rechnet mit demselben Tempo und zählt zwischen den Schritten sekundengenau weiter. Ist das Tier
-/// hungrig oder verängstigt, steht die Zeit still und der Grund dahinter.
+/// hungrig oder verängstigt, steht die Zeit still und der Grund dahinter. Dahinter der Fortschritt in Prozent wie in Valheims
+/// Hinweis (Gorduan, 07.11.2026: Futterwechsel sah wie ein Zurücksetzen aus, weil die Zeit fürs neue Tempo neu gerechnet wird).
 ///
 /// Geburt, Aufwachsen und Schlüpfen rechnen wie Valheim mit der Weltzeit: trächtig seit ZDO pregnant
 /// (Procreation.m_pregnancyDuration), Jungtier seit ZDO spawntime (Growup.m_growTime), Ei warm seit ZDO GrowStart
@@ -1769,7 +1857,10 @@ internal static class Countdown
 		{
 			seconds -= Mathf.Min(now - sample.Since, Step); // zwischen den Schritten weiterzählen, höchstens einen Schritt
 		}
-		string text = GcLoc.Get("gcs_tame_in", Clock(seconds));
+		// Fortschritt wie Valheims „Zähmung 45%“ (Gorduan, 07.11.2026): Der Countdown gilt fürs Tempo des zuletzt gefressenen
+		// Futters und springt beim Futterwechsel (Hase: Karotte halb so schnell), der Fortschritt bleibt
+		int percent = (int)((1f - Mathf.Clamp01(remaining / Mathf.Max(1f, tame.m_tamingTime))) * 100f);
+		string text = GcLoc.Get("gcs_tame_in", Clock(seconds)) + " · " + percent + "%";
 		if (hungry || frightened)
 		{
 			text += " (" + Localization.instance.Localize(frightened ? "$hud_tamefrightened" : "$hud_tamehungry") + ")";

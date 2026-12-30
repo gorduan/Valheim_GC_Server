@@ -1,0 +1,34 @@
+{
+  "$locale": "nl",
+  "gc.futterfolge": {
+    "title": "Voedervolgorde (mod)",
+    "short": "GC-mod: getemde dieren zien voer verder weg, en het dier met het hoogste level eet eerst.",
+    "body": "De mod zorgt ervoor dat bij schaars voer de beste dieren verzadigd raken en zich paren ([[gc.futterfolge.enabled]]). Met [[gc.tiere|GC_Tiere]] telt daarbij het [[gc.tiere.breedlevel|foklevel]], anders Valheims sterren; met GC_Tiere telt bij het fokken ook de [[gc.futterfolge.partner|beste partner]].\n\nAlle waarden behalve de rangweergave zijn [[gc.serverrules|serverregels]]. [[gc.kern.stufe|Level]] 4 “GC licht”; zolang de mod aan staat, telt hij met 1 % per baas mee voor de [[gc.kern.bossscale|baasvoortgang]].",
+    "aliases": [
+      "GC_Futterfolge"
+    ],
+    "see": [
+      "gc.about",
+      "valheim.tame.breeding"
+    ]
+  },
+  "gc.futterfolge.enabled": {
+    "title": "Voedervolgorde",
+    "short": "Getemde dieren zien voer {gc_futterfolge_range} zo ver als in Valheim als er een pad heen leidt; het hoogste level eet eerst.",
+    "body": "Hongerige getemde dieren van dezelfde soort sluiten aan in de rij, op level en daarna op sterren. Jonge dieren zijn een eigen soort; verzadigde dieren en dieren in gevecht of onder een ruiter staan niet in de rij. Om de beurt pakt elk dier een stuk van het dichtstbijzijnde voer dat het kan bereiken. Een dier laat hoger geplaatste dieren hooguit {gc_futterfolge_wait} voorgaan, daarna eet het toch.\n\n- Drachtige dieren als laatste: {gc_futterfolge_pregnant}\n- Wilde dieren die worden getemd, zien voer even ver, zonder volgorde: {gc_futterfolge_wild}\n- Dieren aan een lijn of aan een paal tellen alleen voor voer dat ze daar kunnen bereiken.\n\nNu {gc_futterfolge_enabled}. Uit: zoals in Valheim.",
+    "aliases": [
+      "Voedervolgorde",
+      "Voederrang"
+    ]
+  },
+  "gc.futterfolge.partner": {
+    "title": "Beste partner",
+    "short": "Met GC_Tiere telt voor het level van het jong de beste verzadigde partner bij het drachtig worden. Nu {gc_futterfolge_partner}.",
+    "body": "Wordt een dier drachtig, dan onthoudt het het hoogste [[gc.tiere.breedlevel|foklevel]] onder de verzadigde partners van zijn soort binnen paringsbereik, in plaats van bij de geboorte het dichtstbijzijnde dier te nemen. Uit dat level en zijn eigen level dobbelt GC_Tiere het level van het jong. Op het drachtige dier toont de hint “Partner: Lvl X”. Zonder GC_Tiere zijn er geen foklevels en wordt de instelling niet getoond."
+  },
+  "gc.futterfolge.rank": {
+    "title": "Voerrang tonen",
+    "short": "Toont bij een hongerig getemd dier waar het in de voedervolgorde staat; je eigen instelling, nu {gc_futterfolge_rank}.",
+    "body": "De hint luidt bijvoorbeeld “Voerrang 2 van 5”, plus “Laat hoger geplaatste dieren voorgaan” zolang het dier wacht. Deze instelling geldt alleen voor jou, niet voor de server. De volgorde zelf: [[gc.futterfolge.enabled]]."
+  }
+}
